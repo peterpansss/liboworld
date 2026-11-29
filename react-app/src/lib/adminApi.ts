@@ -1192,6 +1192,13 @@ export type ReferralCode = {
   premium_grant_days: number | null;
   /** Set = the free weeks come via an App Store offer code on iPhone. */
   apple_offer_code: string | null;
+  /** What the app offers after the code (supabase-migration-code-offer-kinds.sql). */
+  offer_kind: CodeOfferKind | null;
+  /** team_choice: App Store offer code for the 2-month Premium trial. */
+  apple_trial_code: string | null;
+  /** creator_50: App Store offer codes for 50% off the first year. */
+  apple_premium50_code: string | null;
+  apple_elite50_code: string | null;
   max_uses: number | null;
   uses_count: number;
   expires_at: string | null;
@@ -1201,6 +1208,13 @@ export type ReferralCode = {
 };
 
 export type GiftTier = 'pro' | 'elite';
+
+/**
+ * team_choice = member picks ONE: the free days above (no card) or a 2-month
+ * store free trial. creator_50 = 50% off the first year of Premium/Elite
+ * yearly, never free time. null = legacy behaviour.
+ */
+export type CodeOfferKind = 'team_choice' | 'creator_50';
 
 export type ReferralCodeInput = {
   code: string;
@@ -1212,6 +1226,10 @@ export type ReferralCodeInput = {
   boost_days: number;
   grant_tier: GiftTier | null;
   premium_grant_days: number;
+  offer_kind: CodeOfferKind | null;
+  apple_trial_code: string | null;
+  apple_premium50_code: string | null;
+  apple_elite50_code: string | null;
   max_uses: number | null;
   expires_at: string | null;
   active: boolean;
