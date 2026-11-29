@@ -15,6 +15,7 @@ import {
   type ReferralCode,
   type ReferralCodeInput,
   type ReferralCodeType,
+  type CodeOfferKind,
   type ReferralConversion,
   type AdminUserRow,
 } from '../../lib/adminApi';
@@ -113,6 +114,10 @@ type FormState = {
   boost_days: string;
   gift_tier: '' | 'pro' | 'elite'; // '' = no free membership
   gift_days: string;
+  offer_kind: '' | CodeOfferKind; // '' = none (legacy)
+  apple_trial_code: string;
+  apple_premium50_code: string;
+  apple_elite50_code: string;
   max_uses: string;
   expires_at: string;
   active: boolean;
@@ -129,6 +134,10 @@ const EMPTY_FORM: FormState = {
   boost_days: '0',
   gift_tier: '',
   gift_days: '14',
+  offer_kind: '',
+  apple_trial_code: '',
+  apple_premium50_code: '',
+  apple_elite50_code: '',
   max_uses: '',
   expires_at: '',
   active: true,
@@ -146,10 +155,19 @@ function rowToForm(row: ReferralCode): FormState {
     boost_days: String(row.boost_days),
     gift_tier: row.grant_tier && (row.premium_grant_days ?? 0) > 0 ? row.grant_tier : '',
     gift_days: String(row.premium_grant_days && row.premium_grant_days > 0 ? row.premium_grant_days : 14),
+    offer_kind: row.offer_kind ?? '',
+    apple_trial_code: row.apple_trial_code ?? '',
+    apple_premium50_code: row.apple_premium50_code ?? '',
+    apple_elite50_code: row.apple_elite50_code ?? '',
     max_uses: row.max_uses == null ? '' : String(row.max_uses),
     expires_at: toLocalDateTimeInput(row.expires_at),
     active: row.active,
   };
+}
+
+function appleCode(v: string): string | null {
+  const t = v.trim().toUpperCase();
+  return t ? t : null;
 }
 
 function formToInput(form: FormState): ReferralCodeInput {
@@ -163,6 +181,11 @@ function formToInput(form: FormState): ReferralCodeInput {
     boost_days: Number(form.boost_days) || 0,
     grant_tier: form.gift_tier || null,
     premium_grant_days: form.gift_tier ? Number(form.gift_days) || 0 : 0,
+    offer_kind: form.offer_kind || null,
+    // Only the codes the chosen type uses are kept; the others are cleared.
+    apple_trial_code: form.offer_kind === 'team_choice' ? appleCode(form.apple_trial_code) : null,
+    apple_premium50_code: form.offer_kind === 'creator_50' ? appleCode(form.apple_premium50_code) : null,
+    apple_elite50_code: form.offer_kind === 'creator_50' ? appleCode(form.apple_elite50_code) : null,
     max_uses: form.max_uses.trim() ? Number(form.max_uses) : null,
     expires_at: fromLocalDateTimeInput(form.expires_at),
     active: form.active,
@@ -508,6 +531,10 @@ export function ReferralCodesPage() {
       setFormError('Boost days must be between 0 and 90.');
       return;
     }
+    if (form.offer_kind === 'team_choice' && !form.gift_tier) {
+      setFormError('Team or partner codes need a free membership (option 1 of the 2 options).');
+      return;
+    }
     if (form.gift_tier) {
       const giftDays = Number(form.gift_days);
       if (!Number.isInteger(giftDays) || giftDays < 1 || giftDays > 365) {
@@ -620,6 +647,18 @@ export function ReferralCodesPage() {
               title={r.apple_offer_code ? 'iPhone: via App Store offer code ' + r.apple_offer_code : undefined}
             >
               {r.grant_tier === 'elite' ? 'Elite' : 'Premium'} · {r.premium_grant_days}d
+            </span>
+          ) : (
+            <span style={{ color: colors.dim, fontSize: 12 }}>-</span>
+          ),
+      },
+      {
+        key: 'offer',
+        header: 'Offer',
+        render: (r) =>
+          r.offer_kind ? (
+            <span style={{ color: colors.accent, fontSize: 12, fontWeight: 600 }}>
+              {r.offer_kind === 'team_choice' ? 'Team: 2 options' : 'Creator: 50% 1st yr'}
             </span>
           ) : (
             <span style={{ color: colors.dim, fontSize: 12 }}>-</span>
@@ -882,6 +921,7 @@ export function ReferralCodesPage() {
             >
               <Select
                 value={form.gift_tier}
+                disabled={form.offer_kind === 'creator_50'}
                 onChange={(e) => setForm({ ...form, gift_tier: e.target.value as FormState['gift_tier'] })}
               >
                 <option value="">None</option>
@@ -907,6 +947,78 @@ export function ReferralCodesPage() {
               />
             </Field>
           </div>
+
+          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 12 }}>
+            <Field
+              label="Offer type"
+              hint={
+                form.offer_kind === 'team_choice'
+                  ? 'Member picks ONE: the free membership above (no card) or a 2-month Premium free trial in the store. Already-paying members see neither.'
+                  : form.offer_kind === 'creator_50'
+                    ? 'Member sees 50% off the first year of Premium yearly and Elite yearly. No free membership is given for this type.'
+                    : 'None = old behaviour (free membership above, if any).'
+              }
+            >
+              <Select
+                value={form.offer_kind}
+                onChange={(e) => {
+                  const offer_kind = e.target.value as FormState['offer_kind'];
+                  const prefill =
+                    offer_kind === 'creator_50' && form.code.trim()
+                      ? {
+                          gift_tier: '' as const,
+                          apple_premium50_code: form.apple_premium50_code || `${form.code.trim()}50P`,
+                          apple_elite50_code: form.apple_elite50_code || `${form.code.trim()}50E`,
+                        }
+                      : offer_kind === 'creator_50'
+                        ? { gift_tier: '' as const }
+                        : {};
+                  setForm({ ...form, offer_kind, ...prefill });
+                }}
+              >
+                <option value="">None</option>
+                <option value="team_choice">Team or partner: 2 options</option>
+                <option value="creator_50">Creator: 50% first year</option>
+              </Select>
+            </Field>
+            {form.offer_kind === 'team_choice' && (
+              <Field
+                label="Apple trial code"
+                hint="App Store offer code for the 2-month Premium monthly free trial. Android uses the Play offer tagged team-trial-2m. Blank = iPhone shows the normal monthly plan instead."
+              >
+                <TextInput
+                  value={form.apple_trial_code}
+                  onChange={(e) => setForm({ ...form, apple_trial_code: e.target.value.toUpperCase() })}
+                  placeholder={form.code ? `e.g. ${form.code}2M` : 'e.g. NOAH2M'}
+                />
+              </Field>
+            )}
+          </div>
+
+          {form.offer_kind === 'creator_50' && (
+            <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 12 }}>
+              <Field
+                label="Apple code, Premium yearly 50%"
+                hint="App Store offer code on Premium yearly. Android uses the Play offer tagged creator-50-1st-year."
+              >
+                <TextInput
+                  value={form.apple_premium50_code}
+                  onChange={(e) => setForm({ ...form, apple_premium50_code: e.target.value.toUpperCase() })}
+                  placeholder={form.code ? `${form.code}50P` : 'e.g. ALENA50P'}
+                />
+              </Field>
+              <Field
+                label="Apple code, Elite yearly 50%"
+                hint="App Store offer code on Elite yearly. Blank = iPhone shows the normal yearly plan instead."
+              >
+                <TextInput
+                  value={form.apple_elite50_code}
+                  onChange={(e) => setForm({ ...form, apple_elite50_code: e.target.value.toUpperCase() })}
+                  placeholder={form.code ? `${form.code}50E` : 'e.g. ALENA50E'}
+                />
+              </Field>
+            </div>
+          )}
 
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 12 }}>
             <Field label="Max uses" hint="Blank = unlimited.">
