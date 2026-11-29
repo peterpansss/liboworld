@@ -111,6 +111,8 @@ type FormState = {
   bonus_points_referrer: string;
   boost_multiplier: string;
   boost_days: string;
+  gift_tier: '' | 'pro' | 'elite'; // '' = no free membership
+  gift_days: string;
   max_uses: string;
   expires_at: string;
   active: boolean;
@@ -125,6 +127,8 @@ const EMPTY_FORM: FormState = {
   bonus_points_referrer: '100',
   boost_multiplier: '1',
   boost_days: '0',
+  gift_tier: '',
+  gift_days: '14',
   max_uses: '',
   expires_at: '',
   active: true,
@@ -140,6 +144,8 @@ function rowToForm(row: ReferralCode): FormState {
     bonus_points_referrer: String(row.bonus_points_referrer),
     boost_multiplier: String(row.boost_multiplier),
     boost_days: String(row.boost_days),
+    gift_tier: row.grant_tier && (row.premium_grant_days ?? 0) > 0 ? row.grant_tier : '',
+    gift_days: String(row.premium_grant_days && row.premium_grant_days > 0 ? row.premium_grant_days : 14),
     max_uses: row.max_uses == null ? '' : String(row.max_uses),
     expires_at: toLocalDateTimeInput(row.expires_at),
     active: row.active,
@@ -155,6 +161,8 @@ function formToInput(form: FormState): ReferralCodeInput {
     bonus_points_referrer: Number(form.bonus_points_referrer) || 0,
     boost_multiplier: Number(form.boost_multiplier) || 1,
     boost_days: Number(form.boost_days) || 0,
+    grant_tier: form.gift_tier || null,
+    premium_grant_days: form.gift_tier ? Number(form.gift_days) || 0 : 0,
     max_uses: form.max_uses.trim() ? Number(form.max_uses) : null,
     expires_at: fromLocalDateTimeInput(form.expires_at),
     active: form.active,
@@ -500,6 +508,13 @@ export function ReferralCodesPage() {
       setFormError('Boost days must be between 0 and 90.');
       return;
     }
+    if (form.gift_tier) {
+      const giftDays = Number(form.gift_days);
+      if (!Number.isInteger(giftDays) || giftDays < 1 || giftDays > 365) {
+        setFormError('Free membership days must be between 1 and 365.');
+        return;
+      }
+    }
     setSaving(true);
     setFormError(null);
     try {
@@ -589,6 +604,22 @@ export function ReferralCodesPage() {
           r.boost_multiplier > 1 || r.boost_days > 0 ? (
             <span style={{ color: colors.accent, fontSize: 12, fontWeight: 600 }}>
               {r.boost_multiplier}× · {r.boost_days}d
+            </span>
+          ) : (
+            <span style={{ color: colors.dim, fontSize: 12 }}>-</span>
+          ),
+      },
+      {
+        key: 'gift',
+        header: 'Free membership',
+        align: 'right',
+        render: (r) =>
+          r.grant_tier && (r.premium_grant_days ?? 0) > 0 ? (
+            <span
+              style={{ color: colors.accent, fontSize: 12, fontWeight: 600 }}
+              title={r.apple_offer_code ? 'iPhone: via App Store offer code ' + r.apple_offer_code : undefined}
+            >
+              {r.grant_tier === 'elite' ? 'Elite' : 'Premium'} · {r.premium_grant_days}d
             </span>
           ) : (
             <span style={{ color: colors.dim, fontSize: 12 }}>-</span>
@@ -768,7 +799,15 @@ export function ReferralCodesPage() {
             <Field label="Type">
               <Select
                 value={form.code_type}
-                onChange={(e) => setForm({ ...form, code_type: e.target.value as ReferralCodeType })}
+                onChange={(e) => {
+                  const code_type = e.target.value as ReferralCodeType;
+                  // New creator codes default to 14 days of Premium (26 Nov rule).
+                  const giftDefault =
+                    !editing && code_type === 'creator' && !form.gift_tier
+                      ? { gift_tier: 'pro' as const, gift_days: '14' }
+                      : {};
+                  setForm({ ...form, code_type, ...giftDefault });
+                }}
               >
                 {TYPE_OPTIONS.map((t) => (
                   <option key={t} value={t}>{t}</option>
@@ -832,6 +871,39 @@ export function ReferralCodesPage() {
                 max={90}
                 value={form.boost_days}
                 onChange={(e) => setForm({ ...form, boost_days: e.target.value })}
+              />
+            </Field>
+          </div>
+
+          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 12 }}>
+            <Field
+              label="Free membership"
+              hint="Gifted time: unlocks the tier's features and points, not cash challenges. Only for people with no membership yet, once per person."
+            >
+              <Select
+                value={form.gift_tier}
+                onChange={(e) => setForm({ ...form, gift_tier: e.target.value as FormState['gift_tier'] })}
+              >
+                <option value="">None</option>
+                <option value="pro">Premium</option>
+                <option value="elite">Elite</option>
+              </Select>
+            </Field>
+            <Field
+              label="Free membership days"
+              hint={
+                editing?.apple_offer_code
+                  ? `1–365. On iPhone this code's free weeks come from App Store offer code ${editing.apple_offer_code} instead.`
+                  : '1–365. Starts when the code is entered.'
+              }
+            >
+              <TextInput
+                type="number"
+                min={1}
+                max={365}
+                disabled={!form.gift_tier}
+                value={form.gift_days}
+                onChange={(e) => setForm({ ...form, gift_days: e.target.value })}
               />
             </Field>
           </div>
