@@ -1187,6 +1187,11 @@ export type ReferralCode = {
   bonus_points_referrer: number;
   boost_multiplier: number;
   boost_days: number;
+  /** Free membership the code gifts (grant_creator_premium): 'pro' = Premium. */
+  grant_tier: GiftTier | null;
+  premium_grant_days: number | null;
+  /** Set = the free weeks come via an App Store offer code on iPhone. */
+  apple_offer_code: string | null;
   max_uses: number | null;
   uses_count: number;
   expires_at: string | null;
@@ -1194,6 +1199,8 @@ export type ReferralCode = {
   created_at: string;
   updated_at: string;
 };
+
+export type GiftTier = 'pro' | 'elite';
 
 export type ReferralCodeInput = {
   code: string;
@@ -1203,6 +1210,8 @@ export type ReferralCodeInput = {
   bonus_points_referrer: number;
   boost_multiplier: number;
   boost_days: number;
+  grant_tier: GiftTier | null;
+  premium_grant_days: number;
   max_uses: number | null;
   expires_at: string | null;
   active: boolean;
