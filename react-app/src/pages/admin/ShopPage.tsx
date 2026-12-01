@@ -711,6 +711,11 @@ function VariantRow({ variant, onSaved, canUp, canDown, onMove }: {
       <td>
         {variant.image_url && <img src={variant.image_url} alt="" style={{ width: 32, height: 40, objectFit: 'cover', borderRadius: 4, verticalAlign: 'middle', marginRight: 6 }} />}
         {!variant.archived && <input type="file" accept="image/*" onChange={(e) => onImage(e.target.files?.[0])} disabled={busy} style={{ width: 160 }} />}
+        {!variant.archived && variant.image_url && (
+          <SmallBtn disabled={busy} title="Remove this colour's photo; the product's main photo shows instead" onClick={() => void save({ image_url: null })}>
+            Remove photo
+          </SmallBtn>
+        )}
       </td>
       <td>
         {onMove && (
