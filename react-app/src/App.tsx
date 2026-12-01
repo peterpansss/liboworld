@@ -1,4 +1,5 @@
 import { lazy, Suspense, useEffect } from 'react';
+import { SHOP_PUBLIC } from './config/shop';
 import { BrowserRouter, Routes, Route, Navigate, useLocation } from 'react-router-dom';
 
 // Scroll to top on route change — or smooth-scroll to a #hash target when the
@@ -166,10 +167,10 @@ export default function App() {
           cash challenge right under its hero (18 Nov 2026).
         */}
         <Route path="/rewards" element={<Suspense fallback={darkFallback}><Rewards /></Suspense>} />
-        <Route path="/shop" element={<Suspense fallback={darkFallback}><Shop /></Suspense>} />
-        <Route path="/shop/bag" element={<Suspense fallback={darkFallback}><ShopCheckout /></Suspense>} />
-        <Route path="/shop/orders" element={<Suspense fallback={darkFallback}><ShopOrders /></Suspense>} />
-        <Route path="/shop/:slug" element={<Suspense fallback={darkFallback}><ShopProduct /></Suspense>} />
+        <Route path="/shop" element={SHOP_PUBLIC ? <Suspense fallback={darkFallback}><Shop /></Suspense> : <Navigate to="/" replace />} />
+        <Route path="/shop/bag" element={SHOP_PUBLIC ? <Suspense fallback={darkFallback}><ShopCheckout /></Suspense> : <Navigate to="/" replace />} />
+        <Route path="/shop/orders" element={SHOP_PUBLIC ? <Suspense fallback={darkFallback}><ShopOrders /></Suspense> : <Navigate to="/" replace />} />
+        <Route path="/shop/:slug" element={SHOP_PUBLIC ? <Suspense fallback={darkFallback}><ShopProduct /></Suspense> : <Navigate to="/" replace />} />
         <Route path="/earn" element={<Suspense fallback={darkFallback}><Earn /></Suspense>} />
         <Route path="/features" element={<Suspense fallback={darkFallback}><Features /></Suspense>} />
         <Route path="/find-your-plan" element={<Suspense fallback={darkFallback}><FindPlan /></Suspense>} />
@@ -203,7 +204,7 @@ export default function App() {
         <Route path="/giveaway-rules" element={<Suspense fallback={darkFallback}><GiveawayRules /></Suspense>} />
         {/* Public and ungated, like the giveaway rules: the rewards rules must be readable before the shop opens. */}
         <Route path="/rewards-rules" element={<Suspense fallback={darkFallback}><RewardsRules /></Suspense>} />
-        <Route path="/shop-terms" element={<Suspense fallback={darkFallback}><ShopTerms /></Suspense>} />
+        <Route path="/shop-terms" element={SHOP_PUBLIC ? <Suspense fallback={darkFallback}><ShopTerms /></Suspense> : <Navigate to="/" replace />} />
         {/* Instagram giveaway, 7 to 13 Dec 2026: separate terms from /giveaway-rules. */}
         <Route path="/ig-giveaway" element={<Suspense fallback={darkFallback}><IgGiveawayRules /></Suspense>} />
         {/* Account-deletion instructions — the public link Google Play's Data
