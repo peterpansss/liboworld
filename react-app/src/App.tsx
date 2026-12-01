@@ -115,6 +115,10 @@ const SharedRoutine = lazy(() => import('./pages/SharedRoutine'));
 const CashChallenges = lazy(() => import('./pages/CashChallenges'));
 const Earn = lazy(() => import('./pages/Earn'));
 const Rewards = lazy(() => import('./pages/Rewards'));
+const Shop = lazy(() => import('./pages/Shop'));
+const ShopProduct = lazy(() => import('./pages/ShopProduct'));
+const ShopCheckout = lazy(() => import('./pages/ShopCheckout'));
+const ShopTerms = lazy(() => import('./pages/ShopTerms'));
 const GiveawayPage = lazy(() => import('./pages/Giveaway'));
 const Features = lazy(() => import('./pages/Features'));
 const FindPlan = lazy(() => import('./pages/FindPlan'));
@@ -161,6 +165,9 @@ export default function App() {
           cash challenge right under its hero (18 Nov 2026).
         */}
         <Route path="/rewards" element={<Suspense fallback={darkFallback}><Rewards /></Suspense>} />
+        <Route path="/shop" element={<Suspense fallback={darkFallback}><Shop /></Suspense>} />
+        <Route path="/shop/bag" element={<Suspense fallback={darkFallback}><ShopCheckout /></Suspense>} />
+        <Route path="/shop/:slug" element={<Suspense fallback={darkFallback}><ShopProduct /></Suspense>} />
         <Route path="/earn" element={<Suspense fallback={darkFallback}><Earn /></Suspense>} />
         <Route path="/features" element={<Suspense fallback={darkFallback}><Features /></Suspense>} />
         <Route path="/find-your-plan" element={<Suspense fallback={darkFallback}><FindPlan /></Suspense>} />
@@ -194,6 +201,7 @@ export default function App() {
         <Route path="/giveaway-rules" element={<Suspense fallback={darkFallback}><GiveawayRules /></Suspense>} />
         {/* Public and ungated, like the giveaway rules: the rewards rules must be readable before the shop opens. */}
         <Route path="/rewards-rules" element={<Suspense fallback={darkFallback}><RewardsRules /></Suspense>} />
+        <Route path="/shop-terms" element={<Suspense fallback={darkFallback}><ShopTerms /></Suspense>} />
         {/* Instagram giveaway, 7 to 13 Dec 2026: separate terms from /giveaway-rules. */}
         <Route path="/ig-giveaway" element={<Suspense fallback={darkFallback}><IgGiveawayRules /></Suspense>} />
         {/* Account-deletion instructions — the public link Google Play's Data
