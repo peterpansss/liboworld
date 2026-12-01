@@ -3159,11 +3159,31 @@
         "card_amount_too_small": "A parte em cartão tem de ser pelo menos 0,50 euros. Usa uns pontos a menos ou a mais.",
         "card_checkout_closed": "O pagamento com cartão chega em breve. Por agora podes encomendar se os teus pontos cobrirem a encomenda toda.",
         "not_authenticated": "A tua sessão expirou. Entra outra vez.",
+        "not_available": "Algo no teu cesto não pode ser encomendado neste momento. Recarrega a página para atualizar o teu cesto.",
         "generic": "Algo correu mal e nada foi cobrado. Tenta outra vez."
       },
       "successTitle": "Encomenda feita",
       "successSub": "Enviamos-te já uma confirmação por e-mail, e o número de seguimento quando for enviada.",
       "successCta": "Voltar à loja"
+    },
+    "preview": {
+      "soon": "Em breve"
+    },
+    "orders": {
+      "link": "As minhas encomendas",
+      "title": "As minhas encomendas",
+      "loadError": "Não foi possível carregar as tuas encomendas. Tenta de novo daqui a pouco.",
+      "empty": "Ainda não encomendaste nada.",
+      "ordered": "Encomendado",
+      "shipped": "Enviado",
+      "delivered": "Entregue",
+      "paidPoints": "{{points}} pontos",
+      "paidCard": "{{eur}} com cartão",
+      "number": "Encomenda {{id}}",
+      "oneSize": "Tamanho único",
+      "refunded": "Reembolsado. Os teus pontos voltaram à tua conta; a parte paga com cartão volta ao teu cartão dentro de alguns dias.",
+      "pendingPayment": "À espera do teu pagamento.",
+      "track": "Seguir encomenda"
     }
   }
 }

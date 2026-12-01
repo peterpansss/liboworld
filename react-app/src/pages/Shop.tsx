@@ -11,8 +11,9 @@ import './Shop.css';
 
 /**
  * /shop: Libo Essentials (drop 1, Noah 1 Dec 2026).
- * Products come live from get_shop_catalog(); inactive products never reach
- * the page, so before launch it shows the "coming" state.
+ * Products come live from get_shop_catalog() (status preview or live; drafts
+ * and archived never reach the page). Preview products show "Coming soon" or
+ * their preview_label and can't be ordered; their price may be hidden.
  * Stock counts are never shown (14 Nov UI rule), only "Sold out".
  */
 export default function Shop() {
@@ -36,6 +37,10 @@ export default function Shop() {
           <p className="shop-lead">{t('shop.sub')}</p>
           <p className="shop-rate">{t('shop.rate', { points: formatPts(POINTS_PER_EUR, lang), eur: formatEur(100, lang) })}</p>
         </header>
+
+        <nav className="shop-crumbs shop-crumbs--end">
+          <Link to="/shop/orders" viewTransition>{t('shop.orders.link')}</Link>
+        </nav>
 
         {bagCount > 0 && (
           <Link to="/shop/bag" className="shop-bag-fab" viewTransition>
@@ -67,20 +72,26 @@ function ProductCard({ product, lang }: { product: ShopProduct; lang: string }) 
   const { t } = useTranslation();
   const img = imageFor(product);
   const colours = coloursOf(product);
-  const soldOut = product.variants.every((v) => !v.in_stock);
+  const preview = product.status === 'preview';
+  const soldOut = !preview && product.variants.every((v) => !v.in_stock);
   return (
     <li className="shop-card">
       <Link to={`/shop/${product.slug}`} className="shop-card__link" viewTransition>
         <div className="shop-card__media">
           {img ? <img src={img} alt={product.title} loading="lazy" /> : <div className="shop-card__ph" aria-hidden="true">LIBO</div>}
           {soldOut && <span className="shop-badge">{t('shop.soldOut')}</span>}
+          {preview && <span className="shop-badge shop-badge--soon">{product.preview_label || t('shop.preview.soon')}</span>}
         </div>
         <div className="shop-card__body">
           <h2 className="shop-card__title">{product.title}</h2>
-          <p className="shop-card__price">
-            {formatEur(product.price_cents, lang)}
-            <span>{t('shop.orPoints', { points: formatPts(centsToPoints(product.price_cents), lang) })}</span>
-          </p>
+          {product.price_cents !== null ? (
+            <p className="shop-card__price">
+              {formatEur(product.price_cents, lang)}
+              <span>{t('shop.orPoints', { points: formatPts(centsToPoints(product.price_cents), lang) })}</span>
+            </p>
+          ) : (
+            <p className="shop-card__price"><span>{product.preview_label || t('shop.preview.soon')}</span></p>
+          )}
           {colours.length > 1 && (
             <p className="shop-card__colours">{colours.join(' · ')}</p>
           )}

@@ -39,8 +39,11 @@ export default function ShopProduct() {
   const inStock = (c: string, s: string | null) =>
     !!product?.variants.find((v) => v.colour === c && (s === null || v.size === s) && v.in_stock);
 
+  const preview = product?.status === 'preview';
+  const previewText = product?.preview_label || t('shop.preview.soon');
+
   const onAdd = () => {
-    if (!variant || !variant.in_stock) return;
+    if (preview || !variant || !variant.in_stock) return;
     cart.add(variant.id, 1);
     setAdded(true);
   };
@@ -56,7 +59,10 @@ export default function ShopProduct() {
       <main id="main-content" className="shop-page">
         <nav className="shop-crumbs">
           <Link to="/shop" viewTransition>← {t('shop.product.back')}</Link>
-          {bagCount > 0 && <Link to="/shop/bag" viewTransition>{t('shop.bagCount', { count: bagCount })}</Link>}
+          <span className="shop-crumbs__right">
+            <Link to="/shop/orders" viewTransition>{t('shop.orders.link')}</Link>
+            {bagCount > 0 && <Link to="/shop/bag" viewTransition>{t('shop.bagCount', { count: bagCount })}</Link>}
+          </span>
         </nav>
 
         {error && <p className="shop-note">{t('shop.loadError')}</p>}
@@ -72,10 +78,13 @@ export default function ShopProduct() {
 
             <div className="shop-pdp__info">
               <h1 className="shop-pdp__title">{product.title}</h1>
-              <p className="shop-pdp__price">
-                {formatEur(product.price_cents, lang)}
-                <span>{t('shop.orPoints', { points: formatPts(centsToPoints(product.price_cents), lang) })}</span>
-              </p>
+              {product.price_cents !== null && (
+                <p className="shop-pdp__price">
+                  {formatEur(product.price_cents, lang)}
+                  <span>{t('shop.orPoints', { points: formatPts(centsToPoints(product.price_cents), lang) })}</span>
+                </p>
+              )}
+              {preview && <p className="shop-soon">{previewText}</p>}
               {product.description && <p className="shop-pdp__desc">{product.description}</p>}
 
               {colours.length > 0 && (
@@ -85,7 +94,7 @@ export default function ShopProduct() {
                     {colours.map((c) => (
                       <button
                         key={c} type="button"
-                        className={`shop-chip${c === colour ? ' is-on' : ''}${inStock(c, null) ? '' : ' is-out'}`}
+                        className={`shop-chip${c === colour ? ' is-on' : ''}${preview || inStock(c, null) ? '' : ' is-out'}`}
                         aria-pressed={c === colour}
                         onClick={() => { setColour(c); setAdded(false); }}
                       >{c}</button>
@@ -99,7 +108,8 @@ export default function ShopProduct() {
                   <legend>{t('shop.product.size')}</legend>
                   <div className="shop-chips">
                     {sizes.map((s) => {
-                      const ok = colour ? inStock(colour, s) : false;
+                      // Preview: sizes are information only, never "sold out".
+                      const ok = preview || (colour ? inStock(colour, s) : false);
                       return (
                         <button
                           key={s} type="button" disabled={!ok}
@@ -114,7 +124,9 @@ export default function ShopProduct() {
               )}
 
               <div className="shop-pdp__cta">
-                {variant && !variant.in_stock ? (
+                {preview ? (
+                  <button type="button" className="btn-primary btn-primary--lg" disabled>{previewText}</button>
+                ) : variant && !variant.in_stock ? (
                   <button type="button" className="btn-primary btn-primary--lg" disabled>{t('shop.soldOut')}</button>
                 ) : sizes.length > 0 && !size ? (
                   <button type="button" className="btn-primary btn-primary--lg" disabled>{t('shop.product.pickSize')}</button>

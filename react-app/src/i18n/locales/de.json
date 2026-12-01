@@ -3159,11 +3159,31 @@
         "card_amount_too_small": "Der Kartenbetrag muss mindestens 0,50 Euro sein. Setz etwas weniger oder mehr Punkte ein.",
         "card_checkout_closed": "Kartenzahlung kommt bald. Im Moment kannst du bestellen, wenn deine Punkte die ganze Bestellung decken.",
         "not_authenticated": "Deine Anmeldung ist abgelaufen. Melde dich nochmal an.",
+        "not_available": "Etwas in deinem Warenkorb kann gerade nicht bestellt werden. Lade die Seite neu, um deinen Warenkorb zu aktualisieren.",
         "generic": "Etwas ist schiefgelaufen, es wurde nichts belastet. Versuch es nochmal."
       },
       "successTitle": "Bestellung aufgegeben",
       "successSub": "Du bekommst gleich eine Bestätigung per E-Mail und die Sendungsnummer, sobald das Paket unterwegs ist.",
       "successCta": "Zurück zum Shop"
+    },
+    "preview": {
+      "soon": "Bald verfügbar"
+    },
+    "orders": {
+      "link": "Meine Bestellungen",
+      "title": "Meine Bestellungen",
+      "loadError": "Deine Bestellungen konnten nicht geladen werden. Versuch es gleich noch mal.",
+      "empty": "Du hast noch nichts bestellt.",
+      "ordered": "Bestellt",
+      "shipped": "Versendet",
+      "delivered": "Zugestellt",
+      "paidPoints": "{{points}} Punkte",
+      "paidCard": "{{eur}} per Karte",
+      "number": "Bestellung {{id}}",
+      "oneSize": "Einheitsgröße",
+      "refunded": "Erstattet. Deine Punkte sind zurück auf deinem Konto; ein Kartenanteil geht in wenigen Tagen zurück auf deine Karte.",
+      "pendingPayment": "Wartet auf deine Zahlung.",
+      "track": "Sendung verfolgen"
     }
   }
 }

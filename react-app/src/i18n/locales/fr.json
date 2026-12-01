@@ -3159,11 +3159,31 @@
         "card_amount_too_small": "La part carte doit être d'au moins 0,50 euro. Utilise un peu moins ou un peu plus de points.",
         "card_checkout_closed": "Le paiement par carte arrive bientôt. Pour l'instant, tu peux commander si tes points couvrent toute la commande.",
         "not_authenticated": "Ta connexion a expiré. Reconnecte-toi.",
+        "not_available": "Un article de ton panier ne peut pas être commandé pour le moment. Recharge la page pour mettre ton panier à jour.",
         "generic": "Un problème est survenu et rien n'a été débité. Réessaie."
       },
       "successTitle": "Commande passée",
       "successSub": "On t'envoie une confirmation par e-mail, puis le numéro de suivi à l'expédition.",
       "successCta": "Retour à la boutique"
+    },
+    "preview": {
+      "soon": "Bientôt disponible"
+    },
+    "orders": {
+      "link": "Mes commandes",
+      "title": "Mes commandes",
+      "loadError": "Tes commandes n'ont pas pu être chargées. Réessaie dans un instant.",
+      "empty": "Tu n'as encore rien commandé.",
+      "ordered": "Commandé",
+      "shipped": "Expédié",
+      "delivered": "Livré",
+      "paidPoints": "{{points}} points",
+      "paidCard": "{{eur}} par carte",
+      "number": "Commande {{id}}",
+      "oneSize": "Taille unique",
+      "refunded": "Remboursé. Tes points sont de retour sur ton compte ; la part payée par carte revient sur ta carte sous quelques jours.",
+      "pendingPayment": "En attente de ton paiement.",
+      "track": "Suivre le colis"
     }
   }
 }

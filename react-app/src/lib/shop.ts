@@ -26,16 +26,29 @@ export type ShopVariant = {
   image_url: string | null;
   in_stock: boolean;
 };
+export type ShopProductStatus = 'preview' | 'live';
 export type ShopProduct = {
   id: string;
   slug: string;
   title: string;
   description: string;
   category: string;
-  price_cents: number;
+  /** null when the product is a preview with the price hidden. */
+  price_cents: number | null;
   images: string[];
+  sort_order: number;
+  /** 'preview' = shown as coming soon, never orderable. */
+  status: ShopProductStatus;
+  show_price: boolean;
+  /** e.g. "Available mid January"; empty = translated "Coming soon". */
+  preview_label: string;
   variants: ShopVariant[];
 };
+
+/** Only live products with a price can go in the bag. */
+export function isOrderable(p: ShopProduct): p is ShopProduct & { price_cents: number } {
+  return p.status === 'live' && typeof p.price_cents === 'number';
+}
 export type ShopShipping = {
   de_cents: number;
   eu_cents: number;
@@ -109,7 +122,16 @@ export async function fetchShopCatalog(): Promise<ShopCatalog> {
   const { data, error } = await supabase.rpc('get_shop_catalog');
   if (error) throw error;
   const d = (data ?? {}) as { products?: ShopProduct[]; shipping?: ShopShipping };
-  return { products: d.products ?? [], shipping: d.shipping ?? null };
+  const products = (d.products ?? []).map((p) => ({
+    ...p,
+    // Older catalog shape (v1) had no status: everything it returned was live.
+    status: (p.status ?? 'live') as ShopProductStatus,
+    show_price: p.show_price ?? true,
+    preview_label: p.preview_label ?? '',
+    images: p.images ?? [],
+    variants: p.variants ?? [],
+  }));
+  return { products, shipping: d.shipping ?? null };
 }
 
 export function useShopCatalog(): { catalog: ShopCatalog | null; error: boolean } {
@@ -192,11 +214,13 @@ export function useCart(): CartLine[] {
   );
 }
 
-export type ResolvedLine = CartLine & { product: ShopProduct; variant: ShopVariant };
+export type ResolvedLine = CartLine & { product: ShopProduct & { price_cents: number }; variant: ShopVariant };
+/** Lines whose product is no longer live (preview, archived, gone) drop out. */
 export function resolveCart(lines: CartLine[], products: ShopProduct[]): ResolvedLine[] {
   const out: ResolvedLine[] = [];
   for (const l of lines) {
     for (const p of products) {
+      if (!isOrderable(p)) continue;
       const v = p.variants.find((x) => x.id === l.variant_id);
       if (v) { out.push({ ...l, product: p, variant: v }); break; }
     }
@@ -276,3 +300,34 @@ export function startCheckout(input: {
 export function cancelCheckout(orderId: string): Promise<CheckoutResult> {
   return callCheckout({ action: 'cancel', order_id: orderId });
 }
+
+// ── My orders (get_my_shop_orders) ────────────────────────────────────────
+export type MyShopOrderStatus = 'pending_payment' | 'paid' | 'shipped' | 'delivered' | 'refunded';
+export type MyShopOrder = {
+  id: string;
+  status: MyShopOrderStatus;
+  created_at: string;
+  shipped_at: string | null;
+  delivered_at: string | null;
+  subtotal_cents: number;
+  shipping_cents: number;
+  total_cents: number;
+  points_used: number;
+  card_cents: number;
+  carrier: string | null;
+  tracking: string | null;
+  tracking_url: string | null;
+  ship: ShipAddress | null;
+  lines: { title: string; colour: string | null; size: string | null; qty: number; image_url: string | null }[];
+};
+
+export async function fetchMyShopOrders(): Promise<MyShopOrder[]> {
+  const { data, error } = await supabase.rpc('get_my_shop_orders');
+  if (error) throw error;
+  return (Array.isArray(data) ? data : []) as MyShopOrder[];
+}
+
+/** Display names for carrier codes (shop_orders.carrier). */
+export const CARRIER_NAMES: Record<string, string> = {
+  dhl: 'DHL', deutsche_post: 'Deutsche Post', dpd: 'DPD', hermes: 'Hermes', gls: 'GLS', ups: 'UPS', other: '',
+};

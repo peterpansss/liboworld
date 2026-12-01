@@ -4,12 +4,13 @@ import { useTranslation } from 'react-i18next';
 import { Elements, PaymentElement, useElements, useStripe } from '@stripe/react-stripe-js';
 import type { Appearance } from '@stripe/stripe-js';
 import { SeoHead } from '../components/SeoHead';
+import ShopSignIn from '../components/ShopSignIn';
 import SiteNav from '../components/SiteNav';
 import SiteFooter from '../components/SiteFooter';
 import { supabase } from '../lib/supabase';
 import { getStripe, isStripeConfigured } from '../lib/stripe';
 import {
-  useShopCatalog, useCart, cart, resolveCart, useMemberSession, sendSignInCode, verifySignInCode,
+  useShopCatalog, useCart, cart, resolveCart, useMemberSession,
   fetchPointsBalance, shippingCents, maxPointsFor, snapPoints, startCheckout, cancelCheckout,
   formatEur, formatPts, imageFor, EU_COUNTRIES, POINTS_PER_CENT,
   type ShipAddress, type CheckoutResult,
@@ -128,7 +129,10 @@ export default function ShopCheckout() {
           <section className="shop-done">
             <h1 className="shop-h1"><span className="shop-h1--accent">{t('shop.checkout.successTitle')}</span></h1>
             <p className="shop-lead">{t('shop.checkout.successSub')}</p>
-            <Link to="/shop" className="btn-primary btn-primary--lg" viewTransition>{t('shop.checkout.successCta')}</Link>
+            <div className="shop-done__ctas">
+              <Link to="/shop/orders" className="btn-primary btn-primary--lg" viewTransition>{t('shop.orders.link')}</Link>
+              <Link to="/shop" className="shop-link" viewTransition>{t('shop.checkout.successCta')}</Link>
+            </div>
           </section>
         </main>
         <SiteFooter />
@@ -179,7 +183,7 @@ export default function ShopCheckout() {
               </ul>
 
               {/* ── Sign in ── */}
-              {ready && !session && <SignIn />}
+              {ready && !session && <ShopSignIn />}
               {session && (
                 <p className="shop-signed">
                   {t('shop.checkout.signedInAs', { email: session.user.email ?? '' })}
@@ -330,53 +334,5 @@ function PayForm({ orderId, label, onPaid }: { orderId: string; label: string; o
       <button type="submit" className="btn-primary btn-primary--lg shop-pay" disabled={!stripe || busy}>{label}</button>
       {err && <p className="shop-error" role="alert">{err}</p>}
     </form>
-  );
-}
-
-function SignIn() {
-  const { t } = useTranslation();
-  const [email, setEmail] = useState('');
-  const [code, setCode] = useState('');
-  const [sent, setSent] = useState(false);
-  const [busy, setBusy] = useState(false);
-  const [err, setErr] = useState<string | null>(null);
-
-  async function send(e: FormEvent) {
-    e.preventDefault();
-    setBusy(true); setErr(null);
-    try { await sendSignInCode(email); setSent(true); }
-    catch { setErr(t('shop.checkout.noAccount')); }
-    finally { setBusy(false); }
-  }
-  async function verify(e: FormEvent) {
-    e.preventDefault();
-    setBusy(true); setErr(null);
-    try { await verifySignInCode(email, code); }
-    catch { setErr(t('shop.checkout.badCode')); }
-    finally { setBusy(false); }
-  }
-
-  return (
-    <section className="shop-form">
-      <h2 className="shop-form__title">{t('shop.checkout.signinTitle')}</h2>
-      <p className="shop-muted">{t('shop.checkout.signinSub')}</p>
-      {!sent ? (
-        <form onSubmit={send}>
-          <label>{t('shop.checkout.email')}
-            <input type="email" autoComplete="email" required value={email} onChange={(e) => setEmail(e.target.value)} />
-          </label>
-          <button type="submit" className="btn-primary" disabled={busy || !email}>{t('shop.checkout.sendCode')}</button>
-        </form>
-      ) : (
-        <form onSubmit={verify}>
-          <label>{t('shop.checkout.code')}
-            <input inputMode="numeric" autoComplete="one-time-code" maxLength={6} required value={code} onChange={(e) => setCode(e.target.value.replace(/\D/g, ''))} />
-          </label>
-          <button type="submit" className="btn-primary" disabled={busy || code.length < 6}>{t('shop.checkout.verify')}</button>
-          <button type="button" className="shop-link" onClick={() => { setSent(false); setCode(''); }}>{t('shop.checkout.changeEmail')}</button>
-        </form>
-      )}
-      {err && <p className="shop-error" role="alert">{err}</p>}
-    </section>
   );
 }

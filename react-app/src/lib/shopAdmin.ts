@@ -7,14 +7,26 @@
 import { supabase } from './supabase';
 import { withRecentAuth, uploadGiveawayImage } from './adminApi';
 
+export type AdminShopProductStatus = 'draft' | 'preview' | 'live' | 'archived';
 export type AdminShopProduct = {
   id: string; slug: string; title: string; description: string; category: string;
-  price_cents: number; images: string[]; active: boolean; sort_order: number;
+  price_cents: number; images: string[]; sort_order: number;
+  status: AdminShopProductStatus; show_price: boolean; preview_label: string;
 };
 export type AdminShopVariant = {
-  id: string; product_id: string; colour: string; size: string; sku: string;
-  stock: number; image_url: string | null; active: boolean; sort_order: number;
+  id: string; product_id: string; colour: string; size: string | null; sku: string | null;
+  stock: number; image_url: string | null; archived: boolean; sort_order: number;
 };
+export const SHOP_CARRIERS = [
+  { id: 'dhl', label: 'DHL' },
+  { id: 'deutsche_post', label: 'Deutsche Post' },
+  { id: 'dpd', label: 'DPD' },
+  { id: 'hermes', label: 'Hermes' },
+  { id: 'gls', label: 'GLS' },
+  { id: 'ups', label: 'UPS' },
+  { id: 'other', label: 'Other' },
+] as const;
+export type ShopCarrier = (typeof SHOP_CARRIERS)[number]['id'];
 export type AdminShopSettings = {
   ship_de_cents: number; ship_eu_cents: number; ship_gb_cents: number;
   free_ship_over_cents: number; card_checkout_open: boolean;
@@ -28,8 +40,12 @@ export type AdminShopOrder = {
   stripe_payment_intent_id: string | null;
   ship_name: string; ship_line1: string; ship_line2: string | null; ship_postcode: string;
   ship_city: string; ship_country: string; tracking: string | null; admin_note: string | null;
-  created_at: string; paid_at: string | null; shipped_at: string | null;
-  lines: { title: string; qty: number; unit_price_cents: number }[];
+  carrier: ShopCarrier | null; tracking_url: string | null;
+  created_at: string; paid_at: string | null; shipped_at: string | null; delivered_at: string | null;
+  lines: {
+    title: string; qty: number; unit_price_cents: number;
+    variant: { colour: string; size: string | null; sku: string | null } | null;
+  }[];
 };
 
 export async function listShopAdmin(): Promise<{
@@ -49,40 +65,66 @@ export async function listShopAdmin(): Promise<{
   };
 }
 
-export async function listShopOrders(status: AdminShopOrderStatus | null): Promise<AdminShopOrder[]> {
+/** oldestFirst: the queue view (paid orders), so nothing waits. */
+export async function listShopOrders(status: AdminShopOrderStatus | null, oldestFirst: boolean): Promise<AdminShopOrder[]> {
   let q = supabase
     .from('shop_orders')
-    .select('*, lines:shop_order_lines(title, qty, unit_price_cents)')
-    .order('created_at', { ascending: false })
-    .limit(300);
+    .select('*, lines:shop_order_lines(title, qty, unit_price_cents, variant:shop_variants(colour, size, sku))')
+    .order('created_at', { ascending: oldestFirst })
+    .limit(500);
   if (status) q = q.eq('status', status);
   const { data, error } = await q;
   if (error) throw error;
   return (data ?? []) as AdminShopOrder[];
 }
 
+type UpsertResult = { ok?: boolean; id?: string; error?: string } | null;
+
+/** Leave out undefined keys: the jsonb RPCs only touch the fields they get. */
+function compact<T extends object>(o: T): Record<string, unknown> {
+  return Object.fromEntries(Object.entries(o).filter(([, v]) => v !== undefined));
+}
+function idOf(data: unknown, what: string): string {
+  const r = data as UpsertResult;
+  if (!r || r.ok === false || !r.id) throw new Error(r?.error ? `${what}: ${r.error}` : `${what} was not saved`);
+  return r.id;
+}
+
+/** admin_upsert_shop_product(p jsonb): create when no id (slug, title, price_cents), update otherwise. */
 export function upsertShopProduct(input: Partial<AdminShopProduct>) {
   return withRecentAuth(async () => {
-    const { data, error } = await supabase.rpc('admin_upsert_shop_product', {
-      p_id: input.id ?? null, p_slug: input.slug ?? null, p_title: input.title ?? null,
-      p_description: input.description ?? null, p_category: input.category ?? null,
-      p_price_cents: input.price_cents ?? null, p_images: input.images ?? null,
-      p_active: input.active ?? null, p_sort_order: input.sort_order ?? null,
-    });
+    const { data, error } = await supabase.rpc('admin_upsert_shop_product', { p: compact(input) });
     if (error) throw error;
-    return data as string;
+    return idOf(data, 'Product');
   });
 }
 
+/** admin_upsert_shop_variant(p jsonb): create when no id (product_id, colour; size null = one size; sku auto), update otherwise. */
 export function upsertShopVariant(input: Partial<AdminShopVariant>) {
   return withRecentAuth(async () => {
-    const { data, error } = await supabase.rpc('admin_upsert_shop_variant', {
-      p_id: input.id ?? null, p_product_id: input.product_id ?? null, p_colour: input.colour ?? null,
-      p_size: input.size ?? null, p_sku: input.sku ?? null, p_stock: input.stock ?? null,
-      p_image_url: input.image_url ?? null, p_active: input.active ?? null, p_sort_order: input.sort_order ?? null,
-    });
+    const { data, error } = await supabase.rpc('admin_upsert_shop_variant', { p: compact(input) });
     if (error) throw error;
-    return data as string;
+    return idOf(data, 'Variant');
+  });
+}
+
+/** admin_reorder_shop_products(p_ids uuid[]) -> {ok, updated}: sort_order = array position. */
+export function reorderShopProducts(ids: string[]) {
+  return withRecentAuth(async () => {
+    const { error } = await supabase.rpc('admin_reorder_shop_products', { p_ids: ids });
+    if (error) throw error;
+  });
+}
+
+/** Variants have no reorder RPC: write sort_order = position for each that moved. */
+export function reorderShopVariants(ordered: AdminShopVariant[]) {
+  return withRecentAuth(async () => {
+    for (let i = 0; i < ordered.length; i++) {
+      if (ordered[i].sort_order === i) continue;
+      const { data, error } = await supabase.rpc('admin_upsert_shop_variant', { p: { id: ordered[i].id, sort_order: i } });
+      if (error) throw error;
+      idOf(data, 'Variant');
+    }
   });
 }
 
@@ -97,10 +139,19 @@ export function updateShopSettings(input: Partial<AdminShopSettings>) {
   });
 }
 
-export function updateShopOrder(id: string, status: 'shipped' | 'delivered' | 'refunded' | null, tracking?: string, note?: string) {
+/**
+ * admin_update_shop_order(p_id, p_status, p_tracking, p_note, p_carrier).
+ * 'shipped' needs carrier + tracking (the server builds tracking_url and
+ * emails the member); 'delivered' sets delivered_at; null saves the note only.
+ */
+export function updateShopOrder(input: {
+  id: string; status: 'shipped' | 'delivered' | 'refunded' | null;
+  tracking?: string; note?: string; carrier?: ShopCarrier;
+}) {
   return withRecentAuth(async () => {
     const { error } = await supabase.rpc('admin_update_shop_order', {
-      p_id: id, p_status: status, p_tracking: tracking ?? null, p_note: note ?? null,
+      p_id: input.id, p_status: input.status, p_tracking: input.tracking ?? null,
+      p_note: input.note ?? null, p_carrier: input.carrier ?? null,
     });
     if (error) throw error;
   });

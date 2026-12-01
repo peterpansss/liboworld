@@ -3159,11 +3159,31 @@
         "card_amount_too_small": "The card part must be at least 0.50 euros. Use a few points less or more.",
         "card_checkout_closed": "Card payment opens soon. Right now you can order when your points cover the whole order.",
         "not_authenticated": "Your sign-in ran out. Sign in again.",
+        "not_available": "Something in your bag can't be ordered right now. Reload the page to update your bag.",
         "generic": "Something went wrong and nothing was charged. Try again."
       },
       "successTitle": "Order placed",
       "successSub": "We're emailing you a confirmation now, and the tracking number once it ships.",
       "successCta": "Back to the shop"
+    },
+    "preview": {
+      "soon": "Coming soon"
+    },
+    "orders": {
+      "link": "My orders",
+      "title": "My orders",
+      "loadError": "Your orders couldn't load. Try again in a moment.",
+      "empty": "You haven't ordered anything yet.",
+      "ordered": "Ordered",
+      "shipped": "Shipped",
+      "delivered": "Delivered",
+      "paidPoints": "{{points}} points",
+      "paidCard": "{{eur}} by card",
+      "number": "Order {{id}}",
+      "oneSize": "One size",
+      "refunded": "Refunded. Your points are back in your account; a card part goes back to your card within a few days.",
+      "pendingPayment": "Waiting for your payment.",
+      "track": "Track parcel"
     }
   }
 }

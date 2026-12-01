@@ -118,6 +118,7 @@ const Rewards = lazy(() => import('./pages/Rewards'));
 const Shop = lazy(() => import('./pages/Shop'));
 const ShopProduct = lazy(() => import('./pages/ShopProduct'));
 const ShopCheckout = lazy(() => import('./pages/ShopCheckout'));
+const ShopOrders = lazy(() => import('./pages/ShopOrders'));
 const ShopTerms = lazy(() => import('./pages/ShopTerms'));
 const GiveawayPage = lazy(() => import('./pages/Giveaway'));
 const Features = lazy(() => import('./pages/Features'));
@@ -167,6 +168,7 @@ export default function App() {
         <Route path="/rewards" element={<Suspense fallback={darkFallback}><Rewards /></Suspense>} />
         <Route path="/shop" element={<Suspense fallback={darkFallback}><Shop /></Suspense>} />
         <Route path="/shop/bag" element={<Suspense fallback={darkFallback}><ShopCheckout /></Suspense>} />
+        <Route path="/shop/orders" element={<Suspense fallback={darkFallback}><ShopOrders /></Suspense>} />
         <Route path="/shop/:slug" element={<Suspense fallback={darkFallback}><ShopProduct /></Suspense>} />
         <Route path="/earn" element={<Suspense fallback={darkFallback}><Earn /></Suspense>} />
         <Route path="/features" element={<Suspense fallback={darkFallback}><Features /></Suspense>} />
