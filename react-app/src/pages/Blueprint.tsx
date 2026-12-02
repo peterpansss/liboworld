@@ -47,7 +47,7 @@ export default function Blueprint() {
           'Seven years stuck at 69 kg, then about 77 kg in twelve months. How I trained and ate, written down. Free in the Libo app, English and German.',
         )}
         canonical="https://liboworld.com/blueprint"
-        ogImage="https://liboworld.com/downloads/blueprint/card-v8.jpg"
+        ogImage="https://liboworld.com/downloads/blueprint/card-v9.jpg"
       />
       <SiteNav />
 
@@ -55,7 +55,7 @@ export default function Blueprint() {
         <section className="bp-hero">
           {/* Opens on the photos, not a wall of text: phones since 19 Nov, desktop
               since 24 Nov (Noah: the pair, not the cover card). Same pair as the
-              popup and the app's Home card. card-v8 stays the share image. */}
+              popup and the app's Home card. card-v9 stays the share image. */}
           <div className="bp-pair">
             <figure>
               <img src="/downloads/blueprint/before-2023-v1.jpg" alt={t('blueprintApp.beforeAlt')} width={600} height={800} />
