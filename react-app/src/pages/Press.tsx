@@ -33,9 +33,9 @@ function LogoWordmark({ dark }: { dark: boolean }) {
   const textFill = dark ? '#FFFFFF' : '#0A0A0A';
   return (
     <svg viewBox="104 4 332 128" role="img" aria-label="Libo World · Training Club" className="press-logo-svg">
-      <circle cx="146" cy="42" r="4" fill="#CAFF00" />
-      <circle cx="166" cy="30" r="6.5" fill="#CAFF00" />
-      <circle cx="192" cy="18" r="10" fill="#CAFF00" />
+      <circle cx="161.5" cy="42" r="4" fill="#CAFF00" />
+      <circle cx="181.5" cy="30" r="6.5" fill="#CAFF00" />
+      <circle cx="207.5" cy="18" r="10" fill="#CAFF00" />
       <text
         x="108"
         y="122"
