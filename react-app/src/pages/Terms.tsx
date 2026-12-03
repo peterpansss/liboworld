@@ -385,7 +385,7 @@ export default function Terms() {
           <section className="legal-section" id="giveaways">
             <div className="legal-section-num">{n('giveaways')}</div>
             <h2>Giveaways</h2>
-            <p>Libo runs a <strong>giveaway</strong>: a cash prize draw held in rounds. There is one open draw per round, and every eligible member is entered automatically. <strong>Free members get 1 entry per round and Premium members get 3, and the same again for every month in a row they have trained</strong>, as set out in the <Link to="/giveaway-rules">Official Giveaway Rules</Link>. Some draws are <strong>Premium draws</strong>: in the app only Premium members are entered, and anyone eligible can enter them free by post, as set out in the Official Giveaway Rules.</p>
+            <p>Libo runs a <strong>giveaway</strong>: a cash prize draw held in rounds. There is one open draw per round, and every eligible member is entered automatically. <strong>Free members get 1 entry per round, Premium members get 3 and Elite members get 9, and the same again for every month in a row they have trained</strong>, as set out in the <Link to="/giveaway-rules">Official Giveaway Rules</Link>. Some draws are <strong>Premium draws</strong>: in the app only Premium and Elite members are entered, and anyone eligible can enter them free by post, as set out in the Official Giveaway Rules.</p>
             <p>Entries for a round only become active when the member <strong>completes one workout in the app while that round is open</strong>. This rule is the same on every plan.</p>
             <ul>
               <li><strong>No purchase necessary.</strong> The Free plan is free.</li>
