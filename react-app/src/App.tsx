@@ -205,7 +205,7 @@ export default function App() {
         {/* Public and ungated, like the giveaway rules: the rewards rules must be readable before the shop opens. */}
         <Route path="/rewards-rules" element={<Suspense fallback={darkFallback}><RewardsRules /></Suspense>} />
         <Route path="/shop-terms" element={SHOP_PUBLIC ? <Suspense fallback={darkFallback}><ShopTerms /></Suspense> : <Navigate to="/" replace />} />
-        {/* Instagram giveaway, 7 to 13 Dec 2026: separate terms from /giveaway-rules. */}
+        {/* Social giveaway on Instagram + TikTok, 7 to 13 Dec 2026: separate terms from /giveaway-rules. */}
         <Route path="/ig-giveaway" element={<Suspense fallback={darkFallback}><IgGiveawayRules /></Suspense>} />
         {/* Account-deletion instructions — the public link Google Play's Data
             safety form requires, reachable without the app installed. */}
