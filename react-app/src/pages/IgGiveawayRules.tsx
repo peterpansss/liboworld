@@ -28,7 +28,8 @@ import './Legal.css';
  *    Instagram and a TikTok account belong to the same person, so a combined
  *    cap would be a rule we can't enforce. One prize per person still holds.
  *  - 3 Dec 2026 (Noah): two giveaway posts per platform, Noah's video (launch,
- *    7 Dec 10:00 on both) and the prize carousel (8 Dec). Both say "like this
+ *    4 Dec 10:00 on both, moved up from 7 Dec the same day) and the prize
+ *    carousel (6 Dec). Both say "like this
  *    post, comment", so likes and comments on either one count. Same cap.
  *  - Values are the yearly prices (Premium 119.99, Elite 179.99), so the
  *    total is 2,599.85. Never round it up to a bigger "worth" figure.
@@ -36,7 +37,7 @@ import './Legal.css';
  * English-only inline JSX like the other legal pages. No em dashes.
  */
 
-const OPENS = 'Mon 7 Dec 2026, 10:00';
+const OPENS = 'Fri 4 Dec 2026, 10:00';
 const CLOSES = 'Sun 13 Dec 2026, 23:59';
 const DRAW = 'Mon 14 Dec 2026';
 const CLAIM_DAYS = 7;
@@ -189,7 +190,7 @@ export default function IgGiveawayRules() {
           <section className="legal-section" id="enter">
             <div className="legal-section-num">{n()}</div>
             <h2>How to Enter</h2>
-            <p>Entry is free. No purchase and no Libo membership are needed. You can enter on Instagram, on TikTok, or on both. Each platform has two giveaway posts: Noah&rsquo;s giveaway video (from {OPENS}) and the prize carousel (from Tue 8 Dec 2026). Either one counts. On each platform, while the giveaway is open:</p>
+            <p>Entry is free. No purchase and no Libo membership are needed. You can enter on Instagram, on TikTok, or on both. Each platform has two giveaway posts: Noah&rsquo;s giveaway video (from {OPENS}) and the prize carousel (from Sun 6 Dec 2026). Either one counts. On each platform, while the giveaway is open:</p>
             <ol>
               <li>Follow us: @liboworld on Instagram, @libo.world on TikTok.</li>
               <li>Like one of that platform&rsquo;s giveaway posts.</li>
