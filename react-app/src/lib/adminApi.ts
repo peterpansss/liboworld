@@ -226,6 +226,37 @@ export async function listUsers(search: string | null, limit = 100, offset = 0):
   return (data ?? []) as AdminUserRow[];
 }
 
+/** Codes a member came in with: in-app code, code gift, store offer code. */
+export interface AdminUserCodes {
+  referral: {
+    code: string;
+    code_type: string | null;
+    offer_kind: string | null;
+    referrer_name: string | null;
+    converted_at: string;
+  } | null;
+  gift: {
+    code: string;
+    tier: string | null;
+    days: number | null;
+    status: string | null;
+    expires_at: string | null;
+  } | null;
+  store_offer: {
+    code: string;
+    product_id: string | null;
+    period_type: string | null;
+    store: string | null;
+    event_at: string | null;
+  } | null;
+}
+
+export async function fetchUserCodes(userId: string): Promise<AdminUserCodes> {
+  const { data, error } = await supabase.rpc('admin_user_codes', { p_user_id: userId });
+  if (error) throw error;
+  return (data ?? { referral: null, gift: null, store_offer: null }) as AdminUserCodes;
+}
+
 export async function fetchUserTopWorkouts(userId: string, limit = 5): Promise<TopWorkoutRow[]> {
   const { data, error } = await supabase.rpc('admin_user_top_workouts', {
     p_user_id: userId,
