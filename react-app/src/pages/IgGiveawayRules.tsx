@@ -6,8 +6,9 @@ import { GIVEAWAY_MIN_AGE, GIVEAWAY_EXCLUDED } from '../data/giveawayRounds';
 import './Legal.css';
 
 /**
- * /ig-giveaway: rules for the December 2026 Instagram giveaway on @liboworld
- * (Noah, 29 Nov 2026). A reach giveaway, separate from the in-app membership
+ * /ig-giveaway: rules for the December 2026 social giveaway on Instagram
+ * (@liboworld) and TikTok (@libo.world) (Noah, 29 Nov 2026; TikTok added 3 Dec).
+ * The URL keeps "ig" because it is already printed on the cards and posts. A reach giveaway, separate from the in-app membership
  * draws on /giveaway-rules: entry here is by follow + like + comment, with no
  * membership. Never mix the two sets of terms (SOCIAL-POSTING-RULES.md).
  *
@@ -22,6 +23,10 @@ import './Legal.css';
  *    per referee), so a winner who used a friend's or creator's code before
  *    could never redeem it. Code gifts for friends and family stay gifted
  *    (no cash challenges).
+ *  - 3 Dec 2026 (Noah): runs on TikTok too, one pot of 20 winners. Up to
+ *    MAX_ENTRIES entries PER PLATFORM: we can't reliably tell that an
+ *    Instagram and a TikTok account belong to the same person, so a combined
+ *    cap would be a rule we can't enforce. One prize per person still holds.
  *  - Values are the yearly prices (Premium 119.99, Elite 179.99), so the
  *    total is 2,599.85. Never round it up to a bigger "worth" figure.
  *
@@ -29,6 +34,7 @@ import './Legal.css';
  */
 
 const OPENS = 'Mon 7 Dec 2026, 10:00';
+const TT_OPENS = '13:00';
 const CLOSES = 'Sun 13 Dec 2026, 23:59';
 const DRAW = 'Mon 14 Dec 2026';
 const CLAIM_DAYS = 7;
@@ -52,7 +58,7 @@ export default function IgGiveawayRules() {
   const n = () => String(++sectionNo).padStart(2, '0');
 
   useEffect(() => {
-    document.title = 'Instagram Giveaway Rules | Libo';
+    document.title = 'Giveaway Rules (Instagram & TikTok) | Libo';
     return () => { document.title = 'Libo'; };
   }, []);
 
@@ -64,27 +70,29 @@ export default function IgGiveawayRules() {
           <div className="legal-breadcrumb">
             <Link to="/">Home</Link>
             <span className="legal-breadcrumb-sep">&gt;</span>
-            <span>Instagram Giveaway Rules</span>
+            <span>Giveaway Rules (Instagram &amp; TikTok)</span>
           </div>
 
           <div className="legal-hero">
             <div className="legal-label">Rules</div>
-            <h1 className="font-display">Instagram Giveaway Rules</h1>
+            <h1 className="font-display">Giveaway Rules: Instagram &amp; TikTok</h1>
             <p className="legal-meta">
-              Last updated: <span>29 November 2026</span> &middot; Applies to: <span>the @liboworld Instagram giveaway, {OPENS} to {CLOSES} (Berlin time)</span>
+              Last updated: <span>3 December 2026</span> &middot; Applies to: <span>the Libo giveaway on Instagram (@liboworld) and TikTok (@libo.world), {OPENS} to {CLOSES} (Berlin time)</span>
             </p>
           </div>
 
           <div className="legal-highlight">
             <p>
               <strong>The short version.</strong> Free to enter, no purchase and no membership
-              needed. Follow @liboworld, like the giveaway post and comment on it. Each extra
-              comment tagging a different friend gives you one more entry, up to {MAX_ENTRIES}.
+              needed. Enter on Instagram, on TikTok, or on both: follow us (@liboworld on Instagram,
+              @libo.world on TikTok), like the giveaway post and comment on it. Each extra comment
+              tagging a different friend gives you one more entry, up to {MAX_ENTRIES} on each platform.
+              {' '}Both platforms share one draw.
               {' '}{TOTAL_WINNERS} winners are drawn at random on {DRAW}: 5 &times; &euro;100 cash,
               5 &times; Elite for 12 months and 10 &times; Premium for 12 months, {eur(TOTAL_VALUE)} in
               total. To claim, a winner needs a free Libo account and one workout in the app.
               {' '}{GIVEAWAY_MIN_AGE}+. This promotion is in no way sponsored, endorsed or
-              administered by, or associated with, Instagram.
+              administered by, or associated with, Instagram or TikTok.
             </p>
           </div>
 
@@ -101,7 +109,7 @@ export default function IgGiveawayRules() {
               <li><a href="#memberships">Membership Prizes</a></li>
               <li><a href="#fair-play">Fair Play</a></li>
               <li><a href="#separate">Separate From the In-App Giveaway</a></li>
-              <li><a href="#instagram">Instagram, Tax &amp; Privacy</a></li>
+              <li><a href="#instagram">Instagram, TikTok, Tax &amp; Privacy</a></li>
               <li><a href="#changes">Changes &amp; Contact</a></li>
             </ol>
           </div>
@@ -114,6 +122,7 @@ export default function IgGiveawayRules() {
               <li><strong>Postal address:</strong> Johannishof 10, 56626 Andernach, Germany</li>
               <li><strong>Email:</strong> <a href="mailto:support@liboworld.com">support@liboworld.com</a></li>
               <li><strong>Instagram:</strong> @liboworld</li>
+              <li><strong>TikTok:</strong> @libo.world</li>
             </ul>
             <p>The prizes are funded by Libo.</p>
           </section>
@@ -122,8 +131,8 @@ export default function IgGiveawayRules() {
             <div className="legal-section-num">{n()}</div>
             <h2>Who Can Enter</h2>
             <ul>
-              <li><strong>You must be {GIVEAWAY_MIN_AGE} or older</strong> and have an Instagram account of your own. If your local law sets a higher minimum age, that law applies.</li>
-              <li><strong>One person, one Instagram account.</strong> Entries from more than one account of the same person are all disqualified.</li>
+              <li><strong>You must be {GIVEAWAY_MIN_AGE} or older</strong> and have an Instagram or TikTok account of your own. If your local law sets a higher minimum age, that law applies.</li>
+              <li><strong>One person, one account per platform.</strong> You may enter with one Instagram account and one TikTok account. Entries from more than one account of the same person on the same platform are all disqualified.</li>
               <li><strong>Libo staff and partners can&rsquo;t enter</strong>, nor can anyone in their household.</li>
               <li>
                 <strong>Where:</strong> open worldwide, except{' '}
@@ -138,7 +147,7 @@ export default function IgGiveawayRules() {
             <h2>Dates</h2>
             <p>All times are Berlin time (Germany).</p>
             <ul>
-              <li><strong>Opens:</strong> {OPENS}, when the giveaway post goes up on @liboworld</li>
+              <li><strong>Opens:</strong> {OPENS} on Instagram and {TT_OPENS} the same day on TikTok, when each giveaway post goes up</li>
               <li><strong>Closes:</strong> {CLOSES}. Comments and likes after this don&rsquo;t count.</li>
               <li><strong>Draw and announcement:</strong> {DRAW}</li>
             </ul>
@@ -169,7 +178,7 @@ export default function IgGiveawayRules() {
               </table>
             </div>
             <ul>
-              <li><strong>One prize per person.</strong></li>
+              <li><strong>One prize per person</strong>, even if you entered on both platforms.</li>
               <li>Prizes can&rsquo;t be swapped for cash or another prize. Membership codes can be passed on only as set out in <a href="#memberships">Membership Prizes</a>.</li>
             </ul>
           </section>
@@ -177,28 +186,28 @@ export default function IgGiveawayRules() {
           <section className="legal-section" id="enter">
             <div className="legal-section-num">{n()}</div>
             <h2>How to Enter</h2>
-            <p>Entry is free. No purchase and no Libo membership are needed. On the giveaway post, while the giveaway is open:</p>
+            <p>Entry is free. No purchase and no Libo membership are needed. You can enter on Instagram, on TikTok, or on both. On each platform, while the giveaway is open:</p>
             <ol>
-              <li>Follow @liboworld.</li>
-              <li>Like the giveaway post.</li>
-              <li>Comment on the giveaway post.</li>
+              <li>Follow us: @liboworld on Instagram, @libo.world on TikTok.</li>
+              <li>Like that platform&rsquo;s giveaway post.</li>
+              <li>Comment on that giveaway post.</li>
             </ol>
-            <p>That is your first entry.</p>
+            <p>That is your first entry on that platform.</p>
             <ul>
-              <li><strong>Extra entries:</strong> every further comment that tags a different friend gives you one more entry, up to <strong>{MAX_ENTRIES} entries in total</strong> per person.</li>
+              <li><strong>Extra entries:</strong> every further comment that tags a different friend gives you one more entry, up to <strong>{MAX_ENTRIES} entries per platform</strong>. So if you enter on both, you can have up to {MAX_ENTRIES * 2}.</li>
               <li>Only one tagged friend counts per comment. Tagging the same friend again doesn&rsquo;t add an entry.</li>
               <li>Tag real people you know. Brand accounts, celebrities, fake accounts and your own other accounts don&rsquo;t count.</li>
               <li>Sharing the post to your Story is welcome, but it doesn&rsquo;t add entries.</li>
-              <li>You must still follow @liboworld when the winners are drawn.</li>
+              <li>You must still follow us on the platform you entered on when the winners are drawn.</li>
             </ul>
           </section>
 
           <section className="legal-section" id="draw">
             <div className="legal-section-num">{n()}</div>
             <h2>The Draw</h2>
-            <p>On {DRAW} we collect all comments on the giveaway post, count each person&rsquo;s valid entries, and draw the winners at random by computer. We record the screen while we draw.</p>
+            <p>On {DRAW} we collect all comments on both giveaway posts, count each account&rsquo;s valid entries, put every entry from both platforms into one draw, and draw the winners at random by computer. We record the screen while we draw.</p>
             <ul>
-              <li><strong>Order of the draw:</strong> first the 5 cash prizes, then the 5 Elite memberships, then the 10 Premium memberships. Someone who has already won is not drawn again.</li>
+              <li><strong>Order of the draw:</strong> first the 5 cash prizes, then the 5 Elite memberships, then the 10 Premium memberships. Someone who has already won is not drawn again, on either platform.</li>
               <li>Every valid entry has the same chance.</li>
               <li>We check each drawn person against these rules. If they don&rsquo;t qualify, we draw again for that prize.</li>
             </ul>
@@ -208,7 +217,7 @@ export default function IgGiveawayRules() {
             <div className="legal-section-num">{n()}</div>
             <h2>Winning &amp; Claiming</h2>
             <ul>
-              <li><strong>We contact winners by direct message from @liboworld</strong> and announce them on @liboworld on {DRAW}. We only use your Instagram handle, and we leave it out if you ask us to.</li>
+              <li><strong>We contact winners by direct message on the platform they entered on</strong> (from @liboworld on Instagram, from @libo.world on TikTok) and announce them on both accounts on {DRAW}. We only use your handle, and we leave it out if you ask us to.</li>
               <li><strong>We will never ask you for a payment, a password or card details.</strong> Messages from any other account claiming to be us are fake.</li>
               <li><strong>To claim, within {CLAIM_DAYS} days of our message:</strong> reply to it, create a free Libo account in the app (or use the one you have), complete one workout in the app, and send us the email address of that Libo account.</li>
               <li><strong>Cash prizes:</strong> we check your ID and age before paying, then pay by bank transfer or PayPal. If you are under 18, the prize is paid to your parent or guardian, after we verify them.</li>
@@ -244,24 +253,24 @@ export default function IgGiveawayRules() {
           <section className="legal-section" id="separate">
             <div className="legal-section-num">{n()}</div>
             <h2>Separate From the In-App Giveaway</h2>
-            <p>This Instagram giveaway is separate from the giveaways inside the Libo app. Entries here don&rsquo;t count in the app, and app entries don&rsquo;t count here. The in-app giveaways have their own <Link to="/giveaway-rules">Official Giveaway Rules</Link>.</p>
+            <p>This giveaway is separate from the giveaways inside the Libo app. Entries here don&rsquo;t count in the app, and app entries don&rsquo;t count here. The in-app giveaways have their own <Link to="/giveaway-rules">Official Giveaway Rules</Link>.</p>
           </section>
 
           <section className="legal-section" id="instagram">
             <div className="legal-section-num">{n()}</div>
-            <h2>Instagram, Tax &amp; Privacy</h2>
+            <h2>Instagram, TikTok, Tax &amp; Privacy</h2>
             <ul>
-              <li><strong>This promotion is in no way sponsored, endorsed or administered by, or associated with, Instagram.</strong> By entering, you release Instagram and Meta from any responsibility connected with it.</li>
+              <li><strong>This promotion is in no way sponsored, endorsed or administered by, or associated with, Instagram or TikTok.</strong> By entering, you release Instagram, Meta and TikTok from any responsibility connected with it.</li>
               <li><strong>Apple and Google are not sponsors of, and are not involved in, this giveaway.</strong></li>
               <li><strong>Tax:</strong> you are responsible for any tax due on the prize where you live.</li>
-              <li><strong>Privacy:</strong> we use your Instagram handle and comments only to run this giveaway, and winners&rsquo; details only to check eligibility and deliver the prize, as set out in our <Link to="/privacy">Privacy Policy</Link>. We delete the entry list within 90 days after the last prize is delivered.</li>
+              <li><strong>Privacy:</strong> we use your Instagram or TikTok handle and comments only to run this giveaway, and winners&rsquo; details only to check eligibility and deliver the prize, as set out in our <Link to="/privacy">Privacy Policy</Link>. We delete the entry list within 90 days after the last prize is delivered.</li>
             </ul>
           </section>
 
           <section className="legal-section" id="changes">
             <div className="legal-section-num">{n()}</div>
             <h2>Changes &amp; Contact</h2>
-            <p>We can change or end the giveaway only if something outside our control breaks it, such as fraud or a platform failure. Any change is posted on this page and on @liboworld.</p>
+            <p>We can change or end the giveaway only if something outside our control breaks it, such as fraud or a platform failure. Any change is posted on this page and on both accounts.</p>
             <p>German law applies. This doesn&rsquo;t remove any consumer rights you have by law. Questions:</p>
             <ul>
               <li><strong>Email:</strong> <a href="mailto:support@liboworld.com">support@liboworld.com</a></li>
