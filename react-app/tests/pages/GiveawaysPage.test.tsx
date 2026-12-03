@@ -27,6 +27,7 @@ const deleteGiveawayMock = vi.fn();
 const drawGiveawayWinnersMock = vi.fn();
 const uploadGiveawayImageMock = vi.fn();
 const listGiveawayWinnersMock = vi.fn();
+const translateTextsMock = vi.fn();
 
 vi.mock('../../src/lib/adminApi', () => ({
   listGiveaways: () => listGiveawaysMock(),
@@ -39,6 +40,9 @@ vi.mock('../../src/lib/adminApi', () => ({
   drawGiveawayWinnersWithReauth: (...a: unknown[]) => drawGiveawayWinnersMock(...a),
   uploadGiveawayImage: (...a: unknown[]) => uploadGiveawayImageMock(...a),
   listGiveawayWinners: (...a: unknown[]) => listGiveawayWinnersMock(...a),
+  translateTexts: (...a: unknown[]) => translateTextsMock(...a),
+  APP_LANGS: ['en', 'de', 'es', 'fr', 'pt', 'zh', 'ru', 'it', 'nl', 'pl', 'tr', 'id', 'ja', 'ko', 'hi', 'ar'],
+  APP_LANG_LABEL: { de: 'German', es: 'Spanish', fr: 'French', pt: 'Portuguese', zh: 'Chinese', ru: 'Russian', it: 'Italian', nl: 'Dutch', pl: 'Polish', tr: 'Turkish', id: 'Indonesian', ja: 'Japanese', ko: 'Korean', hi: 'Hindi', ar: 'Arabic' },
 }));
 
 import { GiveawaysPage } from '../../src/pages/admin/GiveawaysPage';
@@ -185,6 +189,38 @@ describe('GiveawaysPage', () => {
     expect(input.featured).toBe(false);
     // refresh after create
     expect(listGiveawaysMock).toHaveBeenCalledTimes(2);
+  });
+
+  it('translate fills every language with the English as _source, and the save sends it', async () => {
+    listGiveawaysMock.mockResolvedValue([]);
+    createGiveawayMock.mockResolvedValue({ id: 'new' });
+    translateTextsMock.mockResolvedValue({ de: { title: 'Mein Gewinnspiel', prize_description: 'Großer Preis' } });
+    render(<GiveawaysPage />);
+    await waitFor(() => expect(listGiveawaysMock).toHaveBeenCalled());
+    fireEvent.click(screen.getByRole('button', { name: /New giveaway/i }));
+    await waitFor(() => expect(screen.getByText('New giveaway')).toBeInTheDocument());
+    expect(screen.getByText(/Not translated yet/)).toBeInTheDocument();
+
+    fireEvent.change(document.querySelector('input[placeholder="e.g. April Protein Powder Drop"]') as HTMLInputElement, { target: { value: ' My Giveaway ' } });
+    fireEvent.change(document.querySelector('input[placeholder="e.g. 1kg tub of Whey Protein"]') as HTMLInputElement, { target: { value: 'Big Prize' } });
+    fireEvent.click(screen.getByRole('button', { name: /Translate all languages/i }));
+    await waitFor(() => expect(screen.getByText('Translated into all 15 languages.')).toBeInTheDocument());
+    // Only the filled English fields are sent, trimmed.
+    expect(translateTextsMock).toHaveBeenCalledWith({ title: 'My Giveaway', prize_description: 'Big Prize' });
+
+    // Editing the English afterwards marks the translations as outdated.
+    fireEvent.change(document.querySelector('input[placeholder="e.g. 1kg tub of Whey Protein"]') as HTMLInputElement, { target: { value: 'Bigger Prize' } });
+    expect(screen.getByText(/The English changed since the last translation/)).toBeInTheDocument();
+
+    const dts = document.querySelectorAll('input[type="datetime-local"]');
+    fireEvent.change(dts[0], { target: { value: '2025-04-01T08:00' } });
+    fireEvent.change(dts[1], { target: { value: '2025-04-30T20:00' } });
+    fireEvent.click(screen.getByRole('button', { name: /Create giveaway/i }));
+    await waitFor(() => expect(createGiveawayMock).toHaveBeenCalledTimes(1));
+    expect(createGiveawayMock.mock.calls[0][0].translations).toEqual({
+      _source: { title: 'My Giveaway', prize_description: 'Big Prize' },
+      de: { title: 'Mein Gewinnspiel', prize_description: 'Großer Preis' },
+    });
   });
 
   it('successful edit calls updateGiveaway with id + patch', async () => {

@@ -100,6 +100,23 @@ export type DashboardKpis = {
   workouts_30d: number;
 };
 
+/** Every app language, English first (libo-app-v2 src/i18n/index.ts). */
+export const APP_LANGS = ['en', 'de', 'es', 'fr', 'pt', 'zh', 'ru', 'it', 'nl', 'pl', 'tr', 'id', 'ja', 'ko', 'hi', 'ar'] as const;
+export type AppLang = (typeof APP_LANGS)[number];
+export const APP_LANG_LABEL: Record<AppLang, string> = {
+  en: 'English', de: 'German', es: 'Spanish', fr: 'French', pt: 'Portuguese', zh: 'Chinese', ru: 'Russian', it: 'Italian',
+  nl: 'Dutch', pl: 'Polish', tr: 'Turkish', id: 'Indonesian', ja: 'Japanese', ko: 'Korean', hi: 'Hindi', ar: 'Arabic',
+};
+
+export type GiveawayTextField = 'title' | 'prize_description' | 'description';
+/**
+ * giveaways.translations (supabase-migration-giveaway-offer-translations.sql):
+ * `{ _source: <English the translations were made from>, de: {...}, ... }`.
+ * The app shows a translation only while the row's English still equals
+ * `_source`, so an English edit shows as English until translated again.
+ */
+export type GiveawayTranslations = Partial<Record<string, Partial<Record<GiveawayTextField, string>>>>;
+
 export type Giveaway = {
   id: string;
   title: string;
@@ -130,6 +147,7 @@ export type Giveaway = {
   min_tier?: 'free' | 'premium';
   /** 'membership' = automatic in-app entries (+ postal letters); set on the server. */
   entry_mode?: string;
+  translations?: GiveawayTranslations;
   created_at: string;
 };
 
@@ -391,6 +409,26 @@ export async function listGiveaways(): Promise<(Giveaway & { entry_count: number
   );
   const countById = new Map(counts.map((c) => [c.id, c.count]));
   return rows.map((g) => ({ ...g, entry_count: countById.get(g.id) ?? 0 }));
+}
+
+/**
+ * Machine-translate admin texts into the 15 other app languages (edge
+ * function admin_translate, Claude). Returns `{ de: {...}, ..., ar: {...} }`;
+ * nothing is saved until the admin saves the form.
+ */
+export async function translateTexts(fields: Record<string, string>): Promise<Record<string, Record<string, string>>> {
+  const { data, error } = await supabase.functions.invoke('admin_translate', { body: { fields } });
+  if (error) {
+    let code = error.message;
+    try {
+      const body = await (error as { context?: Response }).context?.json();
+      if (body?.error) code = body.error;
+    } catch {
+      /* keep the generic message */
+    }
+    throw new Error(code === 'not_admin' ? 'Translation needs an admin session with 2-step login.' : `Translation failed (${code}).`);
+  }
+  return (data as { translations: Record<string, Record<string, string>> }).translations;
 }
 
 export async function createGiveaway(input: GiveawayInput): Promise<Giveaway> {
@@ -1933,8 +1971,12 @@ export async function upsertRewardCatalog_unsafe(input: RewardCatalogInput): Pro
 
 export type PartnerOfferTier = 'free' | 'premium';
 
-/** The app's five languages. English is the fallback for anything missing. */
-export const PARTNER_OFFER_LANGS = ['en', 'de', 'es', 'fr', 'pt'] as const;
+/**
+ * Every app language. English is the fallback for anything missing. Must list
+ * all of them: the form saves the whole translations object, so a language
+ * missing here would be dropped from the row on save.
+ */
+export const PARTNER_OFFER_LANGS = APP_LANGS;
 export type PartnerOfferLang = (typeof PARTNER_OFFER_LANGS)[number];
 export type PartnerOfferText = {
   title?: string;

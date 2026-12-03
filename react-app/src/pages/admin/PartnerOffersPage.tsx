@@ -212,7 +212,7 @@ type OfferForm = {
 };
 
 type TextField = 'title' | 'subtitle' | 'badge' | 'description' | 'terms';
-const LANG_LABEL: Record<PartnerOfferLang, string> = { en: 'EN', de: 'DE', es: 'ES', fr: 'FR', pt: 'PT' };
+const LANG_LABEL = Object.fromEntries(PARTNER_OFFER_LANGS.map((l) => [l, l.toUpperCase()])) as Record<PartnerOfferLang, string>;
 
 const EMPTY_FORM: OfferForm = {
   id: null,
@@ -617,7 +617,7 @@ export function PartnerOffersPage() {
         {form && (
           <form onSubmit={handleSave}>
             {formErr && <div style={errorBannerStyle}>{formErr}</div>}
-            <div style={{ display: 'flex', gap: 6, alignItems: 'center', margin: '0 0 12px' }}>
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6, alignItems: 'center', margin: '0 0 12px' }}>
               <span style={{ fontSize: 12, color: colors.muted, marginRight: 4 }}>Texts in</span>
               {PARTNER_OFFER_LANGS.map((l) => {
                 const done = l === 'en' ? !!form.title.trim() : !!form.translations[l]?.title?.trim();
