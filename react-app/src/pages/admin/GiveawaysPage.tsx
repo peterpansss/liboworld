@@ -15,8 +15,14 @@ import {
   drawGiveawayWinnersWithReauth as drawGiveawayWinners,
   uploadGiveawayImage,
   listGiveawayWinners,
+  translateTexts,
+  APP_LANGS,
+  APP_LANG_LABEL,
+  type AppLang,
   type Giveaway,
   type GiveawayInput,
+  type GiveawayTextField,
+  type GiveawayTranslations,
 } from '../../lib/adminApi';
 import { safeUrl } from '../../utils/safeUrl';
 
@@ -115,7 +121,29 @@ type FormState = {
   ends_at: string;
   featured: boolean;
   min_tier: 'free' | 'premium';
+  translations: GiveawayTranslations;
 };
+
+const TEXT_FIELDS: GiveawayTextField[] = ['title', 'prize_description', 'description'];
+const OTHER_LANGS = APP_LANGS.filter((l) => l !== 'en') as Exclude<AppLang, 'en'>[];
+
+/** The English fields as the app compares them (trimmed, blanks left out). */
+function englishOf(form: FormState): Partial<Record<GiveawayTextField, string>> {
+  const out: Partial<Record<GiveawayTextField, string>> = {};
+  for (const f of TEXT_FIELDS) if (form[f].trim()) out[f] = form[f].trim();
+  return out;
+}
+
+/**
+ * 'none' = no translations, 'stale' = the English changed after translating
+ * (the app shows English for the changed fields), 'ok' = members see their language.
+ */
+function translationState(form: FormState): 'none' | 'stale' | 'ok' {
+  const src = form.translations._source;
+  if (!src || !OTHER_LANGS.some((l) => form.translations[l]?.title)) return 'none';
+  const en = englishOf(form);
+  return TEXT_FIELDS.every((f) => (src[f] ?? '').trim() === (en[f] ?? '')) ? 'ok' : 'stale';
+}
 
 const EMPTY_FORM: FormState = {
   title: '',
@@ -132,6 +160,7 @@ const EMPTY_FORM: FormState = {
   ends_at: '',
   featured: false,
   min_tier: 'free',
+  translations: {},
 };
 
 function rowToForm(row: Giveaway): FormState {
@@ -150,6 +179,7 @@ function rowToForm(row: Giveaway): FormState {
     ends_at: toLocalDateTimeInput(row.ends_at),
     featured: !!row.featured,
     min_tier: row.min_tier === 'premium' ? 'premium' : 'free',
+    translations: row.translations && typeof row.translations === 'object' ? row.translations : {},
   };
 }
 
@@ -176,6 +206,7 @@ function formToInput(form: FormState, hasMinTierColumn: boolean): GiveawayInput 
     starts_at: fromLocalDateTimeInput(form.starts_at),
     ends_at: fromLocalDateTimeInput(form.ends_at),
     featured: form.featured,
+    translations: form.translations,
   };
 }
 
@@ -193,6 +224,34 @@ export function GiveawaysPage() {
   const [uploading, setUploading] = useState(false);
   const [drawing, setDrawing] = useState(false);
   const [winners, setWinners] = useState<unknown[] | null>(null);
+  const [translating, setTranslating] = useState(false);
+  const [reviewLang, setReviewLang] = useState<Exclude<AppLang, 'en'>>('de');
+
+  const handleTranslate = async () => {
+    const en = englishOf(form);
+    if (!en.title || !en.prize_description) {
+      setFormError('Write the English title and prize description first.');
+      return;
+    }
+    setTranslating(true);
+    setFormError(null);
+    try {
+      const result = await translateTexts(en);
+      // _source = exactly the English these were made from. A later English
+      // edit no longer matches it, and the app falls back to English.
+      setForm((f) => ({ ...f, translations: { _source: en, ...result } }));
+    } catch (err) {
+      setFormError((err as Error).message ?? 'Translation failed');
+    } finally {
+      setTranslating(false);
+    }
+  };
+
+  const setTranslatedText = (field: GiveawayTextField, value: string) =>
+    setForm((f) => ({
+      ...f,
+      translations: { ...f.translations, [reviewLang]: { ...f.translations[reviewLang], [field]: value } },
+    }));
   const fileInputRef = useRef<HTMLInputElement | null>(null);
 
   const refresh = async () => {
@@ -572,6 +631,70 @@ export function GiveawaysPage() {
               onChange={(e) => setForm({ ...form, description: e.target.value })}
               rows={3}
             />
+          </Field>
+
+          <Field
+            label="Other languages"
+            hint="Members see the giveaway in their app language. Translate after the English is final, check a few languages, then save."
+          >
+            {(() => {
+              const state = translationState(form);
+              const msg =
+                state === 'ok'
+                  ? 'Translated into all 15 languages.'
+                  : state === 'stale'
+                    ? 'The English changed since the last translation. Members see English for the changed texts until you translate again.'
+                    : 'Not translated yet. Members in other languages see the English text.';
+              return (
+                <div>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: 12, marginBottom: 8 }}>
+                    <Button type="button" variant="secondary" onClick={() => void handleTranslate()} disabled={translating || saving}>
+                      {translating ? 'Translating… (about 30 s)' : state === 'none' ? 'Translate all languages' : 'Translate again'}
+                    </Button>
+                    <span style={{ fontSize: 12, color: state === 'ok' ? colors.muted : colors.accent }}>{msg}</span>
+                  </div>
+                  {state !== 'none' && (
+                    <div style={{ border: `1px solid ${colors.border}`, borderRadius: 10, padding: 10 }}>
+                      <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 8 }}>
+                        <span style={{ fontSize: 12, color: colors.muted }}>Check or edit</span>
+                        <Select
+                          style={{ width: 'auto' }}
+                          value={reviewLang}
+                          onChange={(e) => setReviewLang(e.target.value as Exclude<AppLang, 'en'>)}
+                        >
+                          {OTHER_LANGS.map((l) => (
+                            <option key={l} value={l}>
+                              {APP_LANG_LABEL[l]}
+                            </option>
+                          ))}
+                        </Select>
+                      </div>
+                      {TEXT_FIELDS.filter((f) => form[f].trim()).map((f) => (
+                        <div key={f} style={{ marginBottom: 6 }}>
+                          <div style={{ fontSize: 11, color: colors.muted, marginBottom: 2 }}>
+                            {f === 'prize_description' ? 'Prize description' : f === 'title' ? 'Title' : 'Description'}
+                          </div>
+                          {f === 'description' ? (
+                            <TextArea
+                              value={form.translations[reviewLang]?.[f] ?? ''}
+                              onChange={(e) => setTranslatedText(f, e.target.value)}
+                              rows={3}
+                              dir={reviewLang === 'ar' ? 'rtl' : undefined}
+                            />
+                          ) : (
+                            <TextInput
+                              value={form.translations[reviewLang]?.[f] ?? ''}
+                              onChange={(e) => setTranslatedText(f, e.target.value)}
+                              dir={reviewLang === 'ar' ? 'rtl' : undefined}
+                            />
+                          )}
+                        </div>
+                      ))}
+                    </div>
+                  )}
+                </div>
+              );
+            })()}
           </Field>
 
           <Field label="Image">
