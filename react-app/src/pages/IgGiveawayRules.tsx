@@ -27,6 +27,9 @@ import './Legal.css';
  *    MAX_ENTRIES entries PER PLATFORM: we can't reliably tell that an
  *    Instagram and a TikTok account belong to the same person, so a combined
  *    cap would be a rule we can't enforce. One prize per person still holds.
+ *  - 3 Dec 2026 (Noah): two giveaway posts per platform, Noah's video (launch,
+ *    7 Dec 10:00 on both) and the prize carousel (8 Dec). Both say "like this
+ *    post, comment", so likes and comments on either one count. Same cap.
  *  - Values are the yearly prices (Premium 119.99, Elite 179.99), so the
  *    total is 2,599.85. Never round it up to a bigger "worth" figure.
  *
@@ -34,7 +37,6 @@ import './Legal.css';
  */
 
 const OPENS = 'Mon 7 Dec 2026, 10:00';
-const TT_OPENS = '13:00';
 const CLOSES = 'Sun 13 Dec 2026, 23:59';
 const DRAW = 'Mon 14 Dec 2026';
 const CLAIM_DAYS = 7;
@@ -85,7 +87,8 @@ export default function IgGiveawayRules() {
             <p>
               <strong>The short version.</strong> Free to enter, no purchase and no membership
               needed. Enter on Instagram, on TikTok, or on both: follow us (@liboworld on Instagram,
-              @libo.world on TikTok), like the giveaway post and comment on it. Each extra comment
+              @libo.world on TikTok), then like and comment on one of our giveaway posts there
+              (Noah&rsquo;s video or the prize carousel). Each extra comment
               tagging a different friend gives you one more entry, up to {MAX_ENTRIES} on each platform.
               {' '}Both platforms share one draw.
               {' '}{TOTAL_WINNERS} winners are drawn at random on {DRAW}: 5 &times; &euro;100 cash,
@@ -147,7 +150,7 @@ export default function IgGiveawayRules() {
             <h2>Dates</h2>
             <p>All times are Berlin time (Germany).</p>
             <ul>
-              <li><strong>Opens:</strong> {OPENS} on Instagram and {TT_OPENS} the same day on TikTok, when each giveaway post goes up</li>
+              <li><strong>Opens:</strong> {OPENS} on Instagram and TikTok, when Noah&rsquo;s giveaway video goes up</li>
               <li><strong>Closes:</strong> {CLOSES}. Comments and likes after this don&rsquo;t count.</li>
               <li><strong>Draw and announcement:</strong> {DRAW}</li>
             </ul>
@@ -186,16 +189,16 @@ export default function IgGiveawayRules() {
           <section className="legal-section" id="enter">
             <div className="legal-section-num">{n()}</div>
             <h2>How to Enter</h2>
-            <p>Entry is free. No purchase and no Libo membership are needed. You can enter on Instagram, on TikTok, or on both. On each platform, while the giveaway is open:</p>
+            <p>Entry is free. No purchase and no Libo membership are needed. You can enter on Instagram, on TikTok, or on both. Each platform has two giveaway posts: Noah&rsquo;s giveaway video (from {OPENS}) and the prize carousel (from Tue 8 Dec 2026). Either one counts. On each platform, while the giveaway is open:</p>
             <ol>
               <li>Follow us: @liboworld on Instagram, @libo.world on TikTok.</li>
-              <li>Like that platform&rsquo;s giveaway post.</li>
-              <li>Comment on that giveaway post.</li>
+              <li>Like one of that platform&rsquo;s giveaway posts.</li>
+              <li>Comment on one of that platform&rsquo;s giveaway posts.</li>
             </ol>
             <p>That is your first entry on that platform.</p>
             <ul>
               <li><strong>Extra entries:</strong> every further comment that tags a different friend gives you one more entry, up to <strong>{MAX_ENTRIES} entries per platform</strong>. So if you enter on both, you can have up to {MAX_ENTRIES * 2}.</li>
-              <li>Only one tagged friend counts per comment. Tagging the same friend again doesn&rsquo;t add an entry.</li>
+              <li>Only one tagged friend counts per comment. Tagging the same friend again, on the same post or the other one, doesn&rsquo;t add an entry.</li>
               <li>Tag real people you know. Brand accounts, celebrities, fake accounts and your own other accounts don&rsquo;t count.</li>
               <li>Sharing the post to your Story is welcome, but it doesn&rsquo;t add entries.</li>
               <li>You must still follow us on the platform you entered on when the winners are drawn.</li>
@@ -205,7 +208,7 @@ export default function IgGiveawayRules() {
           <section className="legal-section" id="draw">
             <div className="legal-section-num">{n()}</div>
             <h2>The Draw</h2>
-            <p>On {DRAW} we collect all comments on both giveaway posts, count each account&rsquo;s valid entries, put every entry from both platforms into one draw, and draw the winners at random by computer. We record the screen while we draw.</p>
+            <p>On {DRAW} we collect all comments on every giveaway post on both platforms, count each account&rsquo;s valid entries, put every entry from both platforms into one draw, and draw the winners at random by computer. We record the screen while we draw.</p>
             <ul>
               <li><strong>Order of the draw:</strong> first the 5 cash prizes, then the 5 Elite memberships, then the 10 Premium memberships. Someone who has already won is not drawn again, on either platform.</li>
               <li>Every valid entry has the same chance.</li>
