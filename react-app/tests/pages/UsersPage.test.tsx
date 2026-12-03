@@ -71,6 +71,7 @@ vi.mock('../../src/lib/adminApi', () => {
   return {
     listUsers: vi.fn(async () => [USER_FIXTURE]),
     fetchUserTopWorkouts: vi.fn(async () => []),
+    fetchUserCodes: vi.fn(async () => ({ referral: null, gift: null, store_offer: null })),
     fetchUserRecentWorkouts: vi.fn(async () => []),
     fetchUserPointsLedger: vi.fn(async () => []),
     fetchLeaderboard: vi.fn(async () => []),

@@ -12,6 +12,8 @@ import { Modal } from '../../components/admin/Modal';
 import {
   listUsers,
   fetchUserTopWorkouts,
+  fetchUserCodes,
+  type AdminUserCodes,
   fetchUserRecentWorkouts,
   fetchUserPointsLedger,
   // Sensitive ops go through the *WithReauth wrappers so requireRecentAuth()
@@ -1113,6 +1115,7 @@ function UserDetailModal({
               something you scan a table for. */}
           <Section title="Where they came from">
             <SignupAttribution user={user} />
+            <UserCodes userId={user.id} />
           </Section>
 
           {/* Actions */}
@@ -1585,6 +1588,77 @@ function SignupAttribution({ user }: { user: AdminUserRow }) {
       <AttrItem label="Signed up">
         <span style={{ color: colors.text }}>{formatDateTime(user.signup_at)}</span>
       </AttrItem>
+    </div>
+  );
+}
+
+/**
+ * Which code the member came in with. Two separate worlds:
+ *  - in-app codes (typed in "Have a code?") land in referral_conversions;
+ *  - store offer codes (LIBO2M, NOAHTRIAL, <CODE>50P...) are redeemed with
+ *    Apple/Google directly and only reach us through the RevenueCat webhook,
+ *    which records them from 3 Dec 2026 on.
+ */
+function UserCodes({ userId }: { userId: string }) {
+  const [codes, setCodes] = useState<AdminUserCodes | null>(null);
+  const [err, setErr] = useState<string | null>(null);
+
+  useEffect(() => {
+    let cancelled = false;
+    setCodes(null);
+    setErr(null);
+    fetchUserCodes(userId)
+      .then((c) => { if (!cancelled) setCodes(c); })
+      .catch((e: unknown) => { if (!cancelled) setErr(e instanceof Error ? e.message : String(e)); });
+    return () => { cancelled = true; };
+  }, [userId]);
+
+  const dim = (text: string) => <span style={{ color: colors.dim }}>{text}</span>;
+  const strong = (text: string) => <span style={{ color: colors.text, fontWeight: 700 }}>{text}</span>;
+  const meta = (text: string) => <span style={{ fontSize: 11, color: colors.muted }}>{text}</span>;
+
+  let inApp: React.ReactNode = dim(codes ? 'None' : err ? 'Could not load' : 'Loading...');
+  if (codes?.referral) {
+    const r = codes.referral;
+    const kind = r.code_type === 'user' ? `member code${r.referrer_name ? ` (${r.referrer_name})` : ''}` : r.code_type ?? 'code';
+    inApp = (
+      <span style={{ display: 'inline-flex', gap: 8, alignItems: 'center', flexWrap: 'wrap' }}>
+        {strong(r.code)}
+        {meta(`${kind}, ${formatDateTime(r.converted_at)}`)}
+        {codes.gift && meta(`gift: ${codes.gift.days ?? '?'}d ${codes.gift.tier ?? ''} ${codes.gift.status ?? ''}`.trim())}
+      </span>
+    );
+  }
+
+  let store: React.ReactNode = dim(
+    codes ? 'None recorded. Store offer codes are only recorded since 3 Dec 2026' : err ? 'Could not load' : 'Loading...',
+  );
+  if (codes?.store_offer) {
+    const o = codes.store_offer;
+    const where = o.store === 'PLAY_STORE' ? 'Google Play' : o.store === 'APP_STORE' ? 'App Store' : o.store ?? '';
+    store = (
+      <span style={{ display: 'inline-flex', gap: 8, alignItems: 'center', flexWrap: 'wrap' }}>
+        {strong(o.code)}
+        {meta([where, o.period_type?.toLowerCase(), o.product_id, o.event_at && formatDateTime(o.event_at)].filter(Boolean).join(', '))}
+      </span>
+    );
+  }
+
+  return (
+    <div
+      style={{
+        marginTop: 12,
+        background: colors.bg3,
+        border: `1px solid ${colors.border}`,
+        borderRadius: 12,
+        padding: 14,
+        display: 'grid',
+        gridTemplateColumns: 'repeat(2, minmax(0, 1fr))',
+        gap: 14,
+      }}
+    >
+      <AttrItem label="Code used in app">{inApp}</AttrItem>
+      <AttrItem label="Store offer code">{store}</AttrItem>
     </div>
   );
 }
