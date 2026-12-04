@@ -14,7 +14,10 @@ import './Legal.css';
  *
  * Decisions behind this page (29 Nov 2026):
  *  - 16+, same age and excluded places as the in-app giveaway.
- *  - Story shares add no entries (they can't be checked reliably).
+ *  - 4 Dec 2026 (Noah): sharing a giveaway post to your Story is REQUIRED (was:
+ *    "adds no entries"). It must tag us so the mention reaches us; we only check it
+ *    for drawn winners. Added on launch day, when one person had entered (Noah
+ *    told him directly). It adds no extra entries.
  *  - Prize memberships are REAL memberships with every feature, cash
  *    challenges included: Noah grants 1 year by hand in RevenueCat
  *    (promotional entitlement on the winner's account), then the winner is
@@ -80,7 +83,7 @@ export default function IgGiveawayRules() {
             <div className="legal-label">Rules</div>
             <h1 className="font-display">Giveaway Rules: Instagram &amp; TikTok</h1>
             <p className="legal-meta">
-              Last updated: <span>3 December 2026</span> &middot; Applies to: <span>the Libo giveaway on Instagram (@liboworld) and TikTok (@libo.world), {OPENS} to {CLOSES} (Berlin time)</span>
+              Last updated: <span>4 December 2026</span> &middot; Applies to: <span>the Libo giveaway on Instagram (@liboworld) and TikTok (@libo.world), {OPENS} to {CLOSES} (Berlin time)</span>
             </p>
           </div>
 
@@ -89,7 +92,7 @@ export default function IgGiveawayRules() {
               <strong>The short version.</strong> Free to enter, no purchase and no membership
               needed. Enter on Instagram, on TikTok, or on both: follow us (@liboworld on Instagram,
               @libo.world on TikTok), then like and comment on one of our giveaway posts there
-              (Noah&rsquo;s video or the prize carousel). Each extra comment
+              (Noah&rsquo;s video or the prize carousel) and share it to your Story, tagging us. Each extra comment
               tagging a different friend gives you one more entry, up to {MAX_ENTRIES} on each platform.
               {' '}Both platforms share one draw.
               {' '}{TOTAL_WINNERS} winners are drawn at random on {DRAW}: 5 &times; &euro;100 cash,
@@ -195,13 +198,14 @@ export default function IgGiveawayRules() {
               <li>Follow us: @liboworld on Instagram, @libo.world on TikTok.</li>
               <li>Like one of that platform&rsquo;s giveaway posts.</li>
               <li>Comment on one of that platform&rsquo;s giveaway posts.</li>
+              <li>Share one of that platform&rsquo;s giveaway posts to your Story and tag us in it (@liboworld on Instagram, @libo.world on TikTok), so the share reaches us.</li>
             </ol>
-            <p>That is your first entry on that platform.</p>
+            <p>All four together are your first entry on that platform. You can do the Story share any time before the giveaway closes.</p>
             <ul>
               <li><strong>Extra entries:</strong> every further comment that tags a different friend gives you one more entry, up to <strong>{MAX_ENTRIES} entries per platform</strong>. So if you enter on both, you can have up to {MAX_ENTRIES * 2}.</li>
               <li>Only one tagged friend counts per comment. Tagging the same friend again, on the same post or the other one, doesn&rsquo;t add an entry.</li>
               <li>Tag real people you know. Brand accounts, celebrities, fake accounts and your own other accounts don&rsquo;t count.</li>
-              <li>Sharing the post to your Story is welcome, but it doesn&rsquo;t add entries.</li>
+              <li>One Story share per platform is enough. More shares don&rsquo;t add entries.</li>
               <li>You must still follow us on the platform you entered on when the winners are drawn.</li>
             </ul>
           </section>
@@ -213,7 +217,7 @@ export default function IgGiveawayRules() {
             <ul>
               <li><strong>Order of the draw:</strong> first the 5 cash prizes, then the 5 Elite memberships, then the 10 Premium memberships. Someone who has already won is not drawn again, on either platform.</li>
               <li>Every valid entry has the same chance.</li>
-              <li>We check each drawn person against these rules. If they don&rsquo;t qualify, we draw again for that prize.</li>
+              <li>We check each drawn person against these rules, including that their tagged Story share reached us. If they don&rsquo;t qualify, we draw again for that prize.</li>
             </ul>
           </section>
 
@@ -275,6 +279,7 @@ export default function IgGiveawayRules() {
             <div className="legal-section-num">{n()}</div>
             <h2>Changes &amp; Contact</h2>
             <p>We can change or end the giveaway only if something outside our control breaks it, such as fraud or a platform failure. Any change is posted on this page and on both accounts.</p>
+            <p><strong>Change on 4 December 2026:</strong> we added the Story share (step 4 in <a href="#enter">How to Enter</a>) on the day the giveaway opened.</p>
             <p>German law applies. This doesn&rsquo;t remove any consumer rights you have by law. Questions:</p>
             <ul>
               <li><strong>Email:</strong> <a href="mailto:support@liboworld.com">support@liboworld.com</a></li>
