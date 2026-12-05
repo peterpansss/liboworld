@@ -339,3 +339,7 @@
   .site-footer__social { justify-content: flex-start; }
   .site-footer__discord { max-width: none; }
 }
+
+/* WhatsApp Channel band: reuses the Discord band look; the bands stack. */
+
+.site-footer__whatsapp .site-footer__discord-mark { display: inline-flex; }

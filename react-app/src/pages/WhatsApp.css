@@ -1,0 +1,89 @@
+/* /whatsapp: TikTok bio landing for the Libo WhatsApp Channel. */
+.wa-page {
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.wa-hero {
+  max-width: 460px;
+  margin: 0 auto;
+  padding: 72px 24px 64px;
+  text-align: center;
+}
+
+.wa-eyebrow {
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin: 0 0 12px;
+}
+
+.wa-headline {
+  font-size: clamp(36px, 9vw, 52px);
+  line-height: 0.95;
+  font-weight: 900;
+  text-transform: uppercase;
+  margin: 0 0 24px;
+}
+
+.wa-reasons {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.4;
+}
+.wa-reasons li::before {
+  content: '';
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: 100px;
+  background: var(--accent);
+  margin-right: 10px;
+  vertical-align: middle;
+}
+
+/* Lime, not WhatsApp green: same reasoning as the footer's Discord band. */
+.wa-join {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  padding: 16px 20px;
+  border-radius: 14px;
+  background: var(--accent);
+  color: #0A0A0A;
+  font-weight: 800;
+  font-size: 16px;
+  text-decoration: none;
+  transition: transform 0.15s ease;
+}
+.wa-join:active { transform: scale(0.97); }
+
+.wa-hint {
+  color: var(--muted);
+  font-size: 12.5px;
+  line-height: 1.4;
+  margin: 12px 0 0;
+}
+
+.wa-app {
+  margin-top: 48px;
+  padding-top: 32px;
+  border-top: 1px solid color-mix(in srgb, var(--text) 10%, transparent);
+}
+.wa-app-title {
+  font-size: 14px;
+  font-weight: 700;
+  margin: 0 0 16px;
+}
+.wa-badges { justify-content: center; }

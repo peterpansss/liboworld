@@ -4,6 +4,8 @@ import LanguageSwitcher from './LanguageSwitcher';
 import LiboLogo from './LiboLogo';
 import StoreBadges from './StoreBadges';
 import { resetConsent } from '../lib/consent';
+import { DISCORD_INVITE_URL, WHATSAPP_CHANNEL_URL } from '../config/social';
+import WhatsAppMark from './WhatsAppMark';
 import './SiteFooter.css';
 
 export default function SiteFooter() {
@@ -35,13 +37,41 @@ export default function SiteFooter() {
             <a href="https://x.com/libo_world" target="_blank" rel="noopener noreferrer" aria-label="X / Twitter">
               <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
             </a>
+            {WHATSAPP_CHANNEL_URL && (
+              <a href={WHATSAPP_CHANNEL_URL} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                <WhatsAppMark />
+              </a>
+            )}
           </div>
+          {/* WhatsApp Channel: one-way news (challenges, giveaways, drops).
+              Discord below is the two-way room. Hidden until the channel exists. */}
+          {WHATSAPP_CHANNEL_URL && (
+            <a
+              className="site-footer__discord site-footer__whatsapp"
+              href={WHATSAPP_CHANNEL_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span className="site-footer__discord-mark"><WhatsAppMark size={28} /></span>
+              <span className="site-footer__discord-text">
+                <strong>{t('footer.whatsappTitle', { defaultValue: 'Join the Libo WhatsApp channel' })}</strong>
+                <span>
+                  {t('footer.whatsappSub', {
+                    defaultValue: 'New cash challenges, giveaways and drops, first.',
+                  })}
+                </span>
+              </span>
+              <span className="site-footer__discord-cta" aria-hidden="true">
+                {t('footer.whatsappCta', { defaultValue: 'Join' })}
+              </span>
+            </a>
+          )}
           {/* The one place people can actually talk to the team. It gets a band
               of its own rather than a 20px icon in the social row — that row is
               "we post here", this is "come in". */}
           <a
             className="site-footer__discord"
-            href="https://discord.gg/RwNfa5n7Y2"
+            href={DISCORD_INVITE_URL}
             target="_blank"
             rel="noopener noreferrer"
           >

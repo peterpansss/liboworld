@@ -298,7 +298,10 @@
     "cookieSettings": "Configuración de cookies",
     "discordTitle": "Habla con el equipo en Discord",
     "discordSub": "Pregunta lo que quieras, sigue el desarrollo y entrena con los demás que están haciendo los 30 días.",
-    "discordCta": "Unirme"
+    "discordCta": "Unirme",
+    "whatsappTitle": "Únete al canal de WhatsApp de Libo",
+    "whatsappSub": "Nuevos retos con dinero, sorteos y novedades, antes que nadie.",
+    "whatsappCta": "Unirme"
   },
   "onboarding": {
     "topBar": {
@@ -3185,5 +3188,16 @@
       "pendingPayment": "Esperando tu pago.",
       "track": "Seguir paquete"
     }
+  },
+  "whatsappPage": {
+    "eyebrow": "Canal de WhatsApp",
+    "headline": "Únete al canal de Libo",
+    "reason1": "Nuevos retos con dinero, antes que nadie",
+    "reason2": "Sorteos y recompensas",
+    "reason3": "Avisos cortos, sin spam, sales cuando quieras",
+    "cta": "Unirme en WhatsApp",
+    "hint": "¿El botón no abre? Toca ⋯ arriba y elige \"Abrir en el navegador\".",
+    "soon": "El canal abre pronto.",
+    "appTitle": "O empieza a entrenar y ganar ahora"
   }
 }

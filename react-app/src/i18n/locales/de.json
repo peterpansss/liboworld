@@ -298,7 +298,10 @@
     "cookieSettings": "Cookie-Einstellungen",
     "discordTitle": "Sprich mit dem Team auf Discord",
     "discordSub": "Frag alles, verfolg den Aufbau, trainier mit allen anderen, die die 30 Tage ziehen.",
-    "discordCta": "Beitreten"
+    "discordCta": "Beitreten",
+    "whatsappTitle": "Tritt dem Libo WhatsApp-Kanal bei",
+    "whatsappSub": "Neue Cash Challenges, Giveaways und Drops, als Erstes.",
+    "whatsappCta": "Beitreten"
   },
   "onboarding": {
     "topBar": {
@@ -3185,5 +3188,16 @@
       "pendingPayment": "Wartet auf deine Zahlung.",
       "track": "Sendung verfolgen"
     }
+  },
+  "whatsappPage": {
+    "eyebrow": "WhatsApp-Kanal",
+    "headline": "Komm in den Libo Kanal",
+    "reason1": "Neue Cash Challenges, vor allen anderen",
+    "reason2": "Giveaways und Reward Drops",
+    "reason3": "Kurze Updates, kein Spam, jederzeit raus",
+    "cta": "Auf WhatsApp beitreten",
+    "hint": "Button öffnet nicht? Tippe oben auf ⋯ und wähle „Im Browser öffnen“.",
+    "soon": "Der Kanal startet bald.",
+    "appTitle": "Oder fang jetzt an zu trainieren und zu verdienen"
   }
 }

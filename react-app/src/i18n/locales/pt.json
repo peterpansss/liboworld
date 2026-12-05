@@ -298,7 +298,10 @@
     "cookieSettings": "Configurações de cookies",
     "discordTitle": "Fale com o time no Discord",
     "discordSub": "Pergunte o que quiser, acompanhe o desenvolvimento e treine junto com quem está fazendo os 30 dias.",
-    "discordCta": "Entrar"
+    "discordCta": "Entrar",
+    "whatsappTitle": "Entra no canal de WhatsApp da Libo",
+    "whatsappSub": "Novos desafios com dinheiro, sorteios e novidades, primeiro.",
+    "whatsappCta": "Entrar"
   },
   "onboarding": {
     "topBar": {
@@ -3185,5 +3188,16 @@
       "pendingPayment": "À espera do teu pagamento.",
       "track": "Seguir encomenda"
     }
+  },
+  "whatsappPage": {
+    "eyebrow": "Canal de WhatsApp",
+    "headline": "Entra no canal da Libo",
+    "reason1": "Novos desafios com dinheiro, antes de todos",
+    "reason2": "Sorteios e recompensas",
+    "reason3": "Atualizações curtas, sem spam, sais quando quiseres",
+    "cta": "Entrar no WhatsApp",
+    "hint": "O botão não abre? Toca em ⋯ no topo e escolhe \"Abrir no navegador\".",
+    "soon": "O canal abre em breve.",
+    "appTitle": "Ou começa já a treinar e ganhar"
   }
 }
