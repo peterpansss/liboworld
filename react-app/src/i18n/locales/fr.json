@@ -227,7 +227,10 @@
     "cookieSettings": "Paramètres des cookies",
     "discordTitle": "Parle à l’équipe sur Discord",
     "discordSub": "Pose tes questions, suis le développement et entraîne-toi avec les autres qui font les 30 jours.",
-    "discordCta": "Rejoindre"
+    "discordCta": "Rejoindre",
+    "whatsappTitle": "Rejoins la chaîne WhatsApp Libo",
+    "whatsappSub": "Nouveaux défis cash, giveaways et drops, en premier.",
+    "whatsappCta": "Rejoindre"
   },
   "exerciseLibrary": {
     "title": "Bibliothèque d'Exercices",
@@ -3185,5 +3188,16 @@
       "pendingPayment": "En attente de ton paiement.",
       "track": "Suivre le colis"
     }
+  },
+  "whatsappPage": {
+    "eyebrow": "Chaîne WhatsApp",
+    "headline": "Rejoins la chaîne Libo",
+    "reason1": "Les nouveaux défis cash, avant tout le monde",
+    "reason2": "Giveaways et drops de récompenses",
+    "reason3": "Des infos courtes, pas de spam, tu pars quand tu veux",
+    "cta": "Rejoindre sur WhatsApp",
+    "hint": "Le bouton ne s’ouvre pas ? Touche ⋯ en haut puis « Ouvrir dans le navigateur ».",
+    "soon": "La chaîne ouvre bientôt.",
+    "appTitle": "Ou commence à t’entraîner et gagner maintenant"
   }
 }

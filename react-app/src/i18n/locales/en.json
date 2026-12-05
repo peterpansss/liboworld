@@ -298,7 +298,10 @@
     "cookieSettings": "Cookie settings",
     "discordTitle": "Talk to the team on Discord",
     "discordSub": "Ask anything, follow the build, train alongside everyone else doing the 30 days.",
-    "discordCta": "Join"
+    "discordCta": "Join",
+    "whatsappTitle": "Join the Libo WhatsApp channel",
+    "whatsappSub": "New cash challenges, giveaways and drops, first.",
+    "whatsappCta": "Join"
   },
   "onboarding": {
     "topBar": {
@@ -3185,5 +3188,16 @@
       "pendingPayment": "Waiting for your payment.",
       "track": "Track parcel"
     }
+  },
+  "whatsappPage": {
+    "eyebrow": "WhatsApp Channel",
+    "headline": "Join the Libo channel",
+    "reason1": "New cash challenges, before anyone else",
+    "reason2": "Giveaways and reward drops",
+    "reason3": "Short updates, no spam, leave anytime",
+    "cta": "Join on WhatsApp",
+    "hint": "Button not opening? Tap ⋯ at the top and choose \"Open in browser\".",
+    "soon": "The channel opens soon.",
+    "appTitle": "Or start training and earning now"
   }
 }
