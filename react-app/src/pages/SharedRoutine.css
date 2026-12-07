@@ -212,15 +212,10 @@
   margin: 0 0 16px;
 }
 
-.sr-card__badge {
-  display: inline-block;
-}
-
-.sr-card__badge img,
-.sr-notfound__badge img {
-  height: 48px;
-  width: auto;
-  display: block;
+/* Both store badges (StoreBadges sizes them from its height prop). Android was
+   missing here until the /w/* App Links shipped (Dec 2026). */
+.sr-card__badges {
+  flex-wrap: wrap;
 }
 
 /* ── Summary stats ── */
@@ -351,8 +346,9 @@
   margin: 0 0 24px;
 }
 
-.sr-notfound__badge {
+.sr-notfound__badges {
   margin-bottom: 20px;
+  justify-content: center;
 }
 
 .sr-notfound__home {
