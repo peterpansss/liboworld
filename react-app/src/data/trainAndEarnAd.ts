@@ -16,13 +16,15 @@
 
 const CDN = 'https://videos.liboworld.com/marketing';
 /** Bump when a file is re-encoded under the same name (Cloudflare caches per URL). */
-const V = '3'; // 3: €50 card says "· Elite" (22 Nov); 2: German cut "PS5-LOSE" (19 Nov)
+const V = '4'; // 4: €10 card says "€10 CASH · 10,000 points" + current Rewards tab on the end card (7 Dec); 3: €50 card says "· Elite" (22 Nov); 2: German cut "PS5-LOSE" (19 Nov)
+/** File suffix of the current cut. 7 Dec cut uploaded under new names so the old files stay live until this deploys. */
+const CUT = '-dec7';
 
 export type AdLang = 'en' | 'de';
 export type AdFormat = 'wide' | 'tall';
 
 export function adVideo(lang: AdLang, format: AdFormat) {
-  const file = format === 'wide' ? `train-and-earn-${lang}-1080p.mp4` : `train-and-earn-${lang}-vertical.mp4`;
+  const file = format === 'wide' ? `train-and-earn-${lang}-1080p${CUT}.mp4` : `train-and-earn-${lang}-vertical${CUT}.mp4`;
   const poster = `/ad-media/train-and-earn-${lang}-${format === 'wide' ? '16x9' : '9x16'}-poster.webp?v=${V}`;
   return { src: `${CDN}/${file}?v=${V}`, poster };
 }
