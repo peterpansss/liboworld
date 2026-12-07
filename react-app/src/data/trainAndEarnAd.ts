@@ -16,9 +16,9 @@
 
 const CDN = 'https://videos.liboworld.com/marketing';
 /** Bump when a file is re-encoded under the same name (Cloudflare caches per URL). */
-const V = '4'; // 4: €10 card says "€10 CASH · 10,000 points" + current Rewards tab on the end card (7 Dec); 3: €50 card says "· Elite" (22 Nov); 2: German cut "PS5-LOSE" (19 Nov)
+const V = '5'; // 5: English end card + app insert use the same Rewards-tab layout as German (7 Dec); 4: €10 card says "€10 CASH · 10,000 points" + current Rewards tab on the end card (7 Dec); 3: €50 card says "· Elite" (22 Nov); 2: German cut "PS5-LOSE" (19 Nov)
 /** File suffix of the current cut. 7 Dec cut uploaded under new names so the old files stay live until this deploys. */
-const CUT = '-dec7';
+const CUT = '-dec7b';
 
 export type AdLang = 'en' | 'de';
 export type AdFormat = 'wide' | 'tall';
