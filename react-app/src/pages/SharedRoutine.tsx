@@ -4,7 +4,7 @@ import { useTranslation } from 'react-i18next';
 import { Dumbbell } from 'lucide-react';
 import { SeoHead } from '../components/SeoHead';
 import SiteFooter from '../components/SiteFooter';
-import AppStoreBadge from '../components/AppStoreBadge';
+import StoreBadges from '../components/StoreBadges';
 import { useSharedWorkout } from '../hooks/useSharedWorkout';
 import { useExercises, type ExerciseDisplay } from '../hooks/useExercises';
 import { exerciseThumb } from '../utils/thumbnails';
@@ -67,7 +67,7 @@ export default function SharedRoutine() {
           <Link to="/" className="sr-brand font-display">LIBO</Link>
           <h1 className="sr-notfound__title font-display">Link expired</h1>
           <p className="sr-notfound__body">This link expired or doesn&apos;t exist.</p>
-          <AppStoreBadge className="sr-notfound__badge" />
+          <StoreBadges className="sr-notfound__badges" height={48} />
           <a href="https://liboworld.com" className="sr-notfound__home">Go to liboworld.com</a>
         </div>
       </div>
@@ -188,7 +188,7 @@ export default function SharedRoutine() {
             <div className="sr-card sr-card--app">
               <h3 className="sr-card__title font-display">Open in the app</h3>
               <p className="sr-card__body">Get the full guided experience</p>
-              <AppStoreBadge className="sr-card__badge" />
+              <StoreBadges className="sr-card__badges" height={48} />
             </div>
 
             <div className="sr-card">
