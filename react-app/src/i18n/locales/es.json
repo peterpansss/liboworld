@@ -2042,7 +2042,9 @@
       },
       "monthlyPrice": {
         "q": "¿Qué significa €10.00/mes?",
-        "a": "Premium cuesta €19.99 al mes o €119.99 al año, que sale a €10.00 al mes. Elite cuesta €29.99 al mes o €179.99 al año (€15.00 al mes). La facturación es mensual o anual, y te suscribes y cancelas en el App Store o Google Play."
+        "a": "Premium cuesta €19.99 al mes o €119.99 al año, que sale a €10.00 al mes. Elite cuesta €29.99 al mes o €179.99 al año (€15.00 al mes). La facturación es mensual o anual, y te suscribes y cancelas en el App Store o Google Play.",
+        "training": "Training cuesta {{monthly}} al mes o {{yearly}} al año ({{pm}} al mes).",
+        "trainingSoon": "Training llega pronto y costará {{monthly}} al mes o {{yearly}} al año ({{pm}} al mes)."
       },
       "subhead": "Las mismas respuestas que en la página de inicio: una sola fuente de verdad."
     },
@@ -2079,7 +2081,9 @@
       "seeAll": "Ver todo lo que incluye",
       "buyNote": "Te suscribes en la app, a través del App Store o Google Play.",
       "cashNote": "Los retos en efectivo solo pagan si cumples las reps diarias los 30 días, grabadas en la app.",
-      "rulesLink": "Reglas de los retos en efectivo"
+      "rulesLink": "Reglas de los retos en efectivo",
+      "comingSoon": "Próximamente",
+      "saveUpTo": "Ahorra hasta un {{pct}} %"
     },
     "tiers": {
       "free": {
@@ -2099,6 +2103,21 @@
         "i6": "El reto de 5 €: 30 reps al día durante 30 días, entrada gratis",
         "i7": "Puntos en cada entrenamiento, válidos {{days}} días, para tarjetas regalo de 5 € y 10 €",
         "i8": "{{count}} participación por ronda de sorteo, +{{loyalty}} por cada mes que entrenas"
+      },
+      "training": {
+        "name": "Training",
+        "tagline": "La app de entrenamiento completa, sin las recompensas extra.",
+        "cta": "Hazte Training en la app",
+        "h1": "Los 140 entrenamientos guiados, planes ilimitados",
+        "h2": "Tendencias de 30 y 90 días, más el mapa muscular",
+        "h3": "Coach de IA: 1 mensaje al día",
+        "h4": "Puntos, sorteos y retos en efectivo como en Free",
+        "i1": "Todo lo de Free",
+        "i2": "Los 140 entrenamientos guiados",
+        "i3": "Guarda todos los planes que quieras, de cualquier duración",
+        "i4": "Tendencias de 30 y 90 días, más el mapa muscular",
+        "i5": "Coach de IA: 1 mensaje de texto al día, como en Free",
+        "i6": "Los puntos, las participaciones en sorteos y los retos en efectivo se quedan en el nivel Free"
       },
       "premium": {
         "name": "Premium",

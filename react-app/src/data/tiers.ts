@@ -45,11 +45,35 @@ import { ITEM_TIER_VALUE_CAP_EUR, POINTS_EXPIRY_DAYS } from './rewardsCatalog';
 // Elite went on sale 19 Nov 2026 (Noah): €29.99/mo or €179.99/yr. Billing is
 // monthly or yearly only — the Premium 3-month plan was withdrawn the same
 // day and must not appear anywhere on the site.
-export const MONTHLY_PRICE = { premium: 19.99, elite: 29.99 } as const;
-export const YEARLY_PRICE = { premium: 119.99, elite: 179.99 } as const;
-// Premium: 119.99 vs 19.99x12 = 49.98% off; Elite: 179.99 vs 29.99x12 = 49.99%
-// off. Both shown as 50.
-export const YEARLY_DISCOUNT = { premium: 50, elite: 50 } as const;
+// Training decided 8 Dec 2026 (Noah): €5.99/mo or €39.99/yr. Canon:
+// Brand-Management/Project-Structure/canon/REWARDS-ECONOMY-RULES.md §3.
+export const MONTHLY_PRICE = { training: 5.99, premium: 19.99, elite: 29.99 } as const;
+export const YEARLY_PRICE = { training: 39.99, premium: 119.99, elite: 179.99 } as const;
+// Training: 39.99 vs 5.99x12 = 44.37% off, shown as 44. Premium: 119.99 vs
+// 19.99x12 = 49.98% off; Elite: 179.99 vs 29.99x12 = 49.99% off. Both shown as 50.
+export const YEARLY_DISCOUNT = { training: 44, premium: 50, elite: 50 } as const;
+
+/**
+ * LAUNCH FLAG for the Training tier. While false, /membership shows the
+ * Training card with its price but a "Coming soon" label instead of a
+ * download CTA (store products still need App Review). Flip to true on the
+ * day Training is buyable in BOTH stores; nothing else needs to change.
+ */
+export const TRAINING_AVAILABLE = false;
+
+/**
+ * Which rewards level a membership gets. Training is a training-only plan:
+ * points, giveaway entries, cash challenges, gift cards and the AI coach all
+ * stay at the Free level (canon §3, 8 Dec 2026). Use this to read any
+ * rewards table (GIVEAWAY_ENTRIES, POINTS_EXPIRY_DAYS, ...) for a tier.
+ */
+export type RewardsLevel = 'free' | 'premium' | 'elite';
+export const REWARDS_LEVEL: Record<TierId, RewardsLevel> = {
+  free: 'free',
+  training: 'free',
+  premium: 'premium',
+  elite: 'elite',
+};
 // NOTE: there is deliberately no TRIAL_DAYS export. App Store Connect carries
 // no introductory offer on either subscription product
 // (com.liboworld.app.premium.monthly / .yearly), and the mobile app has shipped
@@ -63,15 +87,17 @@ const PREMIUM_ITEM_CAP = ITEM_TIER_VALUE_CAP_EUR.premium ?? 0;
 const PREMIUM_ITEM_LINE = `Physical rewards up to €${PREMIUM_ITEM_CAP}`;
 const ELITE_ITEM_LINE = `Physical rewards of any value`;
 
-export type TierId = 'free' | 'premium' | 'elite';
+export type TierId = 'free' | 'training' | 'premium' | 'elite';
 export type BillingCycle = 'monthly' | 'yearly';
 
 /**
- * Tiers shown to users. Elite is on sale since 19 Nov 2026 (Noah). Render
+ * Tiers shown to users, cheapest first. Elite is on sale since 19 Nov 2026
+ * (Noah). Training (8 Dec 2026) is listed but marked "Coming soon" until
+ * TRAINING_AVAILABLE is flipped. Render
  * sites map over VISIBLE_TIERS and VISIBLE_COMPARISON_TIERS, never the raw
  * arrays, so a tier can still be hidden by removing it here.
  */
-export const VISIBLE_TIER_IDS: readonly TierId[] = ['free', 'premium', 'elite'] as const;
+export const VISIBLE_TIER_IDS: readonly TierId[] = ['free', 'training', 'premium', 'elite'] as const;
 export const isTierVisible = (id: TierId): boolean => VISIBLE_TIER_IDS.includes(id);
 
 export type Tier = {
@@ -115,6 +141,29 @@ export const TIERS: Tier[] = [
     ],
     cta: 'Get started',
     href: '/onboarding',
+    highlight: 'none',
+  },
+  {
+    // Training (Noah, 8 Dec 2026): every training feature Premium has, with
+    // rewards and the AI coach at the Free level. Never sell it on earning.
+    id: 'training',
+    name: 'Training',
+    tagline: 'The full training app, without the extra rewards.',
+    monthlyLabel: `€${MONTHLY_PRICE.training.toFixed(2)}`,
+    yearlyLabel: `€${(YEARLY_PRICE.training / 12).toFixed(2)}`,
+    monthlySubline: '/month',
+    yearlySubline: '/mo billed annually',
+    features: [
+      'Everything in Free',
+      'Full 140-workout library',
+      'Custom workout builder',
+      'Workout generator',
+      'Advanced analytics',
+      'AI coach: 1 message a day',
+      'Points, giveaways and cash challenges as on Free',
+    ],
+    cta: TRAINING_AVAILABLE ? 'Get Training' : 'Coming soon',
+    href: '/onboarding?tier=training',
     highlight: 'none',
   },
   {
@@ -178,7 +227,7 @@ export const TIERS: Tier[] = [
   },
 ];
 
-/** Tier cards currently shown to users (Free, Premium, Elite). */
+/** Tier cards currently shown to users (Free, Training, Premium, Elite). */
 export const VISIBLE_TIERS: Tier[] = TIERS.filter((t) => isTierVisible(t.id));
 
 export function buildHref(base: string, id: TierId, cycle: BillingCycle): string {
@@ -193,6 +242,7 @@ export function buildHref(base: string, id: TierId, cycle: BillingCycle): string
 export type ComparisonRow = {
   label: string;
   free: string | boolean;
+  training: string | boolean;
   premium: string | boolean;
   elite: string | boolean;
   group?: string;
@@ -200,7 +250,7 @@ export type ComparisonRow = {
 
 /** Read a row's value for a given tier column. */
 export const comparisonValue = (row: ComparisonRow, id: TierId): string | boolean =>
-  id === 'free' ? row.free : id === 'premium' ? row.premium : row.elite;
+  row[id];
 
 /**
  * Comparison-table columns currently rendered, with their display headers.
@@ -208,6 +258,7 @@ export const comparisonValue = (row: ComparisonRow, id: TierId): string | boolea
  */
 export const VISIBLE_COMPARISON_TIERS: Array<{ id: TierId; label: string }> = [
   { id: 'free', label: 'Free' },
+  ...(isTierVisible('training') ? [{ id: 'training' as TierId, label: 'Training' }] : []),
   { id: 'premium', label: 'Premium' },
   ...(isTierVisible('elite') ? [{ id: 'elite' as TierId, label: 'Elite' }] : []),
 ];
@@ -227,35 +278,39 @@ export const COMPARISON_GROUPS: Array<{ title: string; rows: ComparisonRow[] }> 
   {
     title: 'Library & training',
     rows: [
-      { label: 'Curated workouts', free: '20', premium: '140+', elite: '140+' },
-      { label: 'Exercise library (600+)', free: true, premium: true, elite: true },
-      { label: 'Custom workout builder', free: false, premium: true, elite: true },
-      { label: 'Workout generator', free: false, premium: true, elite: true },
+      { label: 'Curated workouts', free: '20', training: '140+', premium: '140+', elite: '140+' },
+      { label: 'Exercise library (600+)', free: true, training: true, premium: true, elite: true },
+      { label: 'Custom workout builder', free: false, training: true, premium: true, elite: true },
+      { label: 'Workout generator', free: false, training: true, premium: true, elite: true },
     ],
   },
   {
     title: 'Tracking & analytics',
     rows: [
-      { label: 'Reps & kg tracking', free: true, premium: true, elite: true },
-      { label: 'Basic progress charts', free: true, premium: true, elite: true },
-      { label: 'Advanced analytics', free: false, premium: true, elite: true },
+      { label: 'Reps & kg tracking', free: true, training: true, premium: true, elite: true },
+      { label: 'Basic progress charts', free: true, training: true, premium: true, elite: true },
+      { label: 'Advanced analytics', free: false, training: true, premium: true, elite: true },
     ],
   },
+  // Training (8 Dec 2026) matches Premium on the two training groups above and
+  // Free on everything below: rewards and the AI coach stay at the Free level.
   {
     title: 'Rewards & challenges',
     rows: [
-      { label: 'Rewards Libo', free: '1×', premium: '2×', elite: '3×' },
-      { label: 'Weekly boost (train your days)', free: false, premium: '+15%', elite: '+20%' },
+      { label: 'Rewards Libo', free: '1×', training: '1×', premium: '2×', elite: '3×' },
+      { label: 'Weekly boost (train your days)', free: false, training: false, premium: '+15%', elite: '+20%' },
       {
         label: 'Points last',
         free: `${POINTS_EXPIRY_DAYS.free} days`,
+        training: `${POINTS_EXPIRY_DAYS.free} days`,
         premium: `${POINTS_EXPIRY_DAYS.premium} days`,
         elite: `${POINTS_EXPIRY_DAYS.elite} days`,
       },
-      { label: 'Gift cards', free: '€5 · €10', premium: '€5 · €10 · €20', elite: '€5 · €10 · €20' },
+      { label: 'Gift cards', free: '€5 · €10', training: '€5 · €10', premium: '€5 · €10 · €20', elite: '€5 · €10 · €20' },
       {
         label: 'Physical rewards',
         free: false,
+        training: false,
         premium: `up to €${PREMIUM_ITEM_CAP}`,
         elite: `any value`,
       },
@@ -265,29 +320,30 @@ export const COMPARISON_GROUPS: Array<{ title: string; rows: ComparisonRow[] }> 
       // canon §7.4 gives challenges a minimum tier and never a maximum. Since
       // 22 Nov 2026 the €50 / 100-rep flagship's minimum is Elite, so Premium
       // tops out at €15 / 50 reps. Hence "up to" on Elite only.
-      { label: 'Cash-challenge reward', free: '€5', premium: '€15', elite: 'up to €50' },
-      { label: 'Reps per day', free: '30', premium: '50', elite: 'up to 100' },
+      { label: 'Cash-challenge reward', free: '€5', training: '€5', premium: '€15', elite: 'up to €50' },
+      { label: 'Reps per day', free: '30', training: '30', premium: '50', elite: 'up to 100' },
       // Granted, then the universal earn path (canon §5.2) — same shape in all
       // three columns. Premium's grant is 1, not 2; 2 is its max per challenge.
       {
         label: 'Freeze tokens per cycle',
         free: '0 (earn 1 · train 60 of 90 days)',
+        training: '0 (earn 1 · train 60 of 90 days)',
         premium: '1 (earn 1 · train 60 of 90 days)',
         elite: '3 (earn 1 · train 60 of 90 days)',
       },
       // Giveaway rows removed — Phase 2 (canon REWARDS-ECONOMY-RULES.md §8).
       // They were truthy on Free/Premium, so visibleComparisonRows() kept them:
       // that filter only drops rows whose sole "yes" is the hidden Elite column.
-      { label: 'Elite-only challenges (incl. creator challenges)', free: false, premium: false, elite: true },
+      { label: 'Elite-only challenges (incl. creator challenges)', free: false, training: false, premium: false, elite: true },
     ],
   },
   {
     title: 'Other',
     rows: [
-      { label: 'AI coach messages per day', free: '1', premium: '3 + voice', elite: '10 + voice' },
-      { label: 'Community events', free: false, premium: true, elite: true },
-      { label: 'VIP events', free: false, premium: false, elite: true },
-      { label: 'Early access to features', free: false, premium: false, elite: true },
+      { label: 'AI coach messages per day', free: '1', training: '1', premium: '3 + voice', elite: '10 + voice' },
+      { label: 'Community events', free: false, training: false, premium: true, elite: true },
+      { label: 'VIP events', free: false, training: false, premium: false, elite: true },
+      { label: 'Early access to features', free: false, training: false, premium: false, elite: true },
     ],
   },
 ];
