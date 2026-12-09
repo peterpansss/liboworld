@@ -250,7 +250,10 @@ function PlatformCell({ user }: { user: AdminUserRow }) {
 
 /** Source, with the campaign as secondary text (full value on hover). */
 function SourceCell({ user }: { user: AdminUserRow }) {
-  const source = (user.signup_source ?? '').trim();
+  // The in-app "where did you hear about Libo?" answer wins; signup_source is
+  // the web ad-attribution field and is empty for app signups.
+  const heard = (user.heard_about ?? '').trim();
+  const source = heard ? `heard: ${heard}` : (user.signup_source ?? '').trim();
   const campaign = (user.signup_campaign ?? '').trim();
 
   if (!source && !campaign) {
@@ -485,7 +488,7 @@ export function UsersPage() {
         key: 'source',
         header: 'Source',
         render: (r) => <SourceCell user={r} />,
-        sort: (a, b) => (a.signup_source ?? '').localeCompare(b.signup_source ?? ''),
+        sort: (a, b) => (a.heard_about ?? a.signup_source ?? '').localeCompare(b.heard_about ?? b.signup_source ?? ''),
       },
     ],
     []
@@ -1572,6 +1575,9 @@ function SignupAttribution({ user }: { user: AdminUserRow }) {
             </span>
           </span>
         )}
+      </AttrItem>
+      <AttrItem label="Heard about Libo">
+        <AttrValue value={user.heard_about} />
       </AttrItem>
       <AttrItem label="Source">
         <AttrValue value={user.signup_source} />

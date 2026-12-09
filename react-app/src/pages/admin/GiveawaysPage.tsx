@@ -20,13 +20,14 @@ import {
   APP_LANG_LABEL,
   type AppLang,
   type Giveaway,
+  type GiveawayListRow,
   type GiveawayInput,
   type GiveawayTextField,
   type GiveawayTranslations,
 } from '../../lib/adminApi';
 import { safeUrl } from '../../utils/safeUrl';
 
-type Row = Giveaway & { entry_count: number };
+type Row = GiveawayListRow;
 
 const STATUS_OPTIONS: Giveaway['status'][] = ['upcoming', 'active', 'drawing', 'completed'];
 
@@ -493,10 +494,21 @@ export function GiveawaysPage() {
       },
       {
         key: 'entry_count',
-        header: 'Entries',
+        header: 'Joined / qualified',
         align: 'right',
-        render: (r) => r.entry_count,
-        sort: (a, b) => a.entry_count - b.entry_count,
+        // Membership rounds write entry rows only when the draw closes, so an
+        // open round always has 0 entries. Show who joined (opened the
+        // giveaway screen) and who already qualifies (a points-earning workout
+        // in the round) instead.
+        render: (r) =>
+          r.entry_count === 0 && r.joined_count != null ? (
+            <span title="Joined = opened the giveaway screen. Qualified = joined and did a workout that earned points in this round. Entries are written at the draw.">
+              {r.joined_count} / {r.qualified_count ?? 0}
+            </span>
+          ) : (
+            <span title="Entries recorded at the draw.">{r.entry_count} entries</span>
+          ),
+        sort: (a, b) => (a.joined_count ?? a.entry_count) - (b.joined_count ?? b.entry_count),
       },
       {
         key: 'starts_at',
