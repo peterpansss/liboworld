@@ -48,7 +48,9 @@ const TILE_DEFS: { key: keyof DashboardKpis; label: string }[] = [
   { key: 'workouts_7d', label: 'Workouts (7d)' },
   { key: 'active_giveaways', label: 'Active giveaways' },
   { key: 'points_awarded_7d', label: 'Points awarded (7d)' },
-  { key: 'pro_subscribers', label: 'Pro subscribers' },
+  { key: 'paying_subscribers', label: 'Paying members' },
+  { key: 'trial_subscribers', label: 'Free trials' },
+  { key: 'gifted_subscribers', label: 'Gifted Premium / Elite' },
   { key: 'workouts_30d', label: 'Workouts (30d)' },
 ];
 

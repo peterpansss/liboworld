@@ -5,6 +5,7 @@ import {
   MAX_IMAGE_BYTES,
   MAX_VIDEO_BYTES,
 } from './uploadValidation';
+import { isEntitledSubscription } from './entitlement';
 
 // ── Types ──────────────────────────────────────────────────────────────────
 
@@ -72,6 +73,13 @@ export type AdminUserRow = {
   signup_campaign?: string | null;
   signup_app_version?: string | null;
   signup_locale?: string | null;
+  /**
+   * The in-app "where did you hear about Libo?" answer (profiles.heard_about,
+   * e.g. 'gym', 'friend', 'tiktok'). Not part of admin_users_view: merged in
+   * by listUsers() from a separate profiles read. signup_source is the web
+   * ad-attribution field and is empty for app signups.
+   */
+  heard_about?: string | null;
 };
 
 /**
@@ -98,6 +106,15 @@ export type DashboardKpis = {
   points_awarded_7d: number;
   pro_subscribers: number;
   workouts_30d: number;
+  /**
+   * Computed client-side in fetchDashboardKpis() from the subscriptions table,
+   * with the same entitlement rule as the users list (isEntitledSubscription).
+   * pro_subscribers above counts gifted and trial rows as "Pro", so it is no
+   * longer shown.
+   */
+  paying_subscribers?: number;
+  trial_subscribers?: number;
+  gifted_subscribers?: number;
 };
 
 /** Every app language, English first (libo-app-v2 src/i18n/index.ts). */
@@ -229,7 +246,41 @@ export async function signOutAdmin() {
 export async function fetchDashboardKpis(): Promise<DashboardKpis> {
   const { data, error } = await supabase.rpc('admin_dashboard_kpis');
   if (error) throw error;
-  return data as DashboardKpis;
+  const kpis = data as DashboardKpis;
+  try {
+    const { data: subs, error: subsError } = await supabase
+      .from('subscriptions')
+      .select('tier, status, expires_at, platform, period_type')
+      .neq('tier', 'free');
+    if (subsError) throw subsError;
+    let paying = 0;
+    let trial = 0;
+    let gifted = 0;
+    for (const s of (subs ?? []) as {
+      status: string | null;
+      expires_at: string | null;
+      platform: string | null;
+      period_type: string | null;
+    }[]) {
+      if (!isEntitledSubscription(s.status, s.expires_at)) continue;
+      const period = (s.period_type ?? '').toUpperCase();
+      if (period === 'TRIAL' || s.status === 'trialing') trial += 1;
+      else if (
+        period === 'PROMOTIONAL' ||
+        s.platform == null ||
+        s.platform === 'admin' ||
+        s.platform === 'rc_promotional'
+      )
+        gifted += 1;
+      else paying += 1;
+    }
+    kpis.paying_subscribers = paying;
+    kpis.trial_subscribers = trial;
+    kpis.gifted_subscribers = gifted;
+  } catch {
+    /* tiles show '-' when the subscriptions read fails */
+  }
+  return kpis;
 }
 
 // ── Users ──────────────────────────────────────────────────────────────────
@@ -241,7 +292,20 @@ export async function listUsers(search: string | null, limit = 100, offset = 0):
     p_offset: offset,
   });
   if (error) throw error;
-  return (data ?? []) as AdminUserRow[];
+  const rows = (data ?? []) as AdminUserRow[];
+  if (rows.length === 0) return rows;
+  try {
+    const { data: heard, error: heardError } = await supabase
+      .from('profiles')
+      .select('id, heard_about')
+      .in('id', rows.map((r) => r.id))
+      .not('heard_about', 'is', null);
+    if (heardError) throw heardError;
+    const byId = new Map(((heard ?? []) as { id: string; heard_about: string | null }[]).map((h) => [h.id, h.heard_about]));
+    return rows.map((r) => ({ ...r, heard_about: byId.get(r.id) ?? null }));
+  } catch {
+    return rows;
+  }
 }
 
 /** Codes a member came in with: in-app code, code gift, store offer code. */
@@ -390,25 +454,61 @@ export async function fetchLeaderboard(limit = 100): Promise<LeaderboardRow[]> {
 
 // ── Giveaways ──────────────────────────────────────────────────────────────
 
-export async function listGiveaways(): Promise<(Giveaway & { entry_count: number })[]> {
+export type GiveawayListRow = Giveaway & {
+  /** Rows in giveaway_entries. Membership rounds only write these at the draw. */
+  entry_count: number;
+  /** Membership rounds: members who opened the giveaway screen (join_giveaway). */
+  joined_count: number | null;
+  /**
+   * Membership rounds: joined members with a points-earning workout inside the
+   * round, the same rule as _giveaway_workout_done(). These are the people who
+   * get entries when the round closes.
+   */
+  qualified_count: number | null;
+};
+
+export async function listGiveaways(): Promise<GiveawayListRow[]> {
   const { data, error } = await supabase
     .from('giveaways')
     .select('*')
     .order('created_at', { ascending: false });
   if (error) throw error;
-  const rows = (data ?? []) as Giveaway[];
+  const rows = (data ?? []) as (Giveaway & { entry_mode?: string | null })[];
 
-  const counts = await Promise.all(
+  return Promise.all(
     rows.map(async (g) => {
       const { count } = await supabase
         .from('giveaway_entries')
         .select('*', { count: 'exact', head: true })
         .eq('giveaway_id', g.id);
-      return { id: g.id, count: count ?? 0 };
+      const base = { ...g, entry_count: count ?? 0, joined_count: null, qualified_count: null };
+      if (g.entry_mode !== 'membership') return base;
+      try {
+        const { data: parts, error: partsError } = await supabase
+          .from('giveaway_participants')
+          .select('user_id')
+          .eq('giveaway_id', g.id);
+        if (partsError) throw partsError;
+        const ids = ((parts ?? []) as { user_id: string }[]).map((p) => p.user_id);
+        let qualified = 0;
+        if (ids.length > 0) {
+          const { data: done, error: doneError } = await supabase
+            .from('points_ledger')
+            .select('user_id')
+            .in('user_id', ids)
+            .eq('reason', 'workout_complete')
+            .gt('amount', 0)
+            .gte('created_at', g.starts_at)
+            .lt('created_at', g.ends_at);
+          if (doneError) throw doneError;
+          qualified = new Set(((done ?? []) as { user_id: string }[]).map((d) => d.user_id)).size;
+        }
+        return { ...base, joined_count: ids.length, qualified_count: qualified };
+      } catch {
+        return base;
+      }
     })
   );
-  const countById = new Map(counts.map((c) => [c.id, c.count]));
-  return rows.map((g) => ({ ...g, entry_count: countById.get(g.id) ?? 0 }));
 }
 
 /**

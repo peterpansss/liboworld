@@ -31,6 +31,9 @@ const fakeKpis = {
   points_awarded_7d: 9876,
   pro_subscribers: 42,
   workouts_30d: 2500,
+  paying_subscribers: 7,
+  trial_subscribers: 2,
+  gifted_subscribers: 13,
 };
 
 beforeEach(() => {
@@ -50,7 +53,7 @@ describe('DashboardPage', () => {
     });
   });
 
-  it('renders all 7 KPI tiles with formatted numbers on success', async () => {
+  it('renders all 9 KPI tiles with formatted numbers on success', async () => {
     fetchKpisMock.mockResolvedValue(fakeKpis);
     render(<DashboardPage />);
     await waitFor(() => {
@@ -64,8 +67,16 @@ describe('DashboardPage', () => {
     // tickets_issued_7d is still in the payload but no longer shown (tile removed 26 Nov)
     expect(screen.queryByText('4,321')).not.toBeInTheDocument();
     expect(screen.getByText('9,876')).toBeInTheDocument();
-    expect(screen.getByText('Pro subscribers')).toBeInTheDocument();
-    expect(screen.getByText('42')).toBeInTheDocument();
+    // pro_subscribers counted gifted + trial rows as "Pro"; replaced 9 Dec by a
+    // paying / trial / gifted split computed from subscriptions.
+    expect(screen.queryByText('Pro subscribers')).not.toBeInTheDocument();
+    expect(screen.queryByText('42')).not.toBeInTheDocument();
+    expect(screen.getByText('Paying members')).toBeInTheDocument();
+    expect(screen.getByText('7')).toBeInTheDocument();
+    expect(screen.getByText('Free trials')).toBeInTheDocument();
+    expect(screen.getByText('2')).toBeInTheDocument();
+    expect(screen.getByText('Gifted Premium / Elite')).toBeInTheDocument();
+    expect(screen.getByText('13')).toBeInTheDocument();
     expect(screen.getByText('2,500')).toBeInTheDocument();
     // Last updated should show
     expect(screen.getByText(/Last updated/)).toBeInTheDocument();
