@@ -10,8 +10,8 @@ import {
   type AdminUserRow,
 } from '../../lib/adminApi';
 
-type Tier = 'free' | 'pro' | 'elite';
-const TIER_OPTIONS: Tier[] = ['free', 'pro', 'elite'];
+type Tier = 'free' | 'training' | 'pro' | 'elite';
+const TIER_OPTIONS: Tier[] = ['free', 'training', 'pro', 'elite'];
 
 const h1Style: React.CSSProperties = {
   margin: 0,
@@ -41,6 +41,9 @@ function tierChipStyle(tier: Tier | null): React.CSSProperties {
   } else if (tier === 'elite') {
     bg = colors.warningDim;
     fg = colors.warning;
+  } else if (tier === 'training') {
+    bg = colors.successDim;
+    fg = colors.success;
   }
   return {
     display: 'inline-block',

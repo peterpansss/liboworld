@@ -34,7 +34,8 @@ export type AdminUserRow = {
    * field still says 'pro'. Use {@link effectiveTier} for anything the
    * operator will read as "what this user has right now".
    */
-  tier: 'free' | 'pro' | 'elite' | null;
+  // 'training' since 8 Dec 2026: the training-only plan (rewards at Free level).
+  tier: 'free' | 'training' | 'pro' | 'elite' | null;
   subscription_status: string | null;
   subscription_expires_at: string | null;
   points: number;
@@ -401,7 +402,7 @@ export async function adjustPoints_unsafe(userId: string, amount: number, note?:
 }
 
 /** UNGATED — see {@link grantTickets_unsafe} comment. Use {@link setSubscriptionTierWithReauth} from UI. */
-export async function setSubscriptionTier_unsafe(userId: string, tier: 'free' | 'pro' | 'elite', expiresAt?: string | null) {
+export async function setSubscriptionTier_unsafe(userId: string, tier: 'free' | 'training' | 'pro' | 'elite', expiresAt?: string | null) {
   const { data, error } = await supabase.rpc('admin_set_subscription_tier', {
     p_user_id: userId,
     p_tier: tier,
@@ -1241,7 +1242,7 @@ export type AdminUserEnrollment = {
   cycle_start_date: string | null;
   cycle_end_date: string | null;
   status: 'active' | 'completed' | 'failed' | 'removed' | 'reward_claimed';
-  tier_at_enrollment: 'free' | 'pro' | 'elite';
+  tier_at_enrollment: 'free' | 'training' | 'pro' | 'elite';
   freeze_tokens_remaining: number;
   freeze_days: string[];
   effective_end_date: string | null;
@@ -2680,7 +2681,7 @@ export async function adjustPointsWithReauth(userId: string, amount: number, not
 
 export async function setSubscriptionTierWithReauth(
   userId: string,
-  tier: 'free' | 'pro' | 'elite',
+  tier: 'free' | 'training' | 'pro' | 'elite',
   expiresAt?: string | null,
 ) {
   return withRecentAuth(() => setSubscriptionTier_unsafe(userId, tier, expiresAt));

@@ -2042,7 +2042,9 @@
       },
       "monthlyPrice": {
         "q": "Was bedeutet €10.00/Monat?",
-        "a": "Premium kostet €19.99 im Monat oder €119.99 im Jahr, das sind €10.00 pro Monat. Elite kostet €29.99 im Monat oder €179.99 im Jahr (€15.00 pro Monat). Abgerechnet wird monatlich oder jährlich; abschließen und kündigen geht im App Store oder bei Google Play."
+        "a": "Premium kostet €19.99 im Monat oder €119.99 im Jahr, das sind €10.00 pro Monat. Elite kostet €29.99 im Monat oder €179.99 im Jahr (€15.00 pro Monat). Abgerechnet wird monatlich oder jährlich; abschließen und kündigen geht im App Store oder bei Google Play.",
+        "training": "Training kostet {{monthly}} im Monat oder {{yearly}} im Jahr ({{pm}} pro Monat).",
+        "trainingSoon": "Training kommt bald und kostet dann {{monthly}} im Monat oder {{yearly}} im Jahr ({{pm}} pro Monat)."
       },
       "subhead": "Dieselben Antworten wie auf der Startseite: eine einzige Quelle."
     },
@@ -2079,7 +2081,9 @@
       "seeAll": "Alle Leistungen ansehen",
       "buyNote": "Du schließt dein Abo in der App ab, über den App Store oder Google Play.",
       "cashNote": "Cash-Challenges zahlen nur aus, wenn du das tägliche Rep-Ziel alle 30 Tage lang schaffst, aufgenommen in der App.",
-      "rulesLink": "Regeln der Cash-Challenges"
+      "rulesLink": "Regeln der Cash-Challenges",
+      "comingSoon": "Bald verfügbar",
+      "saveUpTo": "Bis zu {{pct}} % sparen"
     },
     "tiers": {
       "free": {
@@ -2099,6 +2103,21 @@
         "i6": "Die 5-€-Cash-Challenge: 30 Reps am Tag, 30 Tage lang, kostenlos",
         "i7": "Punkte für jedes Workout, {{days}} Tage gültig, für 5-€- und 10-€-Gutscheine",
         "i8": "{{count}} Los pro Gewinnspiel-Runde, +{{loyalty}} für jeden Monat, in dem du trainierst"
+      },
+      "training": {
+        "name": "Training",
+        "tagline": "Die komplette Trainings-App, ohne die extra Rewards.",
+        "cta": "Training in der App holen",
+        "h1": "Alle 140 geführten Workouts, unbegrenzt Pläne",
+        "h2": "30- und 90-Tage-Trends plus Muskel-Heatmap",
+        "h3": "KI-Coach: 1 Nachricht pro Tag",
+        "h4": "Punkte, Gewinnspiele und Cash-Challenges wie bei Free",
+        "i1": "Alles aus Free",
+        "i2": "Alle 140 geführten Workouts",
+        "i3": "So viele Pläne wie du willst, in jeder Länge",
+        "i4": "30- und 90-Tage-Trends plus Muskel-Heatmap",
+        "i5": "KI-Coach: 1 Textnachricht pro Tag, wie bei Free",
+        "i6": "Punkte, Gewinnspiel-Lose und Cash-Challenges bleiben auf dem Free-Niveau"
       },
       "premium": {
         "name": "Premium",

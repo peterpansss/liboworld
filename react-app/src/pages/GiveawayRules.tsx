@@ -189,10 +189,12 @@ export default function GiveawayRules() {
             <p>You don&rsquo;t need to sign up. Every eligible member is entered into each round automatically:</p>
             <ul>
               <li><strong>Free plan:</strong> {GIVEAWAY_ENTRIES.free} entry per round</li>
+              <li><strong>Training:</strong> {GIVEAWAY_ENTRIES.free} entry per round, the same as the Free plan</li>
               <li><strong>Premium:</strong> {GIVEAWAY_ENTRIES.premium} entries per round</li>
               <li><strong>Elite:</strong> {GIVEAWAY_ENTRIES.elite} entries per round</li>
             </ul>
             <p><strong>Loyalty entries:</strong> for every calendar month in a row before the round&rsquo;s month in which you completed at least one workout of {LOYALTY_MIN_WORKOUT_MINUTES} minutes or more, you get your plan&rsquo;s entries again, so entries add up month by month &mdash; Free +{LOYALTY_PER_MONTH.free}, Premium +{LOYALTY_PER_MONTH.premium}, Elite +{LOYALTY_PER_MONTH.elite} per month, counting up to {LOYALTY_MAX_MONTHS} months. A month without such a workout restarts the count. Example: in your 5th month in a row you hold {GIVEAWAY_ENTRIES.free + 4 * LOYALTY_PER_MONTH.free} entries on Free, {GIVEAWAY_ENTRIES.premium + 4 * LOYALTY_PER_MONTH.premium} on Premium, or {GIVEAWAY_ENTRIES.elite + 4 * LOYALTY_PER_MONTH.elite} on Elite; a member who trained every month for the past year holds {GIVEAWAY_MAX_ENTRIES.free} on Free, {GIVEAWAY_MAX_ENTRIES.premium} on Premium, or {GIVEAWAY_MAX_ENTRIES.elite} on Elite.</p>
+            <p>The Training membership is a training-only plan. Everywhere in these rules, including loyalty entries, Premium draws and free entry by post, a Training member is treated as a member on the Free plan.</p>
             <p>You don&rsquo;t need to give your date of birth to be entered. You must still be {GIVEAWAY_MIN_AGE} or older to win: we check every winner&rsquo;s ID and age before paying, and if a winner is not eligible a new winner is drawn (see &ldquo;Winning &amp; Claiming&rdquo; below).</p>
             <h3>Your entries count once you train</h3>
             <p>Your entries for a round only become active when you <strong>complete one workout in the app while that round is open</strong>. This rule is the same on every plan. If you don&rsquo;t complete a workout during the round, your entries for that round don&rsquo;t count.</p>

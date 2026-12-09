@@ -12,7 +12,8 @@
  * which is the bug this exists to prevent.
  */
 
-export type AdminTier = 'free' | 'pro' | 'elite';
+/** 'training' (8 Dec 2026) is a paid plan like the others: it can lapse and be granted for a time. */
+export type AdminTier = 'free' | 'training' | 'pro' | 'elite';
 
 /** Does this subscription grant access RIGHT NOW? */
 export function isEntitledSubscription(

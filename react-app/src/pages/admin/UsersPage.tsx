@@ -40,7 +40,7 @@ import {
 
 // ── helpers ────────────────────────────────────────────────────────────────
 
-type Tier = 'free' | 'pro' | 'elite';
+type Tier = 'free' | 'training' | 'pro' | 'elite';
 
 function relativeTime(iso: string | null): string {
   if (!iso) return '-';
@@ -88,6 +88,9 @@ function tierStyle(tier: Tier | null | undefined): React.CSSProperties {
   }
   if (tier === 'elite') {
     return { background: colors.warningDim, color: colors.warning, border: `1px solid ${colors.warning}` };
+  }
+  if (tier === 'training') {
+    return { background: colors.successDim, color: colors.success, border: `1px solid ${colors.success}` };
   }
   return { background: colors.bg3, color: colors.muted, border: `1px solid ${colors.border}` };
 }
@@ -759,7 +762,7 @@ function TierGrantCard({
 
   const plan = resolveGrantPlan({ tier, duration, customDate, current: user });
   const lapsed = effectiveTier(user) === 'free' && purchased !== 'free';
-  const tierLabel = tier === 'pro' ? 'Pro' : 'Elite';
+  const tierLabel = tier === 'pro' ? 'Pro' : tier === 'training' ? 'Training' : 'Elite';
 
   const apply = () => {
     // Re-resolve at click time: a modal can sit open for a long while, and the
@@ -790,6 +793,7 @@ function TierGrantCard({
         <Field label="Tier">
           <Select value={tier} onChange={(e) => setTier(e.target.value as Tier)} disabled={saving}>
             <option value="free">Free</option>
+            <option value="training">Training</option>
             <option value="pro">Pro</option>
             <option value="elite">Elite</option>
           </Select>

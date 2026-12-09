@@ -117,7 +117,7 @@ export default function Rules() {
             <h2>How Entry Works</h2>
 
             <h3>There is no entry fee</h3>
-            <p>Entering a cash challenge costs nothing. You are never asked to stake, deposit or buy anything to take part, and the payout is not funded by other participants &mdash; Libo funds it, and the money is set aside when you enrol. A paid membership <em>unlocks</em> the {paidTiers} challenges (Premium the {premiumTiers}, Elite the {paidTiers}); it is not an entry fee, and it never guarantees you a spot.</p>
+            <p>Entering a cash challenge costs nothing. You are never asked to stake, deposit or buy anything to take part, and the payout is not funded by other participants &mdash; Libo funds it, and the money is set aside when you enrol. A paid membership <em>unlocks</em> the {paidTiers} challenges (Premium the {premiumTiers}, Elite the {paidTiers}); it is not an entry fee, and it never guarantees you a spot. The Training membership is a training-only plan and unlocks none of them: for cash challenges, a Training member is treated as a Free member.</p>
 
             {/* Added 2026-09-29, mirrors supabase-migration-paid-premium-cash-gate.sql
                 (enroll_in_challenge / challenge_check_in / finalize_cycle_payouts).
@@ -236,7 +236,7 @@ export default function Rules() {
             <h2>Freeze Tokens</h2>
             <p>A challenge freeze token protects a single missed day inside a cash challenge. It is separate from the freeze that protects your personal training streak &mdash; the two are not interchangeable, and only challenge freeze tokens work inside a cash challenge.</p>
             <ul>
-              <li><strong>Premium members are granted 1</strong> per challenge. <strong>Free members are granted 0.</strong></li>
+              <li><strong>Premium members are granted 1</strong> per challenge. <strong>Free and Training members are granted 0.</strong></li>
               <li><strong>Everyone can earn one more.</strong> If you have trained on 60 of the last 90 days when you enrol, you are granted an additional token. This rule is identical at every tier &mdash; consistency is rewarded the same whether or not you pay.</li>
               <li><strong>They cannot be bought.</strong> Freeze tokens are not for sale, in any tier, at any price.</li>
             </ul>

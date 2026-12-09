@@ -2103,7 +2103,9 @@
       },
       "monthlyPrice": {
         "q": "What does €10.00/mo mean?",
-        "a": "Premium is €19.99 a month, or €119.99 a year, which works out to €10.00 a month. Elite is €29.99 a month, or €179.99 a year (€15.00 a month). Billing is monthly or yearly, and you subscribe and cancel in the App Store or Google Play."
+        "a": "Premium is €19.99 a month, or €119.99 a year, which works out to €10.00 a month. Elite is €29.99 a month, or €179.99 a year (€15.00 a month). Billing is monthly or yearly, and you subscribe and cancel in the App Store or Google Play.",
+        "training": "Training is {{monthly}} a month, or {{yearly}} a year ({{pm}} a month).",
+        "trainingSoon": "Training is coming soon at {{monthly}} a month, or {{yearly}} a year ({{pm}} a month)."
       },
       "subhead": "Same answers as the home page. One source of truth."
     },
@@ -2140,7 +2142,9 @@
       "seeAll": "See all inclusions",
       "buyNote": "You subscribe in the app, on the App Store or Google Play.",
       "cashNote": "Cash challenges pay out only when you hit the daily reps for all 30 days, recorded in the app.",
-      "rulesLink": "Cash challenge rules"
+      "rulesLink": "Cash challenge rules",
+      "comingSoon": "Coming soon",
+      "saveUpTo": "Save up to {{pct}}%"
     },
     "tiers": {
       "free": {
@@ -2160,6 +2164,21 @@
         "i6": "The €5 cash challenge: 30 reps a day for 30 days, free to enter",
         "i7": "Points on every workout, kept {{days}} days, for €5 and €10 gift cards",
         "i8": "{{count}} giveaway entry per round, +{{loyalty}} for each month you train"
+      },
+      "training": {
+        "name": "Training",
+        "tagline": "The full training app, without the extra rewards.",
+        "cta": "Get Training in the app",
+        "h1": "All 140 guided workouts, unlimited plans",
+        "h2": "30- and 90-day trends, plus the muscle heatmap",
+        "h3": "AI coach: 1 message a day",
+        "h4": "Points, giveaways and cash challenges as on Free",
+        "i1": "Everything in Free",
+        "i2": "All 140 guided workouts",
+        "i3": "Keep as many plans as you want, any length",
+        "i4": "30- and 90-day trends, plus the muscle heatmap",
+        "i5": "AI coach: 1 text message a day, as on Free",
+        "i6": "Points, giveaway entries and cash challenges stay at the Free level"
       },
       "premium": {
         "name": "Premium",

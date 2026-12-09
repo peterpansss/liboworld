@@ -170,6 +170,10 @@
 .pr-btn--accent:hover { background: var(--accent2); }
 .pr-btn--ghost { background: transparent; color: var(--text); border: 1px solid rgba(255, 255, 255, 0.18); }
 .pr-btn--ghost:hover { border-color: var(--accent); }
+/* Plan listed but not buyable yet (Training until TRAINING_AVAILABLE). */
+.pr-btn--soon,
+.pr-btn--soon:hover { background: transparent; color: var(--muted); border: 1px dashed rgba(255, 255, 255, 0.22); cursor: default; }
+.pr-btn--soon:active { transform: none; }
 
 /* ── (b) Plan cards ── */
 .pr-section__head {
@@ -182,7 +186,7 @@
 }
 .pr-cards {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 20px;
   align-items: stretch;
 }
@@ -458,6 +462,15 @@
 .pr-final__badges { justify-content: center; }
 
 /* ── Responsive ── */
+/* Four plans in a row: tighter card padding so the CTAs stay on one line. */
+@media (min-width: 1280px) {
+  .pr-card { padding: 28px 18px 22px; }
+  .pr-card .pr-btn { padding-inline: 10px; font-size: 16px; }
+}
+/* Four plans: 2 x 2 until there is room for four columns. */
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .pr-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 @media (max-width: 1023px) {
   .pr-cards { grid-template-columns: minmax(0, 560px); justify-content: center; }
   .pr-loyal { grid-template-columns: 1fr; gap: 32px; }

@@ -1,8 +1,8 @@
 /**
  * Pricing section for the public landing page.
  *
- * Card grid over VISIBLE_TIERS: Free / Premium (highlighted) / Elite (on sale
- * since 19 Nov 2026). Monthly/Yearly toggle at the top. Not mounted by any route
+ * Card grid over VISIBLE_TIERS: Free / Training (8 Dec 2026, "Coming soon" until
+ * TRAINING_AVAILABLE) / Premium (highlighted) / Elite (on sale since 19 Nov 2026). Monthly/Yearly toggle at the top. Not mounted by any route
  * today (/membership is pages/Pricing.tsx); the card lines live in data/tiers.ts:
  *   - Free: 1× points (30-day shelf life), the €5 cash challenge (30 reps/day)
  *   - Premium: €19.99/mo or €10.00/mo billed annually (€119.99/yr, 50% off),
@@ -37,7 +37,7 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { colors, webExtras } from '../theme';
-import { VISIBLE_TIERS, YEARLY_PRICE, YEARLY_DISCOUNT, buildHref, type Tier, type BillingCycle } from '../data/tiers';
+import { VISIBLE_TIERS, YEARLY_PRICE, YEARLY_DISCOUNT, TRAINING_AVAILABLE, buildHref, type Tier, type BillingCycle } from '../data/tiers';
 
 // ── Styles ──
 const sectionStyle: React.CSSProperties = {
@@ -302,7 +302,7 @@ export default function PricingSection() {
                   </span>
                   <span style={{ fontSize: 14, color: colors.muted }}>{priceSub}</span>
                 </div>
-                {cycle === 'yearly' && (tier.id === 'premium' || tier.id === 'elite') && (
+                {cycle === 'yearly' && tier.id !== 'free' && (
                   <div style={{ fontSize: 12, color: colors.muted, opacity: 0.8, marginBottom: 6 }}>
                     €{YEARLY_PRICE[tier.id].toFixed(2)}/year · save {YEARLY_DISCOUNT[tier.id]}%
                   </div>
@@ -373,13 +373,20 @@ export default function PricingSection() {
                   ))}
                 </ul>
 
-                <Link
-                  to={buildHref(tier.href, tier.id, cycle)}
-                  style={ctaStyle(tier.highlight)}
-                  className="pricing-cta"
-                >
-                  {tier.cta}
-                </Link>
+                {tier.id === 'training' && !TRAINING_AVAILABLE ? (
+                  // Not buyable yet: a label, not a link.
+                  <span style={{ ...ctaStyle(tier.highlight), opacity: 0.6, cursor: 'default' }} aria-disabled="true">
+                    {tier.cta}
+                  </span>
+                ) : (
+                  <Link
+                    to={buildHref(tier.href, tier.id, cycle)}
+                    style={ctaStyle(tier.highlight)}
+                    className="pricing-cta"
+                  >
+                    {tier.cta}
+                  </Link>
+                )}
               </article>
             );
           })}

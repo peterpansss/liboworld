@@ -2042,7 +2042,9 @@
       },
       "monthlyPrice": {
         "q": "Ça veut dire quoi, €10.00/mois ?",
-        "a": "Premium coûte €19.99 par mois ou €119.99 par an, soit €10.00 par mois. Elite coûte €29.99 par mois ou €179.99 par an (€15.00 par mois). La facturation est mensuelle ou annuelle, et tu t'abonnes et résilies dans l'App Store ou sur Google Play."
+        "a": "Premium coûte €19.99 par mois ou €119.99 par an, soit €10.00 par mois. Elite coûte €29.99 par mois ou €179.99 par an (€15.00 par mois). La facturation est mensuelle ou annuelle, et tu t'abonnes et résilies dans l'App Store ou sur Google Play.",
+        "training": "Training coûte {{monthly}} par mois ou {{yearly}} par an ({{pm}} par mois).",
+        "trainingSoon": "Training arrive bientôt et coûtera {{monthly}} par mois ou {{yearly}} par an ({{pm}} par mois)."
       },
       "subhead": "Les mêmes réponses que sur la page d'accueil : une seule source de vérité."
     },
@@ -2079,7 +2081,9 @@
       "seeAll": "Voir tout ce qui est inclus",
       "buyNote": "Tu t'abonnes dans l'app, via l'App Store ou Google Play.",
       "cashNote": "Les défis cash ne paient que si tu atteins les reps quotidiennes pendant les 30 jours, enregistrées dans l'app.",
-      "rulesLink": "Règles des défis cash"
+      "rulesLink": "Règles des défis cash",
+      "comingSoon": "Bientôt disponible",
+      "saveUpTo": "Jusqu’à {{pct}} % d’économie"
     },
     "tiers": {
       "free": {
@@ -2099,6 +2103,21 @@
         "i6": "Le défi à 5 € : 30 reps par jour pendant 30 jours, entrée gratuite",
         "i7": "Des points à chaque séance, valables {{days}} jours, pour des cartes cadeaux de 5 € et 10 €",
         "i8": "{{count}} participation par tirage, +{{loyalty}} par mois d'entraînement"
+      },
+      "training": {
+        "name": "Training",
+        "tagline": "L'app d'entraînement complète, sans les récompenses en plus.",
+        "cta": "Passer à Training dans l'app",
+        "h1": "Les 140 séances guidées, plans illimités",
+        "h2": "Tendances sur 30 et 90 jours, plus la carte musculaire",
+        "h3": "Coach IA : 1 message par jour",
+        "h4": "Points, tirages et défis cash comme avec Free",
+        "i1": "Tout ce qu'inclut Free",
+        "i2": "Les 140 séances guidées",
+        "i3": "Autant de plans que tu veux, de n'importe quelle durée",
+        "i4": "Tendances sur 30 et 90 jours, plus la carte musculaire",
+        "i5": "Coach IA : 1 message texte par jour, comme avec Free",
+        "i6": "Les points, les participations aux tirages et les défis cash restent au niveau Free"
       },
       "premium": {
         "name": "Premium",

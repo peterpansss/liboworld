@@ -129,6 +129,12 @@ export default function Terms() {
             <h3>Free Tier</h3>
             <p>Libo offers a free base version with access to a limited selection of features including basic exercises, select workouts, and core app functionality. No payment information is required for the free tier.</p>
 
+            {/* Training tier decided 2026-12-08 (canon REWARDS-ECONOMY-RULES §3):
+                training features of Premium, rewards + AI coach at Free level.
+                Worded to hold before and after it goes on sale (TRAINING_AVAILABLE). */}
+            <h3>Training Subscription</h3>
+            <p>Libo Training is a paid, training-only plan. It unlocks the training features of Premium, such as all workout programs, unlimited workout plans, the custom workout builder and advanced progress tracking. It does not change your rewards: for points, rewards, giveaway entries, cash challenges, freeze tokens and the AI coach, a Training member is treated as a Free member. Training is billed on the same monthly and annual cycles as Premium, once it is offered in the app.</p>
+
             <h3>Premium Subscription</h3>
             <p>Libo Premium unlocks the full feature set including the complete exercise library, all workout programs, multi-week challenges, advanced progress tracking, custom workout builder, and priority support.</p>
             <p>Premium subscriptions are available on the following billing cycles:</p>
@@ -385,7 +391,7 @@ export default function Terms() {
           <section className="legal-section" id="giveaways">
             <div className="legal-section-num">{n('giveaways')}</div>
             <h2>Giveaways</h2>
-            <p>Libo runs a <strong>giveaway</strong>: a cash prize draw held in rounds. There is one open draw per round, and every eligible member is entered automatically. <strong>Free members get 1 entry per round, Premium members get 3 and Elite members get 9, and the same again for every month in a row they have trained</strong>, as set out in the <Link to="/giveaway-rules">Official Giveaway Rules</Link>. Some draws are <strong>Premium draws</strong>: in the app only Premium and Elite members are entered, and anyone eligible can enter them free by post, as set out in the Official Giveaway Rules.</p>
+            <p>Libo runs a <strong>giveaway</strong>: a cash prize draw held in rounds. There is one open draw per round, and every eligible member is entered automatically. <strong>Free members get 1 entry per round, Premium members get 3 and Elite members get 9, and the same again for every month in a row they have trained</strong> (Training members get the same entries as Free members), as set out in the <Link to="/giveaway-rules">Official Giveaway Rules</Link>. Some draws are <strong>Premium draws</strong>: in the app only Premium and Elite members are entered, and anyone eligible can enter them free by post, as set out in the Official Giveaway Rules.</p>
             <p>Entries for a round only become active when the member <strong>completes one workout in the app while that round is open</strong>. This rule is the same on every plan.</p>
             <ul>
               <li><strong>No purchase necessary.</strong> The Free plan is free.</li>
