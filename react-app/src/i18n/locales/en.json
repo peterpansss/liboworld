@@ -2111,7 +2111,7 @@
     },
     "seo": {
       "title": "Membership | Libo Training Club",
-      "description": "Free, Premium or Elite. Premium from €10.00/mo and Elite from €15.00/mo billed yearly, or month to month. No card to start, and the free tier is genuinely free, not a trial."
+      "description": "Free, Training, Premium or Elite. Training from €3.33/mo, Premium from €10.00/mo and Elite from €15.00/mo billed yearly, or month to month. No card to start, and the free tier is genuinely free, not a trial."
     },
     "billing": {
       "label": "Billing period",
@@ -2127,7 +2127,7 @@
       "h1Pre": "Train and ",
       "h1Accent": "earn",
       "h1Post": ". Your level.",
-      "sub": "Start free. Go Premium for the full app, or Elite for more coaching, Elite-only challenges and VIP events. You subscribe and cancel in the App Store or Google Play."
+      "sub": "Start free. Training unlocks the full training app from €3.33/mo. Premium adds the voice coach and higher rewards, Elite more coaching, Elite-only challenges and VIP events. You subscribe and cancel in the App Store or Google Play."
     },
     "choose": {
       "h2": "Choose your membership",
