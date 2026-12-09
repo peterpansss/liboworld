@@ -59,7 +59,7 @@ export const YEARLY_DISCOUNT = { training: 44, premium: 50, elite: 50 } as const
  * download CTA (store products still need App Review). Flip to true on the
  * day Training is buyable in BOTH stores; nothing else needs to change.
  */
-export const TRAINING_AVAILABLE = false;
+export const TRAINING_AVAILABLE = true;
 
 /**
  * Which rewards level a membership gets. Training is a training-only plan:
