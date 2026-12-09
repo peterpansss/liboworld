@@ -4,6 +4,7 @@ import { DataTable, type Column } from '../../components/admin/DataTable';
 import { Field, TextInput, TextArea, Select, Button } from '../../components/admin/FormField';
 import { Modal } from '../../components/admin/Modal';
 import { PostalEntriesPanel } from '../../components/admin/PostalEntriesPanel';
+import { GiveawayMembersPanel } from '../../components/admin/GiveawayMembersPanel';
 import {
   listGiveaways,
   createGiveaway,
@@ -502,7 +503,7 @@ export function GiveawaysPage() {
         // in the round) instead.
         render: (r) =>
           r.entry_count === 0 && r.joined_count != null ? (
-            <span title="Joined = opened the giveaway screen. Qualified = joined and did a workout that earned points in this round. Entries are written at the draw.">
+            <span title="Joined = in the round (one points-earning workout joins automatically, or opened the giveaway screen). Qualified = did a workout that earned points in this round. Open the giveaway to see the names. Entries are written at the draw.">
               {r.joined_count} / {r.qualified_count ?? 0}
             </span>
           ) : (
@@ -874,6 +875,10 @@ export function GiveawaysPage() {
               </span>
             </label>
           </Field>
+
+          {editing && editing.entry_mode === 'membership' && (
+            <GiveawayMembersPanel giveaway={editing} />
+          )}
 
           {editing && editing.entry_mode === 'membership' && (
             <PostalEntriesPanel
