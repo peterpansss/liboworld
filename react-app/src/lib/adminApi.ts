@@ -458,7 +458,7 @@ export async function fetchLeaderboard(limit = 100): Promise<LeaderboardRow[]> {
 export type GiveawayListRow = Giveaway & {
   /** Rows in giveaway_entries. Membership rounds only write these at the draw. */
   entry_count: number;
-  /** Membership rounds: members who opened the giveaway screen (join_giveaway). */
+  /** Membership rounds: members in the round (auto-joined by a points workout since 9 Dec 2026, or opened the giveaway screen). */
   joined_count: number | null;
   /**
    * Membership rounds: joined members with a points-earning workout inside the
@@ -467,6 +467,71 @@ export type GiveawayListRow = Giveaway & {
    */
   qualified_count: number | null;
 };
+
+/** One member in a membership round, for the admin member list. */
+export type GiveawayMemberRow = {
+  user_id: string;
+  name: string | null;
+  email: string | null;
+  joined_at: string | null;
+  country: string | null;
+  /** Points-earning workouts inside the round window. */
+  workouts_in_round: number;
+  /** Same rule as _giveaway_workout_done(): at least one such workout. */
+  qualified: boolean;
+};
+
+/**
+ * Who is in a membership round and who already qualifies. Since 9 Dec 2026 a
+ * points-earning workout joins automatically, so "joined" = auto-joined by a
+ * workout or opened the giveaway screen. Staff are excluded from the draw but
+ * shown here if present, marked by the caller.
+ */
+export async function listGiveawayMembers(g: Pick<Giveaway, 'id' | 'starts_at' | 'ends_at'>): Promise<GiveawayMemberRow[]> {
+  const { data: parts, error } = await supabase
+    .from('giveaway_participants')
+    .select('user_id, joined_at, country')
+    .eq('giveaway_id', g.id)
+    .order('joined_at', { ascending: false });
+  if (error) throw error;
+  const rows = (parts ?? []) as { user_id: string; joined_at: string | null; country: string | null }[];
+  if (rows.length === 0) return [];
+  const ids = rows.map((r) => r.user_id);
+
+  const workouts = new Map<string, number>();
+  const { data: done, error: doneError } = await supabase
+    .from('points_ledger')
+    .select('user_id')
+    .in('user_id', ids)
+    .eq('reason', 'workout_complete')
+    .gt('amount', 0)
+    .gte('created_at', g.starts_at)
+    .lt('created_at', g.ends_at);
+  if (doneError) throw doneError;
+  for (const d of (done ?? []) as { user_id: string }[]) workouts.set(d.user_id, (workouts.get(d.user_id) ?? 0) + 1);
+
+  const who = new Map<string, { name: string | null; email: string | null }>();
+  try {
+    const users = await listUsers(null, 1000, 0);
+    for (const u of users) who.set(u.id, { name: u.name, email: u.email });
+  } catch {
+    const { data: profs } = await supabase.from('profiles').select('id, name').in('id', ids);
+    for (const p of (profs ?? []) as { id: string; name: string | null }[]) who.set(p.id, { name: p.name, email: null });
+  }
+
+  return rows.map((r) => {
+    const n = workouts.get(r.user_id) ?? 0;
+    return {
+      user_id: r.user_id,
+      name: who.get(r.user_id)?.name ?? null,
+      email: who.get(r.user_id)?.email ?? null,
+      joined_at: r.joined_at,
+      country: r.country,
+      workouts_in_round: n,
+      qualified: n > 0,
+    };
+  });
+}
 
 export async function listGiveaways(): Promise<GiveawayListRow[]> {
   const { data, error } = await supabase
