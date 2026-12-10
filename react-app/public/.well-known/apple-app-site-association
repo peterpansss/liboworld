@@ -17,6 +17,10 @@
           {
             "/": "/w/*",
             "comment": "Shared workout / plan links (liboworld.com/w/{id}) open in the app (app/w/[id].tsx); without the app the web page SharedRoutine.tsx renders as before."
+          },
+          {
+            "/": "/first-reps",
+            "comment": "Button in the 'first 5 reps' emails opens the 5 reps screen in the app (app/first-reps.tsx). Without the app the web route redirects to /get-app (store by device)."
           }
         ]
       }

@@ -221,6 +221,10 @@ export default function App() {
         {/* /get-app UA-routes to the App Store, but there is no listing yet — it
             would dump visitors on apps.apple.com's homepage. Send them home until
             launch; flipping LAUNCH_MODE to 'launched' restores the real endpoint. */}
+        {/* /first-reps: button in the "first 5 reps" emails. With the app installed
+            iOS opens the 5 reps screen directly (apple-app-site-association; Android
+            from the next store build). Without the app: store by device, tagged. */}
+        <Route path="/first-reps" element={<Navigate to="/get-app?ct=first_reps_email" replace />} />
         <Route path="/get-app" element={isPrelaunch() ? <Navigate to="/" replace /> : <Suspense fallback={darkFallback}><GetApp /></Suspense>} />
         {/* Founder page lives at /about (SOURCE-OF-TRUTH.md); /founder stays as
             a redirect so the URL that's been live since the v1 port never 404s. */}
