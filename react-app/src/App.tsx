@@ -108,6 +108,7 @@ const Blueprint = lazy(() => import('./pages/Blueprint'));
 const Affiliate = lazy(() => import('./pages/Affiliate'));
 const AffiliateApply = lazy(() => import('./pages/AffiliateApply'));
 const AffiliateApplySent = lazy(() => import('./pages/AffiliateApplySent'));
+const Unsubscribed = lazy(() => import('./pages/Unsubscribed'));
 const Press = lazy(() => import('./pages/Press'));
 const PressSent = lazy(() => import('./pages/PressSent'));
 const WhatsApp = lazy(() => import('./pages/WhatsApp'));
@@ -229,6 +230,7 @@ export default function App() {
         <Route path="/whatsapp" element={<Suspense fallback={darkFallback}><WhatsApp /></Suspense>} />
         <Route path="/press" element={<Suspense fallback={darkFallback}><Press /></Suspense>} />
         <Route path="/press/sent" element={<Suspense fallback={darkFallback}><PressSent /></Suspense>} />
+        <Route path="/unsubscribed" element={<Suspense fallback={darkFallback}><Unsubscribed /></Suspense>} />
         <Route path="/admin/*" element={<Suspense fallback={darkFallback}><AdminLayout /></Suspense>} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
