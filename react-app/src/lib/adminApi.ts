@@ -3187,3 +3187,41 @@ export async function fetchAiCoachUsage(days = 14): Promise<AiCoachUsage> {
   if (error) throw error;
   return data as AiCoachUsage;
 }
+
+// ── App version gate (supabase-migration-app-version-rules.sql in libo-app-v2) ──
+// One row per platform. The mobile app compares the INSTALLED store binary to
+// these: below min_version = blocking "update to carry on" screen, below
+// latest_version = dismissible nudge. Empty = nothing shows.
+
+export type AppVersionRule = {
+  platform: 'ios' | 'android';
+  min_version: string | null;
+  latest_version: string | null;
+  store_url: string | null;
+  updated_at: string;
+};
+
+export const APP_VERSION_PATTERN = /^\d+(\.\d+){0,3}$/;
+
+export async function fetchAppVersionRules(): Promise<AppVersionRule[]> {
+  const { data, error } = await supabase
+    .from('app_version_rules')
+    .select('platform, min_version, latest_version, store_url, updated_at')
+    .order('platform');
+  if (error) throw error;
+  return (data ?? []) as AppVersionRule[];
+}
+
+export async function updateAppVersionRule(
+  platform: AppVersionRule['platform'],
+  patch: Pick<AppVersionRule, 'min_version' | 'latest_version' | 'store_url'>,
+): Promise<void> {
+  const { data, error } = await supabase
+    .from('app_version_rules')
+    .update({ ...patch, updated_at: new Date().toISOString() })
+    .eq('platform', platform)
+    .select('platform');
+  if (error) throw error;
+  // RLS turns a forbidden update into "0 rows", not an error.
+  if (!data || data.length === 0) throw new Error('Not saved: no permission (sign in again with MFA).');
+}
