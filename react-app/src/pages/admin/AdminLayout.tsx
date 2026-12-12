@@ -24,6 +24,7 @@ const RewardsPage = lazy(() => import('./RewardsPage').then((m) => ({ default: m
 const ShopPage = lazy(() => import('./ShopPage').then((m) => ({ default: m.ShopPage })));
 const PartnerOffersPage = lazy(() => import('./PartnerOffersPage').then((m) => ({ default: m.PartnerOffersPage })));
 const ProgramsPage = lazy(() => import('./ProgramsPage').then((m) => ({ default: m.ProgramsPage })));
+const AppVersionPage = lazy(() => import('./AppVersionPage').then((m) => ({ default: m.AppVersionPage })));
 const MfaPage = lazy(() => import('./MfaPage').then((m) => ({ default: m.MfaPage })));
 
 const NAV = [
@@ -45,6 +46,7 @@ const NAV = [
   { to: '/admin/social', label: 'Social' },
   { to: '/admin/subscriptions', label: 'Subscriptions' },
   { to: '/admin/referral-codes', label: 'Referral Codes' },
+  { to: '/admin/app-version', label: 'App version' },
   { to: '/admin/mfa', label: 'Security · MFA' },
 ];
 
@@ -177,6 +179,7 @@ function Shell() {
             <Route path="social" element={<SocialPage />} />
             <Route path="subscriptions" element={<SubscriptionsPage />} />
             <Route path="referral-codes" element={<ReferralCodesPage />} />
+            <Route path="app-version" element={<AppVersionPage />} />
             <Route path="mfa" element={<MfaPage />} />
             <Route path="*" element={<Navigate to="" replace />} />
           </Routes>
