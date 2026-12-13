@@ -61,15 +61,32 @@ function getPrimaryMuscleGroup(bodyFocus) {
   return parts[0] ?? bodyFocus;
 }
 
-function exerciseThumbPath(ex) {
-  if (!ex.videoUrl) return null;
-  const basename = ex.videoUrl
-    .split('?')[0]
-    .split('/')
-    .pop()
-    ?.replace(/\.mp4$/i, '');
-  if (!basename) return null;
-  return `/images/thumbnails/exercises/${basename}.jpg`;
+/**
+ * Absolute preview image URL for an exercise, or null.
+ *
+ * 1. The site's own frame at /images/thumbnails/exercises/<video-basename>.jpg,
+ *    but only if that file was actually built into dist. 144 exercises (mostly
+ *    L/R side-children) have no such file, and pointing og:image at it gave a
+ *    404 (served as text/html), so shared links previewed with no image.
+ * 2. The row's own `thumbnailUrl` (R2, videos.liboworld.com/thumbnails/...),
+ *    which every one of those 144 has.
+ */
+function exerciseThumbUrl(ex) {
+  if (ex.videoUrl) {
+    const basename = ex.videoUrl
+      .split('?')[0]
+      .split('/')
+      .pop()
+      ?.replace(/\.mp4$/i, '');
+    if (basename) {
+      const rel = `/images/thumbnails/exercises/${basename}.jpg`;
+      if (fs.existsSync(path.join(DIST, rel))) return `${SITE_URL}${rel}`;
+    }
+  }
+  if (typeof ex.thumbnailUrl === 'string' && /^https:\/\//.test(ex.thumbnailUrl)) {
+    return ex.thumbnailUrl;
+  }
+  return null;
 }
 
 function instructionsFromSetupNotes(setupNotes) {
@@ -94,8 +111,7 @@ function buildExerciseGraph(ex, primaryMuscle) {
     name: `Step ${i + 1}`,
     text,
   }));
-  const thumb = exerciseThumbPath(ex);
-  const absoluteThumb = thumb ? `${SITE_URL}${thumb}` : null;
+  const absoluteThumb = exerciseThumbUrl(ex);
 
   const howTo = {
     '@type': 'HowTo',
@@ -317,8 +333,7 @@ function main() {
   for (const ex of exercises) {
     if (!ex.id) continue;
     const primaryMuscle = getPrimaryMuscleGroup(ex.bodyFocus);
-    const thumb = exerciseThumbPath(ex);
-    const ogImage = thumb ? `${SITE_URL}${thumb}` : DEFAULT_OG_IMAGE;
+    const ogImage = exerciseThumbUrl(ex) || DEFAULT_OG_IMAGE;
     const description =
       ex.setupNotes && ex.setupNotes.length > 158
         ? ex.setupNotes.replace(/\s+/g, ' ').slice(0, 155) + '…'
