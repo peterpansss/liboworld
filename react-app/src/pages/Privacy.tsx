@@ -33,7 +33,7 @@ export default function Privacy() {
             <div className="legal-label">Legal</div>
             <h1 className="font-display">Privacy Policy</h1>
             <p className="legal-meta">
-              Last updated: <span>16 November 2026</span> &middot; Effective date: <span>27 October 2026</span>
+              Last updated: <span>13 December 2026</span> &middot; Effective date: <span>27 October 2026</span>
             </p>
           </div>
 
@@ -51,6 +51,7 @@ export default function Privacy() {
               <li><a href="#p4">Legal Basis for Processing</a></li>
               <li><a href="#p5">Third-Party Services</a></li>
               <li><a href="#apple-health">Apple Health (HealthKit)</a></li>
+              <li><a href="#nutrition">Calorie Tracking</a></li>
               <li><a href="#p6">Cookies &amp; Tracking</a></li>
               <li><a href="#p7">Data Retention</a></li>
               <li><a href="#delete-account">Deleting Your Account</a></li>
@@ -109,6 +110,7 @@ export default function Privacy() {
               <li>Height, weight and target weight</li>
               <li>Diet, sleep and day-to-day activity level</li>
               <li>Daily water intake you log</li>
+              <li>Food you log and your daily calorie and nutrition goal, if you use calorie tracking (see <a href="#nutrition">Calorie Tracking</a>)</li>
             </ul>
 
             <h3>Workout &amp; Activity Data</h3>
@@ -126,6 +128,7 @@ export default function Privacy() {
             <ul>
               <li><strong>Profile photo (optional).</strong> If you add one, it is uploaded to our storage. Profile photos are stored at a public web address: anyone who has that address can view the image, although it is not listed or searchable anywhere.</li>
               <li><strong>Workout photos (optional).</strong> If you attach a photo, or a still frame from a video, to a workout, it is uploaded to private storage that only your account can access.</li>
+              <li><strong>Meal photos (optional).</strong> If you take or choose a photo of a meal or a nutrition label for a calorie estimate, it is sent for that one estimate and then discarded. We do not store it (see <a href="#nutrition">Calorie Tracking</a>).</li>
               <li><strong>Share cards.</strong> Images or videos you share to Instagram, Snapchat or other apps go directly from your device to the app you choose. We do not upload them.</li>
             </ul>
             <p>The app uses your camera only when you choose to take a photo or record a challenge session, and your microphone only as part of a challenge recording.</p>
@@ -198,9 +201,10 @@ export default function Privacy() {
                   <tr><td>Personalising your workout plan and recommendations</td><td>Profile and onboarding data, health information (with your explicit consent), activity history</td></tr>
                   <tr><td>Adding your finished workouts to Apple Health, and estimating their energy (see <a href="#apple-health">Apple Health</a>)</td><td>Workout duration and type; your bodyweight, read from Health or taken from your profile, used only to calculate the estimate</td></tr>
                   <tr><td>Filling in your profile from Apple Health, if you ask us to</td><td>Weight, height, age and biological sex read from Health, stored only with your explicit health-data consent</td></tr>
+                  <tr><td>Calorie tracking: your food log, daily totals and goal, and AI estimates from a meal photo, label or description you send (see <a href="#nutrition">Calorie Tracking</a>)</td><td>Food logs, nutrition goal, the photo or description you send for an estimate, profile answers used to suggest a goal (with your explicit health-data consent)</td></tr>
                   <tr><td>Running cash challenges and preventing cheating</td><td>Challenge enrolment and completion data, timezone at enrolment, account data</td></tr>
                   <tr><td>Verifying identity and paying out cash rewards</td><td>Payout and identity data, challenge data</td></tr>
-                  <tr><td>Awarding rewards points and preventing points fraud</td><td>Workout and activity data, account data</td></tr>
+                  <tr><td>Awarding rewards points and preventing points fraud</td><td>Workout and activity data, the number of different meals you logged in a day (if you use calorie tracking), account data</td></tr>
                   <tr><td>Creating public share links you request</td><td>The shared workout or plan, your profile name</td></tr>
                   <tr><td>Processing payments and managing subscriptions</td><td>Billing data, account ID, email</td></tr>
                   <tr><td>Sending service emails (receipts, account updates)</td><td>Email address</td></tr>
@@ -228,7 +232,7 @@ export default function Privacy() {
               <li><strong>Legal obligation (Art. 6(1)(c) GDPR)</strong>: Where we are required to process data to comply with applicable law, such as tax and financial record-keeping.</li>
             </ul>
             <h3>Health Information (Art. 9 GDPR)</h3>
-            <p>Health information is special category data. We process it only on the basis of your <strong>explicit consent (Art. 9(2)(a) GDPR)</strong>, which the app asks for before it collects any health information. You can decline and still use Libo without providing health information. You can withdraw your consent at any time in the app's settings; withdrawing does not affect processing that took place before you withdrew.</p>
+            <p>Health information is special category data. We process it only on the basis of your <strong>explicit consent (Art. 9(2)(a) GDPR)</strong>, which the app asks for before it collects any health information. You can decline and still use Libo without providing health information. This consent also covers calorie tracking: what you eat is information about your health, so calorie tracking works only after you have given it. You can withdraw your consent at any time in the app's settings; withdrawing deletes the health information in your profile, your water logs, your food logs and your calorie goal, and does not affect processing that took place before you withdrew.</p>
           </section>
 
           {/* 5 */}
@@ -252,13 +256,15 @@ export default function Privacy() {
                   <tr><td>Netcup</td><td>Website hosting</td><td>IP address and technical request data</td><td>Germany</td></tr>
                   <tr><td>Google Analytics 4</td><td>Website usage analytics (only with your consent)</td><td>Pages visited, browser and device information, cookie identifiers, IP address</td><td>EU / USA</td></tr>
                   <tr><td>Meta Pixel</td><td>Measuring our website marketing (only with your consent)</td><td>Pages visited, sign-up events, cookie identifiers, IP address</td><td>EU / USA</td></tr>
-                  <tr><td>Anthropic</td><td>Answering your questions to the AI coach (only when you use it)</td><td>Your messages to the coach and the conversation so far, plus the profile answers and workout history it needs to answer (for example your goals, experience, equipment, any injuries you told us about, and your logged sessions and sets). Libo does not store the conversation</td><td>USA</td></tr>
+                  <tr><td>Anthropic</td><td>Answering your questions to the AI coach (only when you use it)</td><td>Your messages to the coach and the conversation so far, plus the profile answers and workout history it needs to answer (for example your goals, experience, equipment, any injuries you told us about, and your logged sessions and sets). If you have given health-data consent and use calorie tracking, it also receives a summary of your food log for the last 7 days and your calorie goal. Libo does not store the conversation</td><td>USA</td></tr>
                   <tr><td>OpenAI</td><td>Turning voice notes you send to the AI coach into text (only if you record one)</td><td>The voice recording and its transcript. Libo does not store either: the recording is deleted as soon as it has been transcribed</td><td>USA</td></tr>
+                  <tr><td>OpenAI</td><td>Estimating the calories and nutrition of a meal from a photo, a nutrition label or a description (only when you ask for an estimate, and only with your health-data consent)</td><td>The meal or label photo (a reduced-size copy) or the description you type, any correction you add, and your app language. No name, email or account ID is sent. Libo does not store the photo: it is discarded as soon as the estimate is returned</td><td>USA</td></tr>
                   <tr><td>Payout providers (e.g. Stripe, Wise, Revolut)</td><td>Identity verification and cash payouts (only if you claim a payout)</td><td>Identity data, payment details, payout amount</td><td>Depends on provider</td></tr>
                 </tbody>
               </table>
             </div>
             <p><strong>Apple and Google</strong> process in-app purchases (and, for Sign in with Apple, your sign-in) as independent controllers under their own privacy policies. The same applies to <strong>Apple Health</strong>: it is not a provider acting on our instructions. What we write there is held in your own Health store on your device, under Apple&rsquo;s control and yours, and what we read from it we read only with the permission you grant in iOS. See <a href="#apple-health">Apple Health (HealthKit)</a> for exactly what is read and written.</p>
+            <p><strong>Open Food Facts</strong>, a free and open food database run by a non-profit organisation, answers product searches in calorie tracking. The app contacts it directly and sends only the words you searched for (or a product barcode number) and your app language, with no account details or other personal data. Like any website, it receives your device's IP address in order to answer. It is not a provider acting on our instructions, and its own privacy policy applies to that request. See <a href="#nutrition">Calorie Tracking</a>.</p>
             <p>We also use <strong>Railway</strong> (media processing) and <strong>OpenAI</strong> to generate exercise voiceovers. For that purpose they process only Libo's own exercise videos and exercise instructions and receive no personal data about you.</p>
             <p>We do not share your personal data with any other third parties except where required by law, where you choose to share something yourself (for example a share card sent to another app), or with your explicit consent.</p>
           </section>
@@ -299,6 +305,56 @@ export default function Privacy() {
             <p>We do not use data from Apple Health for advertising or profiling, and we will never sell it or share it with third parties. We use it only for the purposes described in this section.</p>
           </section>
 
+          {/* Calorie tracking. Added 13 Dec 2026. Verified against libo-app-v2:
+              supabase-migration-nutrition.sql (food_logs, nutrition_goals,
+              food_ai_usage; ON DELETE CASCADE; consent-withdrawal trigger),
+              supabase/functions/food_estimate (photo in memory only, OpenAI),
+              src/services/nutrition.ts (Open Food Facts, generic User-Agent),
+              supabase/functions/ai_coach/nutrition.ts (7-day coach summary). */}
+          <section className="legal-section" id="nutrition">
+            <div className="legal-section-num">{n()}</div>
+            <h2>Calorie Tracking</h2>
+            <p>The app includes an optional calorie tracker. What you eat is information about your health, so it works <strong>only after you have given the app&rsquo;s explicit health-data consent</strong> (see <a href="#p4">Legal Basis for Processing</a>). Without that consent nothing is logged, nothing is sent for an estimate and nothing is stored. You can use the rest of Libo without ever using calorie tracking.</p>
+
+            <h3>What we collect</h3>
+            <ul>
+              <li><strong>Food logs</strong>: for each thing you log, the day, the meal (breakfast, lunch, dinner or snack), its name, how you added it (photo, nutrition label, description, product search or by hand), its calories, protein, carbohydrate and fat, and the ingredient lines with their weights.</li>
+              <li><strong>Your daily goal</strong>: whether you want to lose, keep or gain weight, your daily calorie, protein, carbohydrate and fat targets, whether you set them yourself or let the app suggest them, and whether calories from your Libo workouts are added to the day.</li>
+              <li><strong>A daily count of AI estimates</strong>: how many estimates you asked for each day, so we can apply the daily allowance shown in the app. It holds the number only, not what you sent.</li>
+            </ul>
+
+            <h3>Meal photos and descriptions</h3>
+            <p>You can ask for an estimate by taking or choosing a photo of a meal or a nutrition label, or by describing what you ate. A reduced-size copy of the photo, or your description (and any correction you type), is sent through our server to <strong>OpenAI</strong>, which returns the likely ingredients, portion weights and nutrition values. You can check and change every value before you save it.</p>
+            <ul>
+              <li><strong>We do not store your meal photos.</strong> The photo passes through our server in memory for that one request and is never saved to our database or file storage. The original stays on your phone, where the app shows it next to your own log.</li>
+              <li>Only what you save (the meal name and the values described above) is stored, as part of your food log.</li>
+              <li>OpenAI processes the photo or description on our behalf, as our service provider, under its terms for business use of its API. We send it no name, email address or account ID.</li>
+            </ul>
+
+            <h3>Product search</h3>
+            <p>When you search for a packaged product, the app looks it up in <strong>Open Food Facts</strong>, a free and open food database. The request goes directly from your phone to Open Food Facts and contains only the words you searched for (or a product barcode number) and your app language. We send no account details, name or other personal data with it. Like any website, Open Food Facts receives your device&rsquo;s IP address in order to answer. Its own privacy policy applies to that request.</p>
+
+            <h3>How we use it</h3>
+            <ul>
+              <li>To show your food log, your daily totals and how you are doing against your goal.</li>
+              <li>To suggest a daily goal from profile answers you already gave us with your consent (gender, age, height and weight), if you let the app calculate it.</li>
+              <li>To award Libo Points: logging two different meals in a day earns points once a day. For this we check how many different meals you logged, not what you ate.</li>
+              <li>For the AI coach: when you use the coach, it receives a summary of your food log for the last 7 days (daily calorie and protein totals and the names and calories of today&rsquo;s meals) and your goal, so it can take your eating into account. This goes to Anthropic with the rest of the coach&rsquo;s context, as described in <a href="#p5">Third-Party Services</a>, and only while you have given health-data consent.</li>
+            </ul>
+            <p>We do not use your food data for advertising or profiling, and we will never sell it.</p>
+
+            <h3>Legal basis</h3>
+            <p>Your <strong>explicit consent (Art. 9(2)(a) GDPR)</strong>, the same health-data consent described in <a href="#p4">Legal Basis for Processing</a>. You can withdraw it at any time.</p>
+
+            <h3>How long we keep it, and how to stop</h3>
+            <ul>
+              <li>You can delete any entry in your food log in the app at any time.</li>
+              <li>Food logs and your goal are kept until you delete them, withdraw your health-data consent or delete your account, whichever comes first.</li>
+              <li><strong>Withdrawing your health-data consent</strong> in the app&rsquo;s settings stops calorie tracking and deletes all your food logs and your calorie goal, from our servers and from the app on your phone.</li>
+              <li><strong>Deleting your account</strong> deletes all of it, including the daily count of AI estimates (see <a href="#delete-account">Deleting Your Account</a>).</li>
+            </ul>
+          </section>
+
           {/* 6 */}
           <section className="legal-section" id="p6">
             <div className="legal-section-num">{n()}</div>
@@ -322,6 +378,7 @@ export default function Privacy() {
             <ul>
               <li><strong>Account, profile and health data</strong>: Retained for the duration of your account. Deleted when you delete your account in the app, or within 30 days of a deletion request by email.</li>
               <li><strong>Workout &amp; activity data</strong>: Including workout notes, workout photos, plans, points and share links. Retained while your account is active. Deleted with your account.</li>
+              <li><strong>Food logs and calorie goal</strong>: Retained until you delete them, withdraw your health-data consent or delete your account (see <a href="#nutrition">Calorie Tracking</a>). Meal photos sent for an estimate are not retained by us.</li>
               <li><strong>Profile photo</strong>: Retained until you remove it or delete your account.</li>
               <li><strong>Challenge recordings</strong>: Never held by us; they stay on your device until you delete them. Deleting your account in the app also removes them from that device.</li>
               <li><strong>Billing, payment and payout records</strong>: Retained for 10 years to comply with German tax law (&sect; 147 AO).</li>
@@ -342,7 +399,7 @@ export default function Privacy() {
               <li><strong>By email:</strong> if you no longer have the app, email <a href="mailto:privacy@liboworld.com">privacy@liboworld.com</a> from the email address on your account. We will delete your account within 30 days.</li>
             </ul>
             <h3>What is deleted</h3>
-            <p>Your account and sign-in details, your profile (including health information), your profile photo, your workout history, workout notes and workout photos, plans and custom workouts, water logs, points and rewards history, challenge enrolments and check-ins, your public share links, and any waitlist or unpaid website sign-up entries under your email address. Deleting in the app also removes challenge recordings from that device.</p>
+            <p>Your account and sign-in details, your profile (including health information), your profile photo, your workout history, workout notes and workout photos, plans and custom workouts, water logs, food logs, your calorie goal and your count of AI food estimates, points and rewards history, challenge enrolments and check-ins, your public share links, and any waitlist or unpaid website sign-up entries under your email address. Deleting in the app also removes challenge recordings from that device.</p>
             <h3>What is kept</h3>
             <p>Records we must keep by law are retained for <strong>10 years</strong> under German tax law (&sect; 147 AO). Where these records were linked to your account, that link is removed:</p>
             <ul>
