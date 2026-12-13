@@ -19,6 +19,10 @@
             "comment": "Shared workout / plan links (liboworld.com/w/{id}) open in the app (app/w/[id].tsx); without the app the web page SharedRoutine.tsx renders as before."
           },
           {
+            "/": "/exercises/?*",
+            "comment": "Shared exercise links (liboworld.com/exercises/{slug}) open in the app (app/exercises/[slug].tsx); without the app the web page ExerciseDetail.tsx renders as before. '?*' (one or more characters), not '*', so the library index /exercises/ (which Apache 301s /exercises to) stays on the web."
+          },
+          {
             "/": "/first-reps",
             "comment": "Button in the 'first 5 reps' emails opens the 5 reps screen in the app (app/first-reps.tsx). Without the app the web route redirects to /get-app (store by device)."
           }
