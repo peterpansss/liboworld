@@ -15,8 +15,8 @@ declare global {
  *   1. Reads ?tier= query param (for analytics)
  *   2. Logs an anonymous click to funnel_signups
  *   3. Fires a Google Analytics event
- *   4. UA-detects iOS vs Android vs desktop (desktop lands on the homepage
- *      download block)
+ *   4. UA-detects iOS vs Android vs desktop (desktop stays on this page and
+ *      sees only the two store buttons, see step 3 below)
  *   5. Redirects to the right store URL. With ?ct=<source> (social bio links,
  *      e.g. /get-app?ct=ig_liboworld) the store URL carries that source, so App
  *      Store Connect and Play Console still show where the install came from.
@@ -31,6 +31,7 @@ export default function GetAppPage() {
   const ct = cleanCampaignSource(params.get('ct'));
   // ?medium=web marks QR codes shown on liboworld.com itself (Blueprint popup).
   const medium = cleanCampaignMedium(params.get('medium'));
+  const [isDesktop] = useState(() => detectPlatform() === 'desktop');
 
   useEffect(() => {
     const rawTier = params.get('tier');
@@ -54,15 +55,19 @@ export default function GetAppPage() {
       });
     }
 
-    // 3. Redirect — short timeout so the analytics call has a chance to send
+    // 3. Phones: redirect to their store — short timeout so the analytics call
+    //    has a chance to send. Computers stay here and see only the two store
+    //    buttons (13 Dec 2026): the old fallback, the homepage hero, shows cash
+    //    and prize visuals, and ad reviewers open landing pages from a desktop,
+    //    so TikTok rejected a Promote pointing at /get-app as "data theft".
+    if (isDesktop) return;
     const t = setTimeout(() => {
       setRedirected(true);
-      const platform = detectPlatform();
-      redirectToStore(platform, ct, medium);
+      redirectToStore(detectPlatform(), ct, medium);
     }, 200);
 
     return () => clearTimeout(t);
-  }, [params, ct, medium]);
+  }, [params, ct, medium, isDesktop]);
 
   return (
     <div
@@ -93,10 +98,12 @@ export default function GetAppPage() {
             fontWeight: 900,
           }}
         >
-          {redirected ? 'Redirecting…' : 'Opening the app store'}
+          {isDesktop ? 'Get the Libo app' : redirected ? 'Redirecting…' : 'Opening the app store'}
         </h1>
         <p style={{ color: colors.muted, fontSize: 14, lineHeight: 1.6, margin: '0 0 28px' }}>
-          If nothing happens in a moment, tap one of the buttons below.
+          {isDesktop
+            ? 'Libo is on the App Store and Google Play. Open this page on your phone, or use the buttons below.'
+            : 'If nothing happens in a moment, tap one of the buttons below.'}
         </p>
         <StoreBadges
           height={44}
