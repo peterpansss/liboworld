@@ -98,7 +98,7 @@ function describeResult(action: ResolveFoodAction, result: string, name: string)
   if (result === 'not_allowed') {
     return { tone: 'err', text: `${name}: generic foods from the BLS catalogue cannot be deleted. Correct or restore it instead.` };
   }
-  if (result === 'implausible') {
+  if (result === 'implausible' || result === 'invalid') {
     return {
       tone: 'err',
       text: `${name}: the server rejected these values as implausible and saved nothing. Check that protein, carbs and fat fit the calories (roughly 4, 4 and 9 kcal per gram) and try again.`,

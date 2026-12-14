@@ -3302,7 +3302,7 @@ export async function listReportedFoods(): Promise<ReportedFood[]> {
 
 /**
  * Restore, correct or delete a reported food. Returns the RPC's result text:
- * 'ok', 'not_allowed' (deleting a generic BLS food), 'implausible' (values
+ * 'ok', 'not_allowed' (deleting a generic BLS food), 'invalid' (values
  * rejected) or another server message. Throws on transport / missing RPC.
  */
 export async function resolveReportedFood(
