@@ -24,6 +24,7 @@ const RewardsPage = lazy(() => import('./RewardsPage').then((m) => ({ default: m
 const ShopPage = lazy(() => import('./ShopPage').then((m) => ({ default: m.ShopPage })));
 const PartnerOffersPage = lazy(() => import('./PartnerOffersPage').then((m) => ({ default: m.PartnerOffersPage })));
 const ProgramsPage = lazy(() => import('./ProgramsPage').then((m) => ({ default: m.ProgramsPage })));
+const ReportedFoodsPage = lazy(() => import('./ReportedFoodsPage').then((m) => ({ default: m.ReportedFoodsPage })));
 const AppVersionPage = lazy(() => import('./AppVersionPage').then((m) => ({ default: m.AppVersionPage })));
 const MfaPage = lazy(() => import('./MfaPage').then((m) => ({ default: m.MfaPage })));
 
@@ -32,6 +33,7 @@ const NAV = [
   { to: '/admin/exercises', label: 'Exercises' },
   { to: '/admin/workouts', label: 'Workouts' },
   { to: '/admin/programs', label: 'Programs' },
+  { to: '/admin/reported-foods', label: 'Reported foods' },
   { to: '/admin/challenges', label: 'Challenges' },
   { to: '/admin/cycles', label: 'Cycles' },
   { to: '/admin/payouts', label: 'Payouts' },
@@ -165,6 +167,7 @@ function Shell() {
             <Route path="exercises" element={<ExercisesPage />} />
             <Route path="workouts" element={<WorkoutsPage />} />
             <Route path="programs" element={<ProgramsPage />} />
+            <Route path="reported-foods" element={<ReportedFoodsPage />} />
             <Route path="challenges" element={<ChallengesPage />} />
             <Route path="cycles" element={<CyclesPage />} />
             <Route path="payouts" element={<PayoutsPage />} />

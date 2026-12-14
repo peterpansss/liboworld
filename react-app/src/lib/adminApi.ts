@@ -3225,3 +3225,107 @@ export async function updateAppVersionRule(
   // RLS turns a forbidden update into "0 rows", not an error.
   if (!data || data.length === 0) throw new Error('Not saved: no permission (sign in again with MFA).');
 }
+
+// ── Reported foods (food catalogue, libo-app-v2 supabase-migration-*food*) ──
+// Members can report a food in the calorie tracker (wrong kcal, wrong product,
+// wrong portion). Reported rows land here; enough reports hide a row until an
+// admin restores, corrects or deletes it. Authorization is server-side
+// (is_admin, same as the other admin RPCs).
+
+export type ReportedFoodReasons = { kcal?: number; product?: number; portion?: number };
+
+export type ReportedFood = {
+  id: number;
+  kind: 'generic' | 'product';
+  name: string;
+  brand: string | null;
+  barcode: string | null;
+  kcal100: number | null;
+  p100: number | null;
+  c100: number | null;
+  f100: number | null;
+  serving_g: number | null;
+  report_count: number;
+  reasons: ReportedFoodReasons | null;
+  hidden_at: string | null;
+  last_reported_at: string | null;
+};
+
+export type ResolveFoodAction = 'restore' | 'update' | 'delete';
+
+export type ResolveFoodValues = {
+  name: string;
+  brand: string | null;
+  kcal100: number;
+  p100: number;
+  c100: number;
+  f100: number;
+  serving_g: number | null;
+};
+
+/** True when PostgREST says the function is not on this database (migration not applied yet). */
+export function isMissingRpcError(error: { code?: string; message?: string } | null | undefined): boolean {
+  if (!error) return false;
+  const msg = (error.message || '').toLowerCase();
+  return error.code === 'PGRST202' || error.code === '42883' || msg.includes('does not exist') || msg.includes('schema cache');
+}
+
+const toNum = (v: unknown): number | null => (v === null || v === undefined || v === '' ? null : Number(v));
+
+export async function listReportedFoods(): Promise<ReportedFood[]> {
+  const { data, error } = await supabase.rpc('admin_list_reported_foods');
+  if (error) {
+    if (isMissingRpcError(error)) {
+      throw new Error(
+        'admin_list_reported_foods is not on this database yet. The reported-foods backend migration has to be applied first.',
+      );
+    }
+    throw error;
+  }
+  return ((data ?? []) as Record<string, unknown>[]).map((r) => ({
+    id: Number(r.id),
+    kind: r.kind === 'generic' ? 'generic' : 'product',
+    name: String(r.name ?? ''),
+    brand: (r.brand as string | null) ?? null,
+    barcode: (r.barcode as string | null) ?? null,
+    kcal100: toNum(r.kcal100),
+    p100: toNum(r.p100),
+    c100: toNum(r.c100),
+    f100: toNum(r.f100),
+    serving_g: toNum(r.serving_g),
+    report_count: Number(r.report_count ?? 0),
+    reasons: (r.reasons as ReportedFoodReasons | null) ?? null,
+    hidden_at: (r.hidden_at as string | null) ?? null,
+    last_reported_at: (r.last_reported_at as string | null) ?? null,
+  }));
+}
+
+/**
+ * Restore, correct or delete a reported food. Returns the RPC's result text:
+ * 'ok', 'not_allowed' (deleting a generic BLS food), 'implausible' (values
+ * rejected) or another server message. Throws on transport / missing RPC.
+ */
+export async function resolveReportedFood(
+  id: number,
+  action: ResolveFoodAction,
+  values?: ResolveFoodValues,
+): Promise<string> {
+  const { data, error } = await supabase.rpc('admin_resolve_food', {
+    p_id: id,
+    p_action: action,
+    p_name: values?.name ?? null,
+    p_brand: values?.brand ?? null,
+    p_kcal100: values?.kcal100 ?? null,
+    p_p100: values?.p100 ?? null,
+    p_c100: values?.c100 ?? null,
+    p_f100: values?.f100 ?? null,
+    p_serving_g: values?.serving_g ?? null,
+  });
+  if (error) {
+    if (isMissingRpcError(error)) {
+      throw new Error('admin_resolve_food is not on this database yet. The reported-foods backend migration has to be applied first.');
+    }
+    throw error;
+  }
+  return typeof data === 'string' ? data : String(data ?? '');
+}
