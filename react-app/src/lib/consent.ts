@@ -216,10 +216,42 @@ function deleteCookiesMatching(test: (name: string) => boolean): void {
   }
 }
 
+// ── Traffic we never count (14 Dec 2026) ───────────────────────────────────
+// GA showed "Libo Admin" as the most-viewed page (the team's own clicks) and
+// US "visitors" from data-centre towns (Prineville = Meta/Apple servers: ad
+// reviewers and link checkers). Neither is a real visitor, so neither loads
+// GA4 or the Meta Pixel.
+
+/** Once a browser opens /admin, it is a team browser for good. */
+const INTERNAL_KEY = 'libo-internal-traffic';
+const AUTOMATED_UA = /bot|crawl|spider|slurp|facebookexternalhit|facebookcatalog|meta-externalagent|headless|lighthouse|pagespeed|preview|prerender/i;
+
+function isUntrackedTraffic(): boolean {
+  if (typeof window === 'undefined') return true;
+  const onAdmin = window.location.pathname.startsWith('/admin');
+  let internal = onAdmin;
+  try {
+    if (onAdmin) window.localStorage.setItem(INTERNAL_KEY, '1');
+    internal = internal || window.localStorage.getItem(INTERNAL_KEY) === '1';
+  } catch {
+    /* storage blocked: fall back to the path check alone */
+  }
+  if (internal) return true;
+  if (typeof navigator !== 'undefined') {
+    if (navigator.webdriver) return true;
+    if (AUTOMATED_UA.test(navigator.userAgent || '')) return true;
+  }
+  return false;
+}
+
 // ── Google Analytics 4 (category: analytics) ───────────────────────────────
 
 /** Idempotent. Only ever called from `applyConsent` with analytics granted. */
 function loadAnalytics(): void {
+  if (isUntrackedTraffic()) {
+    (window as unknown as Record<string, boolean>)[`ga-disable-${GA_MEASUREMENT_ID}`] = true;
+    return;
+  }
   // GA's documented opt-out flag. Cleared here so a visitor who rejected and
   // later accepted gets a working GA without reloading the page.
   (window as unknown as Record<string, boolean>)[`ga-disable-${GA_MEASUREMENT_ID}`] = false;
@@ -255,7 +287,7 @@ function revokeAnalytics(): void {
 
 /** Idempotent: injects the Meta Pixel once. Called only after marketing opt-in. */
 function loadMarketing(): void {
-  if (pixelInjected) return;
+  if (pixelInjected || isUntrackedTraffic()) return;
   pixelInjected = true;
 
   // ── Meta Pixel base code (Meta-Pixel-Setup doc Step 1) ──
@@ -296,7 +328,7 @@ function revokeMarketing(): void {
 
 /** SPA page view — call on route change. */
 export function trackPageView(pathname: string): void {
-  if (typeof window === 'undefined') return;
+  if (typeof window === 'undefined' || isUntrackedTraffic()) return;
 
   if (hasConsent('marketing') && window.fbq) {
     // init() already counted the path it loaded on — don't double-fire it.
