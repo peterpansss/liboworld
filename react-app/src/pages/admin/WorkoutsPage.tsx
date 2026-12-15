@@ -8,6 +8,7 @@ import {
   createWorkout,
   updateWorkout,
   uploadWorkoutIntroVideo,
+  uploadWorkoutCover,
   deleteWorkoutWithReauth as deleteWorkout,
   listWorkouts,
   listExercises,
@@ -1095,6 +1096,9 @@ function EditWorkoutModal({
   const [introUrl, setIntroUrl] = useState<string>(canonical?.intro_video_url ?? '');
   const [uploadingIntro, setUploadingIntro] = useState(false);
   const introInputRef = useRef<HTMLInputElement | null>(null);
+  const [coverUrl, setCoverUrl] = useState<string>(canonical?.cover_image_url ?? '');
+  const [uploadingCover, setUploadingCover] = useState(false);
+  const coverInputRef = useRef<HTMLInputElement | null>(null);
   const [saving, setSaving] = useState(false);
   const [err, setErr] = useState<string | null>(null);
 
@@ -1106,6 +1110,7 @@ function EditWorkoutModal({
     setNames(namesFrom(canonical));
     setCode(canonical?.required_code ?? '');
     setIntroUrl(canonical?.intro_video_url ?? '');
+    setCoverUrl(canonical?.cover_image_url ?? '');
     setErr(null);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [initial.id]);
@@ -1136,19 +1141,22 @@ function EditWorkoutModal({
       const codeChanged = canonical !== null && codeClean !== (canonical.required_code ?? '');
       const introClean = introUrl.trim();
       const introChanged = canonical !== null && introClean !== (canonical.intro_video_url ?? '');
+      const coverClean = coverUrl.trim();
+      const coverChanged = canonical !== null && coverClean !== (canonical.cover_image_url ?? '');
 
       if (overrideHasChanges) {
         await replaceWorkoutOverride(base.id, diff);
       }
       // One call for both canonical fields — two sequential updateWorkout
       // calls would leave the row half-saved if the second failed.
-      if ((statusChanged || freeTierChanged || namesChanged || codeChanged || introChanged) && canonical) {
+      if ((statusChanged || freeTierChanged || namesChanged || codeChanged || introChanged || coverChanged) && canonical) {
         const res = await updateWorkout(canonical.id, {
           ...(statusChanged ? { status } : {}),
           ...(freeTierChanged ? { free_tier: freeTier } : {}),
           ...namePatch,
           ...(codeChanged ? { required_code: codeClean || null } : {}),
           ...(introChanged ? { intro_video_url: introClean || null } : {}),
+          ...(coverChanged ? { cover_image_url: coverClean || null } : {}),
         });
         if (!res.ok) {
           setErr(res.error ?? 'Update failed');
@@ -1185,6 +1193,19 @@ function EditWorkoutModal({
     } finally {
       setUploadingIntro(false);
       if (introInputRef.current) introInputRef.current.value = '';
+    }
+  };
+
+  const handleCoverUpload = async (file: File) => {
+    setUploadingCover(true);
+    setErr(null);
+    try {
+      setCoverUrl(await uploadWorkoutCover(file));
+    } catch (e) {
+      setErr(errMessage(e));
+    } finally {
+      setUploadingCover(false);
+      if (coverInputRef.current) coverInputRef.current.value = '';
     }
   };
 
@@ -1445,6 +1466,87 @@ function EditWorkoutModal({
               </div>
             </Field>
           </div>
+          <div style={{ gridColumn: 'span 12' }}>
+            <Field
+              label="Cover image"
+              hint="Shows on the workout card and at the top of the workout page in the app. Real photo, landscape works best (subject in the middle). Blank = automatic picture from the first exercise."
+            >
+              <div style={{ display: 'flex', alignItems: 'flex-start', gap: 12 }}>
+                {safeUrl(coverUrl) ? (
+                  <img
+                    src={safeUrl(coverUrl) as string}
+                    alt="cover preview"
+                    style={{
+                      width: 160,
+                      height: 120,
+                      borderRadius: 10,
+                      objectFit: 'cover',
+                      background: colors.bg3,
+                      border: `1px solid ${colors.border}`,
+                    }}
+                  />
+                ) : (
+                  <div
+                    style={{
+                      width: 160,
+                      height: 120,
+                      borderRadius: 10,
+                      background: colors.bg3,
+                      border: `1px solid ${colors.border}`,
+                      display: 'flex',
+                      alignItems: 'center',
+                      justifyContent: 'center',
+                      color: colors.muted,
+                      fontSize: 11,
+                      textAlign: 'center',
+                      padding: 8,
+                    }}
+                  >
+                    Automatic (first exercise)
+                  </div>
+                )}
+                <div style={{ flex: 1 }}>
+                  <TextInput
+                    type="text"
+                    placeholder="https://… (or upload)"
+                    value={coverUrl}
+                    disabled={!canonical}
+                    onChange={(e) => setCoverUrl(e.target.value)}
+                  />
+                  <div style={{ display: 'flex', gap: 8, marginTop: 8 }}>
+                    <input
+                      ref={coverInputRef}
+                      type="file"
+                      accept="image/png,image/jpeg,image/jpg,image/webp"
+                      style={{ display: 'none' }}
+                      onChange={(e) => {
+                        const f = e.target.files?.[0];
+                        if (f) void handleCoverUpload(f);
+                      }}
+                    />
+                    <Button
+                      type="button"
+                      variant="secondary"
+                      onClick={() => coverInputRef.current?.click()}
+                      disabled={!canonical || uploadingCover}
+                    >
+                      {uploadingCover ? 'Uploading…' : 'Upload image'}
+                    </Button>
+                    {coverUrl && (
+                      <Button
+                        type="button"
+                        variant="ghost"
+                        onClick={() => setCoverUrl('')}
+                        disabled={uploadingCover}
+                      >
+                        Use automatic
+                      </Button>
+                    )}
+                  </div>
+                </div>
+              </div>
+            </Field>
+          </div>
         </div>
       </div>
 
@@ -1487,7 +1589,7 @@ function EditWorkoutModal({
             Clear override
           </Button>
         )}
-        <Button variant="primary" onClick={save} disabled={saving || uploadingIntro}>
+        <Button variant="primary" onClick={save} disabled={saving || uploadingIntro || uploadingCover}>
           {saving ? 'Saving…' : 'Save'}
         </Button>
       </div>

@@ -918,6 +918,24 @@ export async function uploadWorkoutIntroVideo(file: File): Promise<string> {
   return data.publicUrl;
 }
 
+/**
+ * Custom workout cover (admin Workouts → Creator box). Public bucket `workout-covers`;
+ * resized/re-encoded like giveaway images. Fresh UUID per upload.
+ */
+export async function uploadWorkoutCover(file: File): Promise<string> {
+  assertValidUpload(file, { kind: 'image', maxBytes: MAX_IMAGE_BYTES });
+  const resized = await resizeForUpload(file);
+  const path = `${crypto.randomUUID()}.jpg`;
+  const { error } = await supabase.storage.from('workout-covers').upload(path, resized, {
+    upsert: false,
+    contentType: resized.type === 'image/gif' ? 'image/jpeg' : resized.type,
+    cacheControl: IMMUTABLE_UPLOAD_CACHE_CONTROL,
+  });
+  if (error) throw error;
+  const { data } = supabase.storage.from('workout-covers').getPublicUrl(path);
+  return data.publicUrl;
+}
+
 export async function uploadExerciseVideo(file: File): Promise<string> {
   // Validate first (size, MIME allowlist incl. video/quicktime).
   assertValidUpload(file, { kind: 'video', maxBytes: MAX_VIDEO_BYTES });
@@ -1085,6 +1103,8 @@ export type WorkoutRow = {
   name_pt?: string | null;
   /** Creator intro clip, played full screen before the first start (app: WorkoutIntroVideo). */
   intro_video_url?: string | null;
+  /** Custom card/hero picture. NULL = the app's automatic first-exercise thumbnail. */
+  cover_image_url?: string | null;
   /** Creator code (e.g. 'AMARA'): only members who redeemed it see the workout. NULL = everyone. */
   required_code?: string | null;
   origin: string;
