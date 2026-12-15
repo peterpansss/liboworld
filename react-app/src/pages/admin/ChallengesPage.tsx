@@ -128,6 +128,10 @@ type FormState = {
   is_active: boolean;
   sort_order: string;
   image_url: string;
+  required_code: string; // '' = everyone
+  // False when the list RPC did not return required_code (older database): then a
+  // save must not write the field, or it would wipe a code the form never saw.
+  code_known: boolean;
 };
 
 const EMPTY_FORM: FormState = {
@@ -151,6 +155,8 @@ const EMPTY_FORM: FormState = {
   is_active: true,
   sort_order: '0',
   image_url: '',
+  required_code: '',
+  code_known: true,
 };
 
 function rowToForm(row: MoneyChallenge): FormState {
@@ -170,6 +176,8 @@ function rowToForm(row: MoneyChallenge): FormState {
     is_active: row.is_active,
     sort_order: String(row.sort_order),
     image_url: row.image_url ?? '',
+    required_code: row.required_code ?? '',
+    code_known: 'required_code' in row,
   };
 }
 
@@ -205,6 +213,7 @@ function formToInput(f: FormState): MoneyChallengeInput {
     is_active: f.is_active,
     sort_order: Number(f.sort_order) || 0,
     image_url: f.image_url.trim() || null,
+    ...(f.code_known ? { required_code: f.required_code.trim().toUpperCase() || null } : {}),
   };
 }
 
@@ -834,6 +843,23 @@ export function ChallengesPage() {
               </Select>
             </Field>
           </div>
+
+          <Field
+            label="Creator code (optional)"
+            hint={
+              form.code_known
+                ? 'e.g. AMARA. Only members who redeemed this code see the challenge, and it stays off the normal challenge lists. Blank = everyone.'
+                : 'Unavailable until the database update for creator codes is applied.'
+            }
+          >
+            <TextInput
+              type="text"
+              placeholder="No code"
+              value={form.required_code}
+              disabled={!form.code_known}
+              onChange={(e) => setForm((f) => ({ ...f, required_code: e.target.value.toUpperCase() }))}
+            />
+          </Field>
 
           <Field
             label="Hero image (optional)"
