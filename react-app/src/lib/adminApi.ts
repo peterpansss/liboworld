@@ -898,6 +898,44 @@ export async function deleteWorkoutOverride_unsafe(id: string) {
   if (!r.ok) throw new Error(r.error ?? 'delete_failed');
 }
 
+/**
+ * Creator intro clip for a workout (admin Workouts → Creator box). Public bucket
+ * `workout-intros` (supabase-migration-admin-creator-fields.sql); the media-worker
+ * webhook ignores it, so the file is served exactly as uploaded — edit it first
+ * (1080×1920, H.264, voice loud enough). Fresh UUID per upload, so a replacement
+ * gets a new URL and no cache serves the old clip.
+ */
+export async function uploadWorkoutIntroVideo(file: File): Promise<string> {
+  assertValidUpload(file, { kind: 'video', maxBytes: MAX_VIDEO_BYTES });
+  const path = `${crypto.randomUUID()}.mp4`;
+  const { error } = await supabase.storage.from('workout-intros').upload(path, file, {
+    upsert: false,
+    contentType: 'video/mp4',
+    cacheControl: IMMUTABLE_UPLOAD_CACHE_CONTROL,
+  });
+  if (error) throw error;
+  const { data } = supabase.storage.from('workout-intros').getPublicUrl(path);
+  return data.publicUrl;
+}
+
+/**
+ * Custom workout cover (admin Workouts → Creator box). Public bucket `workout-covers`;
+ * resized/re-encoded like giveaway images. Fresh UUID per upload.
+ */
+export async function uploadWorkoutCover(file: File): Promise<string> {
+  assertValidUpload(file, { kind: 'image', maxBytes: MAX_IMAGE_BYTES });
+  const resized = await resizeForUpload(file);
+  const path = `${crypto.randomUUID()}.jpg`;
+  const { error } = await supabase.storage.from('workout-covers').upload(path, resized, {
+    upsert: false,
+    contentType: resized.type === 'image/gif' ? 'image/jpeg' : resized.type,
+    cacheControl: IMMUTABLE_UPLOAD_CACHE_CONTROL,
+  });
+  if (error) throw error;
+  const { data } = supabase.storage.from('workout-covers').getPublicUrl(path);
+  return data.publicUrl;
+}
+
 export async function uploadExerciseVideo(file: File): Promise<string> {
   // Validate first (size, MIME allowlist incl. video/quicktime).
   assertValidUpload(file, { kind: 'video', maxBytes: MAX_VIDEO_BYTES });
@@ -1063,6 +1101,12 @@ export type WorkoutRow = {
   name_es?: string | null;
   name_fr?: string | null;
   name_pt?: string | null;
+  /** Creator intro clip, played full screen before the first start (app: WorkoutIntroVideo). */
+  intro_video_url?: string | null;
+  /** Custom card/hero picture. NULL = the app's automatic first-exercise thumbnail. */
+  cover_image_url?: string | null;
+  /** Creator code (e.g. 'AMARA'): only members who redeemed it see the workout. NULL = everyone. */
+  required_code?: string | null;
   origin: string;
   created_at: string;
   updated_at: string;
@@ -1237,6 +1281,8 @@ export type MoneyChallenge = {
   starts_at: string | null;
   ends_at: string | null;
   image_url: string | null;
+  /** Creator code; only members who redeemed it see the challenge. Absent if the list RPC predates it. */
+  required_code?: string | null;
   current_active: number;
   total_ever: number;
   created_at: string;
@@ -1260,6 +1306,7 @@ export type MoneyChallengeInput = {
   is_active: boolean;
   sort_order: number;
   image_url?: string | null;
+  required_code?: string | null;
 };
 
 export async function listMoneyChallenges(): Promise<MoneyChallenge[]> {

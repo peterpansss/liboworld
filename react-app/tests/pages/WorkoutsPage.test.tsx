@@ -109,8 +109,24 @@ describe('WorkoutsPage', () => {
     listWorkoutsMock.mockResolvedValue([row('wo-1', 'published'), row('wo-2', 'draft'), row('wo-3', 'published')]);
     render(<WorkoutsPage />);
     await waitFor(() =>
-      expect(screen.getByText(/2 workouts · 2 published · 1 draft · 0 with overrides/)).toBeInTheDocument(),
+      // wo-3 exists only in the database (not in workouts.json) and is listed too.
+      expect(screen.getByText(/3 workouts · 2 published · 1 draft · 0 with overrides/)).toBeInTheDocument(),
     );
+  });
+
+  it('lists database-only workouts (e.g. code-locked creator workouts) with their code', async () => {
+    listWorkoutOverridesMock.mockResolvedValue([]);
+    listWorkoutsMock.mockResolvedValue([
+      {
+        id: 'wk_creator_only', slug: 'wk_creator_only', name: 'Creator Only Workout', cat: 'Gym',
+        subcat: null, dur: 40, diff: 'intermediate', emoji: '', warmup: [], main: [], cooldown: [],
+        status: 'published', origin: 'admin', required_code: 'AMARA',
+        created_at: '2025-01-01', updated_at: '2025-01-01',
+      },
+    ]);
+    render(<WorkoutsPage />);
+    await waitFor(() => expect(screen.getByText('Creator Only Workout')).toBeInTheDocument());
+    expect(screen.getAllByText('AMARA').length).toBeGreaterThan(0);
   });
 
   it('renders Edited chip for workouts with overrides + applies the patch', async () => {

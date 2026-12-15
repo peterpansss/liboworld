@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import {
   listWorkoutOverrides,
   replaceWorkoutOverride,
@@ -7,6 +7,8 @@ import {
   deleteWorkoutOverrideWithReauth as deleteWorkoutOverride,
   createWorkout,
   updateWorkout,
+  uploadWorkoutIntroVideo,
+  uploadWorkoutCover,
   deleteWorkoutWithReauth as deleteWorkout,
   listWorkouts,
   listExercises,
@@ -23,6 +25,7 @@ import { Modal } from '../../components/admin/Modal';
 import { StatusChip } from '../../components/admin/StatusChip';
 import { colors } from '../../theme';
 import { exerciseNameKey } from '../../utils/exerciseNameFormat';
+import { safeUrl } from '../../utils/safeUrl';
 
 // ── Types ────────────────────────────────────────────────────────────────
 
@@ -477,15 +480,50 @@ export function WorkoutsPage() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
+  // Workouts that exist only in the database (created in admin or by SQL, e.g. the
+  // code-locked creator workouts) are not in the bundled /workouts.json, so without
+  // this they never appeared in the list and could not be edited here.
+  const allBaseWorkouts = useMemo<Workout[]>(() => {
+    const known = new Set(baseWorkouts.map((w) => w.id));
+    const dbOnly = canonicalWorkouts
+      .filter((r) => !known.has(r.id) && !known.has(r.slug))
+      .map<Workout>((r) => ({
+        id: r.id,
+        name: r.name,
+        cat: r.cat ?? '',
+        subcat: r.subcat ?? '',
+        dur: r.dur ?? 0,
+        diff: r.diff ?? '',
+        emoji: r.emoji,
+        warmup: r.warmup ?? [],
+        main: r.main ?? [],
+        cooldown: r.cooldown ?? [],
+      }));
+    return [...baseWorkouts, ...dbOnly];
+  }, [baseWorkouts, canonicalWorkouts]);
+
+  const [codeFilter, setCodeFilter] = useState<string>('all');
+  const creatorCodes = useMemo(
+    () =>
+      Array.from(
+        new Set(canonicalWorkouts.map((r) => r.required_code).filter((c): c is string => !!c)),
+      ).sort(),
+    [canonicalWorkouts],
+  );
+
   // Merged list
   const mergedWorkouts = useMemo<Workout[]>(() => {
-    return baseWorkouts.map((w) => mergeWorkout(w, overrideMap.get(w.id)?.patch));
-  }, [baseWorkouts, overrideMap]);
+    return allBaseWorkouts.map((w) => mergeWorkout(w, overrideMap.get(w.id)?.patch));
+  }, [allBaseWorkouts, overrideMap]);
 
   // Filtered
   const filtered = useMemo(() => {
     return mergedWorkouts.filter((w) => {
       if (overrideOnly && !overrideMap.has(w.id)) return false;
+      if (codeFilter !== 'all') {
+        const c = findCanonical(w)?.required_code ?? null;
+        if (codeFilter === 'none' ? c !== null : c !== codeFilter) return false;
+      }
       if (catFilter !== 'all' && w.cat !== catFilter) return false;
       if (diffFilter !== 'all' && w.diff !== diffFilter) return false;
       if (durFilter === 'short' && !(w.dur <= 20)) return false;
@@ -497,11 +535,12 @@ export function WorkoutsPage() {
       }
       return true;
     });
-  }, [mergedWorkouts, overrideMap, catFilter, diffFilter, durFilter, overrideOnly, debouncedSearch]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [mergedWorkouts, overrideMap, catFilter, diffFilter, durFilter, overrideOnly, debouncedSearch, codeFilter, canonicalByKey]);
 
   const editingBase = useMemo(
-    () => (editingId ? baseWorkouts.find((w) => w.id === editingId) ?? null : null),
-    [editingId, baseWorkouts]
+    () => (editingId ? allBaseWorkouts.find((w) => w.id === editingId) ?? null : null),
+    [editingId, allBaseWorkouts]
   );
 
   const editingMerged = useMemo(
@@ -578,6 +617,30 @@ export function WorkoutsPage() {
       },
       sort: (a, b) =>
         (findCanonical(a)?.status ?? '').localeCompare(findCanonical(b)?.status ?? ''),
+    },
+    {
+      key: 'code',
+      header: 'Code',
+      width: 90,
+      render: (r) => {
+        const c = findCanonical(r)?.required_code;
+        return c ? (
+          <span
+            style={{
+              fontSize: 11,
+              fontWeight: 700,
+              padding: '3px 8px',
+              borderRadius: 8,
+              background: colors.accentDim,
+              color: colors.accent,
+            }}
+          >
+            {c}
+          </span>
+        ) : (
+          <span style={{ color: colors.dim }}>-</span>
+        );
+      },
     },
     {
       key: 'override',
@@ -677,7 +740,7 @@ export function WorkoutsPage() {
             Workouts
           </h1>
           <div style={{ marginTop: 6, color: colors.muted, fontSize: 13 }}>
-            {baseWorkouts.length} workouts · {publishedCount} published · {draftCount} draft · {overrideCount} with overrides
+            {allBaseWorkouts.length} workouts · {publishedCount} published · {draftCount} draft · {overrideCount} with overrides
           </div>
         </div>
         <div style={{ display: 'flex', gap: 8 }}>
@@ -738,6 +801,15 @@ export function WorkoutsPage() {
           <option value="short">≤ 20 min</option>
           <option value="medium">20–45 min</option>
           <option value="long">&gt; 45 min</option>
+        </Select>
+        <Select value={codeFilter} onChange={(e) => setCodeFilter(e.target.value)}>
+          <option value="all">Any code</option>
+          <option value="none">No code (everyone)</option>
+          {creatorCodes.map((c) => (
+            <option key={c} value={c}>
+              Code {c}
+            </option>
+          ))}
         </Select>
         <label
           style={{
@@ -1019,6 +1091,14 @@ function EditWorkoutModal({
   // Translated names — canonical columns, so (like free_tier) they save through
   // updateWorkout, never into the override patch. '' clears back to English.
   const [names, setNames] = useState<NameTranslations>(() => namesFrom(canonical));
+  // Creator box — canonical columns, saved through updateWorkout like free_tier.
+  const [code, setCode] = useState<string>(canonical?.required_code ?? '');
+  const [introUrl, setIntroUrl] = useState<string>(canonical?.intro_video_url ?? '');
+  const [uploadingIntro, setUploadingIntro] = useState(false);
+  const introInputRef = useRef<HTMLInputElement | null>(null);
+  const [coverUrl, setCoverUrl] = useState<string>(canonical?.cover_image_url ?? '');
+  const [uploadingCover, setUploadingCover] = useState(false);
+  const coverInputRef = useRef<HTMLInputElement | null>(null);
   const [saving, setSaving] = useState(false);
   const [err, setErr] = useState<string | null>(null);
 
@@ -1028,6 +1108,9 @@ function EditWorkoutModal({
     setStatus(canonical?.status ?? 'published');
     setFreeTier(canonical?.free_tier ?? false);
     setNames(namesFrom(canonical));
+    setCode(canonical?.required_code ?? '');
+    setIntroUrl(canonical?.intro_video_url ?? '');
+    setCoverUrl(canonical?.cover_image_url ?? '');
     setErr(null);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [initial.id]);
@@ -1054,17 +1137,26 @@ function EditWorkoutModal({
         }
       }
       const namesChanged = Object.keys(namePatch).length > 0;
+      const codeClean = code.trim().toUpperCase();
+      const codeChanged = canonical !== null && codeClean !== (canonical.required_code ?? '');
+      const introClean = introUrl.trim();
+      const introChanged = canonical !== null && introClean !== (canonical.intro_video_url ?? '');
+      const coverClean = coverUrl.trim();
+      const coverChanged = canonical !== null && coverClean !== (canonical.cover_image_url ?? '');
 
       if (overrideHasChanges) {
         await replaceWorkoutOverride(base.id, diff);
       }
       // One call for both canonical fields — two sequential updateWorkout
       // calls would leave the row half-saved if the second failed.
-      if ((statusChanged || freeTierChanged || namesChanged) && canonical) {
+      if ((statusChanged || freeTierChanged || namesChanged || codeChanged || introChanged || coverChanged) && canonical) {
         const res = await updateWorkout(canonical.id, {
           ...(statusChanged ? { status } : {}),
           ...(freeTierChanged ? { free_tier: freeTier } : {}),
           ...namePatch,
+          ...(codeChanged ? { required_code: codeClean || null } : {}),
+          ...(introChanged ? { intro_video_url: introClean || null } : {}),
+          ...(coverChanged ? { cover_image_url: coverClean || null } : {}),
         });
         if (!res.ok) {
           setErr(res.error ?? 'Update failed');
@@ -1088,6 +1180,32 @@ function EditWorkoutModal({
       setErr(errMessage(e));
     } finally {
       setSaving(false);
+    }
+  };
+
+  const handleIntroUpload = async (file: File) => {
+    setUploadingIntro(true);
+    setErr(null);
+    try {
+      setIntroUrl(await uploadWorkoutIntroVideo(file));
+    } catch (e) {
+      setErr(errMessage(e));
+    } finally {
+      setUploadingIntro(false);
+      if (introInputRef.current) introInputRef.current.value = '';
+    }
+  };
+
+  const handleCoverUpload = async (file: File) => {
+    setUploadingCover(true);
+    setErr(null);
+    try {
+      setCoverUrl(await uploadWorkoutCover(file));
+    } catch (e) {
+      setErr(errMessage(e));
+    } finally {
+      setUploadingCover(false);
+      if (coverInputRef.current) coverInputRef.current.value = '';
     }
   };
 
@@ -1239,6 +1357,199 @@ function EditWorkoutModal({
         ))}
       </div>
 
+      {/* Creator box: code lock + intro video (canonical columns) */}
+      <div
+        style={{
+          border: `1px solid ${colors.border}`,
+          borderRadius: 12,
+          padding: 14,
+          margin: '4px 0 16px',
+          background: colors.bg2,
+        }}
+      >
+        <div style={{ ...BARLOW, fontSize: 15, marginBottom: 10 }}>Creator</div>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(12, 1fr)', gap: 12 }}>
+          <div style={{ gridColumn: 'span 4' }}>
+            <Field
+              label="Code"
+              hint={
+                canonical
+                  ? 'e.g. AMARA. Only members who redeemed this code see the workout. Blank = everyone.'
+                  : 'Bundled-only. Save another change first to make it editable.'
+              }
+            >
+              <TextInput
+                value={code}
+                placeholder="No code"
+                disabled={!canonical}
+                onChange={(e) => setCode(e.target.value.toUpperCase())}
+              />
+            </Field>
+          </div>
+          <div style={{ gridColumn: 'span 8' }}>
+            <Field
+              label="Intro video"
+              hint="Plays full screen once per phone before the first start. Upload the finished edit (1080×1920 MP4, voice loud enough): it is shown exactly as uploaded."
+            >
+              <div style={{ display: 'flex', alignItems: 'flex-start', gap: 12 }}>
+                {safeUrl(introUrl) ? (
+                  <video
+                    src={safeUrl(introUrl) as string}
+                    controls
+                    preload="metadata"
+                    style={{
+                      width: 90,
+                      height: 160,
+                      borderRadius: 10,
+                      objectFit: 'cover',
+                      background: colors.bg3,
+                      border: `1px solid ${colors.border}`,
+                    }}
+                  />
+                ) : (
+                  <div
+                    style={{
+                      width: 90,
+                      height: 160,
+                      borderRadius: 10,
+                      background: colors.bg3,
+                      border: `1px solid ${colors.border}`,
+                      display: 'flex',
+                      alignItems: 'center',
+                      justifyContent: 'center',
+                      color: colors.muted,
+                      fontSize: 11,
+                    }}
+                  >
+                    No intro
+                  </div>
+                )}
+                <div style={{ flex: 1 }}>
+                  <TextInput
+                    type="text"
+                    placeholder="https://… (or upload)"
+                    value={introUrl}
+                    disabled={!canonical}
+                    onChange={(e) => setIntroUrl(e.target.value)}
+                  />
+                  <div style={{ display: 'flex', gap: 8, marginTop: 8 }}>
+                    <input
+                      ref={introInputRef}
+                      type="file"
+                      accept="video/mp4,video/quicktime"
+                      style={{ display: 'none' }}
+                      onChange={(e) => {
+                        const f = e.target.files?.[0];
+                        if (f) void handleIntroUpload(f);
+                      }}
+                    />
+                    <Button
+                      type="button"
+                      variant="secondary"
+                      onClick={() => introInputRef.current?.click()}
+                      disabled={!canonical || uploadingIntro}
+                    >
+                      {uploadingIntro ? 'Uploading…' : 'Upload video'}
+                    </Button>
+                    {introUrl && (
+                      <Button
+                        type="button"
+                        variant="ghost"
+                        onClick={() => setIntroUrl('')}
+                        disabled={uploadingIntro}
+                      >
+                        Remove
+                      </Button>
+                    )}
+                  </div>
+                </div>
+              </div>
+            </Field>
+          </div>
+          <div style={{ gridColumn: 'span 12' }}>
+            <Field
+              label="Cover image"
+              hint="Shows on the workout card and at the top of the workout page in the app. Real photo, landscape works best (subject in the middle). Blank = automatic picture from the first exercise."
+            >
+              <div style={{ display: 'flex', alignItems: 'flex-start', gap: 12 }}>
+                {safeUrl(coverUrl) ? (
+                  <img
+                    src={safeUrl(coverUrl) as string}
+                    alt="cover preview"
+                    style={{
+                      width: 160,
+                      height: 120,
+                      borderRadius: 10,
+                      objectFit: 'cover',
+                      background: colors.bg3,
+                      border: `1px solid ${colors.border}`,
+                    }}
+                  />
+                ) : (
+                  <div
+                    style={{
+                      width: 160,
+                      height: 120,
+                      borderRadius: 10,
+                      background: colors.bg3,
+                      border: `1px solid ${colors.border}`,
+                      display: 'flex',
+                      alignItems: 'center',
+                      justifyContent: 'center',
+                      color: colors.muted,
+                      fontSize: 11,
+                      textAlign: 'center',
+                      padding: 8,
+                    }}
+                  >
+                    Automatic (first exercise)
+                  </div>
+                )}
+                <div style={{ flex: 1 }}>
+                  <TextInput
+                    type="text"
+                    placeholder="https://… (or upload)"
+                    value={coverUrl}
+                    disabled={!canonical}
+                    onChange={(e) => setCoverUrl(e.target.value)}
+                  />
+                  <div style={{ display: 'flex', gap: 8, marginTop: 8 }}>
+                    <input
+                      ref={coverInputRef}
+                      type="file"
+                      accept="image/png,image/jpeg,image/jpg,image/webp"
+                      style={{ display: 'none' }}
+                      onChange={(e) => {
+                        const f = e.target.files?.[0];
+                        if (f) void handleCoverUpload(f);
+                      }}
+                    />
+                    <Button
+                      type="button"
+                      variant="secondary"
+                      onClick={() => coverInputRef.current?.click()}
+                      disabled={!canonical || uploadingCover}
+                    >
+                      {uploadingCover ? 'Uploading…' : 'Upload image'}
+                    </Button>
+                    {coverUrl && (
+                      <Button
+                        type="button"
+                        variant="ghost"
+                        onClick={() => setCoverUrl('')}
+                        disabled={uploadingCover}
+                      >
+                        Use automatic
+                      </Button>
+                    )}
+                  </div>
+                </div>
+              </div>
+            </Field>
+          </div>
+        </div>
+      </div>
+
       {/* Phase sections */}
       <PhaseSection
         label="Warmup"
@@ -1278,7 +1589,7 @@ function EditWorkoutModal({
             Clear override
           </Button>
         )}
-        <Button variant="primary" onClick={save} disabled={saving}>
+        <Button variant="primary" onClick={save} disabled={saving || uploadingIntro || uploadingCover}>
           {saving ? 'Saving…' : 'Save'}
         </Button>
       </div>
