@@ -340,6 +340,22 @@ export async function fetchUserCodes(userId: string): Promise<AdminUserCodes> {
   return (data ?? { referral: null, gift: null, store_offer: null }) as AdminUserCodes;
 }
 
+/** A member's entry on the paid cash challenge exceptions list. */
+export interface CashChallengeAccess {
+  /** On the exceptions list (cash_challenge_paid_overrides). */
+  allowed: boolean;
+  reason: string | null;
+  created_at: string | null;
+  /** What the challenge gate answers right now: a live, paid Premium/Elite OR a live one plus the exception. */
+  can_enter: boolean;
+}
+
+export async function fetchCashChallengeAccess(userId: string): Promise<CashChallengeAccess> {
+  const { data, error } = await supabase.rpc('admin_get_cash_challenge_access', { p_user_id: userId });
+  if (error) throw error;
+  return data as CashChallengeAccess;
+}
+
 export async function fetchUserTopWorkouts(userId: string, limit = 5): Promise<TopWorkoutRow[]> {
   const { data, error } = await supabase.rpc('admin_user_top_workouts', {
     p_user_id: userId,
@@ -407,6 +423,17 @@ export async function setSubscriptionTier_unsafe(userId: string, tier: 'free' | 
     p_user_id: userId,
     p_tier: tier,
     p_expires_at: expiresAt ?? null,
+  });
+  if (error) throw error;
+  if (!(data as { ok: boolean }).ok) throw new Error((data as { error: string }).error);
+}
+
+/** UNGATED — see {@link grantTickets_unsafe} comment. Use {@link setCashChallengeAccessWithReauth} from UI. */
+export async function setCashChallengeAccess_unsafe(userId: string, allowed: boolean, reason?: string) {
+  const { data, error } = await supabase.rpc('admin_set_cash_challenge_access', {
+    p_user_id: userId,
+    p_allowed: allowed,
+    p_reason: reason ?? null,
   });
   if (error) throw error;
   if (!(data as { ok: boolean }).ok) throw new Error((data as { error: string }).error);
@@ -2797,6 +2824,11 @@ export async function setSubscriptionTierWithReauth(
   expiresAt?: string | null,
 ) {
   return withRecentAuth(() => setSubscriptionTier_unsafe(userId, tier, expiresAt));
+}
+
+/** Opens (or closes) challenges that pay real money, so it is challenged like the other grants. */
+export async function setCashChallengeAccessWithReauth(userId: string, allowed: boolean, reason?: string) {
+  return withRecentAuth(() => setCashChallengeAccess_unsafe(userId, allowed, reason));
 }
 
 export async function setUserAdminFlagWithReauth(userId: string, isAdmin: boolean) {
