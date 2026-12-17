@@ -50,6 +50,7 @@ vi.mock('../../src/lib/adminApi', () => {
   const adjustPointsSpy = vi.fn(async () => {});
   const setSubscriptionTierSpy = vi.fn(async () => {});
   const setUserAdminFlagSpy = vi.fn(async () => {});
+  const setCashChallengeAccessSpy = vi.fn(async (..._args: unknown[]) => {});
 
   const grantTicketsWithReauthSpy = vi.fn(async (...args: unknown[]) => {
     await requireRecentAuthSpy();
@@ -72,6 +73,12 @@ vi.mock('../../src/lib/adminApi', () => {
     listUsers: vi.fn(async () => [USER_FIXTURE]),
     fetchUserTopWorkouts: vi.fn(async () => []),
     fetchUserCodes: vi.fn(async () => ({ referral: null, gift: null, store_offer: null })),
+    fetchCashChallengeAccess: vi.fn(async () => ({ allowed: false, reason: null, created_at: null, can_enter: false })),
+    setCashChallengeAccess_unsafe: setCashChallengeAccessSpy,
+    setCashChallengeAccessWithReauth: vi.fn(async (...args: unknown[]) => {
+      await requireRecentAuthSpy();
+      return setCashChallengeAccessSpy(...args);
+    }),
     fetchUserRecentWorkouts: vi.fn(async () => []),
     fetchUserPointsLedger: vi.fn(async () => []),
     fetchLeaderboard: vi.fn(async () => []),
@@ -100,6 +107,8 @@ const mocked = adminApi as unknown as {
   fetchUserRecentWorkouts: ReturnType<typeof vi.fn>;
   fetchUserPointsLedger: ReturnType<typeof vi.fn>;
   fetchLeaderboard: ReturnType<typeof vi.fn>;
+  fetchCashChallengeAccess: ReturnType<typeof vi.fn>;
+  setCashChallengeAccess_unsafe: ReturnType<typeof vi.fn>;
   grantTickets: ReturnType<typeof vi.fn>;
   adjustPoints: ReturnType<typeof vi.fn>;
   setSubscriptionTier: ReturnType<typeof vi.fn>;
@@ -414,5 +423,51 @@ describe('UsersPage - time-limited tier grants', () => {
     });
     await waitFor(() => expect(mocked.setSubscriptionTierWithReauth).toHaveBeenCalledTimes(1));
     expect(mocked.setSubscriptionTierWithReauth).toHaveBeenCalledWith('u_alice', 'free', null);
+  });
+});
+
+describe('UsersPage - cash challenge access', () => {
+  const OFF = { allowed: false, reason: null, created_at: null, can_enter: false };
+  const ON = { allowed: true, reason: 'Giveaway winner', created_at: '2026-12-17T18:00:00Z', can_enter: true };
+
+  beforeEach(() => {
+    mocked.setCashChallengeAccess_unsafe.mockClear();
+    mocked.fetchCashChallengeAccess.mockReset();
+    mocked.fetchCashChallengeAccess.mockResolvedValue(OFF);
+  });
+
+  it('needs a reason, goes through re-auth, then shows the new state', async () => {
+    mocked.fetchCashChallengeAccess.mockResolvedValueOnce(OFF).mockResolvedValue(ON);
+    await openUserModal();
+    const button = await screen.findByRole('button', { name: 'Allow cash challenges' });
+    expect(button).toBeDisabled();
+    fireEvent.change(screen.getByLabelText('Why (required)'), { target: { value: ' Giveaway winner ' } });
+    expect(button).toBeEnabled();
+    fireEvent.click(button);
+    await waitFor(() =>
+      expect(mocked.setCashChallengeAccess_unsafe).toHaveBeenCalledWith('u_alice', true, 'Giveaway winner'));
+    expect(mocked.requireRecentAuth).toHaveBeenCalled();
+    expect(await screen.findByRole('button', { name: 'Remove access' })).toBeInTheDocument();
+  });
+
+  it('removes access', async () => {
+    mocked.fetchCashChallengeAccess.mockResolvedValue(ON);
+    await openUserModal();
+    fireEvent.click(await screen.findByRole('button', { name: 'Remove access' }));
+    await waitFor(() =>
+      expect(mocked.setCashChallengeAccess_unsafe).toHaveBeenCalledWith('u_alice', false, undefined));
+  });
+
+  it('warns when the exception has no effect without an active membership', async () => {
+    mocked.fetchCashChallengeAccess.mockResolvedValue({ ...ON, can_enter: false });
+    await openUserModal();
+    expect(await screen.findByText(/No effect right now/)).toBeInTheDocument();
+  });
+
+  it('offers no button for members who pay themselves', async () => {
+    mocked.fetchCashChallengeAccess.mockResolvedValue({ ...OFF, can_enter: true });
+    await openUserModal();
+    expect(await screen.findByText(/They pay for their membership/)).toBeInTheDocument();
+    expect(screen.queryByRole('button', { name: 'Allow cash challenges' })).toBeNull();
   });
 });

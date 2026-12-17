@@ -14,6 +14,8 @@ import {
   fetchUserTopWorkouts,
   fetchUserCodes,
   type AdminUserCodes,
+  fetchCashChallengeAccess,
+  type CashChallengeAccess,
   fetchUserRecentWorkouts,
   fetchUserPointsLedger,
   // Sensitive ops go through the *WithReauth wrappers so requireRecentAuth()
@@ -23,6 +25,7 @@ import {
   grantTicketsWithReauth as grantTickets,
   adjustPointsWithReauth as adjustPoints,
   setSubscriptionTierWithReauth as setSubscriptionTier,
+  setCashChallengeAccessWithReauth as setCashChallengeAccess,
   setUserAdminFlagWithReauth as setUserAdminFlag,
   deleteUserWithReauth as deleteUser,
   setUserBannedWithReauth as setUserBanned,
@@ -885,6 +888,112 @@ function TierGrantCard({
   );
 }
 
+// ── Cash challenge access card ─────────────────────────────────────────────
+
+/**
+ * The €15 and €50 challenges need a PAID Premium/Elite, so a membership granted
+ * by hand (a giveaway winner's year) is refused. This card puts the member on
+ * the exceptions list, or takes them off it.
+ *
+ * The exception is not a membership: the gate checks the live tier first, so it
+ * does nothing without Premium/Elite and stops by itself when that ends. The
+ * card says so whenever it is the case.
+ *
+ * Loads its own state. The caller keys it on user + tier + expiry, so granting
+ * Premium in the card above remounts it with a fresh answer.
+ */
+function CashChallengeAccessCard({ userId }: { userId: string }) {
+  const [access, setAccess] = useState<CashChallengeAccess | null>(null);
+  const [reason, setReason] = useState('');
+  const [saving, setSaving] = useState(false);
+  const [err, setErr] = useState<string | null>(null);
+
+  useEffect(() => {
+    let cancelled = false;
+    fetchCashChallengeAccess(userId)
+      .then((a) => { if (!cancelled) setAccess(a); })
+      .catch((e: unknown) => { if (!cancelled) setErr(e instanceof Error ? e.message : 'Could not load'); });
+    return () => { cancelled = true; };
+  }, [userId]);
+
+  const save = async (allowed: boolean) => {
+    setSaving(true);
+    setErr(null);
+    try {
+      await setCashChallengeAccess(userId, allowed, allowed ? reason.trim() : undefined);
+      setAccess(await fetchCashChallengeAccess(userId));
+      setReason('');
+    } catch (e) {
+      setErr(e instanceof Error ? e.message : 'Action failed');
+    } finally {
+      setSaving(false);
+    }
+  };
+
+  const paysThemselves = access !== null && !access.allowed && access.can_enter;
+
+  return (
+    <div
+      style={{
+        background: colors.bg3,
+        border: `1px solid ${colors.border}`,
+        borderRadius: 12,
+        padding: 14,
+        marginTop: 16,
+      }}
+    >
+      <div style={{ fontSize: 12, fontWeight: 700, color: colors.muted, textTransform: 'uppercase', letterSpacing: 0.5, marginBottom: 10 }}>
+        Cash challenge access
+      </div>
+
+      {access === null ? (
+        !err && <Muted text="Loading…" />
+      ) : (
+        <>
+          <div style={{ fontSize: 13, color: colors.text, marginBottom: 6 }}>
+            Can enter the €15 and €50 challenges: <strong>{access.can_enter ? 'Yes' : 'No'}</strong>
+          </div>
+          <div style={{ fontSize: 12, color: colors.muted, marginBottom: 12 }}>
+            {access.allowed
+              ? `Allowed by hand on ${formatGrantDate(access.created_at)}: ${access.reason ?? ''}`
+              : paysThemselves
+              ? 'They pay for their membership, so nothing to switch on.'
+              : 'These challenges need a paid Premium or Elite. A membership you granted counts as a gift until you allow it here.'}
+          </div>
+          {access.allowed && !access.can_enter && (
+            <div style={{ fontSize: 12, color: colors.warning, marginBottom: 12 }}>
+              No effect right now: they have no active Premium or Elite. Set the tier first.
+            </div>
+          )}
+
+          {access.allowed ? (
+            <Button variant="danger" onClick={() => void save(false)} disabled={saving}>
+              {saving ? 'Saving…' : 'Remove access'}
+            </Button>
+          ) : paysThemselves ? null : (
+            <>
+              <Field label="Why (required)">
+                <TextInput
+                  aria-label="Why (required)"
+                  placeholder="e.g. Winner of the €2,500 giveaway"
+                  value={reason}
+                  onChange={(e) => setReason(e.target.value)}
+                  disabled={saving}
+                />
+              </Field>
+              <Button variant="primary" onClick={() => void save(true)} disabled={saving || !reason.trim()}>
+                {saving ? 'Saving…' : 'Allow cash challenges'}
+              </Button>
+            </>
+          )}
+        </>
+      )}
+
+      {err && <div style={{ fontSize: 12, color: colors.error, marginTop: 10 }}>{err}</div>}
+    </div>
+  );
+}
+
 // ── User detail modal ──────────────────────────────────────────────────────
 
 function UserDetailModal({
@@ -1249,6 +1358,11 @@ function UserDetailModal({
                 </Button>
               </div>
             </div>
+
+            <CashChallengeAccessCard
+              key={`${user.id}:${user.tier ?? 'free'}:${user.subscription_status ?? ''}:${user.subscription_expires_at ?? ''}`}
+              userId={user.id}
+            />
           </Section>
 
           {/* Cash challenges */}
