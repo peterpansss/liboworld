@@ -542,6 +542,15 @@ function ProductCard({ product, variants, takenSlugs, categories, canUp, canDown
       status, show_price: showPrice, preview_label: label.trim(),
     });
   };
+  /** One-click hide / show / archive in the card header, saved straight away. Waits for unsaved edits so none are lost. */
+  const quickTitle = dirty ? 'Save your changes first' : undefined;
+  const quickStatus = (next: AdminShopProductStatus) => {
+    const ask = next === 'archived' ? `Archive ${product.title}? It disappears from the app and the site. Past orders keep it.`
+      : next === 'preview' ? `Show ${product.title} in the app as a preview? Nobody can order it yet.`
+      : product.status === 'live' ? `Hide ${product.title}? Members will no longer be able to order it.` : null;
+    if (ask && !window.confirm(ask)) return;
+    void save({ status: next });
+  };
   const onUpload = async (files: FileList | null) => {
     setBusy(true); setErr(null);
     try { const urls = await uploadAll(files); await save({ images: [...product.images, ...urls] }); }
@@ -557,7 +566,16 @@ function ProductCard({ product, variants, takenSlugs, categories, canUp, canDown
             /shop/{product.slug} · {liveVariants.length} variants · {totalStock} in stock
           </span>
         </div>
-        <div style={{ display: 'flex', gap: 6 }}>
+        <div style={{ display: 'flex', gap: 6, alignItems: 'center', flexShrink: 0 }}>
+          {(product.status === 'live' || product.status === 'preview') && (
+            <Button variant="secondary" disabled={busy || dirty} title={quickTitle} onClick={() => quickStatus('draft')}>Hide</Button>
+          )}
+          {product.status === 'draft' && (
+            <Button variant="secondary" disabled={busy || dirty} title={quickTitle} onClick={() => quickStatus('preview')}>Show as preview</Button>
+          )}
+          {product.status === 'archived'
+            ? <Button variant="secondary" disabled={busy || dirty} title={quickTitle} onClick={() => quickStatus('draft')}>Restore (stays hidden)</Button>
+            : <Button variant="ghost" disabled={busy || dirty} title={quickTitle} onClick={() => quickStatus('archived')}>Archive</Button>}
           <SmallBtn disabled={!canUp} title="Move up" onClick={() => onMove(-1)}>↑</SmallBtn>
           <SmallBtn disabled={!canDown} title="Move down" onClick={() => onMove(1)}>↓</SmallBtn>
         </div>
