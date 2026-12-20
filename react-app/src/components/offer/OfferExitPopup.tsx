@@ -5,15 +5,15 @@ import HalfPriceModal from './HalfPriceModal';
 import { OFFER_POPUP_KEY, THIRTY_DAYS, isBlockedPath } from './offerPopupRules';
 
 // Noah, 19 Nov evening: on a phone 40 s / 70 % meant most visitors never saw it,
-// and testing it looked broken. Now 13 s or half a page, on every device.
-const DELAY_MS = 13_000; // Noah: "13 seconds is perfect"
+// and testing it looked broken. Now 15 s or half a page, on every device.
+const DELAY_MS = 15_000; // Noah: 13 s, then 2 s later (20 Dec 2026)
 const DESKTOP_MIN_MS = 4_000; // Noah, 19 Nov: 8 s → 6 s → 4 s ("still 2 seconds too long")
 const SCROLL_SHARE = 0.5;
 const EXIT_BAND_PX = 120; // the nav's height: a quick flick reports its last in-page spot
 
 // Site-wide "Before you go: 50% off for 3 months" for an email address (Noah,
 // 20 Dec 2026). It replaced the Blueprint popup of 19 Nov; same triggers:
-// - Every device: after 13 s on the site, or once half a page has been scrolled.
+// - Every device: after 15 s on the site, or once half a page has been scrolled.
 // - Desktop (fine pointer) also: the mouse leaves through the top of the
 //   window, from 4 s on (exit intent usually comes first).
 // - At most once per 30 days per browser and never on pages where it would get
