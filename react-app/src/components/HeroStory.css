@@ -1,0 +1,112 @@
+/* Home hero as an 8 s story. Extends .rh-hero (Landing.css). */
+.relaunch-home .hs {
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  padding-top: 8px;
+  padding-bottom: 32px;
+}
+.hs-text { display: flex; flex-direction: column; align-items: flex-start; min-width: 0; }
+.relaunch-home .hs .rh-hero-h1 { font-size: clamp(56px, 6.4vw, 94px); line-height: 0.9; }
+
+.hs-visual {
+  justify-self: end;
+  width: min(100%, calc((100vh - 120px) * 0.909));
+  min-width: 440px;
+  max-width: 700px;
+}
+/* lighten: the clip is encoded on near-black, the page is #080808. Without it
+   the clip's rectangle can show on good screens. */
+.hs-visual video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1440 / 1584;
+  mix-blend-mode: lighten;
+}
+
+.hs-steps {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  width: 100%;
+  max-width: 470px;
+  margin: 34px 0 28px;
+  padding: 0;
+}
+.hs-steps button {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  text-align: left;
+  font-family: var(--libo-font-display);
+  font-weight: 800;
+  font-size: 20px;
+  line-height: 1;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--libo-muted);
+  transition: color 0.3s;
+}
+.hs-steps .is-active button { color: #fff; }
+.hs-steps button:focus-visible { outline: 2px solid var(--libo-accent); outline-offset: 3px; border-radius: 8px; }
+.hs-bar {
+  display: block;
+  height: 3px;
+  margin-bottom: 10px;
+  border-radius: 100px;
+  overflow: hidden;
+  background: var(--libo-bg-4);
+}
+.hs-bar::after {
+  content: '';
+  display: block;
+  height: 100%;
+  background: var(--libo-accent);
+  transform: scaleX(var(--p, 0));
+  transform-origin: left;
+}
+
+.hs-badges { scroll-margin-top: 88px; }
+.hs-note { margin: 16px 0 0; font-size: 14px; line-height: 1.5; color: var(--libo-muted); }
+.relaunch-home .hs-note a { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+
+/* Stacked: headline, story, steps, badges, note, all in one phone screen. */
+@media (max-width: 900px) {
+  .relaunch-home .hs {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    padding: 12px 20px 24px;
+    text-align: center;
+  }
+  .hs-text { display: contents; }
+  .relaunch-home .hs .rh-hero-h1 {
+    order: 1;
+    font-size: clamp(27px, 9vw, 60px);
+    line-height: 0.98;
+    letter-spacing: -0.01em;
+    text-wrap: balance;
+  }
+  .relaunch-home .hs .rh-hero-h1-line { display: inline; }
+  /* Longer first line: a touch smaller keeps it on one line. */
+  .relaunch-home .hs .rh-hero-h1:is(:lang(es), :lang(pt)) { font-size: clamp(25px, 8vw, 54px); }
+  .hs-visual {
+    order: 2;
+    align-self: center;
+    min-width: 0;
+    width: min(100%, 390px);
+    overflow: hidden;
+  }
+  .hs-visual video { margin: -4% 0 -5%; }
+  .hs-steps { order: 3; position: relative; gap: 10px; max-width: 400px; margin: 0 auto 8px; }
+  .hs-steps button { font-size: clamp(14px, 4.2vw, 17px); }
+  .hs-badges { order: 4; align-self: center; }
+  .hs-note { order: 5; margin-top: 10px; font-size: 13px; }
+}
+@media (min-width: 600px) and (max-width: 900px) {
+  .hs-visual { width: 540px; }
+}

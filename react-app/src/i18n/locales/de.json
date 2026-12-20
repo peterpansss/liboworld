@@ -962,6 +962,14 @@
       "altCenter": "Libo Startbildschirm: aktiver Plan, frag deinen Coach und das heutige Workout",
       "altRight": "Libo Workout-Player: Übungsvideo, Sätze, Gewicht und Wiederholungen"
     },
+    "heroStory": {
+      "film": "Reps filmen",
+      "days": "30 Tage",
+      "paid": "Geld holen",
+      "note": "€5 ist kostenlos dabei. €15 mit Premium, €50 mit Elite.",
+      "rules": "Regeln",
+      "alt": "Ein Handy filmt Liegestütze in der Libo App, der 30-Tage-Kalender füllt sich Tag für Tag und Münzen fliegen heraus"
+    },
     "proof": {
       "exercisesValue": "820+",
       "exercisesLabel": "Übungen",

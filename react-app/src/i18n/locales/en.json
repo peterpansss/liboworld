@@ -962,6 +962,14 @@
       "altCenter": "Libo home screen: active plan, ask your coach and today's workout",
       "altRight": "Libo workout player: exercise demo, sets, weight and reps"
     },
+    "heroStory": {
+      "film": "Film your reps",
+      "days": "30 days",
+      "paid": "Get paid",
+      "note": "€5 is free to join. €15 with Premium, €50 with Elite.",
+      "rules": "Rules",
+      "alt": "A phone films push-ups in the Libo app, the 30-day calendar fills up day by day, and coins fly out"
+    },
     "proof": {
       "exercisesValue": "820+",
       "exercisesLabel": "Exercises",
