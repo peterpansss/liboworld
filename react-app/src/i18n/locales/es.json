@@ -3073,12 +3073,11 @@
   },
   "halfPrice": {
     "eyebrow": "Antes de irte",
-    "title1": "Consigue un",
-    "titleHot": "50 % de descuento",
-    "title2": "durante 3 meses",
+    "title1": "Entrena y gana a",
+    "titleHot": "mitad de precio",
     "badgeTop": "50 % menos",
     "badgeBottom": "3 meses",
-    "body": "Libo Premium a mitad de precio: todos los entrenamientos y planes, 2× puntos y retos con dinero de hasta 15 €.",
+    "body": "Tu entrenamiento tiene recompensa. Con Premium tienes:",
     "label": "Correo electrónico",
     "placeholder": "tu@email.com",
     "cta": "Quiero mi oferta",
@@ -3087,7 +3086,7 @@
     "consent": "Al continuar aceptas recibir emails de Libo sobre recompensas, sorteos y ofertas. Date de baja cuando quieras.",
     "privacy": "Política de privacidad",
     "close": "Cerrar",
-    "photoAlt": "Noah de Libo marcando bíceps con dos amigos",
+    "photoAlt": "Noah de Libo y un amigo delante de la Sagrada Familia en Barcelona",
     "sentTitle": "Revisa tu correo",
     "sentBody": "Hemos enviado un enlace a {{email}}. Toca el botón del email para conseguir tu 50 %.",
     "sentHint": "¿No lo ves? Mira en la carpeta de spam.",
@@ -3108,7 +3107,11 @@
       "retry": "Reintentar",
       "again": "Pedir otro enlace",
       "qr": "Escanea con la cámara del móvil"
-    }
+    },
+    "perk1": "2× puntos en cada entreno, para tarjetas regalo, dinero o ropa de Libo",
+    "perk2": "15 € en efectivo si completas el reto Premium de 30 días",
+    "perk3": "3 participaciones en cada sorteo en vez de 1",
+    "rules": "Ver las reglas"
   },
   "blueprintApp": {
     "eyebrow": "Gratis en la app de Libo",

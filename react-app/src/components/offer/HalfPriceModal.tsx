@@ -8,7 +8,7 @@ import { trackLead } from '../../lib/consent';
 import { requestOffer } from '../../lib/emailOffer';
 import './HalfPrice.css';
 
-// "Before you go: get 50% off for 3 months" for an email address (Noah, 20 Dec
+// "Before you go: train and earn for half the price" (50% off for 3 months) for an email address (Noah, 20 Dec
 // 2026). The address only joins the list once the link in the email is tapped
 // (pages/Offer.tsx), so the sentence under the button and the email carry the
 // same consent. The renewal price stays next to the button on purpose.
@@ -72,7 +72,7 @@ export default function HalfPriceModal({ open, onClose }: Props) {
           <span aria-hidden="true">×</span>
         </button>
         <div className="hp-photo">
-          <img src="/offer/half-price-noah-v1.webp" alt={t('halfPrice.photoAlt')} width={960} height={735} />
+          <img src="/offer/half-price-barcelona-v1.webp" alt={t('halfPrice.photoAlt')} width={900} height={1600} />
           <p className="hp-badge" aria-hidden="true">
             <span>{t('halfPrice.badgeTop')}</span>
             <small>{t('halfPrice.badgeBottom')}</small>
@@ -88,9 +88,15 @@ export default function HalfPriceModal({ open, onClose }: Props) {
           <form className="hp-body" onSubmit={submit} noValidate>
             <p className="hp-eyebrow">{t('halfPrice.eyebrow')}</p>
             <h2 id="hp-title" className="hp-title">
-              {t('halfPrice.title1')} <em>{t('halfPrice.titleHot')}</em> {t('halfPrice.title2')}
+              {t('halfPrice.title1')} <em>{t('halfPrice.titleHot')}</em>
             </h2>
             <p className="hp-text">{t('halfPrice.body')}</p>
+            <ul className="hp-perks">
+              <li>{t('halfPrice.perk1')}</li>
+              {/* A cash amount always carries its condition and the rules. */}
+              <li>{t('halfPrice.perk2')}. <Link to="/rules" onClick={onClose}>{t('halfPrice.rules')}</Link></li>
+              <li>{t('halfPrice.perk3')}</li>
+            </ul>
             <label className="hp-label" htmlFor="hp-email">{t('halfPrice.label')}</label>
             <div className="hp-field">
               <Mail size={20} aria-hidden="true" />

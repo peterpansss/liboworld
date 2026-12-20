@@ -3073,12 +3073,11 @@
   },
   "halfPrice": {
     "eyebrow": "Before you go",
-    "title1": "Get",
-    "titleHot": "50% off",
-    "title2": "for 3 months",
+    "title1": "Train and earn for",
+    "titleHot": "half the price",
     "badgeTop": "50% off",
     "badgeBottom": "3 months",
-    "body": "Libo Premium at half price: every workout and plan, 2× points and cash challenges up to €15.",
+    "body": "Get paid back for training. With Premium you get:",
     "label": "Email address",
     "placeholder": "you@email.com",
     "cta": "Get my offer",
@@ -3087,7 +3086,7 @@
     "consent": "By continuing you agree to get Libo emails about rewards, giveaways and offers. Unsubscribe anytime.",
     "privacy": "Privacy policy",
     "close": "Close",
-    "photoAlt": "Noah from Libo flexing with two friends",
+    "photoAlt": "Noah from Libo and a friend in front of the Sagrada Família in Barcelona",
     "sentTitle": "Check your email",
     "sentBody": "We sent a link to {{email}}. Tap the button in it to get your 50% off.",
     "sentHint": "Nothing there? Look in your spam folder.",
@@ -3108,7 +3107,11 @@
       "retry": "Try again",
       "again": "Get a new link",
       "qr": "Scan with your phone camera"
-    }
+    },
+    "perk1": "2× points on every workout, for gift cards, cash or Libo gear",
+    "perk2": "€15 cash when you finish the 30-day Premium challenge",
+    "perk3": "3 entries in every giveaway instead of 1",
+    "rules": "See the rules"
   },
   "blueprintApp": {
     "eyebrow": "Free in the Libo app",
