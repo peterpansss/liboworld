@@ -33,7 +33,7 @@ export default function Privacy() {
             <div className="legal-label">Legal</div>
             <h1 className="font-display">Privacy Policy</h1>
             <p className="legal-meta">
-              Last updated: <span>13 December 2026</span> &middot; Effective date: <span>27 October 2026</span>
+              Last updated: <span>20 December 2026</span> &middot; Effective date: <span>27 October 2026</span>
             </p>
           </div>
 
@@ -407,6 +407,7 @@ export default function Privacy() {
               <li>Records of cash payouts that were paid, including the payee details that show who was paid</li>
               <li>Purchases made on liboworld.com, including the name, email address and phone number given at checkout, so the payment can still be reconciled</li>
             </ul>
+            <p>If you choose to tell us why you are deleting your account, we keep only the reason you picked and the date, without any link to you.</p>
             <p>Our subscription provider (RevenueCat) keeps its own record of in-app purchases made under your account ID. Support emails and bug reports you sent us remain in our inbox for the period stated in <a href="#p7">Data Retention</a>. Crash reports, which may contain your account ID, expire with our crash-reporting provider's retention period.</p>
             <p><strong>Deleting your account does not cancel a subscription billed by Apple or Google.</strong> Cancel it in your App Store or Google Play subscription settings first.</p>
           </section>
