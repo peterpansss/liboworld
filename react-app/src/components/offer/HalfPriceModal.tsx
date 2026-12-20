@@ -72,7 +72,7 @@ export default function HalfPriceModal({ open, onClose }: Props) {
           <span aria-hidden="true">×</span>
         </button>
         <div className="hp-photo">
-          <img src="/offer/half-price-barcelona-v1.webp" alt={t('halfPrice.photoAlt')} width={900} height={1600} />
+          <img src="/offer/half-price-porto-v1.webp" alt={t('halfPrice.photoAlt')} width={1080} height={1440} />
           <p className="hp-badge" aria-hidden="true">
             <span>{t('halfPrice.badgeTop')}</span>
             <small>{t('halfPrice.badgeBottom')}</small>
