@@ -1,8 +1,8 @@
 import { useCallback, useEffect, useState } from 'react';
 import { useLocation } from 'react-router-dom';
 import { getConsent, onConsentChange } from '../../lib/consent';
-import BlueprintAppModal from './BlueprintAppModal';
-import { BP_POPUP_KEY, THIRTY_DAYS, isBlockedPath } from './blueprintPopupRules';
+import HalfPriceModal from './HalfPriceModal';
+import { OFFER_POPUP_KEY, THIRTY_DAYS, isBlockedPath } from './offerPopupRules';
 
 // Noah, 19 Nov evening: on a phone 40 s / 70 % meant most visitors never saw it,
 // and testing it looked broken. Now 13 s or half a page, on every device.
@@ -11,9 +11,8 @@ const DESKTOP_MIN_MS = 4_000; // Noah, 19 Nov: 8 s → 6 s → 4 s ("still 2 sec
 const SCROLL_SHARE = 0.5;
 const EXIT_BAND_PX = 120; // the nav's height: a quick flick reports its last in-page spot
 
-
-// Site-wide "Before you go: get the free 12-Month Blueprint" (Noah, 19 Nov
-// 2026, after LMCT+'s exit popup, minus their discount, timer and email step).
+// Site-wide "Before you go: 50% off for 3 months" for an email address (Noah,
+// 20 Dec 2026). It replaced the Blueprint popup of 19 Nov; same triggers:
 // - Every device: after 13 s on the site, or once half a page has been scrolled.
 // - Desktop (fine pointer) also: the mouse leaves through the top of the
 //   window, from 4 s on (exit intent usually comes first).
@@ -23,7 +22,7 @@ const EXIT_BAND_PX = 120; // the nav's height: a quick flick reports its last in
 
 function seenRecently(now = Date.now()): boolean {
   try {
-    const at = Number(localStorage.getItem(BP_POPUP_KEY));
+    const at = Number(localStorage.getItem(OFFER_POPUP_KEY));
     return Number.isFinite(at) && at > 0 && now - at < THIRTY_DAYS;
   } catch {
     return false;
@@ -31,10 +30,10 @@ function seenRecently(now = Date.now()): boolean {
 }
 
 function markSeen(): void {
-  try { localStorage.setItem(BP_POPUP_KEY, String(Date.now())); } catch { /* private mode: show once per load */ }
+  try { localStorage.setItem(OFFER_POPUP_KEY, String(Date.now())); } catch { /* private mode: show once per load */ }
 }
 
-export default function BlueprintExitPopup() {
+export default function OfferExitPopup() {
   const { pathname } = useLocation();
   const [open, setOpen] = useState(false);
   const [done, setDone] = useState(() => seenRecently());
@@ -58,11 +57,13 @@ export default function BlueprintExitPopup() {
     });
   }, [pending, done, show]);
 
-  // ?popup=blueprint opens it straight away (to review it), without
+  // ?popup=offer opens it straight away (to review it), without
   // counting as the visitor's once-a-month showing.
   useEffect(() => {
-    if (new URLSearchParams(window.location.search).get('popup') === 'blueprint') setOpen(true);
+    if (new URLSearchParams(window.location.search).get('popup') === 'offer') setOpen(true);
   }, []);
+
+  const close = useCallback(() => setOpen(false), []);
 
   useEffect(() => {
     if (done || isBlockedPath(pathname) || typeof window === 'undefined') return;
@@ -99,5 +100,5 @@ export default function BlueprintExitPopup() {
     return () => cleanups.forEach((c) => c());
   }, [pathname, done, show]);
 
-  return <BlueprintAppModal open={open} onClose={() => setOpen(false)} variant="exit" />;
+  return <HalfPriceModal open={open} onClose={close} />;
 }
