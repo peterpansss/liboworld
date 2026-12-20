@@ -9,6 +9,7 @@ import StoreBadges from '../components/StoreBadges';
 import VideoTestimonials from '../components/VideoTestimonials';
 import HomeEarn from '../components/earn/HomeEarn';
 import HomeAd from '../components/HomeAd';
+import HeroStory from '../components/HeroStory';
 import SiteIntro from '../components/SiteIntro';
 import { Ribbons } from '../components/motion/Motion';
 import { usePopIn } from '../utils/funnelAnimations';
@@ -369,15 +370,12 @@ export default function Landing() {
       <main className="relaunch-home" id="main-content">
 
         {/* ── 1. HERO ─────────────────────────────────────────────── */}
-        <section className="rh-hero">
-          <div className="rh-hero-text">
-            {/* Live now / iOS · Android / Free tier chips removed 18 Nov 2026
-                (Noah): the giveaway bar above the nav carries the news now. */}
-
-            {/* Four display lines on desktop; the two groups collapse to two
-                lines at ≤700px ("FINISH 30 DAYS STRAIGHT." / "WE PAY YOU UP TO
-                €50."). The promise is split so the payout — the accent group —
-                is the half that survives the collapse intact. */}
+        {/* The story replaced the text hero on 20 Dec 2026 (Noah: a visitor
+            should look at what it is, not read what it is). The H1 keeps its
+            two groups: one line each on phones, four display lines on desktop,
+            and the payout is the accent group. */}
+        <HeroStory
+          heading={
             <h1 className="rh-hero-h1">
               <span className="rh-hero-h1-group">
                 <span className="rh-hero-h1-line">
@@ -396,71 +394,8 @@ export default function Landing() {
                 </span>
               </span>
             </h1>
-
-            {/* A waitlist email field until 3 Nov 2026 — six and a half weeks
-                after Libo reached the App Store, the hero was still collecting
-                addresses for a launch that had already happened, and this page
-                carried no App Store link anywhere in it. App Store Connect
-                reported zero downloads from a web referrer for the whole life
-                of the app. The id stays: Pricing.tsx ("Start free"), the site
-                header and storeRedirect's desktop fallback all deep-link to
-                it. It lands on the download now, not a form. Sits right under the H1
-                since 17 Nov 2026 so both badges are visible on arrival (Noah,
-                "like Cal AI"). */}
-            <div id="hero-capture" className="rh-hero-capture-anchor">
-              <StoreBadges className="rh-hero-badges" />
-            </div>
-            {/* Second path for people not ready to download (Noah, 18 Nov
-                2026, Ladder's "Find your plan"): the same lime button as the
-                nav, straight to question 1. */}
-            <Link to="/find-your-plan" state={{ start: true }} className="btn-primary rh-hero-plan" viewTransition>
-              {t('findPlan.intro.start')} <span aria-hidden="true">→</span>
-            </Link>
-
-            <p className="rh-hero-sub">
-              {t('relaunchHome.hero.body', {
-                defaultValue:
-                  'Pick a challenge. Hit your daily reps for 30 days, filmed and verified in the app. Finish and we pay you €5, €15 or €50 in real cash, funded by Libo. No draw, no luck. Miss a day and a freeze token covers you. Entry is free.',
-              })}
-            </p>
-          </div>
-
-          <div className="rh-hero-phones">
-            <img
-              className="rh-phone rh-phone--left"
-              src="/app-screens/challenges.webp?v=1"
-              alt={t('relaunchHome.hero.altLeft', {
-                defaultValue: 'Libo Rewards tab: points, streak and the cash challenges you can join',
-              })}
-              loading="eager"
-              width={600}
-              height={1304}
-            />
-            <img
-              className="rh-phone rh-phone--center"
-              src="/app-screens/home.webp?v=1"
-              alt={t('relaunchHome.hero.altCenter', {
-                defaultValue: "Libo home screen: active plan, ask your coach and today's workout",
-              })}
-              loading="eager"
-              width={600}
-              height={1304}
-            />
-            {/* Current app screens (Noah, 18 Nov 2026): the Aug screen
-                recording (hero-right.mp4) showed the old player and gave way
-                to the current one. */}
-            <img
-              className="rh-phone rh-phone--right"
-              src="/app-screens/player.webp?v=1"
-              alt={t('relaunchHome.hero.altRight', {
-                defaultValue: 'Libo workout player: exercise demo, sets, weight and reps',
-              })}
-              loading="eager"
-              width={600}
-              height={1304}
-            />
-          </div>
-        </section>
+          }
+        />
 
         {/* ── 1b. THE TRAIN AND EARN AD (Noah, 19 Nov 2026) ──────── */}
         <HomeAd />

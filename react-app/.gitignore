@@ -69,6 +69,7 @@ public/mockups/ScreenRecording_*
 *.MP4
 # On macOS (core.ignorecase) *.MP4 also ignores .mp4. Site videos that must ship:
 !public/downloads/blueprint/teasers/*.mp4
+!public/hero-story/*.mp4
 
 # Ad-hoc image versions (with spaces or -2 suffix)
 **/* -2.jpg

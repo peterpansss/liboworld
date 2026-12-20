@@ -28,7 +28,7 @@
   # (18 Nov 2026) The rewards card art lives in "reward-cards", not "rewards":
   # a real dist/rewards/ directory 403'd the /rewards page exactly like
   # /founder above. loops/props/reward-cards are the 3D + card assets.
-  RewriteRule ^(images|assets|videos|fonts|audio|founder-media|funnel-media|loops|props|reward-cards|qr|app-screens)/ - [L,R=404]
+  RewriteRule ^(images|assets|videos|fonts|audio|founder-media|funnel-media|loops|props|reward-cards|qr|app-screens|hero-story)/ - [L,R=404]
 
   # Same guard for the app-link association files (.well-known/). Measured
   # 2026-11-07, before assetlinks.json existed: a request for

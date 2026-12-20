@@ -962,6 +962,14 @@
       "altCenter": "Pantalla de inicio de Libo: plan activo, pregunta a tu coach y el entreno de hoy",
       "altRight": "Reproductor de entrenos de Libo: demo del ejercicio, series, peso y repeticiones"
     },
+    "heroStory": {
+      "film": "Graba reps",
+      "days": "30 días",
+      "paid": "Cobra",
+      "note": "€5 es gratis. €15 con Premium, €50 con Elite.",
+      "rules": "Reglas",
+      "alt": "Un móvil graba flexiones en la app de Libo, el calendario de 30 días se llena día a día y salen monedas"
+    },
     "proof": {
       "exercisesValue": "820+",
       "exercisesLabel": "Ejercicios",

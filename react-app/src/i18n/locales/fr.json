@@ -936,6 +936,14 @@
       "altCenter": "Écran d'accueil Libo : programme actif, demande à ton coach et la séance du jour",
       "altRight": "Lecteur de séance Libo : démo de l'exercice, séries, charge et répétitions"
     },
+    "heroStory": {
+      "film": "Filme tes reps",
+      "days": "30 jours",
+      "paid": "Encaisse",
+      "note": "€5 : gratuit. €15 avec Premium, €50 avec Elite.",
+      "rules": "Règlement",
+      "alt": "Un téléphone filme des pompes dans l’app Libo, le calendrier de 30 jours se remplit jour après jour et des pièces en sortent"
+    },
     "proof": {
       "exercisesValue": "820+",
       "exercisesLabel": "Exercices",
