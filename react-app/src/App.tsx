@@ -66,6 +66,7 @@ import FoundingCheckoutProvider from './components/funnel/FoundingCheckoutProvid
 import CursorFollower from './components/CursorFollower';
 import ConsentBanner from './components/ConsentBanner';
 import OfferExitPopup from './components/offer/OfferExitPopup';
+import TapToPlayVideos from './components/TapToPlayVideos';
 import { initConsent, trackPageView } from './lib/consent';
 import { captureAttribution } from './lib/signupAttribution';
 
@@ -143,6 +144,7 @@ export default function App() {
       <CursorFollower />
       <ConsentBanner />
       <OfferExitPopup />
+      <TapToPlayVideos />
       <FoundingCheckoutProvider>
       <Routes>
         <Route path="/" element={<Landing />} />
