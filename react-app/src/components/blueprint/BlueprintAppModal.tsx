@@ -6,21 +6,19 @@ import { storeUrlWithSource } from '../../utils/storeRedirect';
 import './BlueprintAppModal.css';
 
 // "Get your free Blueprint inside the app" (Noah, 19 Nov 2026). The website
-// no longer hands out the PDF: /blueprint's download buttons and the
-// site-wide "before you go" popup both open this, and the app's Home card
+// no longer hands out the PDF: /blueprint's download buttons
+// open this, and the app's Home card
 // hands it out. Store links carry ct=blueprint so the installs show up as
 // their own source in App Store Connect and Play Console.
 
 type Props = {
   open: boolean;
   onClose: () => void;
-  /** 'exit' = the site-wide before-you-go popup; 'page' = /blueprint buttons. */
-  variant?: 'page' | 'exit';
 };
 
 const CT = 'blueprint';
 
-export default function BlueprintAppModal({ open, onClose, variant = 'page' }: Props) {
+export default function BlueprintAppModal({ open, onClose }: Props) {
   const { t } = useTranslation();
   const closeRef = useRef<HTMLButtonElement>(null);
 
@@ -67,7 +65,7 @@ export default function BlueprintAppModal({ open, onClose, variant = 'page' }: P
         </div>
         <div className="bpm-body">
           <p className="bpm-eyebrow">
-            {variant === 'exit' ? t('blueprintApp.eyebrowExit') : t('blueprintApp.eyebrow')}
+            {t('blueprintApp.eyebrow')}
           </p>
           <h2 id="bpm-title" className="bpm-title">
             {/* Hyphenated words stay on one line ("12-Month", not "12-" / "Month").
