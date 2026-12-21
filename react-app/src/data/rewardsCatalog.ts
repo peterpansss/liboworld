@@ -88,17 +88,26 @@ export const REWARDS_MIN_WORKOUTS = 3;
 export const REWARDS_COOLDOWN_DAYS = 30;
 /** Rewards are delivered within this many days. */
 export const REWARDS_DELIVERY_DAYS = 7;
-/** Points shelf life by plan (canon REWARDS-ECONOMY-RULES §6.3). */
-export const POINTS_EXPIRY_DAYS = { free: 30, premium: 90, elite: 90 } as const; // Elite = Premium (Noah, 19 Nov 2026)
+/**
+ * Points expiry (Noah, 21 Dec 2026): points no longer expire a fixed time after they are earned. A member's whole
+ * balance expires only after this many months with no counted workout; one workout resets the clock. Same for every
+ * plan. Warning email 2 weeks before (opted-in members); the app shows the date in the last 2 weeks. Points that had
+ * already expired before 21 Dec 2026 stay expired. Was 30 days (Free) / 90 days (Premium, Elite) after earning.
+ */
+export const POINTS_INACTIVITY_EXPIRY_MONTHS = 6;
+/** The expiry warning is sent this many weeks before the balance expires. */
+export const POINTS_EXPIRY_WARNING_WEEKS = 2;
 
 /**
- * Item price by tier (Noah, 22 Nov 2026): the most points a member on that plan can hold, i.e. the daily base cap
- * x plan multiplier x points shelf life. Free 500x1x30 = 15,000; Premium 500x2x90 = 90,000; Elite 500x3x90 = 135,000.
+ * Item price by tier (Noah, 22 Nov 2026): the daily base cap x plan multiplier x the old points shelf life in days
+ * (30 Free, 90 Premium and Elite, before the 21 Dec 2026 expiry change). Free 500x1x30 = 15,000;
+ * Premium 500x2x90 = 90,000; Elite 500x3x90 = 135,000. Prices are unchanged by the expiry change.
  */
+const ITEM_PRICE_DAYS: Record<RewardTier, number> = { free: 30, premium: 90, elite: 90 };
 export const ITEM_POINTS_BY_TIER: Record<RewardTier, number> = {
-  free: POINTS_DAILY_BASE_CAP * POINTS_MULTIPLIER.free * POINTS_EXPIRY_DAYS.free,
-  premium: POINTS_DAILY_BASE_CAP * POINTS_MULTIPLIER.premium * POINTS_EXPIRY_DAYS.premium,
-  elite: POINTS_DAILY_BASE_CAP * POINTS_MULTIPLIER.elite * POINTS_EXPIRY_DAYS.elite,
+  free: POINTS_DAILY_BASE_CAP * POINTS_MULTIPLIER.free * ITEM_PRICE_DAYS.free,
+  premium: POINTS_DAILY_BASE_CAP * POINTS_MULTIPLIER.premium * ITEM_PRICE_DAYS.premium,
+  elite: POINTS_DAILY_BASE_CAP * POINTS_MULTIPLIER.elite * ITEM_PRICE_DAYS.elite,
 };
 
 /** Plan names, for copy generated from the tiers (rules page). */

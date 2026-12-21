@@ -2170,7 +2170,7 @@
         "i4": "Everything you log, plus 7 days of trends",
         "i5": "AI coach: 1 text message a day",
         "i6": "The €5 cash challenge: 30 reps a day for 30 days, free to enter",
-        "i7": "Points on every workout, kept {{days}} days, for €5 and €10 gift cards",
+        "i7": "Points on every workout, for €5 and €10 gift cards",
         "i8": "{{count}} giveaway entry per round, +{{loyalty}} for each month you train"
       },
       "training": {
@@ -2204,7 +2204,7 @@
         "i5": "AI coach: 3 messages a day, plus voice notes",
         "i6": "The €15 cash challenge: 50 reps a day for 30 days",
         "i7": "1 freeze token per challenge, +1 you can earn",
-        "i8": "2× points on every workout, kept {{days}} days, plus the €20 gift card",
+        "i8": "2× points on every workout, plus the €20 gift card",
         "i9": "Community events",
         "i10": "{{count}} giveaway entries per round, +{{loyalty}} for each month you train",
         "h6": "Physical rewards up to €{{cap}}",
@@ -2225,7 +2225,7 @@
         "i3": "Elite-only challenges: the €50 cash challenge (100 reps a day for 30 days) and creator challenges",
         "i4": "VIP events",
         "i5": "Early access to new features",
-        "i6": "3× points on every workout, kept {{days}} days",
+        "i6": "3× points on every workout",
         "i7": "{{count}} giveaway entries per round, +{{loyalty}} for each month you train",
         "h6": "Physical rewards of any value",
         "i8": "Physical rewards of any value"
@@ -2523,7 +2523,7 @@
       },
       "streakDays_one": "{{count}} day",
       "streakDays_other": "{{count}} days",
-      "expiry": "Points last {{days}} days",
+      "expiry": "Points only expire after {{months}} months without a workout",
       "rules": "Rewards rules"
     },
     "rewards": {
@@ -2793,7 +2793,7 @@
       "qPointsEarn": "How do I earn points?",
       "aPointsEarn": "Finish a workout, hit a streak milestone, complete a cash challenge day, unlock an achievement or invite a friend who trains. Premium earns 2×, Elite 3×.",
       "qPointsExpire": "Do points expire?",
-      "aPointsExpire": "Yes. Points last 30 days on Free and 90 days on Premium and Elite.",
+      "aPointsExpire": "Only if you stop training. Your points expire only after 6 months without a workout, on every plan. One workout starts the 6 months again and you keep all your points. If you get our emails, we warn you 2 weeks before, and the app shows the date in the last 2 weeks.",
       "qPointsSpend": "What can I spend them on?",
       "aPointsSpend": "Gift cards and cash from €5 (5,000 points). The €20 card and physical rewards are for Premium and Elite members.",
       "qPointsBuy": "Can I buy points?",

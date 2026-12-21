@@ -16,8 +16,9 @@
  *     (50 reps/day), and since 22 Nov 2026 the €50 / 100-rep flagship is paid
  *     Elite ONLY — never list €50 on Premium. Elite also adds Elite-only creator
  *     challenges; never publish an Elite payout here that the server does not run.
- *   - Points: multiplier Free 1× / Premium 2× / Elite 3×; shelf life Free 30 days,
- *     Premium + Elite 90 (data/rewardsCatalog.ts POINTS_EXPIRY_DAYS). Gift cards
+ *   - Points: multiplier Free 1× / Premium 2× / Elite 3×. Since 21 Dec 2026 points expire
+ *     the same way on every plan, after 6 months with no workout
+ *     (data/rewardsCatalog.ts POINTS_INACTIVITY_EXPIRY_MONTHS). Gift cards
  *     €5 / €10 for everyone, €20 for Premium + Elite.
  *   - Physical reward items (Noah, 22 Nov 2026): Premium up to the Premium cap,
  *     Elite any value (cap from ITEM_TIER_VALUE_CAP_EUR in data/rewardsCatalog.ts).
@@ -36,7 +37,7 @@
  *     Never sell a tier on entries: Elite leads with the coach, Elite-only
  *     challenges and VIP events.
  */
-import { ITEM_TIER_VALUE_CAP_EUR, POINTS_EXPIRY_DAYS } from './rewardsCatalog';
+import { ITEM_TIER_VALUE_CAP_EUR, POINTS_INACTIVITY_EXPIRY_MONTHS } from './rewardsCatalog';
 
 // YEARLY_PRICE is the annual TOTAL (per-month equivalent = /12). Premium is
 // shown to users as €10.00/mo billed annually (= €119.99/yr, 50% off €19.99/mo).
@@ -65,7 +66,7 @@ export const TRAINING_AVAILABLE = true;
  * Which rewards level a membership gets. Training is a training-only plan:
  * points, giveaway entries, cash challenges, gift cards and the AI coach all
  * stay at the Free level (canon §3, 8 Dec 2026). Use this to read any
- * rewards table (GIVEAWAY_ENTRIES, POINTS_EXPIRY_DAYS, ...) for a tier.
+ * rewards table (GIVEAWAY_ENTRIES, POINTS_MULTIPLIER, ...) for a tier.
  */
 export type RewardsLevel = 'free' | 'premium' | 'elite';
 export const REWARDS_LEVEL: Record<TierId, RewardsLevel> = {
@@ -128,7 +129,7 @@ export const TIERS: Tier[] = [
       '20 curated workouts',
       'Reps & kg tracking',
       'Basic progress charts',
-      `Rewards program (1× Libo, points last ${POINTS_EXPIRY_DAYS.free} days)`,
+      'Rewards program (1× Libo)',
       'AI coach: 1 message a day',
       // Giveaways are live (membership model, 10-13 Nov 2026) with the free
       // postal route live since 14 Nov; the pricing footnote links the rules.
@@ -181,7 +182,7 @@ export const TIERS: Tier[] = [
       'Custom workout builder',
       'Workout generator',
       'Advanced analytics',
-      `2× Libo, points last ${POINTS_EXPIRY_DAYS.premium} days`,
+      '2× Libo',
       // Weekly boost, live in the app since 26 Nov 2026.
       '+15% weekly boost: train your days, next week earns more',
       'AI coach: 3 messages a day + voice notes',
@@ -216,7 +217,7 @@ export const TIERS: Tier[] = [
       '€50 cash challenge (100 reps/day) + Elite-only creator challenges',
       'VIP events',
       'Early access to new features',
-      `3× Libo, points last ${POINTS_EXPIRY_DAYS.elite} days`,
+      '3× Libo',
       '+20% weekly boost: train your days, next week earns more',
       'Every giveaway: 9 entries, +9 every month you train',
       ELITE_ITEM_LINE,
@@ -300,11 +301,13 @@ export const COMPARISON_GROUPS: Array<{ title: string; rows: ComparisonRow[] }> 
       { label: 'Rewards Libo', free: '1×', training: '1×', premium: '2×', elite: '3×' },
       { label: 'Weekly boost (train your days)', free: false, training: false, premium: '+15%', elite: '+20%' },
       {
-        label: 'Points last',
-        free: `${POINTS_EXPIRY_DAYS.free} days`,
-        training: `${POINTS_EXPIRY_DAYS.free} days`,
-        premium: `${POINTS_EXPIRY_DAYS.premium} days`,
-        elite: `${POINTS_EXPIRY_DAYS.elite} days`,
+        // Same on every plan since 21 Dec 2026: the balance expires only after
+        // this many months with no workout.
+        label: 'Points expire after',
+        free: `${POINTS_INACTIVITY_EXPIRY_MONTHS} months without a workout`,
+        training: `${POINTS_INACTIVITY_EXPIRY_MONTHS} months without a workout`,
+        premium: `${POINTS_INACTIVITY_EXPIRY_MONTHS} months without a workout`,
+        elite: `${POINTS_INACTIVITY_EXPIRY_MONTHS} months without a workout`,
       },
       { label: 'Gift cards', free: '€5 · €10', training: '€5 · €10', premium: '€5 · €10 · €20', elite: '€5 · €10 · €20' },
       {
