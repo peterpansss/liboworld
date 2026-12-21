@@ -251,18 +251,21 @@ export async function fetchDashboardKpis(): Promise<DashboardKpis> {
   try {
     const { data: subs, error: subsError } = await supabase
       .from('subscriptions')
-      .select('tier, status, expires_at, platform, period_type')
+      .select('user_id, tier, status, expires_at, platform, period_type')
       .neq('tier', 'free');
     if (subsError) throw subsError;
     let paying = 0;
     let trial = 0;
     let gifted = 0;
     for (const s of (subs ?? []) as {
+      user_id: string | null;
       status: string | null;
       expires_at: string | null;
       platform: string | null;
       period_type: string | null;
     }[]) {
+      // A deleted account leaves its row behind with no owner: nobody to count.
+      if (s.user_id == null) continue;
       if (!isEntitledSubscription(s.status, s.expires_at)) continue;
       const period = (s.period_type ?? '').toUpperCase();
       if (period === 'TRIAL' || s.status === 'trialing') trial += 1;
@@ -270,7 +273,10 @@ export async function fetchDashboardKpis(): Promise<DashboardKpis> {
         period === 'PROMOTIONAL' ||
         s.platform == null ||
         s.platform === 'admin' ||
-        s.platform === 'rc_promotional'
+        s.platform === 'rc_promotional' ||
+        // A real App Store / Google Play subscription always has an end date;
+        // one without it was granted by hand.
+        s.expires_at == null
       )
         gifted += 1;
       else paying += 1;
