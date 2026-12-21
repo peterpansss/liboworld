@@ -170,6 +170,16 @@ function appleCode(v: string): string | null {
   return t ? t : null;
 }
 
+/** Offer kinds that never come with free days. */
+function noGift(kind: FormState['offer_kind']): boolean {
+  return kind === 'team_trial' || kind === 'creator_50';
+}
+
+/** Offer kinds that use the 2-month store trial (apple_trial_code / team-trial-2m). */
+function usesTrialCode(kind: FormState['offer_kind']): boolean {
+  return kind === 'team_choice' || kind === 'team_trial';
+}
+
 function formToInput(form: FormState): ReferralCodeInput {
   return {
     code: form.code.trim(),
@@ -179,11 +189,12 @@ function formToInput(form: FormState): ReferralCodeInput {
     bonus_points_referrer: Number(form.bonus_points_referrer) || 0,
     boost_multiplier: Number(form.boost_multiplier) || 1,
     boost_days: Number(form.boost_days) || 0,
-    grant_tier: form.gift_tier || null,
-    premium_grant_days: form.gift_tier ? Number(form.gift_days) || 0 : 0,
+    // team_trial and creator_50 never gift free days (the server refuses one).
+    grant_tier: noGift(form.offer_kind) ? null : form.gift_tier || null,
+    premium_grant_days: !noGift(form.offer_kind) && form.gift_tier ? Number(form.gift_days) || 0 : 0,
     offer_kind: form.offer_kind || null,
     // Only the codes the chosen type uses are kept; the others are cleared.
-    apple_trial_code: form.offer_kind === 'team_choice' ? appleCode(form.apple_trial_code) : null,
+    apple_trial_code: usesTrialCode(form.offer_kind) ? appleCode(form.apple_trial_code) : null,
     apple_premium50_code: form.offer_kind === 'creator_50' ? appleCode(form.apple_premium50_code) : null,
     apple_elite50_code: form.offer_kind === 'creator_50' ? appleCode(form.apple_elite50_code) : null,
     max_uses: form.max_uses.trim() ? Number(form.max_uses) : null,
@@ -535,7 +546,7 @@ export function ReferralCodesPage() {
       setFormError('Team or partner codes need a free membership (option 1 of the 2 options).');
       return;
     }
-    if (form.gift_tier) {
+    if (form.gift_tier && !noGift(form.offer_kind)) {
       const giftDays = Number(form.gift_days);
       if (!Number.isInteger(giftDays) || giftDays < 1 || giftDays > 365) {
         setFormError('Free membership days must be between 1 and 365.');
@@ -658,7 +669,11 @@ export function ReferralCodesPage() {
         render: (r) =>
           r.offer_kind ? (
             <span style={{ color: colors.accent, fontSize: 12, fontWeight: 600 }}>
-              {r.offer_kind === 'team_choice' ? 'Team: 2 options' : 'Creator: 50% 1st yr'}
+              {r.offer_kind === 'team_choice'
+                ? 'Team: 2 options'
+                : r.offer_kind === 'team_trial'
+                  ? 'Team: 2-month trial'
+                  : 'Creator: 50% 1st yr'}
             </span>
           ) : (
             <span style={{ color: colors.dim, fontSize: 12 }}>-</span>
@@ -921,7 +936,7 @@ export function ReferralCodesPage() {
             >
               <Select
                 value={form.gift_tier}
-                disabled={form.offer_kind === 'creator_50'}
+                disabled={noGift(form.offer_kind)}
                 onChange={(e) => setForm({ ...form, gift_tier: e.target.value as FormState['gift_tier'] })}
               >
                 <option value="">None</option>
@@ -954,9 +969,11 @@ export function ReferralCodesPage() {
               hint={
                 form.offer_kind === 'team_choice'
                   ? 'Member picks ONE: the free membership above (no card) or a 2-month Premium free trial in the store. Already-paying members see neither.'
-                  : form.offer_kind === 'creator_50'
-                    ? 'Member sees 50% off the first year of Premium yearly and Elite yearly. No free membership is given for this type.'
-                    : 'None = old behaviour (free membership above, if any).'
+                  : form.offer_kind === 'team_trial'
+                    ? 'Member gets the 2-month Premium free trial in the store, nothing else. No free membership is given for this type. Already-paying members do not see it.'
+                    : form.offer_kind === 'creator_50'
+                      ? 'Member sees 50% off the first year of Premium yearly and Elite yearly. No free membership is given for this type.'
+                      : 'None = old behaviour (free membership above, if any).'
               }
             >
               <Select
@@ -970,7 +987,7 @@ export function ReferralCodesPage() {
                           apple_premium50_code: form.apple_premium50_code || `${form.code.trim()}50P`,
                           apple_elite50_code: form.apple_elite50_code || `${form.code.trim()}50E`,
                         }
-                      : offer_kind === 'creator_50'
+                      : noGift(offer_kind)
                         ? { gift_tier: '' as const }
                         : {};
                   setForm({ ...form, offer_kind, ...prefill });
@@ -978,10 +995,11 @@ export function ReferralCodesPage() {
               >
                 <option value="">None</option>
                 <option value="team_choice">Team or partner: 2 options</option>
+                <option value="team_trial">Team or partner: 2-month trial only</option>
                 <option value="creator_50">Creator: 50% first year</option>
               </Select>
             </Field>
-            {form.offer_kind === 'team_choice' && (
+            {usesTrialCode(form.offer_kind) && (
               <Field
                 label="Apple trial code"
                 hint="App Store offer code for the 2-month Premium monthly free trial. Android uses the Play offer tagged team-trial-2m. Blank = iPhone shows the normal monthly plan instead."
