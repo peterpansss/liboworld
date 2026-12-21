@@ -1509,7 +1509,7 @@ export type ReferralCode = {
   apple_offer_code: string | null;
   /** What the app offers after the code (supabase-migration-code-offer-kinds.sql). */
   offer_kind: CodeOfferKind | null;
-  /** team_choice: App Store offer code for the 2-month Premium trial. */
+  /** team_choice / team_trial: App Store offer code for the 2-month Premium trial. */
   apple_trial_code: string | null;
   /** creator_50: App Store offer codes for 50% off the first year. */
   apple_premium50_code: string | null;
@@ -1526,10 +1526,11 @@ export type GiftTier = 'pro' | 'elite';
 
 /**
  * team_choice = member picks ONE: the free days above (no card) or a 2-month
- * store free trial. creator_50 = 50% off the first year of Premium/Elite
- * yearly, never free time. null = legacy behaviour.
+ * store free trial. team_trial = the 2-month store free trial only, no free
+ * days (the server refuses a gift). creator_50 = 50% off the first year of
+ * Premium/Elite yearly, never free time. null = legacy behaviour.
  */
-export type CodeOfferKind = 'team_choice' | 'creator_50';
+export type CodeOfferKind = 'team_choice' | 'team_trial' | 'creator_50';
 
 export type ReferralCodeInput = {
   code: string;
