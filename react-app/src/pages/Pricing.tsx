@@ -53,8 +53,9 @@ import './Pricing.css';
 //     plan, shown between Free and Premium. Every training feature Premium
 //     has; rewards and the AI coach stay at the Free level (REWARDS_LEVEL in
 //     data/tiers.ts). It is never sold on earning, so it is left out of the
-//     loyalty ladder. Until TRAINING_AVAILABLE is true its card and
-//     inclusions show "Coming soon" instead of a download CTA.
+//     loyalty ladder. WITHDRAWN 21 Dec 2026 (Noah): it is no longer in
+//     VISIBLE_TIER_IDS, so this page shows Free, Premium and Elite only.
+//     The Training branches below stay inert for the admin-era tier id.
 
 const TIER_IDS: readonly TierId[] = VISIBLE_TIER_IDS;
 /** The loyalty ladder is about giveaway entries, so Training (Free level) sits out. */
@@ -199,16 +200,11 @@ export default function Pricing() {
   const faqOverride: Record<string, { q: string; a: string }> = {
     free: { q: t('membershipV2.faq.free.q'), a: t('membershipV2.faq.free.a') },
     challenges: { q: t('membershipV2.faq.challenges.q'), a: t('membershipV2.faq.challenges.a') },
+    // Training was withdrawn on 21 Dec 2026, so the answer names Premium and
+    // Elite only.
     monthlyPrice: {
       q: t('membershipV2.faq.monthlyPrice.q'),
-      a: `${t('membershipV2.faq.monthlyPrice.a')} ${t(
-        TRAINING_AVAILABLE ? 'membershipV2.faq.monthlyPrice.training' : 'membershipV2.faq.monthlyPrice.trainingSoon',
-        {
-          monthly: eur(MONTHLY_PRICE.training),
-          yearly: eur(YEARLY_PRICE.training),
-          pm: eur(YEARLY_PRICE.training / 12),
-        },
-      )}`,
+      a: t('membershipV2.faq.monthlyPrice.a'),
     },
   };
   // The refundable question was about the closed Founding pre-sale.

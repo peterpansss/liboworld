@@ -2050,15 +2050,13 @@
       },
       "monthlyPrice": {
         "q": "O que significa €10.00/mês?",
-        "a": "O Premium custa €19.99 por mês ou €119.99 por ano, o que dá €10.00 por mês. O Elite custa €29.99 por mês ou €179.99 por ano (€15.00 por mês). A cobrança é mensal ou anual, e você assina e cancela na App Store ou no Google Play.",
-        "training": "O Training custa {{monthly}} por mês ou {{yearly}} por ano ({{pm}} por mês).",
-        "trainingSoon": "O Training chega em breve e vai custar {{monthly}} por mês ou {{yearly}} por ano ({{pm}} por mês)."
+        "a": "O Premium custa €19.99 por mês ou €119.99 por ano, o que dá €10.00 por mês. O Elite custa €29.99 por mês ou €179.99 por ano (€15.00 por mês). A cobrança é mensal ou anual, e você assina e cancela na App Store ou no Google Play."
       },
       "subhead": "As mesmas respostas da página inicial: uma única fonte de verdade."
     },
     "seo": {
       "title": "Assinatura | Libo Training Club",
-      "description": "Free, Training, Premium ou Elite. Training a partir de €3.33/mês, Premium a partir de €10.00/mês e Elite a partir de €15.00/mês com cobrança anual, ou mês a mês. Sem cartão para começar, e o plano gratuito é gratuito de verdade, não é um teste."
+      "description": "Free, Premium ou Elite. Premium a partir de €10.00/mês e Elite a partir de €15.00/mês com cobrança anual, ou mês a mês. Sem cartão para começar, e o plano gratuito é gratuito de verdade, não é um teste."
     },
     "billing": {
       "label": "Período de cobrança",
@@ -2074,7 +2072,7 @@
       "h1Pre": "Treine e ",
       "h1Accent": "ganhe",
       "h1Post": ". No seu nível.",
-      "sub": "Comece grátis. O Training libera o app de treino completo a partir de €3.33/mês. O Premium adiciona o coach por voz e recompensas maiores, o Elite mais coaching, desafios exclusivos Elite e eventos VIP. Você assina e cancela na App Store ou no Google Play."
+      "sub": "Comece grátis. Vá de Premium para ter o app completo, ou de Elite para mais coaching, desafios exclusivos Elite e eventos VIP. Você assina e cancela na App Store ou no Google Play."
     },
     "choose": {
       "h2": "Escolha sua assinatura",

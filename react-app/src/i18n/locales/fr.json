@@ -2050,15 +2050,13 @@
       },
       "monthlyPrice": {
         "q": "Ça veut dire quoi, €10.00/mois ?",
-        "a": "Premium coûte €19.99 par mois ou €119.99 par an, soit €10.00 par mois. Elite coûte €29.99 par mois ou €179.99 par an (€15.00 par mois). La facturation est mensuelle ou annuelle, et tu t'abonnes et résilies dans l'App Store ou sur Google Play.",
-        "training": "Training coûte {{monthly}} par mois ou {{yearly}} par an ({{pm}} par mois).",
-        "trainingSoon": "Training arrive bientôt et coûtera {{monthly}} par mois ou {{yearly}} par an ({{pm}} par mois)."
+        "a": "Premium coûte €19.99 par mois ou €119.99 par an, soit €10.00 par mois. Elite coûte €29.99 par mois ou €179.99 par an (€15.00 par mois). La facturation est mensuelle ou annuelle, et tu t'abonnes et résilies dans l'App Store ou sur Google Play."
       },
       "subhead": "Les mêmes réponses que sur la page d'accueil : une seule source de vérité."
     },
     "seo": {
       "title": "Adhésion | Libo Training Club",
-      "description": "Free, Training, Premium ou Elite. Training dès €3.33/mois, Premium dès €10.00/mois et Elite dès €15.00/mois avec facturation annuelle, ou au mois. Sans carte pour commencer, et l'offre gratuite est vraiment gratuite, pas un essai."
+      "description": "Free, Premium ou Elite. Premium dès €10.00/mois et Elite dès €15.00/mois avec facturation annuelle, ou au mois. Sans carte pour commencer, et l'offre gratuite est vraiment gratuite, pas un essai."
     },
     "billing": {
       "label": "Période de facturation",
@@ -2074,7 +2072,7 @@
       "h1Pre": "Entraîne-toi et ",
       "h1Accent": "gagne",
       "h1Post": ". À ton niveau.",
-      "sub": "Commence gratuitement. Training débloque l'app d'entraînement complète dès €3.33/mois. Premium ajoute le coach vocal et des récompenses plus élevées, Elite plus de coaching, des défis réservés à Elite et des événements VIP. Tu t'abonnes et tu résilies dans l'App Store ou sur Google Play."
+      "sub": "Commence gratuitement. Passe à Premium pour l'app complète, ou à Elite pour plus de coaching, des défis réservés à Elite et des événements VIP. Tu t'abonnes et tu résilies dans l'App Store ou sur Google Play."
     },
     "choose": {
       "h2": "Choisis ton abonnement",
