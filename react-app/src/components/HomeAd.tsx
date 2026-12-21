@@ -23,8 +23,8 @@ function useFormat(): AdFormat {
  * The TRAIN AND EARN ad, right under the hero (Noah, 19 Nov 2026).
  * 16:9 on desktop, 9:16 on phones; German cut for German, English for the
  * rest, with ES/FR/PT subtitles drawn here (not native <track>, which iOS does
- * not paint on a muted inline video). Nothing is fetched until the section is
- * near the viewport; it plays muted and loops while visible, and the sound
+ * not paint on a muted inline video). The file is fetched once the page has
+ * loaded (or when the section comes near, on data saver); it plays muted and loops while visible, and the sound
  * button restarts it from the top so the whole story is heard.
  */
 export default function HomeAd() {
@@ -37,10 +37,29 @@ export default function HomeAd() {
   const wrapRef = useRef<HTMLDivElement>(null);
   const videoRef = useRef<HTMLVideoElement>(null);
   const [near, setNear] = useState(false);
+  const visibleRef = useRef(false);
   const [muted, setMuted] = useState(true);
   const [cue, setCue] = useState<string | null>(null);
 
-  // Load only when the section comes close; play/pause with visibility.
+  // Fetch the ad as soon as the page itself has loaded, so it is ready by the
+  // time a visitor scrolls to it (Noah, 21 Dec 2026: on a phone it sat on its
+  // still image while you scrolled past, because the 3 MB file only started
+  // downloading 300px before the section). Data saver keeps the old behaviour.
+  useEffect(() => {
+    if (near) return;
+    const nav = navigator as Navigator & { connection?: { saveData?: boolean } };
+    if (nav.connection?.saveData) return;
+    let timer: number | undefined;
+    const start = () => { timer = window.setTimeout(() => setNear(true), 300); };
+    if (document.readyState === 'complete') start();
+    else window.addEventListener('load', start, { once: true });
+    return () => {
+      window.removeEventListener('load', start);
+      if (timer !== undefined) window.clearTimeout(timer);
+    };
+  }, [near]);
+
+  // Load when the section comes close (if not already); play/pause with visibility.
   useEffect(() => {
     const el = wrapRef.current;
     if (!el) return;
@@ -50,7 +69,8 @@ export default function HomeAd() {
         if (entry.isIntersecting) setNear(true);
         const v = videoRef.current;
         if (!v || reduced) return;
-        if (entry.intersectionRatio >= 0.35) v.play().catch(() => {});
+        visibleRef.current = entry.intersectionRatio >= 0.35;
+        if (visibleRef.current) v.play().catch(() => {});
         else v.pause();
       },
       { rootMargin: '300px 0px', threshold: [0, 0.35] },
@@ -95,6 +115,10 @@ export default function HomeAd() {
           preload={near ? 'auto' : 'none'}
           controls={reduced}
           disablePictureInPicture
+          // The scroll player may ask to play before the file is attached (it
+          // was on screen at that moment), and Safari then never starts: try
+          // again once there is something to play.
+          onCanPlay={(e) => { if (visibleRef.current && !reduced && e.currentTarget.paused) e.currentTarget.play().catch(() => {}); }}
         />
         {cue && <p className="rh-ad-cue">{cue}</p>}
         {!reduced && (
