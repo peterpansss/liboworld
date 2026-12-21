@@ -37,6 +37,7 @@ export default function HomeAd() {
   const wrapRef = useRef<HTMLDivElement>(null);
   const videoRef = useRef<HTMLVideoElement>(null);
   const [near, setNear] = useState(false);
+  const visibleRef = useRef(false);
   const [muted, setMuted] = useState(true);
   const [cue, setCue] = useState<string | null>(null);
 
@@ -68,7 +69,8 @@ export default function HomeAd() {
         if (entry.isIntersecting) setNear(true);
         const v = videoRef.current;
         if (!v || reduced) return;
-        if (entry.intersectionRatio >= 0.35) v.play().catch(() => {});
+        visibleRef.current = entry.intersectionRatio >= 0.35;
+        if (visibleRef.current) v.play().catch(() => {});
         else v.pause();
       },
       { rootMargin: '300px 0px', threshold: [0, 0.35] },
@@ -113,6 +115,10 @@ export default function HomeAd() {
           preload={near ? 'auto' : 'none'}
           controls={reduced}
           disablePictureInPicture
+          // The scroll player may ask to play before the file is attached (it
+          // was on screen at that moment), and Safari then never starts: try
+          // again once there is something to play.
+          onCanPlay={(e) => { if (visibleRef.current && !reduced && e.currentTarget.paused) e.currentTarget.play().catch(() => {}); }}
         />
         {cue && <p className="rh-ad-cue">{cue}</p>}
         {!reduced && (
