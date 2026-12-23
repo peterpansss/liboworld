@@ -121,6 +121,8 @@ export const GIVEAWAY_MIN_AGE = 16;
  * Excluded places, in addition to anywhere local law prohibits the giveaway.
  * Noah, 10 Nov 2026. Quebec is NOT on this list (removed 10 Nov 2026) — it
  * stays excluded from cash challenges only (Terms §Governing Law).
+ * India, Nigeria, Ghana and Kenya opened 23 Dec 2026 (Noah). Keep in sync with
+ * the 'giveaway' rows in the restricted_regions table.
  */
 export const GIVEAWAY_EXCLUDED = [
   'mainland China',
@@ -128,10 +130,6 @@ export const GIVEAWAY_EXCLUDED = [
   'Iran',
   'North Korea',
   'Syria',
-  'India',
-  'Nigeria',
-  'Ghana',
-  'Kenya',
 ];
 
 /**
