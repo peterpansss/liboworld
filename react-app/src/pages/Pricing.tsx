@@ -102,7 +102,7 @@ const HIGHLIGHTS: Record<TierId, Array<{ icon: IconName; key: string }>> = {
 };
 
 /** Number of inclusion lines (i1..iN) per tier in the locale files. */
-const INCLUSION_COUNT: Record<TierId, number> = { free: 8, training: 6, premium: 11, elite: 8 };
+const INCLUSION_COUNT: Record<TierId, number> = { free: 8, training: 6, premium: 12, elite: 8 };
 
 const eur = (n: number) => `€${n.toFixed(2)}`;
 const savePct = (id: Exclude<TierId, 'free'>) =>

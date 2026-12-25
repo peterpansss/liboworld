@@ -2130,7 +2130,7 @@
         "tagline": "Die komplette App, ohne Obergrenzen.",
         "cta": "Premium in der App holen",
         "h1": "Alle 140 geführten Workouts, unbegrenzt Pläne",
-        "h2": "KI-Coach: 3 Nachrichten pro Tag + Sprachnachrichten",
+        "h2": "KI-Coach: 10 Nachrichten pro Tag + Sprachnachrichten",
         "h3": "15-€- und 50-€-Cash-Challenge: 50 oder 100 Reps am Tag, 30 Tage",
         "h4": "2× Punkte und Community-Events",
         "h5": "{{count}} Lose pro Gewinnspiel-Runde, +{{loyalty}} für jeden Monat, in dem du trainierst",
@@ -2138,14 +2138,15 @@
         "i2": "Alle 140 geführten Workouts",
         "i3": "So viele Pläne wie du willst, in jeder Länge",
         "i4": "30- und 90-Tage-Trends plus Muskel-Heatmap",
-        "i5": "KI-Coach: 3 Nachrichten pro Tag, plus Sprachnachrichten",
+        "i5": "KI-Coach: 10 Nachrichten pro Tag, plus Sprachnachrichten",
         "i6": "Die 15-€- und die 50-€-Cash-Challenge: 50 oder 100 Reps am Tag, 30 Tage lang",
         "i7": "1 Freeze-Token pro Challenge, +1 zum Verdienen",
         "i8": "2× Punkte für jedes Workout, plus der 20-€-Gutschein",
         "i9": "Community-Events",
         "i10": "{{count}} Lose pro Gewinnspiel-Runde, +{{loyalty}} für jeden Monat, in dem du trainierst",
         "h6": "Sachprämien in jedem Wert",
-        "i11": "Sachprämien in jedem Wert"
+        "i11": "Sachprämien in jedem Wert",
+        "i12": "Früher Zugang zu neuen Features"
       },
       "elite": {
         "name": "Elite",

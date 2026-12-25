@@ -2130,7 +2130,7 @@
         "tagline": "La app completa, sin límites.",
         "cta": "Hazte Premium en la app",
         "h1": "Los 140 entrenamientos guiados, planes ilimitados",
-        "h2": "Coach de IA: 3 mensajes al día + notas de voz",
+        "h2": "Coach de IA: 10 mensajes al día + notas de voz",
         "h3": "Retos en efectivo de 15 € y 50 €: 50 o 100 reps al día, 30 días",
         "h4": "2× puntos y eventos de la comunidad",
         "h5": "{{count}} participaciones por ronda de sorteo, +{{loyalty}} por cada mes que entrenas",
@@ -2138,14 +2138,15 @@
         "i2": "Los 140 entrenamientos guiados",
         "i3": "Guarda todos los planes que quieras, de cualquier duración",
         "i4": "Tendencias de 30 y 90 días, más el mapa muscular",
-        "i5": "Coach de IA: 3 mensajes al día, más notas de voz",
+        "i5": "Coach de IA: 10 mensajes al día, más notas de voz",
         "i6": "Los retos en efectivo de 15 € y 50 €: 50 o 100 reps al día durante 30 días",
         "i7": "1 ficha de congelación por reto, +1 que puedes ganar",
         "i8": "2× puntos en cada entrenamiento, y la tarjeta regalo de 20 €",
         "i9": "Eventos de la comunidad",
         "i10": "{{count}} participaciones por ronda de sorteo, +{{loyalty}} por cada mes que entrenas",
         "h6": "Premios físicos de cualquier valor",
-        "i11": "Premios físicos de cualquier valor"
+        "i11": "Premios físicos de cualquier valor",
+        "i12": "Acceso anticipado a nuevas funciones"
       },
       "elite": {
         "name": "Elite",

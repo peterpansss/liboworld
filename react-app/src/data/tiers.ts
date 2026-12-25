@@ -200,8 +200,11 @@ export const TIERS: Tier[] = [
       '2× Libo',
       // Weekly boost, live in the app since 26 Nov 2026.
       '+15% weekly boost: train your days, next week earns more',
-      'AI coach: 3 messages a day + voice notes',
+      // 10 a day since 26 Dec 2026 (Noah): former Elite perk, was 3.
+      'AI coach: 10 messages a day + voice notes',
       'Community events',
+      // Former Elite perk, on Premium since 26 Dec 2026 (Noah).
+      'Early access to new features',
       // GRANT, not ceiling. Canon §5.2: Premium is granted 1 and can earn a
       // second (train 60 of the last 90 days). Cut 2 → 1 on 2026-08-10.
       '1 freeze token per challenge, +1 you can earn',
@@ -358,10 +361,10 @@ export const COMPARISON_GROUPS: Array<{ title: string; rows: ComparisonRow[] }> 
   {
     title: 'Other',
     rows: [
-      { label: 'AI coach messages per day', free: '1', training: '1', premium: '3 + voice', elite: '10 + voice' },
+      { label: 'AI coach messages per day', free: '1', training: '1', premium: '10 + voice', elite: '10 + voice' },
       { label: 'Community events', free: false, training: false, premium: true, elite: true },
       { label: 'VIP events', free: false, training: false, premium: false, elite: true },
-      { label: 'Early access to features', free: false, training: false, premium: false, elite: true },
+      { label: 'Early access to features', free: false, training: false, premium: true, elite: true },
     ],
   },
 ];

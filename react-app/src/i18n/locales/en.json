@@ -2191,7 +2191,7 @@
         "tagline": "The full app, with the ceilings taken off.",
         "cta": "Get Premium in the app",
         "h1": "All 140 guided workouts, unlimited plans",
-        "h2": "AI coach: 3 messages a day + voice notes",
+        "h2": "AI coach: 10 messages a day + voice notes",
         "h3": "€15 and €50 cash challenges: 50 or 100 reps a day, 30 days",
         "h4": "2× points and community events",
         "h5": "{{count}} giveaway entries per round, +{{loyalty}} each month you train",
@@ -2199,14 +2199,15 @@
         "i2": "All 140 guided workouts",
         "i3": "Keep as many plans as you want, any length",
         "i4": "30- and 90-day trends, plus the muscle heatmap",
-        "i5": "AI coach: 3 messages a day, plus voice notes",
+        "i5": "AI coach: 10 messages a day, plus voice notes",
         "i6": "The €15 and €50 cash challenges: 50 or 100 reps a day for 30 days",
         "i7": "1 freeze token per challenge, +1 you can earn",
         "i8": "2× points on every workout, plus the €20 gift card",
         "i9": "Community events",
         "i10": "{{count}} giveaway entries per round, +{{loyalty}} for each month you train",
         "h6": "Physical rewards of any value",
-        "i11": "Physical rewards of any value"
+        "i11": "Physical rewards of any value",
+        "i12": "Early access to new features"
       },
       "elite": {
         "name": "Elite",

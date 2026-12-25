@@ -2130,7 +2130,7 @@
         "tagline": "L'app complète, sans plafonds.",
         "cta": "Passer à Premium dans l'app",
         "h1": "Les 140 séances guidées, plans illimités",
-        "h2": "Coach IA : 3 messages par jour + messages vocaux",
+        "h2": "Coach IA : 10 messages par jour + messages vocaux",
         "h3": "Défis cash à 15 € et à 50 € : 50 ou 100 reps par jour, 30 jours",
         "h4": "Points ×2 et événements de la communauté",
         "h5": "{{count}} participations par tirage, +{{loyalty}} par mois d'entraînement",
@@ -2138,14 +2138,15 @@
         "i2": "Les 140 séances guidées",
         "i3": "Autant de plans que tu veux, de n'importe quelle durée",
         "i4": "Tendances sur 30 et 90 jours, plus la carte musculaire",
-        "i5": "Coach IA : 3 messages par jour, plus les messages vocaux",
+        "i5": "Coach IA : 10 messages par jour, plus les messages vocaux",
         "i6": "Les défis cash à 15 € et à 50 € : 50 ou 100 reps par jour pendant 30 jours",
         "i7": "1 jeton de gel par défi, +1 à gagner",
         "i8": "Points ×2 à chaque séance, plus la carte cadeau de 20 €",
         "i9": "Événements de la communauté",
         "i10": "{{count}} participations par tirage, +{{loyalty}} par mois d'entraînement",
         "h6": "Récompenses physiques de toute valeur",
-        "i11": "Récompenses physiques de toute valeur"
+        "i11": "Récompenses physiques de toute valeur",
+        "i12": "Accès anticipé aux nouvelles fonctionnalités"
       },
       "elite": {
         "name": "Elite",
