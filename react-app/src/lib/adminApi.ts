@@ -3445,3 +3445,102 @@ export async function resolveReportedFood(
   }
   return typeof data === 'string' ? data : String(data ?? '');
 }
+
+// ── Movement choice: push-ups vs squats ───────────────────────────────────
+// Read-only admin RPCs from libo-app-v2/supabase-migration-admin-first-reps-exercise.sql.
+// Every fetcher here returns null when the RPC fails (most often: migration
+// not applied on this database yet) so the page hides the extra info instead
+// of failing. first_reps_claims.exercise uses 'push_up' / 'squat';
+// challenge_completions.exercises uses option ids 'pushups' / 'squats'.
+
+/** Display label for a movement id from either table. Unknown ids pass through. */
+export function movementLabel(id: string | null | undefined): string {
+  if (id === 'push_up' || id === 'pushups') return 'Push-ups';
+  if (id === 'squat' || id === 'squats') return 'Squats';
+  if (!id || id === 'unknown') return 'Unknown';
+  return id;
+}
+
+/** Challenge days per movement. A day with both counts in pushups, squats and both. */
+export type MovementDays = {
+  pushups_days: number;
+  squats_days: number;
+  both_days: number;
+  unknown_days: number;
+};
+
+/** "Push-ups 12 · Squats 5 · Unknown 30" (zero parts left out; '-' when empty). */
+export function formatMovementDays(d: MovementDays | null | undefined): string {
+  if (!d) return '-';
+  const parts: string[] = [];
+  if (d.pushups_days) parts.push(`Push-ups ${d.pushups_days}`);
+  if (d.squats_days) parts.push(`Squats ${d.squats_days}`);
+  if (d.both_days) parts.push(`Both ${d.both_days}`);
+  if (d.unknown_days) parts.push(`Unknown ${d.unknown_days}`);
+  return parts.length ? parts.join(' · ') : '-';
+}
+
+function toMovementMap(rows: unknown, key: string): Record<string, MovementDays> {
+  const out: Record<string, MovementDays> = {};
+  for (const r of (rows ?? []) as Record<string, unknown>[]) {
+    out[String(r[key])] = {
+      pushups_days: Number(r.pushups_days ?? 0),
+      squats_days: Number(r.squats_days ?? 0),
+      both_days: Number(r.both_days ?? 0),
+      unknown_days: Number(r.unknown_days ?? 0),
+    };
+  }
+  return out;
+}
+
+export type FirstRepsSplitRow = { exercise: string; claims: number };
+
+/** First 5 reps claims per exercise, or null if unavailable. */
+export async function fetchFirstRepsSplit(): Promise<FirstRepsSplitRow[] | null> {
+  const { data, error } = await supabase.rpc('admin_first_reps_split');
+  if (error) return null;
+  return ((data ?? []) as Record<string, unknown>[]).map((r) => ({
+    exercise: String(r.exercise ?? 'unknown'),
+    claims: Number(r.claims ?? 0),
+  }));
+}
+
+export type UserFirstReps = { exercise: string | null; claimed_at: string | null };
+
+/**
+ * One member's First 5 reps claim. Resolves to { claim: null } when they never
+ * claimed, and to null when the info is unavailable.
+ */
+export async function fetchUserFirstReps(userId: string): Promise<{ claim: UserFirstReps | null } | null> {
+  const { data, error } = await supabase.rpc('admin_user_first_reps', { p_user_id: userId });
+  if (error) return null;
+  const row = ((data ?? []) as Record<string, unknown>[])[0];
+  if (!row) return { claim: null };
+  return {
+    claim: {
+      exercise: (row.exercise as string | null) ?? null,
+      claimed_at: (row.claimed_at as string | null) ?? null,
+    },
+  };
+}
+
+/** Money challenge days per movement, keyed by challenge id, or null if unavailable. */
+export async function fetchChallengeExerciseSplit(): Promise<Record<string, MovementDays> | null> {
+  const { data, error } = await supabase.rpc('admin_challenge_exercise_split');
+  if (error) return null;
+  return toMovementMap(data, 'challenge_id');
+}
+
+/** One cycle's challenge days per movement, keyed by user id, or null if unavailable. */
+export async function fetchCycleExerciseSplit(cycleId: string): Promise<Record<string, MovementDays> | null> {
+  const { data, error } = await supabase.rpc('admin_cycle_exercise_split', { p_cycle_id: cycleId });
+  if (error) return null;
+  return toMovementMap(data, 'user_id');
+}
+
+/** One member's challenge days per movement, keyed by enrollment id, or null if unavailable. */
+export async function fetchUserEnrollmentExercises(userId: string): Promise<Record<string, MovementDays> | null> {
+  const { data, error } = await supabase.rpc('admin_user_enrollment_exercises', { p_user_id: userId });
+  if (error) return null;
+  return toMovementMap(data, 'enrollment_id');
+}

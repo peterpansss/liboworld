@@ -23,6 +23,8 @@ const listMoneyChallengesMock = vi.fn();
 const setCycleMaxParticipantsMock = vi.fn();
 const addEnrollmentMock = vi.fn();
 const listUsersMock = vi.fn();
+const listCycleEnrollmentsMock = vi.fn();
+const cycleExerciseSplitMock = vi.fn();
 
 vi.mock('../../src/lib/adminApi', () => ({
   listChallengeCycles: (...a: unknown[]) => listChallengeCyclesMock(...a),
@@ -32,6 +34,10 @@ vi.mock('../../src/lib/adminApi', () => ({
   setCycleMaxParticipants: (...a: unknown[]) => setCycleMaxParticipantsMock(...a),
   addEnrollment: (...a: unknown[]) => addEnrollmentMock(...a),
   listUsers: (...a: unknown[]) => listUsersMock(...a),
+  listCycleEnrollments: (...a: unknown[]) => listCycleEnrollmentsMock(...a),
+  cycleSessionSummary: async () => [],
+  fetchCycleExerciseSplit: (...a: unknown[]) => cycleExerciseSplitMock(...a),
+  formatMovementDays: (d: { pushups_days: number } | undefined) => (d ? `Push-ups ${d.pushups_days}` : '-'),
 }));
 
 import { CyclesPage } from '../../src/pages/admin/CyclesPage';
@@ -116,6 +122,39 @@ beforeEach(() => {
   setCycleMaxParticipantsMock.mockReset();
   addEnrollmentMock.mockReset();
   listUsersMock.mockReset();
+  listCycleEnrollmentsMock.mockReset();
+  cycleExerciseSplitMock.mockReset();
+  cycleExerciseSplitMock.mockResolvedValue(null);
+});
+
+describe('CyclesPage - participant movement days', () => {
+  const enrollment = {
+    enrollment_id: 'e1', user_id: 'u1', email: 'a@example.com', status: 'active',
+    joined_at: '2025-04-15T00:00:00Z', enrolled_at: '2025-04-15T00:00:00Z', tier_at_enrollment: 'free',
+    completed_days: 3, last_active_at: null, removed_reason: null, freeze_tokens_remaining: 2, effective_end_date: null,
+  };
+
+  it('shows the movement column when the split is available', async () => {
+    listChallengeCyclesMock.mockResolvedValue([cycle()]);
+    listMoneyChallengesMock.mockResolvedValue([]);
+    listCycleEnrollmentsMock.mockResolvedValue([enrollment]);
+    cycleExerciseSplitMock.mockResolvedValue({ u1: { pushups_days: 3, squats_days: 0, both_days: 0, unknown_days: 0 } });
+    render(<CyclesPage />);
+    fireEvent.click(await screen.findByRole('button', { name: 'Participants' }));
+    expect(await screen.findByText('Push-ups 3')).toBeInTheDocument();
+    expect(screen.getByText('Movement days')).toBeInTheDocument();
+    expect(cycleExerciseSplitMock).toHaveBeenCalledWith('cyc-1');
+  });
+
+  it('hides the column when the split is unavailable', async () => {
+    listChallengeCyclesMock.mockResolvedValue([cycle()]);
+    listMoneyChallengesMock.mockResolvedValue([]);
+    listCycleEnrollmentsMock.mockResolvedValue([enrollment]);
+    render(<CyclesPage />);
+    fireEvent.click(await screen.findByRole('button', { name: 'Participants' }));
+    expect(await screen.findByText('a@example.com')).toBeInTheDocument();
+    expect(screen.queryByText('Movement days')).not.toBeInTheDocument();
+  });
 });
 
 describe('CyclesPage', () => {

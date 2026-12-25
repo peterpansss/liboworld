@@ -22,11 +22,17 @@ const listMock = vi.fn();
 const createMock = vi.fn();
 const updateMock = vi.fn();
 const deleteMock = vi.fn();
+const splitMock = vi.fn();
+const firstRepsMock = vi.fn();
 
 vi.mock('../../src/lib/adminApi', async () => {
   const actual = await vi.importActual<typeof import('../../src/lib/adminApi')>('../../src/lib/adminApi');
   return {
     EXERCISE_OPTION_CATALOG: actual.EXERCISE_OPTION_CATALOG,
+    formatMovementDays: actual.formatMovementDays,
+    movementLabel: actual.movementLabel,
+    fetchChallengeExerciseSplit: () => splitMock(),
+    fetchFirstRepsSplit: () => firstRepsMock(),
     listMoneyChallenges: () => listMock(),
     createMoneyChallenge: (...a: unknown[]) => createMock(...a),
     updateMoneyChallenge: (...a: unknown[]) => updateMock(...a),
@@ -84,6 +90,35 @@ beforeEach(() => {
   createMock.mockReset();
   updateMock.mockReset();
   deleteMock.mockReset();
+  splitMock.mockReset();
+  splitMock.mockResolvedValue(null);
+  firstRepsMock.mockReset();
+  firstRepsMock.mockResolvedValue(null);
+});
+
+describe('ChallengesPage - push-ups vs squats', () => {
+  it('shows the movement days column and the First 5 reps split when available', async () => {
+    listMock.mockResolvedValue([mc()]);
+    splitMock.mockResolvedValue({
+      pushup_50_30d_v1: { pushups_days: 12, squats_days: 5, both_days: 0, unknown_days: 30 },
+    });
+    firstRepsMock.mockResolvedValue([
+      { exercise: 'push_up', claims: 20 },
+      { exercise: 'squat', claims: 7 },
+    ]);
+    render(<ChallengesPage />);
+    expect(await screen.findByText('Push-ups 12 · Squats 5 · Unknown 30')).toBeInTheDocument();
+    expect(screen.getByText('Movement days')).toBeInTheDocument();
+    expect(screen.getByTestId('first-reps-split')).toHaveTextContent('First 5 reps: Push-ups 20 · Squats 7');
+  });
+
+  it('hides both when the database does not have the RPCs yet', async () => {
+    listMock.mockResolvedValue([mc()]);
+    render(<ChallengesPage />);
+    await waitFor(() => expect(screen.getByText('50 pushups, 30 days')).toBeInTheDocument());
+    expect(screen.queryByText('Movement days')).not.toBeInTheDocument();
+    expect(screen.queryByTestId('first-reps-split')).not.toBeInTheDocument();
+  });
 });
 
 describe('ChallengesPage', () => {

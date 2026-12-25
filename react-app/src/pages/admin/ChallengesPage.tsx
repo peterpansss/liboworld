@@ -15,6 +15,12 @@ import {
   deleteMoneyChallengeWithReauth as deleteMoneyChallenge,
   uploadGiveawayImage,
   EXERCISE_OPTION_CATALOG,
+  fetchChallengeExerciseSplit,
+  fetchFirstRepsSplit,
+  formatMovementDays,
+  movementLabel,
+  type FirstRepsSplitRow,
+  type MovementDays,
   type MoneyChallenge,
   type MoneyChallengeInput,
   type MoneyChallengeTier,
@@ -223,6 +229,9 @@ export function ChallengesPage() {
   const [rows, setRows] = useState<MoneyChallenge[]>([]);
   const [loading, setLoading] = useState(true);
   const [err, setErr] = useState<string | null>(null);
+  // Push-ups vs squats. null = not available on this database (hidden).
+  const [movementSplit, setMovementSplit] = useState<Record<string, MovementDays> | null>(null);
+  const [firstReps, setFirstReps] = useState<FirstRepsSplitRow[] | null>(null);
 
   // Participants (who is on this challenge, across all their cycles)
   const [partRow, setPartRow] = useState<MoneyChallenge | null>(null);
@@ -259,6 +268,9 @@ export function ChallengesPage() {
   const refresh = async () => {
     setLoading(true);
     setErr(null);
+    // Optional extras: resolve null instead of failing the page.
+    void fetchChallengeExerciseSplit().then(setMovementSplit);
+    void fetchFirstRepsSplit().then(setFirstReps);
     try {
       const list = await listMoneyChallenges();
       setRows(list);
@@ -462,6 +474,19 @@ export function ChallengesPage() {
         ),
         sort: (a, b) => a.current_active - b.current_active,
       },
+      ...(movementSplit
+        ? [
+            {
+              key: 'movement',
+              header: 'Movement days',
+              render: (r: MoneyChallenge) => (
+                <span style={{ color: colors.muted, fontSize: 12 }}>
+                  {formatMovementDays(movementSplit[r.id])}
+                </span>
+              ),
+            } satisfies Column<MoneyChallenge>,
+          ]
+        : []),
       {
         key: 'status',
         header: 'Status',
@@ -549,7 +574,7 @@ export function ChallengesPage() {
         ),
       },
     ],
-    []
+    [movementSplit]
   );
 
   const activeCount = rows.filter((r) => r.is_active).length;
@@ -565,6 +590,14 @@ export function ChallengesPage() {
           <div style={statsStyle}>
             {loading ? 'Loading…' : `${rows.length} total · ${activeCount} active`}
           </div>
+          {firstReps && (
+            <div style={statsStyle} data-testid="first-reps-split">
+              First 5 reps:{' '}
+              {firstReps.length
+                ? firstReps.map((f) => `${movementLabel(f.exercise)} ${f.claims}`).join(' · ')
+                : 'none yet'}
+            </div>
+          )}
         </div>
         <div style={{ display: 'flex', gap: 8 }}>
           <Button variant="secondary" onClick={refresh} disabled={loading}>

@@ -33,6 +33,11 @@ import {
   listUserEnrollments,
   resetEnrollment,
   removeEnrollment,
+  fetchUserFirstReps,
+  fetchUserEnrollmentExercises,
+  formatMovementDays,
+  movementLabel,
+  type MovementDays,
   type AdminUserRow,
   type TopWorkoutRow,
   type WorkoutLogRow,
@@ -1025,6 +1030,8 @@ function UserDetailModal({
   const [recentWorkouts, setRecentWorkouts] = useState<WorkoutLogRow[]>([]);
   const [ledger, setLedger] = useState<PointsLedgerRow[]>([]);
   const [enrollments, setEnrollments] = useState<AdminUserEnrollment[]>([]);
+  // Push-ups / squats days per enrollment; null = not available on this database.
+  const [enrollMovement, setEnrollMovement] = useState<Record<string, MovementDays> | null>(null);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
@@ -1040,6 +1047,9 @@ function UserDetailModal({
   const loadDetails = useCallback(async (id: string) => {
     setLoading(true);
     setError(null);
+    // Optional extra: never fails the modal (resolves null if unavailable).
+    setEnrollMovement(null);
+    void fetchUserEnrollmentExercises(id).then(setEnrollMovement);
     try {
       const [tops, recents, led, enrolls] = await Promise.all([
         fetchUserTopWorkouts(id, 5),
@@ -1066,6 +1076,7 @@ function UserDetailModal({
       setRecentWorkouts([]);
       setLedger([]);
       setEnrollments([]);
+      setEnrollMovement(null);
       setError(null);
       setTicketAmount('');
       setTicketNote('');
@@ -1383,6 +1394,7 @@ function UserDetailModal({
 
           {/* Cash challenges */}
           <Section title={`Cash challenges${enrollments.length ? ` (${enrollments.length})` : ''}`}>
+            <FirstRepsChoice userId={user.id} />
             {loading && enrollments.length === 0 ? (
               <Muted text="Loading…" />
             ) : enrollments.length === 0 ? (
@@ -1395,6 +1407,7 @@ function UserDetailModal({
                     <EnrollmentRow
                       key={e.enrollment_id}
                       enrollment={e}
+                      movement={enrollMovement ? enrollMovement[e.enrollment_id] ?? null : undefined}
                       busyReset={savingAction === `reset-${e.enrollment_id}`}
                       busyKick={savingAction === `kick-${e.enrollment_id}`}
                       onReset={() => handleResetEnrollment(e.enrollment_id, label)}
@@ -1739,6 +1752,39 @@ function SignupAttribution({ user }: { user: AdminUserRow }) {
  *    Apple/Google directly and only reach us through the RevenueCat webhook,
  *    which records them from 3 Dec 2026 on.
  */
+// First 5 reps: which movement they picked. Hidden when the RPC is not on
+// this database yet (fetchUserFirstReps resolves null).
+function FirstRepsChoice({ userId }: { userId: string }) {
+  const [state, setState] = useState<'loading' | 'hidden' | { exercise: string | null; claimed_at: string | null } | null>('loading');
+
+  useEffect(() => {
+    let cancelled = false;
+    setState('loading');
+    fetchUserFirstReps(userId).then((r) => {
+      if (cancelled) return;
+      setState(r === null ? 'hidden' : r.claim);
+    });
+    return () => { cancelled = true; };
+  }, [userId]);
+
+  if (state === 'hidden') return null;
+  let value: React.ReactNode;
+  if (state === 'loading') value = <span style={{ color: colors.dim }}>Loading...</span>;
+  else if (state === null) value = <span style={{ color: colors.dim }}>None</span>;
+  else
+    value = (
+      <span style={{ display: 'inline-flex', gap: 8, alignItems: 'center' }}>
+        <span style={{ color: colors.text, fontWeight: 700 }}>{movementLabel(state.exercise)}</span>
+        {state.claimed_at && <span style={{ fontSize: 11, color: colors.muted }}>{formatDateTime(state.claimed_at)}</span>}
+      </span>
+    );
+  return (
+    <div style={{ fontSize: 13, color: colors.muted, marginBottom: 10 }} data-testid="first-reps-choice">
+      First 5 reps: {value}
+    </div>
+  );
+}
+
 function UserCodes({ userId }: { userId: string }) {
   const [codes, setCodes] = useState<AdminUserCodes | null>(null);
   const [err, setErr] = useState<string | null>(null);
@@ -1815,12 +1861,15 @@ const ENROLLMENT_STATUS_STYLE: Record<AdminUserEnrollment['status'], React.CSSPr
 
 function EnrollmentRow({
   enrollment,
+  movement,
   busyReset,
   busyKick,
   onReset,
   onKick,
 }: {
   enrollment: AdminUserEnrollment;
+  /** Days per movement; undefined = not available (hide), null = no completed days. */
+  movement?: MovementDays | null;
   busyReset: boolean;
   busyKick: boolean;
   onReset: () => void;
@@ -1854,6 +1903,11 @@ function EnrollmentRow({
           {' · enrolled '}
           {relativeTime(e.enrolled_at)}
         </div>
+        {movement !== undefined && (
+          <div style={{ fontSize: 11, color: colors.muted, marginTop: 4 }}>
+            Movement days: <span style={{ color: colors.text }}>{formatMovementDays(movement)}</span>
+          </div>
+        )}
         {e.status === 'removed' && e.removed_reason && (
           <div style={{ fontSize: 11, color: colors.muted, marginTop: 4 }}>
             Removed {e.last_active_at ? relativeTime(e.last_active_at) : ''}

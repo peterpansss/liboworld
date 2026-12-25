@@ -44,7 +44,8 @@ const USER_FIXTURE = {
   last_workout_at: '2024-01-15T00:00:00Z',
 };
 
-vi.mock('../../src/lib/adminApi', () => {
+vi.mock('../../src/lib/adminApi', async () => {
+  const actual = await vi.importActual<typeof import('../../src/lib/adminApi')>('../../src/lib/adminApi');
   const requireRecentAuthSpy = vi.fn(async () => {});
   const grantTicketsSpy = vi.fn(async () => {});
   const adjustPointsSpy = vi.fn(async () => {});
@@ -82,6 +83,10 @@ vi.mock('../../src/lib/adminApi', () => {
     fetchUserRecentWorkouts: vi.fn(async () => []),
     fetchUserPointsLedger: vi.fn(async () => []),
     fetchLeaderboard: vi.fn(async () => []),
+    fetchUserFirstReps: vi.fn(async () => ({ claim: { exercise: 'squat', claimed_at: '2026-12-20T10:00:00Z' } })),
+    fetchUserEnrollmentExercises: vi.fn(async () => null),
+    formatMovementDays: actual.formatMovementDays,
+    movementLabel: actual.movementLabel,
     // Sensitive ops: BOTH variants exposed for the mock so the page can be
     // refactored in either direction without breaking the suite.
     grantTickets: grantTicketsSpy,
@@ -107,6 +112,7 @@ const mocked = adminApi as unknown as {
   fetchUserRecentWorkouts: ReturnType<typeof vi.fn>;
   fetchUserPointsLedger: ReturnType<typeof vi.fn>;
   fetchLeaderboard: ReturnType<typeof vi.fn>;
+  fetchUserFirstReps: ReturnType<typeof vi.fn>;
   fetchCashChallengeAccess: ReturnType<typeof vi.fn>;
   setCashChallengeAccess_unsafe: ReturnType<typeof vi.fn>;
   grantTickets: ReturnType<typeof vi.fn>;
@@ -162,6 +168,26 @@ describe('UsersPage - users tab', () => {
     mocked.listUsers.mockRejectedValueOnce(new Error('rls denied'));
     render(<UsersPage />);
     expect(await screen.findByText(/rls denied/)).toBeInTheDocument();
+  });
+});
+
+describe('UsersPage - First 5 reps choice', () => {
+  it('shows the movement the member picked', async () => {
+    await openUserModal();
+    expect(await screen.findByTestId('first-reps-choice')).toHaveTextContent('First 5 reps: Squats');
+  });
+
+  it('shows None when they never claimed', async () => {
+    mocked.fetchUserFirstReps.mockResolvedValueOnce({ claim: null });
+    await openUserModal();
+    expect(await screen.findByTestId('first-reps-choice')).toHaveTextContent('First 5 reps: None');
+  });
+
+  it('hides the line when the RPC is not available', async () => {
+    mocked.fetchUserFirstReps.mockResolvedValueOnce(null);
+    await openUserModal();
+    await waitFor(() => expect(mocked.fetchUserFirstReps).toHaveBeenCalledWith('u_alice'));
+    await waitFor(() => expect(screen.queryByTestId('first-reps-choice')).not.toBeInTheDocument());
   });
 });
 
