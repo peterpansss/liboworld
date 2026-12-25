@@ -34,6 +34,8 @@ import {
   listCycleWinners,
   listCycleEnrollments,
   cycleSessionSummary,
+  fetchCycleExerciseSplit,
+  formatMovementDays,
   listMoneyChallenges,
   addEnrollment,
   setCycleStatus,
@@ -47,6 +49,7 @@ import {
   type CycleEnrollmentRow,
   type MoneyChallenge,
   type AdminUserRow,
+  type MovementDays,
 } from '../../lib/adminApi';
 import { errMessage } from '../../lib/errors';
 
@@ -302,6 +305,8 @@ export function CyclesPage() {
   const [participantsErr, setParticipantsErr] = useState<string | null>(null);
   // user_id -> real training minutes/sessions for this cycle (best-effort audit signal)
   const [sessionMins, setSessionMins] = useState<Record<string, { sessions: number; minutes: number }>>({});
+  // Push-ups / squats days per member; null = not available on this database (column hidden).
+  const [movement, setMovement] = useState<Record<string, MovementDays> | null>(null);
 
   // Add-participant modal
   const [addRow, setAddRow] = useState<ChallengeCycleRow | null>(null);
@@ -473,6 +478,8 @@ export function CyclesPage() {
     setParticipants(null);
     setParticipantsErr(null);
     setParticipantsLoading(true);
+    setMovement(null);
+    void fetchCycleExerciseSplit(row.id).then(setMovement);
     try {
       const list = await listCycleEnrollments(row.id);
       setParticipants(list);
@@ -498,6 +505,7 @@ export function CyclesPage() {
     setParticipants(null);
     setParticipantsErr(null);
     setSessionMins({});
+    setMovement(null);
   };
 
   // ── Add participant ───────────────────────────────────────────────────────
@@ -1097,6 +1105,7 @@ export function CyclesPage() {
                       <th style={thStyle}>Tier</th>
                       <th style={{ ...thStyle, textAlign: 'right' }}>Days</th>
                       <th style={{ ...thStyle, textAlign: 'right' }}>Minutes</th>
+                      {movement && <th style={thStyle}>Movement days</th>}
                       <th style={{ ...thStyle, textAlign: 'right' }}>Freeze</th>
                       <th style={thStyle}>Joined</th>
                       <th style={thStyle}>Last active</th>
@@ -1121,6 +1130,11 @@ export function CyclesPage() {
                             <span style={{ color: colors.dim }}>-</span>
                           )}
                         </td>
+                        {movement && (
+                          <td style={{ ...tdStyle, color: colors.muted, fontSize: 12 }}>
+                            {formatMovementDays(movement[p.user_id])}
+                          </td>
+                        )}
                         <td style={{ ...tdStyle, textAlign: 'right' }}>
                           {p.freeze_tokens_remaining != null ? p.freeze_tokens_remaining : <span style={{ color: colors.dim }}>-</span>}
                         </td>

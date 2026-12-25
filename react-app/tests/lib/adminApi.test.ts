@@ -146,6 +146,13 @@ import {
   deleteExerciseOverride_unsafe,
   upsertWorkoutOverride,
   listMoneyChallenges,
+  movementLabel,
+  formatMovementDays,
+  fetchFirstRepsSplit,
+  fetchUserFirstReps,
+  fetchChallengeExerciseSplit,
+  fetchCycleExerciseSplit,
+  fetchUserEnrollmentExercises,
   setMoneyChallengeActive,
 } from '../../src/lib/adminApi';
 
@@ -454,5 +461,59 @@ describe('Money challenges', () => {
     nextUpdateResp = { error: null };
     await setMoneyChallengeActive('mc1', false);
     expect(captured.updates.find((u) => u.table === 'money_challenges')).toBeDefined();
+  });
+});
+
+describe('Movement choice (push-ups vs squats)', () => {
+  it('movementLabel maps both id styles', () => {
+    expect(movementLabel('push_up')).toBe('Push-ups');
+    expect(movementLabel('pushups')).toBe('Push-ups');
+    expect(movementLabel('squat')).toBe('Squats');
+    expect(movementLabel('squats')).toBe('Squats');
+    expect(movementLabel(null)).toBe('Unknown');
+    expect(movementLabel('dips')).toBe('dips');
+  });
+
+  it('formatMovementDays leaves zero parts out', () => {
+    expect(formatMovementDays({ pushups_days: 12, squats_days: 0, both_days: 0, unknown_days: 30 })).toBe('Push-ups 12 · Unknown 30');
+    expect(formatMovementDays({ pushups_days: 0, squats_days: 0, both_days: 0, unknown_days: 0 })).toBe('-');
+    expect(formatMovementDays(undefined)).toBe('-');
+  });
+
+  it('fetchFirstRepsSplit maps rows and returns null on error', async () => {
+    nextRpcResp = { data: [{ exercise: 'push_up', claims: '3' }], error: null };
+    expect(await fetchFirstRepsSplit()).toEqual([{ exercise: 'push_up', claims: 3 }]);
+    expect(rpcCalls[0].name).toBe('admin_first_reps_split');
+    nextRpcResp = { data: null, error: { code: 'PGRST202', message: 'Could not find the function' } };
+    expect(await fetchFirstRepsSplit()).toBeNull();
+  });
+
+  it('fetchUserFirstReps distinguishes no claim from unavailable', async () => {
+    nextRpcResp = { data: [{ exercise: 'squat', claimed_at: '2026-12-20T10:00:00Z' }], error: null };
+    expect(await fetchUserFirstReps('u1')).toEqual({ claim: { exercise: 'squat', claimed_at: '2026-12-20T10:00:00Z' } });
+    expect(rpcCalls[0]).toEqual({ name: 'admin_user_first_reps', args: { p_user_id: 'u1' } });
+    nextRpcResp = { data: [], error: null };
+    expect(await fetchUserFirstReps('u1')).toEqual({ claim: null });
+    nextRpcResp = { data: null, error: { code: '42883', message: 'function does not exist' } };
+    expect(await fetchUserFirstReps('u1')).toBeNull();
+  });
+
+  it('split fetchers key rows and return null on error', async () => {
+    const row = { pushups_days: 2, squats_days: '1', both_days: 0, unknown_days: 4 };
+    nextRpcResp = { data: [{ challenge_id: 'c1', ...row }], error: null };
+    expect(await fetchChallengeExerciseSplit()).toEqual({ c1: { pushups_days: 2, squats_days: 1, both_days: 0, unknown_days: 4 } });
+    nextRpcResp = { data: [{ user_id: 'u1', ...row }], error: null };
+    expect(Object.keys((await fetchCycleExerciseSplit('cy1'))!)).toEqual(['u1']);
+    nextRpcResp = { data: [{ enrollment_id: 'e1', ...row }], error: null };
+    expect(Object.keys((await fetchUserEnrollmentExercises('u1'))!)).toEqual(['e1']);
+    expect(rpcCalls.map((c) => c.name)).toEqual([
+      'admin_challenge_exercise_split',
+      'admin_cycle_exercise_split',
+      'admin_user_enrollment_exercises',
+    ]);
+    nextRpcResp = { data: null, error: { message: 'column cc.exercises does not exist' } };
+    expect(await fetchChallengeExerciseSplit()).toBeNull();
+    expect(await fetchCycleExerciseSplit('cy1')).toBeNull();
+    expect(await fetchUserEnrollmentExercises('u1')).toBeNull();
   });
 });
