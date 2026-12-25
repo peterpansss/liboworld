@@ -2165,6 +2165,48 @@ export async function listRewardRedemptions(status: RedemptionStatus | null = nu
 }
 
 /**
+ * Where a member's points of the last 90 days came from (admin_earning_mix,
+ * Noah 25 Dec 2026, anti-farming). `steps_food_only` = no training points at
+ * all, but points from steps or food logging: check before sending a card.
+ */
+export interface EarningMix {
+  user_id: string;
+  training_points: number;
+  steps_points: number;
+  food_points: number;
+  other_points: number;
+  workouts_90d: number;
+  steps_food_only: boolean;
+}
+
+/** Never throws: an empty map when the function is missing or fails, so the
+ *  queue still loads before the migration is applied. */
+export async function listEarningMix(userIds: string[]): Promise<Map<string, EarningMix>> {
+  const out = new Map<string, EarningMix>();
+  const ids = [...new Set(userIds)].slice(0, 500);
+  if (ids.length === 0) return out;
+  try {
+    const { data, error } = await supabase.rpc('admin_earning_mix', { p_user_ids: ids });
+    if (error) return out;
+    for (const r of (data ?? []) as Loose[]) {
+      const row: EarningMix = {
+        user_id: String(r.user_id ?? ''),
+        training_points: num(r.training_points),
+        steps_points: num(r.steps_points),
+        food_points: num(r.food_points),
+        other_points: num(r.other_points),
+        workouts_90d: num(r.workouts_90d),
+        steps_food_only: r.steps_food_only === true,
+      };
+      out.set(row.user_id, row);
+    }
+  } catch {
+    // keep the queue usable
+  }
+  return out;
+}
+
+/**
  * The catalogue for the admin editor. get_reward_catalog() gives this month's
  * remaining stock but (being the member list) may omit inactive rows and the
  * `active` flag, so the table is read too where RLS lets an admin see it, and
