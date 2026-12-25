@@ -212,7 +212,7 @@ function itemCapLabel(tier: RewardMinTier): string {
 /** The catalogue RPC's error codes (tiered items, 22 Nov 2026) as sentences. */
 const CATALOG_ERRORS: Record<string, string> = {
   item_value_over_tier_cap:
-    `The value is over this tier's cap for items (Free up to €${ITEM_TIER_VALUE_CAP_EUR.free}, Premium up to €${ITEM_TIER_VALUE_CAP_EUR.premium}, Elite no cap). Lower the value or raise the tier.`,
+    `The value is over this tier's cap for items (Free ${itemCapLabel('free')}, Premium ${itemCapLabel('premium')}, Elite ${itemCapLabel('elite')}). Lower the value or raise the tier.`,
   paid_months_below_tier_minimum:
     `Paid months in a row is below this tier's minimum (Free ${ITEM_TIER_MIN_PAID_MONTHS.free}, Premium ${ITEM_TIER_MIN_PAID_MONTHS.premium}, Elite ${ITEM_TIER_MIN_PAID_MONTHS.elite}).`,
 };
@@ -911,9 +911,9 @@ export function RewardsPage() {
           </div>
           {/* Item tier rules (Noah, 22 Nov 2026) — built from the same constants the server mirrors. */}
           <div style={{ ...statsStyle, marginTop: 4 }}>
-            Item tiers: Free up to €{ITEM_TIER_VALUE_CAP_EUR.free} · Premium up to €{ITEM_TIER_VALUE_CAP_EUR.premium},{' '}
-            {ITEM_TIER_MIN_PAID_MONTHS.premium} paid months in a row · Elite any value, {ITEM_TIER_MIN_PAID_MONTHS.elite} paid
-            months in a row on Elite. One item per {ONE_ITEM_PER_DAYS} days. Plan cards never state the months; only the
+            Item tiers: Free {itemCapLabel('free')} · Premium {itemCapLabel('premium')},{' '}
+            {ITEM_TIER_MIN_PAID_MONTHS.premium} paid months in a row · Elite (no longer sold) {itemCapLabel('elite')},{' '}
+            {ITEM_TIER_MIN_PAID_MONTHS.elite} paid months in a row on Elite. One item per {ONE_ITEM_PER_DAYS} days. Plan cards never state the months; only the
             rewards rules do.
           </div>
         </div>

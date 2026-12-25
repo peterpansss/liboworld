@@ -13,15 +13,16 @@
  *     REWARDS-ECONOMY-RULES.md §7.4: "a challenge may have a minimum tier,
  *     never a maximum" — Premium sees every challenge a Free user sees, plus
  *     the gated ones. Free reaches €5 (30 reps/day), paid Premium €15
- *     (50 reps/day), and since 22 Nov 2026 the €50 / 100-rep flagship is paid
- *     Elite ONLY — never list €50 on Premium. Elite also adds Elite-only creator
- *     challenges; never publish an Elite payout here that the server does not run.
+ *     (50 reps/day) and the €50 / 100-rep flagship. The flagship was Elite only
+ *     from 22 Nov to 21 Dec 2026; Elite is no longer sold since then and the
+ *     flagship moved to Premium (Noah, 21 Dec 2026).
  *   - Points: multiplier Free 1× / Premium 2× / Elite 3×. Since 21 Dec 2026 points expire
  *     the same way on every plan, after 6 months with no workout
  *     (data/rewardsCatalog.ts POINTS_INACTIVITY_EXPIRY_MONTHS). Gift cards
  *     €5 / €10 for everyone, €20 for Premium + Elite.
  *   - Physical reward items (Noah, 22 Nov 2026): Premium up to the Premium cap,
  *     Elite any value (cap from ITEM_TIER_VALUE_CAP_EUR in data/rewardsCatalog.ts).
+ *     Since 21 Dec 2026 Premium has no cap (the iPhone reward moved to Premium).
  *     The paid-months condition is NOT on cards; it lives in /rewards-rules only. No Free item exists, so the Free card shows none.
  *     Never name a product or brand on a plan card.
  *   - Challenge numbers (payout · reps/day) are duplicated from
@@ -40,19 +41,20 @@
 import { ITEM_TIER_VALUE_CAP_EUR, POINTS_INACTIVITY_EXPIRY_MONTHS } from './rewardsCatalog';
 
 // YEARLY_PRICE is the annual TOTAL (per-month equivalent = /12). Premium is
-// shown to users as €10.00/mo billed annually (= €119.99/yr, 50% off €19.99/mo).
-// Raised 12 Nov 2026 (Noah) at the start of Phase 2, with zero active
-// subscriptions on RevenueCat — so nobody was grandfathered.
+// €17.99/mo or €89.99/yr (shown as €7.50/mo billed annually, 58% off), decided
+// 21 Dec 2026 (Noah). Was €19.99/mo · €119.99/yr from 12 Nov 2026 (Phase 2).
+// Elite (€29.99/mo · €179.99/yr) is no longer sold since 21 Dec 2026; its
+// prices stay here only for the admin and anyone who still holds it.
 // Elite went on sale 19 Nov 2026 (Noah): €29.99/mo or €179.99/yr. Billing is
 // monthly or yearly only — the Premium 3-month plan was withdrawn the same
 // day and must not appear anywhere on the site.
 // Training decided 8 Dec 2026 (Noah): €5.99/mo or €39.99/yr. Canon:
 // Brand-Management/Project-Structure/canon/REWARDS-ECONOMY-RULES.md §3.
-export const MONTHLY_PRICE = { training: 5.99, premium: 19.99, elite: 29.99 } as const;
-export const YEARLY_PRICE = { training: 39.99, premium: 119.99, elite: 179.99 } as const;
-// Training: 39.99 vs 5.99x12 = 44.37% off, shown as 44. Premium: 119.99 vs
-// 19.99x12 = 49.98% off; Elite: 179.99 vs 29.99x12 = 49.99% off. Both shown as 50.
-export const YEARLY_DISCOUNT = { training: 44, premium: 50, elite: 50 } as const;
+export const MONTHLY_PRICE = { training: 5.99, premium: 17.99, elite: 29.99 } as const;
+export const YEARLY_PRICE = { training: 39.99, premium: 89.99, elite: 179.99 } as const;
+// Training: 39.99 vs 5.99x12 = 44.37% off, shown as 44. Premium: 89.99 vs
+// 17.99x12 = 58.31% off, shown as 58. Elite: 179.99 vs 29.99x12 = 49.99% off, 50.
+export const YEARLY_DISCOUNT = { training: 44, premium: 58, elite: 50 } as const;
 
 /**
  * Training is WITHDRAWN from sale (Noah, 21 Dec 2026, pricing proposal "The
@@ -63,6 +65,17 @@ export const YEARLY_DISCOUNT = { training: 44, premium: 50, elite: 50 } as const
  * handle anyone who ever held it.
  */
 export const TRAINING_AVAILABLE = false;
+
+/**
+ * Elite is WITHDRAWN from sale (Noah, 21 Dec 2026): Premium is the only paid
+ * plan. Elite is out of VISIBLE_TIER_IDS, so no card, comparison column or FAQ
+ * line shows it, and nothing links to `?tier=elite`. What Elite had on top of
+ * Premium that members cared about moved to Premium: the €50 cash challenge
+ * (100 reps a day for 30 days) and the iPhone reward. The tier id, prices and
+ * REWARDS_LEVEL stay so the admin and the rules pages still handle members
+ * who hold Elite until their subscription ends.
+ */
+export const ELITE_AVAILABLE = false;
 
 /**
  * Which rewards level a membership gets. Training is a training-only plan:
@@ -86,21 +99,21 @@ export const REWARDS_LEVEL: Record<TierId, RewardsLevel> = {
 // introductory offer is ever configured in ASC, add the constant back then.
 
 // Physical-item card lines, derived from the rewardsCatalog constants.
-const PREMIUM_ITEM_CAP = ITEM_TIER_VALUE_CAP_EUR.premium ?? 0;
-const PREMIUM_ITEM_LINE = `Physical rewards up to €${PREMIUM_ITEM_CAP}`;
+const PREMIUM_ITEM_CAP = ITEM_TIER_VALUE_CAP_EUR.premium;
+const PREMIUM_ITEM_LINE =
+  PREMIUM_ITEM_CAP == null ? 'Physical rewards of any value' : `Physical rewards up to €${PREMIUM_ITEM_CAP}`;
 const ELITE_ITEM_LINE = `Physical rewards of any value`;
 
 export type TierId = 'free' | 'training' | 'premium' | 'elite';
 export type BillingCycle = 'monthly' | 'yearly';
 
 /**
- * Tiers shown to users, cheapest first. Elite is on sale since 19 Nov 2026
- * (Noah). Training (8 Dec 2026) was withdrawn on 21 Dec 2026 and is not
- * listed. Render
+ * Tiers shown to users, cheapest first. Training (8 Dec 2026) and Elite
+ * (19 Nov 2026) were both withdrawn on 21 Dec 2026 and are not listed. Render
  * sites map over VISIBLE_TIERS and VISIBLE_COMPARISON_TIERS, never the raw
  * arrays, so a tier can still be hidden by removing it here.
  */
-export const VISIBLE_TIER_IDS: readonly TierId[] = ['free', 'premium', 'elite'] as const;
+export const VISIBLE_TIER_IDS: readonly TierId[] = ['free', 'premium'] as const;
 export const isTierVisible = (id: TierId): boolean => VISIBLE_TIER_IDS.includes(id);
 
 export type Tier = {
@@ -193,9 +206,9 @@ export const TIERS: Tier[] = [
       // second (train 60 of the last 90 days). Cut 2 → 1 on 2026-08-10.
       '1 freeze token per challenge, +1 you can earn',
       'Every giveaway: 3 entries, +3 every month you train',
-      // Premium reaches 'committed' (€15 · 50 reps) in src/data/challengeTiers.ts.
-      // The €50 flagship is Elite only since 22 Nov 2026 (minTier 'elite').
-      'The €15 cash challenge (50 reps/day, 30 days)',
+      // Premium reaches 'committed' (€15 · 50 reps) and, since 21 Dec 2026,
+      // the 'flagship' (€50 · 100 reps) in src/data/challengeTiers.ts.
+      'Cash challenges: €15 (50 reps/day) and €50 (100 reps/day), 30 days each',
       PREMIUM_ITEM_LINE,
     ],
     cta: 'Get Premium',
@@ -224,13 +237,13 @@ export const TIERS: Tier[] = [
       'Every giveaway: 9 entries, +9 every month you train',
       ELITE_ITEM_LINE,
     ],
-    cta: 'Get Elite',
+    cta: ELITE_AVAILABLE ? 'Get Elite' : 'No longer available',
     href: '/onboarding?tier=elite',
     highlight: 'warning',
   },
 ];
 
-/** Tier cards currently shown to users (Free, Premium, Elite). */
+/** Tier cards currently shown to users (Free, Premium). */
 export const VISIBLE_TIERS: Tier[] = TIERS.filter((t) => isTierVisible(t.id));
 
 export function buildHref(base: string, id: TierId, cycle: BillingCycle): string {
@@ -316,17 +329,17 @@ export const COMPARISON_GROUPS: Array<{ title: string; rows: ComparisonRow[] }> 
         label: 'Physical rewards',
         free: false,
         training: false,
-        premium: `up to €${PREMIUM_ITEM_CAP}`,
+        premium: PREMIUM_ITEM_CAP == null ? 'any value' : `up to €${PREMIUM_ITEM_CAP}`,
         elite: `any value`,
       },
       // Reward + reps mirror src/data/challengeTiers.ts (starter €5/30,
       // committed €15/60, flagship €50/100) — that file is the source of truth.
       // A paid tier raises the CEILING, it does not scale a single reward:
       // canon §7.4 gives challenges a minimum tier and never a maximum. Since
-      // 22 Nov 2026 the €50 / 100-rep flagship's minimum is Elite, so Premium
-      // tops out at €15 / 50 reps. Hence "up to" on Elite only.
-      { label: 'Cash-challenge reward', free: '€5', training: '€5', premium: '€15', elite: 'up to €50' },
-      { label: 'Reps per day', free: '30', training: '30', premium: '50', elite: 'up to 100' },
+      // 21 Dec 2026 the €50 / 100-rep flagship is on Premium again (Elite is
+      // no longer sold), so Premium reaches €50 / 100 reps.
+      { label: 'Cash-challenge reward', free: '€5', training: '€5', premium: 'up to €50', elite: 'up to €50' },
+      { label: 'Reps per day', free: '30', training: '30', premium: 'up to 100', elite: 'up to 100' },
       // Granted, then the universal earn path (canon §5.2) — same shape in all
       // three columns. Premium's grant is 1, not 2; 2 is its max per challenge.
       {

@@ -107,7 +107,7 @@ export default function HeroStory({ heading }: { heading: ReactNode }) {
 
         <p className="hs-note">
           {t('relaunchHome.heroStory.note', {
-            defaultValue: '€5 is free to join. €15 with Premium, €50 with Elite.',
+            defaultValue: '€5 is free to join. €15 and €50 with Premium.',
           })}{' '}
           <Link to="/rules">{t('relaunchHome.heroStory.rules', { defaultValue: 'Rules' })}</Link>
         </p>

@@ -1,24 +1,22 @@
 /**
  * Pricing section for the public landing page.
  *
- * Card grid over VISIBLE_TIERS: Free / Training (8 Dec 2026, "Coming soon" until
- * TRAINING_AVAILABLE) / Premium (highlighted) / Elite (on sale since 19 Nov 2026). Monthly/Yearly toggle at the top. Not mounted by any route
+ * Card grid over VISIBLE_TIERS: Free / Premium (highlighted). Training and
+ * Elite were withdrawn on 21 Dec 2026. Monthly/Yearly toggle at the top. Not mounted by any route
  * today (/membership is pages/Pricing.tsx); the card lines live in data/tiers.ts:
  *   - Free: 1× points, the €5 cash challenge (30 reps/day)
- *   - Premium: €19.99/mo or €10.00/mo billed annually (€119.99/yr, 50% off),
- *     1 freeze token, 2× points, the €15 cash challenge (50 reps/day),
- *     physical rewards up to the Premium cap after 6 paid months in a row
- *   - Elite: €29.99/mo or €15.00/mo billed annually (€179.99/yr, 50% off),
- *     3× points, coach 10/day, the €50 cash challenge (100 reps/day,
- *     Elite only since 22 Nov 2026), physical rewards of any value after 12
- *     paid months in a row on Elite
+ *   - Premium: €17.99/mo or €7.50/mo billed annually (€89.99/yr, 58% off),
+ *     1 freeze token, 2× points, the €15 (50 reps/day) and €50 (100 reps/day)
+ *     cash challenges, physical rewards of any value (paid months per item in
+ *     /rewards-rules)
+ *   - Elite (€29.99/mo · €179.99/yr) is no longer sold since 21 Dec 2026
  * No trial on any tier: App Store Connect carries no introductory offer on
  * either subscription product and the app ships TIER_TRIAL_DAYS = 0, so a
  * subscriber is charged immediately. The free tier is the try-before-you-buy.
  *
  * Tier-by-feature policy (Noah, 22 Nov 2026):
- *   - Cash challenges: €5 Free, €15 paid Premium, €50 paid Elite only. A
- *     challenge has a minimum plan, never a maximum.
+ *   - Cash challenges: €5 Free, €15 and €50 paid Premium (the €50 was Elite
+ *     only 22 Nov to 21 Dec 2026). A challenge has a minimum plan, never a maximum.
  *   - Gift cards €5 / €10 for all members, €20 for Premium and Elite.
  *   - Physical items are tiered by value and paid months
  *     (ITEM_TIER_VALUE_CAP_EUR / ITEM_TIER_MIN_PAID_MONTHS in

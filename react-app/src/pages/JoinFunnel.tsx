@@ -35,7 +35,7 @@ import './JoinFunnel.css';
 
 const PRICE = `€${EARLY_ACCESS_PRICE.toFixed(2)}`; // €39.50
 // The standing list price, derived from the tier constants so a price change
-// cannot strand this page. Phase 2 raised it to €119.99 (Noah, 12 Nov 2026).
+// cannot strand this page. €89.99 since 21 Dec 2026 (was €119.99 from 12 Nov 2026).
 const LIST_PRICE = `€${YEARLY_PRICE.premium.toFixed(2)}`;
 // HISTORICAL. What founding was sold against while the offer ran, used only for
 // the strikethrough beside the €39.50 price. Founding closed 14 Oct 2026, so
@@ -134,20 +134,21 @@ export default function JoinFunnel() {
 
   // Ticks 4 and 5 are founding-only promises (badge, refundable pre-sale), so
   // they come off the card once the pre-sale has closed. Closed, the card is
-  // plain Premium: the €15 challenge (the €50 one is Elite only since 22 Nov
-  // 2026) and the Premium physical-reward tier, read from the same keys as
+  // plain Premium: the €15 and €50 challenges (the €50 one is on Premium again
+  // since Elite stopped being sold on 21 Dec 2026) and the Premium
+  // physical-reward tier, read from the same keys as
   // the /membership Premium card so the two cannot drift.
   const benefits = [
     t('joinFunnel.offer.tick1', { defaultValue: 'Everything in Free, plus the full library' }),
     foundingOpen
       ? t('joinFunnel.offer.tick2', { defaultValue: 'Eligible for every challenge tier, first come, first served' })
-      : t('membershipV2.tiers.premium.i6', { defaultValue: 'The €15 cash challenge: 50 reps a day for 30 days' }),
+      : t('membershipV2.tiers.premium.i6', { defaultValue: 'The €15 and €50 cash challenges: 50 or 100 reps a day for 30 days' }),
     t('joinFunnel.offer.tick3', { defaultValue: '1 freeze token per challenge, +1 you can earn' }),
     ...(foundingOpen
       ? []
       : [
           t('membershipV2.tiers.premium.i11', {
-            defaultValue: 'Physical rewards up to €{{cap}}',
+            defaultValue: 'Physical rewards of any value',
             cap: ITEM_TIER_VALUE_CAP_EUR.premium ?? '',
           }),
         ]),
@@ -175,7 +176,7 @@ export default function JoinFunnel() {
       q: t('joinFunnel.faq.q2', { defaultValue: 'What does membership cost?' }),
       a: t('joinFunnel.faq.a2', {
         defaultValue:
-          'There is a free tier, no card needed. Premium is €119.99 a year (about €10.00/mo) or €19.99 month-to-month. Elite is €179.99 a year (€15.00/mo) or €29.99 month-to-month.',
+          'There is a free tier, no card needed. Premium is €89.99 a year (about €7.50/mo) or €17.99 month-to-month.',
       }),
     },
     // Describes the pre-sale itself, so it goes with the pre-sale.
@@ -491,7 +492,7 @@ export default function JoinFunnel() {
               <span className="jf-offer__per">
                 {foundingOpen
                   ? t('joinFunnel.offer.per', { defaultValue: 'first year' })
-                  : t('membershipV2.plans.premium.per', { defaultValue: '/year · €10.00/mo' })}
+                  : t('membershipV2.plans.premium.per', { defaultValue: '/year · €7.50/mo' })}
               </span>
             </p>
             <ul className="jf-offer__ticks">

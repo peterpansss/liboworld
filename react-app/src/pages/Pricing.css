@@ -186,7 +186,9 @@
 }
 .pr-cards {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  /* Two plans since 21 Dec 2026 (Free, Premium). */
+  grid-template-columns: repeat(2, minmax(0, 460px));
+  justify-content: center;
   gap: 20px;
   align-items: stretch;
 }
@@ -467,10 +469,7 @@
   .pr-card { padding: 28px 18px 22px; }
   .pr-card .pr-btn { padding-inline: 10px; font-size: 16px; }
 }
-/* Four plans: 2 x 2 until there is room for four columns. */
-@media (min-width: 1024px) and (max-width: 1279px) {
-  .pr-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-}
+
 @media (max-width: 1023px) {
   .pr-cards { grid-template-columns: minmax(0, 560px); justify-content: center; }
   .pr-loyal { grid-template-columns: 1fr; gap: 32px; }

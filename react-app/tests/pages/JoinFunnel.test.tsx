@@ -35,7 +35,7 @@ vi.mock('../../src/config/launchMode', async () => {
 
 import JoinFunnel from '../../src/pages/JoinFunnel';
 
-const LIST_PRICE = `€${YEARLY_PRICE.premium.toFixed(2)}`; // €119.99
+const LIST_PRICE = `€${YEARLY_PRICE.premium.toFixed(2)}`; // €89.99
 const FOUNDING_WAS = '€79.99';
 
 function renderPage() {

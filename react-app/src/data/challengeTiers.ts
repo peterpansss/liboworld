@@ -37,8 +37,9 @@ export type ChallengeTier = {
   /**
    * Lowest membership that can enrol, in the database's vocabulary
    * (`money_challenges.min_tier`: free / pro = Premium / elite). The €50
-   * flagship is Elite only since 22 Nov 2026
-   * (libo-app-v2/supabase-migration-flagship-elite-only.sql).
+   * flagship was Elite only from 22 Nov 2026
+   * (libo-app-v2/supabase-migration-flagship-elite-only.sql) and is on paid
+   * Premium again since Elite stopped being sold (Noah, 21 Dec 2026).
    */
   minTier: 'free' | 'pro' | 'elite';
   /**
@@ -84,7 +85,8 @@ export const CHALLENGE_TIERS: readonly ChallengeTier[] = [
     days: 30,
     name: 'Flagship',
     requiresPremium: true,
-    minTier: 'elite',
+    // Premium since 21 Dec 2026 (Elite no longer sold); Elite 22 Nov to 21 Dec.
+    minTier: 'pro',
     image: '/images/marketing/cash-challenge-flagship-ai.jpg',
   },
 ] as const;

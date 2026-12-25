@@ -32,9 +32,10 @@ import './Affiliate.css';
  * string renders from its defaultValue. Keep that pattern.
  */
 
-// Slider math: 25% commission on the €119.99 standard annual subscription
-// → ≈ €20 of commission per paid member per year.
-const COMMISSION_PER_USER_PER_YEAR_EUR = 20;
+// Slider math: 25% commission on the €89.99 standard annual subscription
+// (Premium since 21 Dec 2026) → ≈ €22.50 of commission per paid member per year.
+// (Was 20, i.e. 25% of the pre-Phase-2 €79.99, never updated for €119.99.)
+const COMMISSION_PER_USER_PER_YEAR_EUR = 22.5;
 const MIN_USERS = 0;
 const MAX_USERS = 1000;
 const DEFAULT_USERS = 100;
@@ -197,7 +198,7 @@ export default function Affiliate() {
           </div>
           <div className="aff-calc-earnings font-display">{formattedEarnings}</div>
           <p className="aff-calc-caption">
-            {t('affiliate.calcCaption', { defaultValue: '25% of €119.99/yr per member, every year they renew.' })}
+            {t('affiliate.calcCaption', { defaultValue: '25% of €89.99/yr per member, every year they renew.' })}
           </p>
         </div>
       </section>

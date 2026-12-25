@@ -92,7 +92,7 @@ export default function RewardsRules() {
             <div className="legal-label">Rules</div>
             <h1 className="font-display">Rewards Rules</h1>
             <p className="legal-meta">
-              Last updated: <span>21 December 2026</span> &middot; Applies to: <span>rewards redeemed with Libo Points in the app</span>
+              Last updated: <span>26 December 2026</span> &middot; Applies to: <span>rewards redeemed with Libo Points in the app</span>
             </p>
           </div>
 
@@ -188,7 +188,7 @@ export default function RewardsRules() {
             </ul>
             <p><strong>Items</strong> are physical rewards. Who can redeem them is set out in <a href="#items">Physical Items</a> below. You choose: we ship the item free to an address in {ITEM_SHIP_AREA} (you pick the option, such as the colour, where there is one), or you take the cash instead: <strong>80% of the item&rsquo;s listed value</strong>, paid the same way as a cash reward. Outside {ITEM_SHIP_AREA}, items are cash only. Items are limited and may not come back once claimed.</p>
             <p><strong>Each code is subject to its issuer&rsquo;s terms.</strong> The brand that issues a gift code sets how and where it can be used, and for how long. We are not responsible for the issuer&rsquo;s terms or service.</p>
-            <p>A &ldquo;Premium member&rdquo; is a member with an active, paid Premium membership on the day they redeem, or a member who has been given Premium by Libo directly (for example through a company partnership). An &ldquo;Elite member&rdquo; is the same with an active, paid Elite membership; every reward open to Premium members is also open to Elite members. Free trial periods and free weeks from offer codes do not count. A member on the Training membership, a training-only plan, is treated as a Free member everywhere in these rules. Physical items also need a number of paid months in a row, which a membership given by Libo does not count towards (see <a href="#items">Physical Items</a>).</p>
+            <p>A &ldquo;Premium member&rdquo; is a member with an active, paid Premium membership on the day they redeem, or a member who has been given Premium by Libo directly (for example through a company partnership). An &ldquo;Elite member&rdquo; is the same with an active, paid Elite membership; every reward open to Premium members is also open to Elite members. Elite is no longer sold since 21 December 2026: members who hold it keep it until their subscription ends. Free trial periods and free weeks from offer codes do not count. A member on the Training membership, a training-only plan, is treated as a Free member everywhere in these rules. Physical items also need a number of paid months in a row, which a membership given by Libo does not count towards (see <a href="#items">Physical Items</a>).</p>
           </section>
 
           <section className="legal-section" id="items">
@@ -197,9 +197,9 @@ export default function RewardsRules() {
             <p>Each item belongs to a plan. Which items you can redeem depends on your plan and on how many months in a row you have paid for it:</p>
             <ul>
               <li><strong>Free items</strong> are {itemValueLimit('free')}. All members can redeem them{ITEM_TIER_MIN_PAID_MONTHS.free > 0 ? ` after ${paidMonths(ITEM_TIER_MIN_PAID_MONTHS.free)}` : ''}.</li>
-              <li><strong>Premium items</strong> are {itemValueLimit('premium')}. Premium and Elite members can redeem them once they have {paidMonths(ITEM_TIER_MIN_PAID_MONTHS.premium)} on Premium or Elite.</li>
-              <li><strong>Elite items</strong> can be {itemValueLimit('elite')}. Elite members can redeem them once they have {paidMonths(ITEM_TIER_MIN_PAID_MONTHS.elite)} on Elite.</li>
-              <li><strong>A higher plan can redeem a lower plan&rsquo;s items</strong>, on that plan&rsquo;s conditions. For example, an Elite member can redeem a Premium item once they have {paidMonths(ITEM_TIER_MIN_PAID_MONTHS.premium)} on Premium or Elite.</li>
+              <li><strong>Premium items</strong> can be {itemValueLimit('premium')}. Premium and Elite members can redeem them once they have {paidMonths(ITEM_TIER_MIN_PAID_MONTHS.premium)} on Premium or Elite, or more where the catalogue says so.</li>
+              <li><strong>A higher plan can redeem a lower plan&rsquo;s items</strong>, on that plan&rsquo;s conditions. For example, a Premium member can redeem a Free item.</li>
+              <li><strong>There are no Elite items.</strong> Elite is no longer sold. Members who still hold Elite can redeem every Premium item on the same conditions, and their paid months on Elite count.</li>
             </ul>
             <p>The catalogue above shows the plan and the number of paid months for each item. An item may ask for more paid months than its plan&rsquo;s minimum; it never asks for fewer.</p>
             <p><strong>What counts as a paid month.</strong> A paid month is a month of Premium or Elite membership that you paid for, monthly or as part of a yearly membership. These do not count as paid months: free trial periods, free periods from offer codes, and memberships given by Libo (for example through a company partnership). &ldquo;In a row&rdquo; means without a break: a month that is not a paid month on the required plan ends the run, and the count starts again.</p>

@@ -59,7 +59,9 @@ export type PublishedItem = {
  * Item tiers (Noah, 22 Nov 2026). Each plan can redeem items up to a value cap; higher plans can redeem lower-plan
  * items. Mirrors the admin catalog RPC check ('item_value_over_tier_cap'). null = no cap.
  */
-export const ITEM_TIER_VALUE_CAP_EUR: Record<RewardTier, number | null> = { free: 250, premium: 750, elite: null };
+// Premium has no cap since 21 Dec 2026 (Noah): Elite is no longer sold and the iPhone reward moved to Premium.
+// Was premium: 750. The admin RPC's 'item_value_over_tier_cap' check must allow the same.
+export const ITEM_TIER_VALUE_CAP_EUR: Record<RewardTier, number | null> = { free: 250, premium: null, elite: null };
 /**
  * Paid months in a row a member needs before redeeming an item of each tier (Noah, 22 Nov 2026): Premium items need
  * 6 on Premium or higher, Elite items 12 on Elite. Trials, offer-code free periods and memberships given by Libo do
@@ -72,8 +74,9 @@ export const ONE_ITEM_PER_DAYS = 365;
 export const POINTS_DAILY_BASE_CAP = 500;
 
 export const REWARDS_ITEMS: PublishedItem[] = [
-  // Elite, 12 paid months, 135,000 points since 22 Nov 2026 (Noah); was Premium, 29,000 points.
-  { title: 'iPhone Duo 512 GB', valueEur: 2600, points: 135000, minTier: 'elite', minPaidMonths: 12 },
+  // Premium, 12 paid months, 90,000 points since 21 Dec 2026 (Noah: Elite no longer sold). Was Elite, 135,000
+  // points (22 Nov to 21 Dec 2026), and Premium, 29,000 points, before that. 90,000 = ITEM_POINTS_BY_TIER.premium.
+  { title: 'iPhone Duo 512 GB', valueEur: 2600, points: 90000, minTier: 'premium', minPaidMonths: 12 },
 ];
 /** Cash instead of an item: 20% under its value, as a rule (Noah, 15 Nov 2026; _reward_item_cash_eur). */
 export const itemCashEur = (valueEur: number): number => Math.floor(valueEur * 0.8);

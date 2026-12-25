@@ -30,8 +30,10 @@ import './Pricing.css';
 // Structure follows LMCT+'s membership page (hero → plan cards with a billing
 // toggle → full inclusions → loyalty ladder → "more than a membership" →
 // FAQ → CTA); the look is Libo's own. Decisions (Noah, 19 Nov 2026):
-//   • Three tiers: Free, Premium (€19.99/mo · €119.99/yr), Elite (€29.99/mo ·
-//     €179.99/yr). Prices come from data/tiers.ts, never typed here.
+//   • Two tiers since 21 Dec 2026: Free and Premium (€17.99/mo · €89.99/yr).
+//     Elite (€29.99/mo · €179.99/yr, 19 Nov 2026) is no longer sold; its
+//     €50 challenge and iPhone reward moved to Premium. Prices come from
+//     data/tiers.ts, never typed here.
 //   • Billing is monthly or yearly only. The 3-month plan is withdrawn.
 //   • Purchases happen in the app (App Store / Google Play): CTAs go to
 //     /get-app or the store badges, never to a web checkout.
@@ -199,8 +201,8 @@ export default function Pricing() {
   const faqOverride: Record<string, { q: string; a: string }> = {
     free: { q: t('membershipV2.faq.free.q'), a: t('membershipV2.faq.free.a') },
     challenges: { q: t('membershipV2.faq.challenges.q'), a: t('membershipV2.faq.challenges.a') },
-    // Training was withdrawn on 21 Dec 2026, so the answer names Premium and
-    // Elite only.
+    // Training and Elite were withdrawn on 21 Dec 2026, so the answer names
+    // Premium only.
     monthlyPrice: {
       q: t('membershipV2.faq.monthlyPrice.q'),
       a: t('membershipV2.faq.monthlyPrice.a'),
@@ -273,7 +275,7 @@ export default function Pricing() {
               const p = priceFor(id);
               return (
                 <article key={id} className={`pr-card pr-card--${id}`}>
-                  {id === 'elite' ? (
+                  {id === 'premium' ? (
                     <img className="pr-prop pr-prop--card" src="/props/trophy-lime-360.webp?v=2" alt="" aria-hidden="true" width={96} height={96} />
                   ) : null}
                   <div className="pr-card__head">
