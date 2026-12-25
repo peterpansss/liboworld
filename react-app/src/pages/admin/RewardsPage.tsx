@@ -5,6 +5,8 @@ import { Field, TextInput, TextArea, Select, Button } from '../../components/adm
 import { Modal } from '../../components/admin/Modal';
 import {
   listRewardRedemptions,
+  listEarningMix,
+  type EarningMix,
   listRewardCatalogAdmin,
   uploadGiveawayImage,
   // Sensitive ops: gated through requireRecentAuth() via the wrappers.
@@ -154,6 +156,40 @@ function statusChipStyle(status: RedemptionStatus): React.CSSProperties {
   if (status === 'pending') return { ...chipBase, background: colors.warningDim, color: colors.warning };
   if (status === 'sent') return { ...chipBase, background: colors.successDim, color: colors.success };
   return { ...chipBase, background: colors.errorDim, color: colors.error };
+}
+
+/**
+ * Anti-farming (Noah, 25 Dec 2026): a red "Steps / food only" chip when the
+ * member earned nothing from training in the last 90 days, plus the mix.
+ */
+function EarningMixLine({ m }: { m: EarningMix | undefined }) {
+  if (!m) return null;
+  return (
+    <div style={{ marginTop: 4 }}>
+      {m.steps_food_only && (
+        <span
+          title="No training points in the last 90 days, only steps or food logging. Check before sending."
+          style={{
+            display: 'inline-block',
+            padding: '2px 8px',
+            borderRadius: 8,
+            background: colors.errorDim,
+            color: colors.error,
+            fontSize: 10,
+            fontWeight: 700,
+            textTransform: 'uppercase',
+            letterSpacing: 0.5,
+            marginBottom: 3,
+          }}
+        >
+          Steps / food only
+        </span>
+      )}
+      <div style={{ color: colors.dim, fontSize: 11 }}>
+        90 days: training {m.training_points} · steps {m.steps_points} · food {m.food_points} · other {m.other_points} pts · {m.workouts_90d} workouts
+      </div>
+    </div>
+  );
 }
 
 function StatusChip({ status }: { status: RedemptionStatus }) {
@@ -460,6 +496,7 @@ export function RewardsPage() {
   const [statusFilter, setStatusFilter] = useState<'' | RedemptionStatus>('pending');
   const [methodFilter, setMethodFilter] = useState<'' | RedemptionMethod>('');
   const [rows, setRows] = useState<RewardRedemptionRow[]>([]);
+  const [mix, setMix] = useState<Map<string, EarningMix>>(new Map());
   const [loading, setLoading] = useState(true);
   const [err, setErr] = useState<string | null>(null);
   const [pageMessage, setPageMessage] = useState<string | null>(null);
@@ -499,7 +536,9 @@ export function RewardsPage() {
     setLoading(true);
     setErr(null);
     try {
-      setRows(await listRewardRedemptions(status === '' ? null : status));
+      const list = await listRewardRedemptions(status === '' ? null : status);
+      setRows(list);
+      setMix(await listEarningMix(list.map((r) => r.user_id)));
     } catch (e) {
       setErr(e instanceof Error ? e.message : 'Failed to load redemptions');
     } finally {
@@ -631,6 +670,7 @@ export function RewardsPage() {
             <div style={{ color: colors.dim, fontSize: 11, marginTop: 2 }}>
               {r.member_name && r.member_email ? r.member_email : r.user_id.slice(0, 8)}
             </div>
+            <EarningMixLine m={mix.get(r.user_id)} />
           </div>
         ),
         sort: (a, b) => memberLabel(a).localeCompare(memberLabel(b)),
@@ -700,7 +740,7 @@ export function RewardsPage() {
         sort: (a, b) => new Date(a.created_at).getTime() - new Date(b.created_at).getTime(),
       },
     ],
-    [],
+    [mix],
   );
 
   const catalogColumns: Column<RewardCatalogRow>[] = useMemo(
