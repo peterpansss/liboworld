@@ -22,7 +22,7 @@ import {
   LOYALTY_MAX_MONTHS,
   LOYALTY_MIN_WORKOUT_MINUTES,
 } from '../data/giveawayRounds';
-import { ITEM_TIER_VALUE_CAP_EUR, POINTS_EXPIRY_DAYS } from '../data/rewardsCatalog';
+import { ITEM_TIER_VALUE_CAP_EUR } from '../data/rewardsCatalog';
 import './Pricing.css';
 
 // /membership (route /pricing redirects here) — the Membership page.
@@ -141,15 +141,14 @@ export default function Pricing() {
   const inclusionsRef = useRef<HTMLElement>(null);
 
   const tierName = (id: TierId) => t(`membershipV2.tiers.${id}.name`);
-  // Interpolation for card + inclusion lines: giveaway entries, points shelf
-  // life and the physical-item tier (cap is null on Elite: any value).
+  // Interpolation for card + inclusion lines: giveaway entries and the
+  // physical-item tier (cap is null on Elite: any value).
   // Read through REWARDS_LEVEL: Training uses the Free rewards numbers.
   const entryVars = (id: TierId) => {
     const level = REWARDS_LEVEL[id];
     return {
       count: GIVEAWAY_ENTRIES[level],
       loyalty: LOYALTY_PER_MONTH[level],
-      days: POINTS_EXPIRY_DAYS[level],
       cap: ITEM_TIER_VALUE_CAP_EUR[level] ?? '',
     };
   };

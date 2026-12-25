@@ -4,12 +4,12 @@
  * Card grid over VISIBLE_TIERS: Free / Training (8 Dec 2026, "Coming soon" until
  * TRAINING_AVAILABLE) / Premium (highlighted) / Elite (on sale since 19 Nov 2026). Monthly/Yearly toggle at the top. Not mounted by any route
  * today (/membership is pages/Pricing.tsx); the card lines live in data/tiers.ts:
- *   - Free: 1× points (30-day shelf life), the €5 cash challenge (30 reps/day)
+ *   - Free: 1× points, the €5 cash challenge (30 reps/day)
  *   - Premium: €19.99/mo or €10.00/mo billed annually (€119.99/yr, 50% off),
- *     1 freeze token, 2× points (90 days), the €15 cash challenge (50 reps/day),
+ *     1 freeze token, 2× points, the €15 cash challenge (50 reps/day),
  *     physical rewards up to the Premium cap after 6 paid months in a row
  *   - Elite: €29.99/mo or €15.00/mo billed annually (€179.99/yr, 50% off),
- *     3× points (90 days), coach 10/day, the €50 cash challenge (100 reps/day,
+ *     3× points, coach 10/day, the €50 cash challenge (100 reps/day,
  *     Elite only since 22 Nov 2026), physical rewards of any value after 12
  *     paid months in a row on Elite
  * No trial on any tier: App Store Connect carries no introductory offer on

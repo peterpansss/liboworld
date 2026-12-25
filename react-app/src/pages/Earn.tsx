@@ -9,7 +9,7 @@ import {
 } from '../components/earn/EarnKit';
 import { usePopIn } from '../utils/funnelAnimations';
 import { POINTS_ACTIONS, STREAK_MILESTONES, POINTS_MULTIPLIER } from '../data/pointsTable';
-import { POINTS_EXPIRY_DAYS, formatPoints } from '../data/rewardsCatalog';
+import { POINTS_INACTIVITY_EXPIRY_MONTHS, formatPoints } from '../data/rewardsCatalog';
 import './Earn.css';
 
 /**
@@ -101,7 +101,7 @@ export default function Earn() {
 
               <p className="ep-expiry">
                 <PropImg name="padlock-lime" className="ep-expiry__prop" width={48} />
-                <span>{t('earnPages.earn.expiry', { days: POINTS_EXPIRY_DAYS[plan] })}</span>
+                <span>{t('earnPages.earn.expiry', { months: POINTS_INACTIVITY_EXPIRY_MONTHS })}</span>
               </p>
               <p className="earn-fine">{t('earnPages.earn.table.fine')}</p>
             </div>

@@ -10,7 +10,7 @@ import {
   REWARDS_COOLDOWN_DAYS,
   CARD_EUR_PER_90_DAYS,
   REWARDS_DELIVERY_DAYS,
-  POINTS_EXPIRY_DAYS,
+  POINTS_INACTIVITY_EXPIRY_MONTHS, POINTS_EXPIRY_WARNING_WEEKS,
   formatPoints, REWARDS_ITEMS, ITEM_SHIP_AREA, itemCashEur,
   ITEM_TIER_VALUE_CAP_EUR, ITEM_TIER_MIN_PAID_MONTHS, ONE_ITEM_PER_DAYS,
   type RewardTier, type PublishedItem } from '../data/rewardsCatalog';
@@ -92,7 +92,7 @@ export default function RewardsRules() {
             <div className="legal-label">Rules</div>
             <h1 className="font-display">Rewards Rules</h1>
             <p className="legal-meta">
-              Last updated: <span>25 November 2026</span> &middot; Applies to: <span>rewards redeemed with Libo Points in the app</span>
+              Last updated: <span>21 December 2026</span> &middot; Applies to: <span>rewards redeemed with Libo Points in the app</span>
             </p>
           </div>
 
@@ -261,7 +261,9 @@ export default function RewardsRules() {
           <section className="legal-section" id="expiry">
             <div className="legal-section-num">{n()}</div>
             <h2>When Libo Points Expire</h2>
-            <p>Libo Points expire if you don&rsquo;t use them. On the <strong>Free</strong> plan, they expire <strong>{POINTS_EXPIRY_DAYS.free} days</strong> after you earn them. As a <strong>Premium</strong> or <strong>Elite</strong> member, they expire <strong>{POINTS_EXPIRY_DAYS.premium} days</strong> after you earn them. The app shows when your Libo Points expire.</p>
+            <p>Libo Points don&rsquo;t expire while you keep training. Your whole Libo Points balance expires only if you don&rsquo;t complete a workout in the Libo app for <strong>{POINTS_INACTIVITY_EXPIRY_MONTHS} months</strong>. One completed workout starts the {POINTS_INACTIVITY_EXPIRY_MONTHS} months again, and you keep all your Libo Points. This is the same on every plan.</p>
+            <p>If you have agreed to receive emails from us, we email you {POINTS_EXPIRY_WARNING_WEEKS} weeks before your Libo Points expire. In the last {POINTS_EXPIRY_WARNING_WEEKS} weeks, the app also shows the date they expire.</p>
+            <p>This rule applies from 21 December 2026. Libo Points that had already expired before that date stay expired.</p>
           </section>
 
           <section className="legal-section" id="fair-play">

@@ -2109,7 +2109,7 @@
         "i4": "Tout ce que tu enregistres, plus les tendances sur 7 jours",
         "i5": "Coach IA : 1 message texte par jour",
         "i6": "Le défi à 5 € : 30 reps par jour pendant 30 jours, entrée gratuite",
-        "i7": "Des points à chaque séance, valables {{days}} jours, pour des cartes cadeaux de 5 € et 10 €",
+        "i7": "Des points à chaque séance, pour des cartes cadeaux de 5 € et 10 €",
         "i8": "{{count}} participation par tirage, +{{loyalty}} par mois d'entraînement"
       },
       "training": {
@@ -2143,7 +2143,7 @@
         "i5": "Coach IA : 3 messages par jour, plus les messages vocaux",
         "i6": "Le défi cash à 15 € : 50 reps par jour pendant 30 jours",
         "i7": "1 jeton de gel par défi, +1 à gagner",
-        "i8": "Points ×2 à chaque séance, valables {{days}} jours, plus la carte cadeau de 20 €",
+        "i8": "Points ×2 à chaque séance, plus la carte cadeau de 20 €",
         "i9": "Événements de la communauté",
         "i10": "{{count}} participations par tirage, +{{loyalty}} par mois d'entraînement",
         "h6": "Récompenses physiques jusqu'à {{cap}} €",
@@ -2164,7 +2164,7 @@
         "i3": "Défis réservés à Elite : le défi cash à 50 € (100 reps par jour pendant 30 jours) et des défis de créateurs",
         "i4": "Événements VIP",
         "i5": "Accès anticipé aux nouvelles fonctionnalités",
-        "i6": "Points ×3 à chaque séance, valables {{days}} jours",
+        "i6": "Points ×3 à chaque séance",
         "i7": "{{count}} participations par tirage, +{{loyalty}} par mois d'entraînement",
         "h6": "Récompenses physiques de toute valeur",
         "i8": "Récompenses physiques de toute valeur"
@@ -2523,7 +2523,7 @@
       },
       "streakDays_one": "{{count}} jour",
       "streakDays_other": "{{count}} jours",
-      "expiry": "Les points durent {{days}} jours",
+      "expiry": "Les points n'expirent qu'après {{months}} mois sans séance",
       "rules": "Règles des récompenses"
     },
     "rewards": {
@@ -2793,7 +2793,7 @@
       "qPointsEarn": "Comment gagner des points ?",
       "aPointsEarn": "Termine une séance, atteins un palier de série, valide un jour de challenge cash, débloque un succès ou invite un ami qui s'entraîne. Premium gagne 2×, Elite 3×.",
       "qPointsExpire": "Les points expirent-ils ?",
-      "aPointsExpire": "Oui. Ils durent 30 jours en Free et 90 jours en Premium et Elite.",
+      "aPointsExpire": "Seulement si tu arrêtes de t'entraîner. Tes points n'expirent qu'après 6 mois sans séance, quel que soit ton abonnement. Une séance relance les 6 mois et tu gardes tous tes points. Si tu reçois nos e-mails, on te prévient 2 semaines avant, et l'app affiche la date pendant les 2 dernières semaines.",
       "qPointsSpend": "Contre quoi les échanger ?",
       "aPointsSpend": "Des cartes cadeaux et du cash dès 5 € (5 000 points). La carte de 20 € et les récompenses physiques sont réservées aux membres Premium et Elite.",
       "qPointsBuy": "Puis-je acheter des points ?",

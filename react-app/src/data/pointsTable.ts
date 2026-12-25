@@ -2,7 +2,7 @@
  * Libo points, as published on /earn.
  *
  * Mirrors canon `libo-app-v2/docs/REWARDS-ECONOMY-RULES.md` §6.1 (base values),
- * §6.2 (tier multiplier) and §6.3 (shelf life). The server's `award_points`
+ * §6.2 (tier multiplier) and §6.3 (expiry: 6 months without a workout since 21 Dec 2026). The server's `award_points`
  * RPC is what actually credits points; if a value changes there, change it
  * here in the same PR.
  *

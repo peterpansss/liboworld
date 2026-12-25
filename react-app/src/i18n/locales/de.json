@@ -2109,7 +2109,7 @@
         "i4": "Alles, was du loggst, plus Trends der letzten 7 Tage",
         "i5": "KI-Coach: 1 Textnachricht pro Tag",
         "i6": "Die 5-€-Cash-Challenge: 30 Reps am Tag, 30 Tage lang, kostenlos",
-        "i7": "Punkte für jedes Workout, {{days}} Tage gültig, für 5-€- und 10-€-Gutscheine",
+        "i7": "Punkte für jedes Workout, für 5-€- und 10-€-Gutscheine",
         "i8": "{{count}} Los pro Gewinnspiel-Runde, +{{loyalty}} für jeden Monat, in dem du trainierst"
       },
       "training": {
@@ -2143,7 +2143,7 @@
         "i5": "KI-Coach: 3 Nachrichten pro Tag, plus Sprachnachrichten",
         "i6": "Die 15-€-Cash-Challenge: 50 Reps am Tag, 30 Tage lang",
         "i7": "1 Freeze-Token pro Challenge, +1 zum Verdienen",
-        "i8": "2× Punkte für jedes Workout, {{days}} Tage gültig, plus der 20-€-Gutschein",
+        "i8": "2× Punkte für jedes Workout, plus der 20-€-Gutschein",
         "i9": "Community-Events",
         "i10": "{{count}} Lose pro Gewinnspiel-Runde, +{{loyalty}} für jeden Monat, in dem du trainierst",
         "h6": "Sachprämien bis {{cap}} €",
@@ -2164,7 +2164,7 @@
         "i3": "Challenges nur für Elite: die 50-€-Cash-Challenge (100 Reps am Tag, 30 Tage lang) und Creator-Challenges",
         "i4": "VIP-Events",
         "i5": "Früher Zugang zu neuen Features",
-        "i6": "3× Punkte für jedes Workout, {{days}} Tage gültig",
+        "i6": "3× Punkte für jedes Workout",
         "i7": "{{count}} Lose pro Gewinnspiel-Runde, +{{loyalty}} für jeden Monat, in dem du trainierst",
         "h6": "Sachprämien jeden Werts",
         "i8": "Sachprämien jeden Werts"
@@ -2523,7 +2523,7 @@
       },
       "streakDays_one": "{{count}} Tag",
       "streakDays_other": "{{count}} Tage",
-      "expiry": "Punkte halten {{days}} Tage",
+      "expiry": "Punkte verfallen erst nach {{months}} Monaten ohne Workout",
       "rules": "Rewards-Regeln"
     },
     "rewards": {
@@ -2793,7 +2793,7 @@
       "qPointsEarn": "Wie sammle ich Punkte?",
       "aPointsEarn": "Workout abschließen, Streak-Meilenstein erreichen, Cash-Challenge-Tag schaffen, Achievement freischalten oder Freund:innen einladen, die trainieren. Premium sammelt 2×, Elite 3×.",
       "qPointsExpire": "Verfallen Punkte?",
-      "aPointsExpire": "Ja. Mit Free halten Punkte 30 Tage, mit Premium und Elite 90 Tage.",
+      "aPointsExpire": "Nur wenn du aufhörst zu trainieren. Deine Punkte verfallen erst nach 6 Monaten ohne Workout, bei jedem Plan. Ein Workout startet die 6 Monate neu und du behältst alle Punkte. Wenn du unsere E-Mails bekommst, warnen wir dich 2 Wochen vorher, und die App zeigt das Datum in den letzten 2 Wochen.",
       "qPointsSpend": "Wofür kann ich sie einlösen?",
       "aPointsSpend": "Gutscheine und Bargeld ab 5 € (5.000 Punkte). Die 20-€-Karte und Sachprämien gibt es für Premium- und Elite-Mitglieder.",
       "qPointsBuy": "Kann ich Punkte kaufen?",

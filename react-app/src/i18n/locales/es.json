@@ -2109,7 +2109,7 @@
         "i4": "Todo lo que registras, más tendencias de 7 días",
         "i5": "Coach de IA: 1 mensaje de texto al día",
         "i6": "El reto de 5 €: 30 reps al día durante 30 días, entrada gratis",
-        "i7": "Puntos en cada entrenamiento, válidos {{days}} días, para tarjetas regalo de 5 € y 10 €",
+        "i7": "Puntos en cada entrenamiento, para tarjetas regalo de 5 € y 10 €",
         "i8": "{{count}} participación por ronda de sorteo, +{{loyalty}} por cada mes que entrenas"
       },
       "training": {
@@ -2143,7 +2143,7 @@
         "i5": "Coach de IA: 3 mensajes al día, más notas de voz",
         "i6": "El reto en efectivo de 15 €: 50 reps al día durante 30 días",
         "i7": "1 ficha de congelación por reto, +1 que puedes ganar",
-        "i8": "2× puntos en cada entrenamiento, válidos {{days}} días, y la tarjeta regalo de 20 €",
+        "i8": "2× puntos en cada entrenamiento, y la tarjeta regalo de 20 €",
         "i9": "Eventos de la comunidad",
         "i10": "{{count}} participaciones por ronda de sorteo, +{{loyalty}} por cada mes que entrenas",
         "h6": "Premios físicos de hasta {{cap}} €",
@@ -2164,7 +2164,7 @@
         "i3": "Retos solo para Elite: el reto en efectivo de 50 € (100 reps al día durante 30 días) y retos de creadores",
         "i4": "Eventos VIP",
         "i5": "Acceso anticipado a nuevas funciones",
-        "i6": "3× puntos en cada entrenamiento, válidos {{days}} días",
+        "i6": "3× puntos en cada entrenamiento",
         "i7": "{{count}} participaciones por ronda de sorteo, +{{loyalty}} por cada mes que entrenas",
         "h6": "Premios físicos de cualquier valor",
         "i8": "Premios físicos de cualquier valor"
@@ -2523,7 +2523,7 @@
       },
       "streakDays_one": "{{count}} día",
       "streakDays_other": "{{count}} días",
-      "expiry": "Los puntos duran {{days}} días",
+      "expiry": "Los puntos solo caducan tras {{months}} meses sin entrenar",
       "rules": "Reglas de recompensas"
     },
     "rewards": {
@@ -2793,7 +2793,7 @@
       "qPointsEarn": "¿Cómo gano puntos?",
       "aPointsEarn": "Termina un entreno, alcanza un hito de racha, completa un día de reto con dinero, desbloquea un logro o invita a un amigo que entrene. Premium gana 2×, Elite 3×.",
       "qPointsExpire": "¿Caducan los puntos?",
-      "aPointsExpire": "Sí. Duran 30 días con Free y 90 días con Premium y Elite.",
+      "aPointsExpire": "Solo si dejas de entrenar. Tus puntos solo caducan tras 6 meses sin un entrenamiento, en cualquier plan. Un entrenamiento vuelve a empezar los 6 meses y conservas todos tus puntos. Si recibes nuestros emails, te avisamos 2 semanas antes, y la app muestra la fecha en las últimas 2 semanas.",
       "qPointsSpend": "¿En qué puedo usarlos?",
       "aPointsSpend": "Tarjetas regalo y dinero desde 5 € (5.000 puntos). La tarjeta de 20 € y los premios físicos son para miembros Premium y Elite.",
       "qPointsBuy": "¿Puedo comprar puntos?",
