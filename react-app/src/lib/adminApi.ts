@@ -315,6 +315,22 @@ export async function listUsers(search: string | null, limit = 100, offset = 0):
   }
 }
 
+/**
+ * Every matching user, fetched 200 at a time. A single listUsers call returns
+ * the NEWEST N only, so pages that need the whole member base (Subscriptions,
+ * giveaway names) must use this, not listUsers(null, 1000, 0).
+ */
+export async function listAllUsers(search: string | null = null): Promise<AdminUserRow[]> {
+  const PAGE = 200;
+  const all: AdminUserRow[] = [];
+  for (let offset = 0; ; offset += PAGE) {
+    const rows = await listUsers(search, PAGE, offset);
+    all.push(...rows);
+    if (rows.length < PAGE || offset > 50000) break;
+  }
+  return all;
+}
+
 /** Codes a member came in with: in-app code, code gift, store offer code. */
 export interface AdminUserCodes {
   referral: {
@@ -545,10 +561,15 @@ export async function listGiveawayMembers(g: Pick<Giveaway, 'id' | 'starts_at' |
 
   const who = new Map<string, { name: string | null; email: string | null }>();
   try {
-    const users = await listUsers(null, 1000, 0);
+    // Whole member base, not just the newest 1,000 (older entrants showed blank).
+    const users = await listAllUsers();
     for (const u of users) who.set(u.id, { name: u.name, email: u.email });
   } catch {
-    const { data: profs } = await supabase.from('profiles').select('id, name').in('id', ids);
+    /* fall through to the profiles lookup below */
+  }
+  const missing = ids.filter((id) => !who.has(id));
+  if (missing.length > 0) {
+    const { data: profs } = await supabase.from('profiles').select('id, name').in('id', missing);
     for (const p of (profs ?? []) as { id: string; name: string | null }[]) who.set(p.id, { name: p.name, email: null });
   }
 
@@ -829,6 +850,16 @@ export async function fetchActivityFeed(filters: ActivityFilters = {}): Promise<
   });
   if (error) throw error;
   return (data ?? []) as WorkoutLogRow[];
+}
+
+/** Exact number of logged workouts since a moment (site-wide, not capped by a page size). */
+export async function countWorkoutLogsSince(sinceIso: string): Promise<number> {
+  const { count, error } = await supabase
+    .from('workout_logs')
+    .select('id', { count: 'exact', head: true })
+    .gte('created_at', sinceIso);
+  if (error) throw error;
+  return count ?? 0;
 }
 
 export async function fetchDistinctWorkoutNames(): Promise<string[]> {

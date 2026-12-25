@@ -3,7 +3,7 @@ import { colors } from '../../theme';
 import { DataTable, type Column } from '../../components/admin/DataTable';
 import { Select, Button, TextInput } from '../../components/admin/FormField';
 import {
-  listUsers,
+  listAllUsers,
   // Sensitive op: gated through requireRecentAuth() via the wrapper.
   // See lib/adminApi.ts.
   setSubscriptionTierWithReauth as setSubscriptionTier,
@@ -98,7 +98,7 @@ export function SubscriptionsPage() {
     setLoading(true);
     setListError(null);
     try {
-      const users = await listUsers(null, 200, 0);
+      const users = await listAllUsers(); // all members, not just the newest 200
       setRows(users);
       // Seed drafts from current tier/expires so inputs start "in sync" with the row.
       const nextDrafts: Record<string, DraftState> = {};
