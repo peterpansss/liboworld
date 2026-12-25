@@ -21,6 +21,7 @@ const fetchActivityFeedMock = vi.fn();
 
 vi.mock('../../src/lib/adminApi', () => ({
   fetchActivityFeed: (...a: unknown[]) => fetchActivityFeedMock(...a),
+  countWorkoutLogsSince: async () => 0,
 }));
 
 import { ActivityPage } from '../../src/pages/admin/ActivityPage';

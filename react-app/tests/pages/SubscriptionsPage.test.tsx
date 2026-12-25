@@ -50,7 +50,7 @@ vi.mock('../../src/lib/adminApi', () => {
   });
 
   return {
-    listUsers: vi.fn(async () => USER_FIXTURES),
+    listAllUsers: vi.fn(async () => USER_FIXTURES),
     // BOTH variants exposed; SubscriptionsPage imports the wrapped one as
     // `setSubscriptionTierWithReauth as setSubscriptionTier`.
     setSubscriptionTier: setSubscriptionTierSpy,
@@ -63,15 +63,15 @@ import * as adminApi from '../../src/lib/adminApi';
 import { SubscriptionsPage } from '../../src/pages/admin/SubscriptionsPage';
 
 const mocked = adminApi as unknown as {
-  listUsers: ReturnType<typeof vi.fn>;
+  listAllUsers: ReturnType<typeof vi.fn>;
   setSubscriptionTier: ReturnType<typeof vi.fn>;
   setSubscriptionTierWithReauth: ReturnType<typeof vi.fn>;
   requireRecentAuth: ReturnType<typeof vi.fn>;
 };
 
 beforeEach(() => {
-  mocked.listUsers.mockClear();
-  mocked.listUsers.mockImplementation(async () => USER_FIXTURES);
+  mocked.listAllUsers.mockClear();
+  mocked.listAllUsers.mockImplementation(async () => USER_FIXTURES);
   mocked.setSubscriptionTier.mockClear();
   mocked.setSubscriptionTier.mockImplementation(async () => {});
   mocked.setSubscriptionTierWithReauth.mockClear();
@@ -82,12 +82,12 @@ beforeEach(() => {
 describe('SubscriptionsPage - list', () => {
   it('loads users and renders rows', async () => {
     render(<SubscriptionsPage />);
-    await waitFor(() => expect(mocked.listUsers).toHaveBeenCalled());
+    await waitFor(() => expect(mocked.listAllUsers).toHaveBeenCalled());
     expect(await screen.findByText('Alice')).toBeInTheDocument();
   });
 
-  it('surfaces a list error banner when listUsers throws', async () => {
-    mocked.listUsers.mockRejectedValueOnce(new Error('rls denied'));
+  it('surfaces a list error banner when listAllUsers throws', async () => {
+    mocked.listAllUsers.mockRejectedValueOnce(new Error('rls denied'));
     render(<SubscriptionsPage />);
     expect(await screen.findByText(/rls denied/)).toBeInTheDocument();
   });
@@ -96,7 +96,7 @@ describe('SubscriptionsPage - list', () => {
 describe('SubscriptionsPage - re-auth gate on tier save', () => {
   it('save tier goes through setSubscriptionTierWithReauth (re-auth fires)', async () => {
     render(<SubscriptionsPage />);
-    await waitFor(() => expect(mocked.listUsers).toHaveBeenCalled());
+    await waitFor(() => expect(mocked.listAllUsers).toHaveBeenCalled());
     await screen.findByText('Alice');
 
     // Per row Save button. Only one row in the fixture so getByRole works.
@@ -117,7 +117,7 @@ describe('SubscriptionsPage - re-auth gate on tier save', () => {
   it('aborts and shows the row error when the operator cancels re-auth', async () => {
     mocked.requireRecentAuth.mockRejectedValueOnce(new Error('Re-authentication cancelled.'));
     render(<SubscriptionsPage />);
-    await waitFor(() => expect(mocked.listUsers).toHaveBeenCalled());
+    await waitFor(() => expect(mocked.listAllUsers).toHaveBeenCalled());
     await screen.findByText('Alice');
 
     await act(async () => {
