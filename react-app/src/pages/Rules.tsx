@@ -128,7 +128,7 @@ export default function Rules() {
                 'pro' (Premium). Kept as a dated note so members who saw the
                 Elite-only rule know what changed. */}
             <h3>The {flagshipPayout} challenge is on Premium</h3>
-            <p>From 22 November to 21 December 2026 the {flagshipPayout} challenge was for Elite members only. Elite is no longer sold since 21 December 2026, and the {flagshipPayout} challenge is open to Premium members again. Members who still hold Elite keep it until their subscription ends and can join every challenge a Premium member can. Runs already under way carry on as normal.</p>
+            <p>From 22 November to 26 December 2026 the {flagshipPayout} challenge was for Elite members only. Elite is no longer sold since 26 December 2026, and the {flagshipPayout} challenge is open to Premium members again. Members who still hold Elite keep it until their subscription ends and can join every challenge a Premium member can. Runs already under way carry on as normal.</p>
 
             {/* 2026-12-21: one paid check for both paid tiers, Premium or Elite
                 (Elite only for members who still hold it). */}

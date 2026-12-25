@@ -155,7 +155,7 @@ export default function Terms() {
                 cancelled: members who hold it keep it to the end of their
                 subscription. Its €50 challenge and iPhone reward moved to Premium. */}
             <h3>Elite Subscription</h3>
-            <p>Libo Elite was a paid plan sold from 19 November to 21 December 2026. It is no longer sold. Members who hold Elite keep it, with its features, until their subscription ends or they cancel it, on the terms that applied when they subscribed.</p>
+            <p>Libo Elite was a paid plan sold from 19 November to 26 December 2026. It is no longer sold. Members who hold Elite keep it, with its features, until their subscription ends or they cancel it, on the terms that applied when they subscribed.</p>
 
             <h3>Auto-Renewal</h3>
             {/* "All" used to read as absolute, which is wrong for the Founding

@@ -198,7 +198,7 @@ export default function GiveawayRules() {
             {/* 2026-12-21: Elite no longer sold. Existing Elite members keep their
                 entries, so the postal cap stays at Elite parity: the free route
                 must still reach the most any member holds. */}
-            <p>Elite is no longer sold since 21 December 2026. Members who still hold Elite keep it until their subscription ends, and get Elite entries while they do. Free entry by post still reaches the same number of entries as Elite.</p>
+            <p>Elite is no longer sold since 26 December 2026. Members who still hold Elite keep it until their subscription ends, and get Elite entries while they do. Free entry by post still reaches the same number of entries as Elite.</p>
             <p>You don&rsquo;t need to give your date of birth to be entered. You must still be {GIVEAWAY_MIN_AGE} or older to win: we check every winner&rsquo;s ID and age before paying, and if a winner is not eligible a new winner is drawn (see &ldquo;Winning &amp; Claiming&rdquo; below).</p>
             <h3>Your entries count once you train</h3>
             <p>Your entries for a round only become active when you <strong>complete one workout in the app while that round is open</strong>. This rule is the same on every plan. If you don&rsquo;t complete a workout during the round, your entries for that round don&rsquo;t count.</p>
