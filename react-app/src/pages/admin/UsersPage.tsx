@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
   effectiveTier,
   resolveGrantPlan,
@@ -360,16 +360,28 @@ export function UsersPage() {
     return () => clearTimeout(t);
   }, [searchInput]);
 
+  const loadSeq = useRef(0);
   const loadUsers = useCallback(async (search: string) => {
+    const seq = ++loadSeq.current;
     setUsersLoading(true);
     setUsersError(null);
     try {
-      const rows = await listUsers(search.length > 0 ? search : null, 200, 0);
-      setUsers(rows);
+      // Load EVERY matching user, 200 at a time (the heard_about merge in
+      // listUsers puts the page's ids in the URL, so pages stay at 200).
+      // Rows show as each page lands; the table used to stop at the newest 200.
+      const PAGE = 200;
+      const all: AdminUserRow[] = [];
+      for (let offset = 0; ; offset += PAGE) {
+        const rows = await listUsers(search.length > 0 ? search : null, PAGE, offset);
+        if (seq !== loadSeq.current) return; // a newer search took over
+        all.push(...rows);
+        setUsers([...all]);
+        if (rows.length < PAGE || offset > 50000) break;
+      }
     } catch (err) {
       setUsersError(err instanceof Error ? err.message : 'Failed to load users');
     } finally {
-      setUsersLoading(false);
+      if (seq === loadSeq.current) setUsersLoading(false);
     }
   }, []);
 
@@ -401,8 +413,8 @@ export function UsersPage() {
 
   // Platform filtering is client-side, over the rows already loaded — the same
   // place the DataTable does its sorting. The search box is the server-side
-  // filter (`admin_list_users`), and it caps at 200 rows, so this narrows the
-  // loaded page rather than the whole table. The count readout below the
+  // filter (`admin_list_users`); every matching row is loaded, so this
+  // narrows the whole result. The count readout below the
   // filter bar says so, because "3 users on Android" would otherwise read as a
   // total.
   const visibleUsers = useMemo(() => {
@@ -618,11 +630,12 @@ export function UsersPage() {
                 ))}
               </Select>
             </div>
-            {platformFilter !== 'all' && (
-              <span style={{ fontSize: 12, color: colors.muted }}>
-                {visibleUsers.length} of {users.length} loaded
-              </span>
-            )}
+            <span style={{ fontSize: 12, color: colors.muted }}>
+              {platformFilter !== 'all'
+                ? `${visibleUsers.length.toLocaleString()} of ${users.length.toLocaleString()} users`
+                : `${users.length.toLocaleString()} users`}
+              {usersLoading && users.length > 0 ? ' · loading more…' : ''}
+            </span>
           </div>
           {usersError && <ErrorBanner message={usersError} />}
           <DataTable<AdminUserRow>
@@ -634,7 +647,7 @@ export function UsersPage() {
               usersLoading
                 ? 'Loading…'
                 : platformFilter !== 'all'
-                ? `No loaded users with platform "${PLATFORM_LABEL[platformFilter]}"`
+                ? `No users with platform "${PLATFORM_LABEL[platformFilter]}"`
                 : 'No users found'
             }
           />
