@@ -1,5 +1,5 @@
-import { useEffect, useMemo, useState } from 'react';
-import { fetchActivityFeed, type ActivityFilters, type WorkoutLogRow } from '../../lib/adminApi';
+import { useEffect, useState } from 'react';
+import { countWorkoutLogsSince, fetchActivityFeed, type ActivityFilters, type WorkoutLogRow } from '../../lib/adminApi';
 import { DataTable, type Column } from '../../components/admin/DataTable';
 import { Field, TextInput, Button } from '../../components/admin/FormField';
 import { KpiCard } from '../../components/admin/KpiCard';
@@ -75,24 +75,26 @@ export function ActivityPage() {
     void load({ limit: 200 });
   }, []);
 
-  const kpis = useMemo(() => {
-    const now = Date.now();
+  // Tiles are exact site-wide counts. They used to be counted over the rows on
+  // screen, which stop at 200, so "Last 30 days" read 200 when it was 222.
+  const [kpis, setKpis] = useState<{ today: number | string; week: number | string; month: number | string }>({
+    today: '…',
+    week: '…',
+    month: '…',
+  });
+  useEffect(() => {
     const DAY = 24 * 60 * 60 * 1000;
-    let today = 0;
-    let week = 0;
-    let month = 0;
     const startOfToday = new Date();
     startOfToday.setHours(0, 0, 0, 0);
-    const startOfTodayMs = startOfToday.getTime();
-    for (const r of rows) {
-      const t = new Date(r.created_at).getTime();
-      if (isNaN(t)) continue;
-      if (t >= startOfTodayMs) today += 1;
-      if (now - t <= 7 * DAY) week += 1;
-      if (now - t <= 30 * DAY) month += 1;
-    }
-    return { today, week, month };
-  }, [rows]);
+    const now = Date.now();
+    Promise.all([
+      countWorkoutLogsSince(startOfToday.toISOString()),
+      countWorkoutLogsSince(new Date(now - 7 * DAY).toISOString()),
+      countWorkoutLogsSince(new Date(now - 30 * DAY).toISOString()),
+    ])
+      .then(([today, week, month]) => setKpis({ today, week, month }))
+      .catch(() => setKpis({ today: '–', week: '–', month: '–' }));
+  }, []);
 
   const applyFilters = () => {
     const filters: ActivityFilters = { limit: 200 };

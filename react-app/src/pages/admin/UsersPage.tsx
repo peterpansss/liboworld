@@ -643,6 +643,9 @@ export function UsersPage() {
             columns={userColumns}
             rowKey={(r) => r.id}
             onRowClick={(r) => setSelectedUserId(r.id)}
+            pageSizes={[10, 20, 50, 100]}
+            pageSizeStorageKey="libo-admin-users-page-size"
+            pageResetKey={`${debouncedSearch}|${platformFilter}`}
             emptyLabel={
               usersLoading
                 ? 'Loading…'
