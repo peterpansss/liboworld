@@ -2050,15 +2050,13 @@
       },
       "monthlyPrice": {
         "q": "Was bedeutet €10.00/Monat?",
-        "a": "Premium kostet €19.99 im Monat oder €119.99 im Jahr, das sind €10.00 pro Monat. Elite kostet €29.99 im Monat oder €179.99 im Jahr (€15.00 pro Monat). Abgerechnet wird monatlich oder jährlich; abschließen und kündigen geht im App Store oder bei Google Play.",
-        "training": "Training kostet {{monthly}} im Monat oder {{yearly}} im Jahr ({{pm}} pro Monat).",
-        "trainingSoon": "Training kommt bald und kostet dann {{monthly}} im Monat oder {{yearly}} im Jahr ({{pm}} pro Monat)."
+        "a": "Premium kostet €19.99 im Monat oder €119.99 im Jahr, das sind €10.00 pro Monat. Elite kostet €29.99 im Monat oder €179.99 im Jahr (€15.00 pro Monat). Abgerechnet wird monatlich oder jährlich; abschließen und kündigen geht im App Store oder bei Google Play."
       },
       "subhead": "Dieselben Antworten wie auf der Startseite: eine einzige Quelle."
     },
     "seo": {
       "title": "Mitgliedschaft | Libo Training Club",
-      "description": "Free, Training, Premium oder Elite. Training ab €3.33/Monat, Premium ab €10.00/Monat und Elite ab €15.00/Monat bei jährlicher Abrechnung, oder monatlich. Keine Karte zum Start, und die Gratis-Version ist wirklich gratis, keine Testphase."
+      "description": "Free, Premium oder Elite. Premium ab €10.00/Monat und Elite ab €15.00/Monat bei jährlicher Abrechnung, oder monatlich. Keine Karte zum Start, und die Gratis-Version ist wirklich gratis, keine Testphase."
     },
     "billing": {
       "label": "Abrechnungszeitraum",
@@ -2074,7 +2072,7 @@
       "h1Pre": "Trainieren und ",
       "h1Accent": "verdienen",
       "h1Post": ". Dein Level.",
-      "sub": "Starte gratis. Mit Training bekommst du die komplette Trainings-App ab €3.33/Monat. Premium bringt dazu den Sprach-Coach und höhere Rewards, Elite mehr Coaching, Elite-Challenges und VIP-Events. Abschließen und kündigen geht im App Store oder bei Google Play."
+      "sub": "Starte gratis. Mit Premium bekommst du die komplette App, mit Elite mehr Coaching, Elite-Challenges und VIP-Events. Abschließen und kündigen geht im App Store oder bei Google Play."
     },
     "choose": {
       "h2": "Wähl deine Mitgliedschaft",

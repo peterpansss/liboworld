@@ -1,9 +1,9 @@
 /**
  * Tests for src/components/PricingSection.tsx.
  *
- * Four-card pricing grid (Free / Training / Premium / Elite) with a Monthly/Yearly
- * toggle. Elite went on sale 19 Nov 2026; Training was added 8 Dec 2026 and is
- * "Coming soon" until TRAINING_AVAILABLE (VISIBLE_TIER_IDS in data/tiers.ts).
+ * Three-card pricing grid (Free / Premium / Elite) with a Monthly/Yearly
+ * toggle. Elite went on sale 19 Nov 2026; Training (8 Dec 2026) was withdrawn
+ * on 21 Dec 2026 and is not shown (VISIBLE_TIER_IDS in data/tiers.ts).
  * Covers:
  *   - heading + tier names (Free, Premium, Elite)
  *   - cycle toggle aria-selected wiring + tab role
@@ -20,7 +20,7 @@ import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { MemoryRouter } from 'react-router-dom';
 import PricingSection from '../../src/components/PricingSection';
-import { MONTHLY_PRICE, YEARLY_PRICE, YEARLY_DISCOUNT, TRAINING_AVAILABLE } from '../../src/data/tiers';
+import { MONTHLY_PRICE, YEARLY_PRICE, YEARLY_DISCOUNT, TRAINING_AVAILABLE, VISIBLE_TIER_IDS } from '../../src/data/tiers';
 
 // Prices are asserted against the tier constants (the single source of truth
 // in src/data/tiers.ts, mirrored from the mobile paywall) so a deliberate price
@@ -66,10 +66,7 @@ describe('PricingSection', () => {
     // plus the annual total + discount line; Elite the same.
     expect(screen.getByText(PREMIUM_YEARLY_PER_MONTH)).toBeInTheDocument();
     expect(screen.getByText(ELITE_YEARLY_PER_MONTH)).toBeInTheDocument();
-    expect(screen.getAllByText('/mo billed annually')).toHaveLength(3);
-    expect(
-      screen.getByText(`€${YEARLY_PRICE.training.toFixed(2)}/year · save ${YEARLY_DISCOUNT.training}%`),
-    ).toBeInTheDocument();
+    expect(screen.getAllByText('/mo billed annually')).toHaveLength(2);
     expect(
       screen.getByText(`€${YEARLY_PRICE.premium.toFixed(2)}/year · save ${YEARLY_DISCOUNT.premium}%`),
     ).toBeInTheDocument();
@@ -88,8 +85,8 @@ describe('PricingSection', () => {
     expect(screen.getByText(ELITE_MONTHLY)).toBeInTheDocument();
     expect(screen.queryByText(PREMIUM_YEARLY_PER_MONTH)).not.toBeInTheDocument();
     expect(screen.queryByText(ELITE_YEARLY_PER_MONTH)).not.toBeInTheDocument();
-    expect(screen.getAllByText('/month')).toHaveLength(3);
-    expect(screen.getByText(eur(MONTHLY_PRICE.training))).toBeInTheDocument();
+    expect(screen.getAllByText('/month')).toHaveLength(2);
+    expect(screen.queryByText(eur(MONTHLY_PRICE.training))).not.toBeInTheDocument();
   });
 
   it('builds CTA hrefs with the cycle query param for the paid tier', () => {
@@ -118,8 +115,8 @@ describe('PricingSection', () => {
     // Free tier markers
     expect(screen.getByText('20 curated workouts')).toBeInTheDocument();
     expect(screen.getByText('Reps & kg tracking')).toBeInTheDocument();
-    // Training and Premium both start with "Everything in Free"
-    expect(screen.getAllByText('Everything in Free')).toHaveLength(2);
+    // Premium starts with "Everything in Free" (Training, which did too, is withdrawn)
+    expect(screen.getAllByText('Everything in Free')).toHaveLength(1);
     // Elite "Everything in Premium"
     expect(screen.getByText('Everything in Premium')).toBeInTheDocument();
   });
@@ -131,17 +128,16 @@ describe('PricingSection', () => {
     expect(screen.getAllByText('Get Elite')).toHaveLength(1);
   });
 
-  it('shows Training as "Coming soon" without a link until TRAINING_AVAILABLE', () => {
+  it('does not show or link the withdrawn Training plan (21 Dec 2026)', () => {
+    expect(TRAINING_AVAILABLE).toBe(false);
+    expect(VISIBLE_TIER_IDS).not.toContain('training');
     const { container } = renderSection();
-    expect(screen.getByText('Training')).toBeInTheDocument();
+    expect(screen.queryByText('Training')).not.toBeInTheDocument();
+    expect(screen.queryByText('Coming soon')).not.toBeInTheDocument();
     const hrefs = Array.from(container.querySelectorAll<HTMLAnchorElement>('a.pricing-cta'))
       .map((a) => a.getAttribute('href'));
-    if (TRAINING_AVAILABLE) {
-      expect(hrefs).toContain('/onboarding?tier=training&cycle=yearly');
-    } else {
-      expect(screen.getByText('Coming soon')).toBeInTheDocument();
-      expect(hrefs.some((h) => h?.includes('tier=training'))).toBe(false);
-    }
+    expect(hrefs.some((h) => h?.includes('tier=training'))).toBe(false);
+    expect(container.textContent).not.toContain(eur(YEARLY_PRICE.training));
   });
 
   it('promises no trial anywhere', () => {

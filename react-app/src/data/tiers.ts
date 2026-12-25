@@ -55,12 +55,14 @@ export const YEARLY_PRICE = { training: 39.99, premium: 119.99, elite: 179.99 } 
 export const YEARLY_DISCOUNT = { training: 44, premium: 50, elite: 50 } as const;
 
 /**
- * LAUNCH FLAG for the Training tier. While false, /membership shows the
- * Training card with its price but a "Coming soon" label instead of a
- * download CTA (store products still need App Review). Flip to true on the
- * day Training is buyable in BOTH stores; nothing else needs to change.
+ * Training is WITHDRAWN from sale (Noah, 21 Dec 2026, pricing proposal "The
+ * €5.99 Training plan"): Premium and Elite are the only paid plans. It is out
+ * of VISIBLE_TIER_IDS, so no card, comparison column or FAQ line shows it,
+ * and this flag stays false so nothing links to `?tier=training`. The tier id,
+ * its prices and REWARDS_LEVEL stay so the admin and the rules pages still
+ * handle anyone who ever held it.
  */
-export const TRAINING_AVAILABLE = true;
+export const TRAINING_AVAILABLE = false;
 
 /**
  * Which rewards level a membership gets. Training is a training-only plan:
@@ -93,12 +95,12 @@ export type BillingCycle = 'monthly' | 'yearly';
 
 /**
  * Tiers shown to users, cheapest first. Elite is on sale since 19 Nov 2026
- * (Noah). Training (8 Dec 2026) is listed but marked "Coming soon" until
- * TRAINING_AVAILABLE is flipped. Render
+ * (Noah). Training (8 Dec 2026) was withdrawn on 21 Dec 2026 and is not
+ * listed. Render
  * sites map over VISIBLE_TIERS and VISIBLE_COMPARISON_TIERS, never the raw
  * arrays, so a tier can still be hidden by removing it here.
  */
-export const VISIBLE_TIER_IDS: readonly TierId[] = ['free', 'training', 'premium', 'elite'] as const;
+export const VISIBLE_TIER_IDS: readonly TierId[] = ['free', 'premium', 'elite'] as const;
 export const isTierVisible = (id: TierId): boolean => VISIBLE_TIER_IDS.includes(id);
 
 export type Tier = {
@@ -228,7 +230,7 @@ export const TIERS: Tier[] = [
   },
 ];
 
-/** Tier cards currently shown to users (Free, Training, Premium, Elite). */
+/** Tier cards currently shown to users (Free, Premium, Elite). */
 export const VISIBLE_TIERS: Tier[] = TIERS.filter((t) => isTierVisible(t.id));
 
 export function buildHref(base: string, id: TierId, cycle: BillingCycle): string {
