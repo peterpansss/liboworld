@@ -6,6 +6,7 @@ import {
   MAX_VIDEO_BYTES,
 } from './uploadValidation';
 import { isEntitledSubscription } from './entitlement';
+import { parseTrainingStylesSummary, type TrainingStylesSummary } from './trainingStyles';
 
 // ── Types ──────────────────────────────────────────────────────────────────
 
@@ -3620,4 +3621,38 @@ export async function fetchUserEnrollmentExercises(userId: string): Promise<Reco
   const { data, error } = await supabase.rpc('admin_user_enrollment_exercises', { p_user_id: userId });
   if (error) return null;
   return toMovementMap(data, 'enrollment_id');
+}
+
+// ── Training styles ("What do you like to train?") ─────────────────────────
+// RPC from supabase/migrations-pending/supabase-migration-admin-training-styles.sql.
+
+/**
+ * Aggregated training-style picks for members created in the last `days`
+ * days (null = all time). Resolves to 'unavailable' when the RPC is not on
+ * this database yet, so the card can say so quietly instead of failing.
+ */
+export async function fetchTrainingStylesSummary(days: number | null): Promise<TrainingStylesSummary | 'unavailable'> {
+  const { data, error } = await supabase.rpc('admin_training_styles_summary', { p_days: days });
+  if (error) {
+    if (isMissingRpcError(error)) return 'unavailable';
+    throw error;
+  }
+  return parseTrainingStylesSummary(data);
+}
+
+/**
+ * One member's picks and places. training_styles is null when never asked.
+ * Resolves to null when the column is not on this database yet.
+ */
+export async function fetchUserTrainingStyles(
+  userId: string,
+): Promise<{ training_styles: string[] | null; locations: string[] | null } | null> {
+  const { data, error } = await supabase
+    .from('profiles')
+    .select('training_styles, locations')
+    .eq('id', userId)
+    .maybeSingle();
+  if (error) return null;
+  const row = (data ?? {}) as { training_styles?: string[] | null; locations?: string[] | null };
+  return { training_styles: row.training_styles ?? null, locations: row.locations ?? null };
 }

@@ -18,6 +18,7 @@ const fetchKpisMock = vi.fn();
 
 vi.mock('../../src/lib/adminApi', () => ({
   fetchDashboardKpis: () => fetchKpisMock(),
+  fetchTrainingStylesSummary: async () => 'unavailable',
 }));
 
 import { DashboardPage } from '../../src/pages/admin/DashboardPage';
