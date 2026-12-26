@@ -146,11 +146,8 @@ export const TIERS: Tier[] = [
       'Basic progress charts',
       'Rewards program (1× Libo)',
       'AI coach: 1 message a day',
-      // Giveaways are live (membership model, 10-13 Nov 2026) with the free
-      // postal route live since 14 Nov; the pricing footnote links the rules.
-      // Numbers must match data/giveawayRounds.ts (GIVEAWAY_ENTRIES /
-      // LOYALTY_PER_MONTH).
-      'Every giveaway: 1 entry, +1 every month you train',
+      // No giveaway line: since 21 Dec 2026 the draw is for paying members
+      // only (Free entries = 0); the free postal route is in /giveaway-rules.
       // Starter challenge — src/data/challengeTiers.ts ('starter': €5, 30 reps,
       // requiresPremium: false). Source of truth for these numbers.
       'Cash challenges (€5 reward · 30 reps/day)',
@@ -244,6 +241,27 @@ export const TIERS: Tier[] = [
     href: '/onboarding?tier=elite',
     highlight: 'warning',
   },
+];
+
+/**
+ * Ladder-style pricing (Noah, 26 Dec 2026): no Free plan card. The pricing
+ * surfaces show the first 14 days, Premium monthly and Premium yearly, with
+ * ONE shared Premium perk list. Free keeps FREE_WORKOUTS_PER_WEEK after the
+ * 14 days (supabase-migration-workout-credits-limit-1.sql); the 14 days come
+ * from supabase-migration-starter-premium-14d.sql. The perk list never names a
+ * product or brand.
+ */
+export const STARTER_PREMIUM_DAYS = 14;
+export const FREE_WORKOUTS_PER_WEEK = 1;
+export const PREMIUM_PERKS: readonly string[] = [
+  'AI coach: 10 messages a day, plus voice notes',
+  '2× points on every workout',
+  'The €15 and €50 cash challenges: 50 or 100 reps a day for 30 days',
+  'Every giveaway: 3 entries, +3 every month you train',
+  'Physical rewards of any value, up to our biggest reward',
+  'All 140 guided workouts, unlimited workouts and plans',
+  '1 freeze token per challenge, +1 you can earn',
+  'Early access to new features',
 ];
 
 /** Tier cards currently shown to users (Free, Premium). */

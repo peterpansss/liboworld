@@ -76,11 +76,11 @@ export default function GiveawayRules() {
 
           <div className="legal-highlight">
             <p>
-              <strong>The short version.</strong> No purchase necessary. Every eligible Libo
-              member is entered automatically. Free members get {GIVEAWAY_ENTRIES.free} entry
-              per round, Premium members get {GIVEAWAY_ENTRIES.premium} and Elite members get{' '}
-              {GIVEAWAY_ENTRIES.elite}, plus loyalty entries for every month in a row you&rsquo;ve
-              trained. Entries are a bonus on top of your membership, and the free entry by post
+              <strong>The short version.</strong> No purchase necessary. In the app, Premium
+              members get {GIVEAWAY_ENTRIES.premium} entries per round and Elite members get{' '}
+              {GIVEAWAY_ENTRIES.elite}, entered automatically, plus loyalty entries for every month
+              in a row you&rsquo;ve trained. Free members get no entries in the app, and anyone
+              eligible can enter free by post. Entries are a bonus on top of your membership, and the free entry by post
               lets anyone reach the same number of entries as Elite. Your entries count once
               you complete one workout in the app while the round is open. Every entry has the
               same chance of winning, and all entries are drawn from one pool. Memberships give
@@ -186,14 +186,16 @@ export default function GiveawayRules() {
           <section className="legal-section" id="entries">
             <div className="legal-section-num">{n()}</div>
             <h2>How You Are Entered</h2>
-            <p>You don&rsquo;t need to sign up. Every eligible member is entered into each round automatically:</p>
+            {/* 2026-12-21 (Noah): draws are for paying members only; the server
+                gives Free 0 entries. Free members enter by post (#post). */}
+            <p>You don&rsquo;t need to sign up. Every eligible paying member is entered into each round automatically:</p>
             <ul>
-              <li><strong>Free plan:</strong> {GIVEAWAY_ENTRIES.free} entry per round</li>
-              <li><strong>Training:</strong> {GIVEAWAY_ENTRIES.free} entry per round, the same as the Free plan</li>
+              <li><strong>Free plan:</strong> no entries in the app. You can enter free by post, see <a href="#post">Free Entry by Post</a></li>
+              <li><strong>Training:</strong> the same as the Free plan</li>
               <li><strong>Premium:</strong> {GIVEAWAY_ENTRIES.premium} entries per round</li>
               <li><strong>Elite:</strong> {GIVEAWAY_ENTRIES.elite} entries per round</li>
             </ul>
-            <p><strong>Loyalty entries:</strong> for every calendar month in a row before the round&rsquo;s month in which you completed at least one workout of {LOYALTY_MIN_WORKOUT_MINUTES} minutes or more, you get your plan&rsquo;s entries again, so entries add up month by month &mdash; Free +{LOYALTY_PER_MONTH.free}, Premium +{LOYALTY_PER_MONTH.premium}, Elite +{LOYALTY_PER_MONTH.elite} per month, counting up to {LOYALTY_MAX_MONTHS} months. A month without such a workout restarts the count. Example: in your 5th month in a row you hold {GIVEAWAY_ENTRIES.free + 4 * LOYALTY_PER_MONTH.free} entries on Free, {GIVEAWAY_ENTRIES.premium + 4 * LOYALTY_PER_MONTH.premium} on Premium, or {GIVEAWAY_ENTRIES.elite + 4 * LOYALTY_PER_MONTH.elite} on Elite; a member who trained every month for the past year holds {GIVEAWAY_MAX_ENTRIES.free} on Free, {GIVEAWAY_MAX_ENTRIES.premium} on Premium, or {GIVEAWAY_MAX_ENTRIES.elite} on Elite.</p>
+            <p><strong>Loyalty entries:</strong> for every calendar month in a row before the round&rsquo;s month in which you completed at least one workout of {LOYALTY_MIN_WORKOUT_MINUTES} minutes or more, you get your plan&rsquo;s entries again, so entries add up month by month: Premium +{LOYALTY_PER_MONTH.premium}, Elite +{LOYALTY_PER_MONTH.elite} per month, counting up to {LOYALTY_MAX_MONTHS} months. A month without such a workout restarts the count. Example: in your 5th month in a row you hold {GIVEAWAY_ENTRIES.premium + 4 * LOYALTY_PER_MONTH.premium} entries on Premium, or {GIVEAWAY_ENTRIES.elite + 4 * LOYALTY_PER_MONTH.elite} on Elite; a member who trained every month for the past year holds {GIVEAWAY_MAX_ENTRIES.premium} on Premium, or {GIVEAWAY_MAX_ENTRIES.elite} on Elite.</p>
             <p>The Training membership is a training-only plan. Everywhere in these rules, including loyalty entries, Premium draws and free entry by post, a Training member is treated as a member on the Free plan.</p>
             {/* 2026-12-21: Elite no longer sold. Existing Elite members keep their
                 entries, so the postal cap stays at Elite parity: the free route
@@ -225,9 +227,9 @@ export default function GiveawayRules() {
             <div className="legal-section-num">{n()}</div>
             <h2>No Purchase Necessary</h2>
             <ul>
-              <li><strong>No purchase necessary.</strong> The Free plan is free. A free member who completes one workout during a round is in the draw.</li>
+              <li><strong>No purchase necessary.</strong> The Free plan is free. Free members get no entries in the app, but any eligible member can enter every round free by post (see <a href="#post">Free Entry by Post</a>), and is in the draw once they complete one workout during the round.</li>
               <li><strong>Every entry has the same chance of winning, and all entries are drawn from one pool.</strong> A free entry, a Premium entry and an Elite entry are treated exactly the same.</li>
-              <li><strong>Memberships give more entries, as a bonus on top of the membership.</strong> Premium members get {GIVEAWAY_ENTRIES.premium} base entries per round and Elite members {GIVEAWAY_ENTRIES.elite}, instead of {GIVEAWAY_ENTRIES.free}, and +{LOYALTY_PER_MONTH.premium} or +{LOYALTY_PER_MONTH.elite} loyalty entries per month instead of +{LOYALTY_PER_MONTH.free}.</li>
+              <li><strong>Memberships give more entries, as a bonus on top of the membership.</strong> Premium members get {GIVEAWAY_ENTRIES.premium} base entries per round and Elite members {GIVEAWAY_ENTRIES.elite}, and +{LOYALTY_PER_MONTH.premium} or +{LOYALTY_PER_MONTH.elite} loyalty entries per month. Free members get none in the app.</li>
               <li><strong>Points can&rsquo;t be bought, and can&rsquo;t be turned into entries.</strong></li>
               <li><strong>You can also add entries for free by post, up to the same number an Elite member holds.</strong> See <a href="#post">Free Entry by Post</a>.</li>
             </ul>

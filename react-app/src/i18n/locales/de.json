@@ -2056,7 +2056,7 @@
     },
     "seo": {
       "title": "Mitgliedschaft | Libo Training Club",
-      "description": "Free oder Premium. Premium ab €7.50/Monat bei jährlicher Abrechnung, oder €17.99 monatlich. Keine Karte zum Start, und die Gratis-Version ist wirklich gratis, keine Testphase."
+      "description": "Premium kostet €17.99 im Monat oder €89.99 im Jahr (etwa €7.50 im Monat). Deine ersten 14 Tage kommen mit allen Premium-Features und ohne Karte. Danach bleibt mit Free 1 Workout pro Woche."
     },
     "billing": {
       "label": "Abrechnungszeitraum",
@@ -2072,7 +2072,7 @@
       "h1Pre": "Trainieren und ",
       "h1Accent": "verdienen",
       "h1Post": ". Dein Level.",
-      "sub": "Starte gratis. Mit Premium bekommst du die komplette App, die €15- und die €50-Cash-Challenge und die größten Prämien. Abschließen und kündigen geht im App Store oder bei Google Play."
+      "sub": "Deine ersten 14 Tage kommen mit allen Premium-Features, ohne Karte. Danach bleibst du monatlich oder jährlich bei Premium. Abschließen und kündigen geht im App Store oder bei Google Play."
     },
     "choose": {
       "h2": "Wähl deine Mitgliedschaft",
@@ -2195,8 +2195,39 @@
       "b4": "Community-Events mit Premium."
     },
     "final": {
-      "h2": "Starte heute gratis.",
-      "sub": "Lade Libo herunter, trainiere in der Gratis-Version und upgrade in der App, wann immer du so weit bist."
+      "h2": "Starte heute.",
+      "sub": "Lade Libo herunter und mach deine ersten 5 Reps. Dort starten deine 14 Tage, ohne Karte."
+    },
+    "ladder": {
+      "starter": {
+        "name": "{{days}} Tage gratis",
+        "tagline": "Alle Premium-Features für deine ersten {{days}} Tage.",
+        "per": "für {{days}} Tage",
+        "note": "Keine Karte nötig. Startet mit deinen ersten 5 Reps in der App.",
+        "fine": "Die €15- und die €50-Cash-Challenge brauchen bezahltes Premium.",
+        "cta": "App holen"
+      },
+      "monthly": {
+        "name": "Premium monatlich",
+        "tagline": "Monat für Monat. Jederzeit kündbar."
+      },
+      "yearly": {
+        "name": "Premium jährlich",
+        "tagline": "Ein ganzes Jahr Premium für weniger."
+      },
+      "bestValue": "Bester Preis",
+      "perksH": "In jedem Premium-Plan enthalten",
+      "perks": {
+        "p1": "KI-Coach: 10 Nachrichten pro Tag, plus Sprachnachrichten",
+        "p2": "2× Punkte für jedes Workout",
+        "p3": "Die €15- und die €50-Cash-Challenge: 50 oder 100 Reps am Tag, 30 Tage lang",
+        "p4": "{{count}} Lose in jedem Gewinnspiel, +{{loyalty}} für jeden Monat, in dem du trainierst",
+        "p5": "Sachprämien in jedem Wert, bis zu unserer größten Prämie",
+        "p6": "Alle 140 geführten Workouts, unbegrenzt Workouts und Pläne",
+        "p7": "1 Freeze-Token pro Challenge, +1 zum Verdienen",
+        "p8": "Früher Zugang zu neuen Features"
+      },
+      "afterFree": "Nach {{days}} Tagen ohne Premium: {{n}} Workout pro Woche, gratis."
     }
   },
   "relaunchFounder": {
@@ -2475,7 +2506,7 @@
       },
       "giveaway": {
         "title": "Giveaway",
-        "text": "Ein großer Preis im Monat. Jedes Mitglied ist dabei."
+        "text": "Ein großer Preis pro Monat. Premium-Mitglieder sind automatisch dabei."
       },
       "rewards": {
         "title": "Rewards Shop",
@@ -2572,13 +2603,13 @@
     "giveaway": {
       "seo": {
         "title": "Gewinn eine {{prize}}: das Libo Giveaway | Libo",
-        "description": "Jedes Libo Mitglied nimmt automatisch teil. Ein Workout in der Runde aktiviert deine Lose. Gewinn eine {{prize}}."
+        "description": "Premium-Mitglieder nehmen automatisch teil. Ein Workout in der Runde aktiviert deine Lose. Gewinn eine {{prize}}."
       },
       "eyebrow": "Giveaway · Runde {{n}}",
       "eyebrowNone": "Giveaway",
       "title1": "Gewinn eine",
       "titleNone": "Nächstes Giveaway bald.",
-      "sub": "Jedes Mitglied nimmt automatisch teil. Ein Workout in der Runde aktiviert deine Lose.",
+      "sub": "Premium-Mitglieder nehmen automatisch teil. Ein Workout in der Runde aktiviert deine Lose.",
       "status": {
         "open": "Jetzt offen · endet am {{closes}}, 23:59 Uhr Berlin",
         "upcoming": "Startet am {{opens}} · endet am {{closes}}",
@@ -2593,7 +2624,7 @@
         },
         "s2": {
           "title": "Du bist dabei",
-          "text": "Kein Formular, kein Kauf. Die Lose bekommst du automatisch."
+          "text": "Kein Formular. Mit Premium bekommst du die Lose automatisch."
         },
         "s3": {
           "title": "Ziehung",
@@ -2611,7 +2642,7 @@
         "fine": "Ab 16. Kostenlose Teilnahme per Post ist auch möglich: siehe Regeln."
       },
       "screenAlt": "Das Giveaway in der App",
-      "premiumText": "Premium bekommt 3 Lose pro Runde statt 1.",
+      "premiumText": "Premium bekommt 3 Lose pro Runde, plus 3 für jeden Monat am Stück, in dem du trainierst.",
       "rules": "Offizielle Giveaway-Regeln",
       "trademark": "PlayStation ist eine Marke von Sony Interactive Entertainment. Libo ist mit den gezeigten Marken nicht verbunden.",
       "countdown": {
@@ -2804,9 +2835,9 @@
       "qChallengePaid": "Wie werde ich ausgezahlt?",
       "aChallengePaid": "Wenn du fertig bist, forderst du dein Geld in der App an und wählst PayPal, Revolut, Wise oder Überweisung.",
       "qGiveawayEnter": "Wie nehme ich am Giveaway teil?",
-      "aGiveawayEnter": "Du musst nichts tun. Jedes Mitglied nimmt automatisch teil. Ein Workout in der Runde aktiviert deine Lose.",
+      "aGiveawayEnter": "Mit Premium musst du nichts tun: Du nimmst automatisch teil, und ein Workout in der Runde aktiviert deine Lose. Alle Teilnahmeberechtigten können auch kostenlos per Post teilnehmen.",
       "qGiveawayPay": "Muss ich für die Teilnahme zahlen?",
-      "aGiveawayPay": "Nein. Free-Mitglieder bekommen 1 Los und Premium-Mitglieder 3, plus dieselbe Anzahl für jeden Monat am Stück, in dem du trainiert hast. Du kannst auch kostenlos per Post teilnehmen.",
+      "aGiveawayPay": "Ein Kauf ist nicht nötig: Alle Teilnahmeberechtigten können kostenlos per Post teilnehmen. In der App bekommen Premium-Mitglieder 3 Lose, plus dieselbe Anzahl für jeden Monat am Stück, in dem sie trainiert haben.",
       "qGiveawayWho": "Wer darf teilnehmen?",
       "aGiveawayWho": "Mitglieder ab 16. Gewinner:innen mit 16 oder 17 werden über ein Elternteil ausgezahlt. Einige Länder sind ausgeschlossen: siehe Regeln.",
       "qGiveawayCash": "Kann ich statt des Preises Bargeld nehmen?",
@@ -2833,7 +2864,7 @@
     "eyebrow": "Trainieren und verdienen",
     "h2a": "Dein Training",
     "h2b": "zahlt sich aus.",
-    "sub": "Libo ist mehr als eine Trainings-App. Jedes Workout bringt Punkte für Gutscheine und Cash, bringt dich ins monatliche Gewinnspiel, und die Cash Challenges zahlen echtes Geld.",
+    "sub": "Libo ist mehr als eine Trainings-App. Jedes Workout bringt Punkte für Gutscheine und Cash, mit Premium bist du im monatlichen Gewinnspiel, und die Cash Challenges zahlen echtes Geld.",
     "points": {
       "title": "Punkte",
       "text": "+{{n}} Punkte für jedes abgeschlossene Workout. Premium sammelt 2×.",
@@ -2846,8 +2877,8 @@
     },
     "giveaway": {
       "title": "Gewinnspiel",
-      "text": "Diese Runde: {{prize}}. Einmal trainieren und du bist dabei.",
-      "textNone": "Jeden Monat ein großes Gewinnspiel. Einmal trainieren und du bist dabei.",
+      "text": "Diese Runde: {{prize}}. Mit Premium einmal trainieren und du bist dabei.",
+      "textNone": "Jeden Monat ein großes Gewinnspiel. Mit Premium einmal trainieren und du bist dabei.",
       "link": "Zum Gewinnspiel"
     },
     "challenges": {
@@ -3065,11 +3096,11 @@
   },
   "giveawayBar": {
     "open": {
-      "full": "{{prize}}-Gewinnspiel läuft: Jedes Mitglied ist automatisch dabei, bis {{date}}",
+      "full": "{{prize}}-Gewinnspiel läuft: Premium-Mitglieder sind automatisch dabei, bis {{date}}",
       "short": "{{prize}}-Gewinnspiel läuft →"
     },
     "upcoming": {
-      "full": "Nächstes Gewinnspiel: {{prize}}, ab {{date}}. Jedes Mitglied ist automatisch dabei",
+      "full": "Nächstes Gewinnspiel: {{prize}}, ab {{date}}. Premium-Mitglieder sind automatisch dabei",
       "short": "Nächstes Gewinnspiel: {{prize}} →"
     }
   },
@@ -3117,7 +3148,7 @@
     },
     "perk1": "2× Punkte für jedes Workout, für Gutscheine, Cash oder Libo Gear",
     "perk2": "15 € Cash, wenn du die 30-Tage-Challenge von Premium schaffst",
-    "perk3": "3 Lose in jeder Verlosung statt 1",
+    "perk3": "3 Lose in jeder Verlosung",
     "rules": "Zu den Regeln"
   },
   "blueprintApp": {

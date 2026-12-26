@@ -2056,7 +2056,7 @@
     },
     "seo": {
       "title": "Assinatura | Libo Training Club",
-      "description": "Free ou Premium. Premium a partir de €7.50/mês com cobrança anual, ou €17.99 mês a mês. Sem cartão para começar, e o plano gratuito é gratuito de verdade, não é um teste."
+      "description": "O Premium custa €17.99 por mês ou €89.99 por ano (cerca de €7.50 por mês). Seus primeiros 14 dias vêm com todos os recursos do Premium e sem cartão. Depois, o Free mantém 1 treino por semana."
     },
     "billing": {
       "label": "Período de cobrança",
@@ -2072,7 +2072,7 @@
       "h1Pre": "Treine e ",
       "h1Accent": "ganhe",
       "h1Post": ". No seu nível.",
-      "sub": "Comece grátis. Vá de Premium para ter o app completo, os desafios em dinheiro de €15 e €50 e as maiores recompensas. Você assina e cancela na App Store ou no Google Play."
+      "sub": "Seus primeiros 14 dias vêm com todos os recursos do Premium, sem cartão. Depois, continue no Premium mensal ou anual. Você assina e cancela na App Store ou no Google Play."
     },
     "choose": {
       "h2": "Escolha sua assinatura",
@@ -2195,8 +2195,39 @@
       "b4": "Eventos da comunidade no Premium."
     },
     "final": {
-      "h2": "Comece grátis hoje.",
-      "sub": "Baixe a Libo, treine no plano gratuito e faça upgrade no app quando estiver pronto."
+      "h2": "Comece hoje.",
+      "sub": "Baixe a Libo e faça suas primeiras 5 reps. Seus 14 dias começam aí, sem cartão."
+    },
+    "ladder": {
+      "starter": {
+        "name": "{{days}} dias grátis",
+        "tagline": "Todos os recursos do Premium nos seus primeiros {{days}} dias.",
+        "per": "por {{days}} dias",
+        "note": "Sem cartão. Começa com suas primeiras 5 reps no app.",
+        "fine": "Os desafios em dinheiro de €15 e €50 precisam do Premium pago.",
+        "cta": "Baixar o app"
+      },
+      "monthly": {
+        "name": "Premium mensal",
+        "tagline": "Mês a mês. Cancele quando quiser."
+      },
+      "yearly": {
+        "name": "Premium anual",
+        "tagline": "Um ano inteiro de Premium por menos."
+      },
+      "bestValue": "Melhor preço",
+      "perksH": "Todo plano Premium inclui",
+      "perks": {
+        "p1": "Coach de IA: 10 mensagens por dia, mais mensagens de voz",
+        "p2": "2× pontos em cada treino",
+        "p3": "Os desafios em dinheiro de 15 € e 50 €: 50 ou 100 reps por dia durante 30 dias",
+        "p4": "{{count}} participações em cada sorteio, +{{loyalty}} por cada mês em que você treina",
+        "p5": "Prêmios físicos de qualquer valor, até o nosso maior prêmio",
+        "p6": "Os 140 treinos guiados, treinos e planos ilimitados",
+        "p7": "1 ficha de congelamento por desafio, +1 que você pode ganhar",
+        "p8": "Acesso antecipado a novos recursos"
+      },
+      "afterFree": "Depois de {{days}} dias sem Premium: {{n}} treino por semana, grátis."
     }
   },
   "relaunchFounder": {
@@ -2475,7 +2506,7 @@
       },
       "giveaway": {
         "title": "Sorteio",
-        "text": "Um grande prêmio por mês. Todo membro participa."
+        "text": "Um grande prêmio por mês. Membros Premium participam automaticamente."
       },
       "rewards": {
         "title": "Loja de recompensas",
@@ -2572,13 +2603,13 @@
     "giveaway": {
       "seo": {
         "title": "Ganhe um {{prize}}: o sorteio Libo | Libo",
-        "description": "Todo membro Libo participa automaticamente. Treine uma vez durante a rodada para ativar suas participações. Ganhe um {{prize}}."
+        "description": "Membros Premium participam automaticamente. Treine uma vez durante a rodada para ativar suas participações. Ganhe um {{prize}}."
       },
       "eyebrow": "Sorteio · Rodada {{n}}",
       "eyebrowNone": "Sorteio",
       "title1": "Ganhe um",
       "titleNone": "Próximo sorteio em breve.",
-      "sub": "Todo membro participa automaticamente. Treine uma vez durante a rodada para ativar suas participações.",
+      "sub": "Membros Premium participam automaticamente. Treine uma vez durante a rodada para ativar suas participações.",
       "status": {
         "open": "Aberto · fecha em {{closes}}, 23:59 de Berlim",
         "upcoming": "Abre em {{opens}} · fecha em {{closes}}",
@@ -2593,7 +2624,7 @@
         },
         "s2": {
           "title": "Você está dentro",
-          "text": "Sem formulário, sem compra. As participações são adicionadas para você."
+          "text": "Sem formulário. No Premium, as participações são adicionadas para você."
         },
         "s3": {
           "title": "Sorteio",
@@ -2611,7 +2642,7 @@
         "fine": "A partir de 16 anos. Também dá para participar grátis pelo correio: veja as regras."
       },
       "screenAlt": "O sorteio no app",
-      "premiumText": "Premium recebe 3 participações por rodada em vez de 1.",
+      "premiumText": "Premium recebe 3 participações por rodada, mais 3 para cada mês seguido em que você treina.",
       "rules": "Regras oficiais do sorteio",
       "trademark": "PlayStation é uma marca da Sony Interactive Entertainment. A Libo não é afiliada às marcas exibidas.",
       "countdown": {
@@ -2804,9 +2835,9 @@
       "qChallengePaid": "Como recebo?",
       "aChallengePaid": "Ao terminar, você resgata o dinheiro no app e escolhe PayPal, Revolut, Wise ou transferência bancária.",
       "qGiveawayEnter": "Como participo do sorteio?",
-      "aGiveawayEnter": "Você não precisa fazer nada. Todo membro participa automaticamente. Um treino durante a rodada ativa suas participações.",
+      "aGiveawayEnter": "No Premium você não precisa fazer nada: participa automaticamente, e um treino durante a rodada ativa suas participações. Qualquer pessoa elegível também pode participar grátis pelo correio.",
       "qGiveawayPay": "Preciso pagar para participar?",
-      "aGiveawayPay": "Não. Membros Free recebem 1 participação e Premium 3, mais o mesmo para cada mês seguido em que você treinou. Também dá para participar grátis pelo correio.",
+      "aGiveawayPay": "Não é preciso comprar nada: qualquer pessoa elegível pode participar grátis pelo correio. No app, membros Premium recebem 3 participações, mais o mesmo para cada mês seguido em que treinaram.",
       "qGiveawayWho": "Quem pode participar?",
       "aGiveawayWho": "Membros a partir de 16 anos. Vencedores de 16 ou 17 anos recebem por meio de um responsável. Alguns países estão excluídos: veja as regras.",
       "qGiveawayCash": "Posso pegar dinheiro no lugar do prêmio?",
@@ -2833,7 +2864,7 @@
     "eyebrow": "Treine e ganhe",
     "h2a": "O seu treino",
     "h2b": "compensa.",
-    "sub": "A Libo é mais do que uma app de treino. Cada treino dá pontos para cartões-presente e dinheiro, coloca você no sorteio mensal, e os desafios em dinheiro pagam de verdade.",
+    "sub": "A Libo é mais do que uma app de treino. Cada treino dá pontos para cartões-presente e dinheiro, com Premium você entra no sorteio mensal, e os desafios em dinheiro pagam de verdade.",
     "points": {
       "title": "Pontos",
       "text": "+{{n}} pontos por cada treino concluído. Premium ganha 2×.",
@@ -2846,8 +2877,8 @@
     },
     "giveaway": {
       "title": "Sorteio",
-      "text": "Esta rodada: {{prize}}. Treine uma vez e já participa.",
-      "textNone": "Um grande sorteio todo mês. Treine uma vez e já participa.",
+      "text": "Esta rodada: {{prize}}. No Premium, treine uma vez e já participa.",
+      "textNone": "Um grande sorteio todo mês. No Premium, treine uma vez e já participa.",
       "link": "Ver o sorteio"
     },
     "challenges": {
@@ -3065,11 +3096,11 @@
   },
   "giveawayBar": {
     "open": {
-      "full": "O sorteio do {{prize}} está aberto: todo membro participa automaticamente, até {{date}}",
+      "full": "O sorteio do {{prize}} está aberto: membros Premium participam automaticamente, até {{date}}",
       "short": "Sorteio do {{prize}} aberto →"
     },
     "upcoming": {
-      "full": "Próximo sorteio: {{prize}}, abre em {{date}}. Todo membro participa automaticamente",
+      "full": "Próximo sorteio: {{prize}}, abre em {{date}}. Membros Premium participam automaticamente",
       "short": "Próximo sorteio: {{prize}} →"
     }
   },
@@ -3117,7 +3148,7 @@
     },
     "perk1": "2× pontos em cada treino, para vales-presente, dinheiro ou roupas da Libo",
     "perk2": "15 € em dinheiro ao completar o desafio Premium de 30 dias",
-    "perk3": "3 participações em cada sorteio em vez de 1",
+    "perk3": "3 participações em cada sorteio",
     "rules": "Ver as regras"
   },
   "blueprintApp": {

@@ -2056,7 +2056,7 @@
     },
     "seo": {
       "title": "Adhésion | Libo Training Club",
-      "description": "Free ou Premium. Premium dès €7.50/mois avec facturation annuelle, ou €17.99 au mois. Sans carte pour commencer, et l'offre gratuite est vraiment gratuite, pas un essai."
+      "description": "Premium coûte €17.99 par mois ou €89.99 par an (environ €7.50 par mois). Tes 14 premiers jours viennent avec toutes les fonctions Premium et sans carte. Ensuite, Free garde 1 séance par semaine."
     },
     "billing": {
       "label": "Période de facturation",
@@ -2072,7 +2072,7 @@
       "h1Pre": "Entraîne-toi et ",
       "h1Accent": "gagne",
       "h1Post": ". À ton niveau.",
-      "sub": "Commence gratuitement. Passe à Premium pour l'app complète, les cash challenges à €15 et à €50 et les plus grosses récompenses. Tu t'abonnes et tu résilies dans l'App Store ou sur Google Play."
+      "sub": "Tes 14 premiers jours viennent avec toutes les fonctions Premium, sans carte. Ensuite, reste sur Premium au mois ou à l'année. Tu t'abonnes et tu résilies dans l'App Store ou sur Google Play."
     },
     "choose": {
       "h2": "Choisis ton abonnement",
@@ -2195,8 +2195,39 @@
       "b4": "Événements de la communauté avec Premium."
     },
     "final": {
-      "h2": "Commence gratuitement aujourd'hui.",
-      "sub": "Télécharge Libo, entraîne-toi avec l'offre gratuite et passe à la vitesse supérieure dans l'app quand tu veux."
+      "h2": "Commence aujourd'hui.",
+      "sub": "Télécharge Libo et fais tes 5 premières reps. Tes 14 jours commencent là, sans carte."
+    },
+    "ladder": {
+      "starter": {
+        "name": "{{days}} jours offerts",
+        "tagline": "Toutes les fonctions Premium pendant tes {{days}} premiers jours.",
+        "per": "pendant {{days}} jours",
+        "note": "Aucune carte nécessaire. Commence avec tes 5 premières reps dans l'app.",
+        "fine": "Les cash challenges à €15 et à €50 nécessitent un Premium payant.",
+        "cta": "Télécharger l'app"
+      },
+      "monthly": {
+        "name": "Premium mensuel",
+        "tagline": "Au mois. Résiliable à tout moment."
+      },
+      "yearly": {
+        "name": "Premium annuel",
+        "tagline": "Une année entière de Premium pour moins cher."
+      },
+      "bestValue": "Meilleur prix",
+      "perksH": "Chaque offre Premium inclut",
+      "perks": {
+        "p1": "Coach IA : 10 messages par jour, plus les messages vocaux",
+        "p2": "Points ×2 à chaque séance",
+        "p3": "Les défis cash à 15 € et à 50 € : 50 ou 100 reps par jour pendant 30 jours",
+        "p4": "{{count}} participations à chaque tirage, +{{loyalty}} par mois d'entraînement",
+        "p5": "Récompenses physiques de toute valeur, jusqu'à notre plus grosse récompense",
+        "p6": "Les 140 séances guidées, séances et plans illimités",
+        "p7": "1 jeton de gel par défi, +1 à gagner",
+        "p8": "Accès anticipé aux nouvelles fonctionnalités"
+      },
+      "afterFree": "Après {{days}} jours sans Premium : {{n}} séance par semaine, gratuite."
     }
   },
   "relaunchFounder": {
@@ -2475,7 +2506,7 @@
       },
       "giveaway": {
         "title": "Concours",
-        "text": "Un gros lot par mois. Chaque membre participe."
+        "text": "Un gros lot par mois. Les membres Premium participent automatiquement."
       },
       "rewards": {
         "title": "Boutique de récompenses",
@@ -2572,13 +2603,13 @@
     "giveaway": {
       "seo": {
         "title": "Gagne une {{prize}} : le concours Libo | Libo",
-        "description": "Chaque membre Libo participe automatiquement. Une séance pendant la manche active tes participations. Gagne une {{prize}}."
+        "description": "Les membres Premium participent automatiquement. Une séance pendant la manche active tes participations. Gagne une {{prize}}."
       },
       "eyebrow": "Concours · Manche {{n}}",
       "eyebrowNone": "Concours",
       "title1": "Gagne une",
       "titleNone": "Prochain concours bientôt.",
-      "sub": "Chaque membre participe automatiquement. Une séance pendant la manche active tes participations.",
+      "sub": "Les membres Premium participent automatiquement. Une séance pendant la manche active tes participations.",
       "status": {
         "open": "Ouvert · se termine le {{closes}}, 23h59 heure de Berlin",
         "upcoming": "Ouvre le {{opens}} · se termine le {{closes}}",
@@ -2593,7 +2624,7 @@
         },
         "s2": {
           "title": "Tu participes",
-          "text": "Pas de formulaire, pas d'achat. Les participations sont ajoutées pour toi."
+          "text": "Pas de formulaire. Avec Premium, les participations sont ajoutées pour toi."
         },
         "s3": {
           "title": "Tirage",
@@ -2611,7 +2642,7 @@
         "fine": "16 ans et plus. La participation gratuite par courrier est aussi ouverte : voir le règlement."
       },
       "screenAlt": "Le concours dans l'app",
-      "premiumText": "Premium reçoit 3 participations par manche au lieu d'1.",
+      "premiumText": "Premium reçoit 3 participations par manche, plus 3 pour chaque mois d'affilée où tu t'entraînes.",
       "rules": "Règlement officiel du concours",
       "trademark": "PlayStation est une marque de Sony Interactive Entertainment. Libo n'est pas affilié aux marques présentées.",
       "countdown": {
@@ -2804,9 +2835,9 @@
       "qChallengePaid": "Comment suis-je payé ?",
       "aChallengePaid": "À la fin, tu réclames ton cash dans l'app et tu choisis PayPal, Revolut, Wise ou un virement bancaire.",
       "qGiveawayEnter": "Comment participer au concours ?",
-      "aGiveawayEnter": "Tu n'as rien à faire. Chaque membre participe automatiquement. Une séance pendant la manche active tes participations.",
+      "aGiveawayEnter": "Avec Premium, tu n'as rien à faire : tu participes automatiquement, et une séance pendant la manche active tes participations. Toute personne éligible peut aussi participer gratuitement par courrier.",
       "qGiveawayPay": "Faut-il payer pour participer ?",
-      "aGiveawayPay": "Non. Les membres Free ont 1 participation et les Premium 3, plus autant pour chaque mois d'affilée où tu t'es entraîné. Tu peux aussi participer gratuitement par courrier.",
+      "aGiveawayPay": "Aucun achat n'est nécessaire : toute personne éligible peut participer gratuitement par courrier. Dans l'app, les membres Premium ont 3 participations, plus autant pour chaque mois d'affilée où ils se sont entraînés.",
       "qGiveawayWho": "Qui peut participer ?",
       "aGiveawayWho": "Les membres de 16 ans et plus. Les gagnants de 16 ou 17 ans sont payés via un parent ou tuteur. Certains pays sont exclus : voir le règlement.",
       "qGiveawayCash": "Puis-je prendre du cash à la place du lot ?",
@@ -2833,7 +2864,7 @@
     "eyebrow": "S’entraîner et gagner",
     "h2a": "Ton entraînement",
     "h2b": "te rapporte.",
-    "sub": "Libo, c’est plus qu’une app d’entraînement. Chaque séance rapporte des points pour des cartes cadeaux et du cash, te fait participer au tirage mensuel, et les défis cash paient pour de vrai.",
+    "sub": "Libo, c’est plus qu’une app d’entraînement. Chaque séance rapporte des points pour des cartes cadeaux et du cash, avec Premium tu participes au tirage mensuel, et les défis cash paient pour de vrai.",
     "points": {
       "title": "Points",
       "text": "+{{n}} points pour chaque séance terminée. Premium gagne 2×.",
@@ -2846,8 +2877,8 @@
     },
     "giveaway": {
       "title": "Tirage au sort",
-      "text": "Ce tour : {{prize}}. Une séance et tu participes.",
-      "textNone": "Un grand tirage chaque mois. Une séance et tu participes.",
+      "text": "Ce tour : {{prize}}. Avec Premium, une séance et tu participes.",
+      "textNone": "Un grand tirage chaque mois. Avec Premium, une séance et tu participes.",
       "link": "Voir le tirage"
     },
     "challenges": {
@@ -3065,11 +3096,11 @@
   },
   "giveawayBar": {
     "open": {
-      "full": "Le concours {{prize}} est ouvert : chaque membre participe automatiquement, jusqu’au {{date}}",
+      "full": "Le concours {{prize}} est ouvert : les membres Premium participent automatiquement, jusqu’au {{date}}",
       "short": "Concours {{prize}} ouvert →"
     },
     "upcoming": {
-      "full": "Prochain concours : {{prize}}, ouverture le {{date}}. Chaque membre participe automatiquement",
+      "full": "Prochain concours : {{prize}}, ouverture le {{date}}. Les membres Premium participent automatiquement",
       "short": "Prochain concours : {{prize}} →"
     }
   },
@@ -3117,7 +3148,7 @@
     },
     "perk1": "2× points à chaque séance, pour des cartes cadeaux, du cash ou des vêtements Libo",
     "perk2": "15 € en cash si tu termines le défi Premium de 30 jours",
-    "perk3": "3 participations à chaque tirage au sort au lieu de 1",
+    "perk3": "3 participations à chaque tirage au sort",
     "rules": "Voir les règles"
   },
   "blueprintApp": {
