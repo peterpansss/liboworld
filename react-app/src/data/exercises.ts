@@ -5,6 +5,7 @@ import { supabase } from '../lib/supabase';
 import {
   mergeNamePatch,
   NAME_TRANSLATION_LANGS,
+  pickNameTranslations,
   type ExerciseNameTranslations,
 } from '../utils/exerciseLocale';
 
@@ -56,12 +57,7 @@ export interface WorkoutExercise {
 
 /** Translated workout display names (workouts.name_<lang>); absent/null = English.
  * Resolve for display with `localizedWorkoutName` (src/utils/workoutLocale.ts). */
-export type WorkoutNameTranslations = {
-  name_de?: string | null;
-  name_es?: string | null;
-  name_fr?: string | null;
-  name_pt?: string | null;
-};
+export type WorkoutNameTranslations = ExerciseNameTranslations;
 
 export interface Workout extends WorkoutNameTranslations {
   id: string;
@@ -134,10 +130,7 @@ function normalizeWorkout(raw: RawWorkout): Workout {
   return {
     id: raw.id,
     name: raw.name,
-    name_de: raw.name_de,
-    name_es: raw.name_es,
-    name_fr: raw.name_fr,
-    name_pt: raw.name_pt,
+    ...pickNameTranslations(raw),
     emoji: raw.emoji,
     diff: raw.diff,
     dur: raw.dur,
@@ -338,10 +331,9 @@ function supabaseRowToExercise(r: SupabaseExerciseRow): Exercise {
     name: trimOrEmpty(r.name),
     // Translated names, when the target database has the columns. Absent or
     // empty leaves the row on the English fallback.
-    name_de: trimOrUndefined(r.name_de),
-    name_es: trimOrUndefined(r.name_es),
-    name_fr: trimOrUndefined(r.name_fr),
-    name_pt: trimOrUndefined(r.name_pt),
+    ...Object.fromEntries(
+      NAME_TRANSLATION_LANGS.map((l) => [`name_${l}`, trimOrUndefined(r[`name_${l}`])]),
+    ),
     cat: trimOrEmpty(r.cat),
     primaryCat: trimOrUndefined(r.primary_cat),
     subcat: trimOrUndefined(r.subcat),
@@ -600,8 +592,17 @@ export async function getExercises(lang: string = 'en'): Promise<Exercise[]> {
       if (!existing) {
         merged.push(r);
         bySlug.set(key, r);
-      } else if (existing.id !== r.id && !(existing.aliasIds ?? []).includes(r.id)) {
-        existing.aliasIds = [...(existing.aliasIds ?? []), r.id];
+      } else {
+        if (existing.id !== r.id && !(existing.aliasIds ?? []).includes(r.id)) {
+          existing.aliasIds = [...(existing.aliasIds ?? []), r.id];
+        }
+        // The bundle only carries de/es/fr/pt names. Take any translated name
+        // it lacks (it, nl, zh, ...) from the live row; never overwrite one
+        // the bundle or an admin override already set.
+        for (const l of NAME_TRANSLATION_LANGS) {
+          const k = `name_${l}` as const;
+          if (!existing[k] && r[k]) existing[k] = r[k];
+        }
       }
     }
   }

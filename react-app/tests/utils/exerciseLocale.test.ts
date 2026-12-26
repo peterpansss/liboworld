@@ -41,7 +41,8 @@ describe('nameTranslationLang', () => {
   it('returns null for English and for anything unknown', () => {
     expect(nameTranslationLang('en')).toBeNull();
     expect(nameTranslationLang('en-GB')).toBeNull();
-    expect(nameTranslationLang('it')).toBeNull();
+    expect(nameTranslationLang('xx')).toBeNull();
+    expect(nameTranslationLang('ar')).toBeNull();
     expect(nameTranslationLang('')).toBeNull();
     expect(nameTranslationLang(undefined)).toBeNull();
   });

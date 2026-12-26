@@ -51,6 +51,7 @@ vi.mock('../../src/utils/icons', () => ({
   ICON_STROKE: 1.6,
 }));
 vi.mock('../../src/utils/thumbnails', () => ({
+  VOICED_LANGS: ['en', 'de', 'es', 'fr', 'pt', 'zh', 'ru', 'it', 'nl', 'pl', 'tr', 'id', 'ja', 'ko', 'hi'],
   exerciseThumb: () => '/thumb.jpg',
   publicVideoUrl: () => 'https://video/main.mp4',
   publicVideoUrlAlt: () => undefined,

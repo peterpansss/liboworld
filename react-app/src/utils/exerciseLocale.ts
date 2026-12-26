@@ -19,15 +19,18 @@
  * lazy-loaded data module.
  */
 
-export const NAME_TRANSLATION_LANGS = ['de', 'es', 'fr', 'pt'] as const;
+// Every site language except English. The production `exercises` and
+// `workouts` tables carry name_<lang> columns for all of them (the app's
+// languages); the bundled public/exercises.json only has de/es/fr/pt, so the
+// newer languages show English names until the Supabase rows land.
+export const NAME_TRANSLATION_LANGS = [
+  'de', 'es', 'fr', 'pt', 'zh', 'ru', 'it', 'nl', 'pl', 'tr', 'id', 'ja', 'ko', 'hi',
+] as const;
 export type NameTranslationLang = (typeof NAME_TRANSLATION_LANGS)[number];
 
 /** Translated display names; absent/null/'' = not translated → English. */
 export type ExerciseNameTranslations = {
-  name_de?: string | null;
-  name_es?: string | null;
-  name_fr?: string | null;
-  name_pt?: string | null;
+  [K in NameTranslationLang as `name_${K}`]?: string | null;
 };
 
 type NamedRow = { name?: string } & ExerciseNameTranslations;
@@ -85,12 +88,12 @@ export function hasNameTranslation(ex: NamedRow): boolean {
 
 /** Just the translated-name fields, for overlaying onto another copy of the row. */
 export function pickNameTranslations(ex: NamedRow): ExerciseNameTranslations {
-  return {
-    name_de: ex.name_de,
-    name_es: ex.name_es,
-    name_fr: ex.name_fr,
-    name_pt: ex.name_pt,
-  };
+  const out: ExerciseNameTranslations = {};
+  for (const lang of NAME_TRANSLATION_LANGS) {
+    const key = `name_${lang}` as const;
+    out[key] = ex[key];
+  }
+  return out;
 }
 
 /**

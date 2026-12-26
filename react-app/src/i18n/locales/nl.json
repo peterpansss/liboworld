@@ -1,0 +1,3286 @@
+{
+  "nav": {
+    "features": "Functies",
+    "rewards": "Beloningen",
+    "workouts": "Workouts",
+    "goals": "Doelen",
+    "cta": "Vroege toegang",
+    "downloadCta": "Download",
+    "home": "Home",
+    "exercises": "Oefeningen",
+    "blog": "Blog",
+    "careers": "Vacatures",
+    "cashChallenges": "Cash-challenges",
+    "giveaways": "Giveaways",
+    "getStarted": "Begin nu",
+    "openMenu": "Menu openen",
+    "closeMenu": "Menu sluiten",
+    "skipToMain": "Naar de hoofdinhoud",
+    "mainNavigation": "Hoofdnavigatie",
+    "navigationMenu": "Navigatiemenu",
+    "changeLanguage": "Taal wijzigen",
+    "moneyChallenges": "Geldchallenges",
+    "library": "Oefeningenbibliotheek",
+    "founder": "Oprichter",
+    "press": "Pers",
+    "joinClub": "Word lid →",
+    "foundingMember": "Founding Member"
+  },
+  "common": {
+    "clearAll": "Alles wissen",
+    "clearFilters": "Filters wissen"
+  },
+  "hero": {
+    "headline1": "Train",
+    "headline2": "Overal.",
+    "headline3": "Altijd.",
+    "iosOnly": "iPhone en Android",
+    "seePlans": "Bekijk de abonnementen →",
+    "scrollIndicator": "Scroll om te ontdekken"
+  },
+  "marquee": {
+    "bodyweight": "Lichaamsgewicht",
+    "gymTraining": "Gymtraining",
+    "mobility": "Mobiliteit",
+    "breathing": "Ademhaling",
+    "morningRoutines": "Ochtendroutines",
+    "programs": "Programma's",
+    "progressTracking": "Voortgang bijhouden",
+    "customWorkouts": "Eigen workouts",
+    "moneyChallenges": "Geldchallenges",
+    "noEquipment": "Geen materiaal",
+    "homeGym": "Thuis & gym",
+    "guidedBreathing": "Begeleide ademhaling",
+    "goalPrograms": "Doelprogramma's",
+    "eveningRoutines": "Avondroutines",
+    "flexibility": "Flexibiliteit",
+    "strengthTraining": "Krachttraining"
+  },
+  "statement": {
+    "line1": "Eén club.",
+    "line2": "Elke vorm.",
+    "line3": "Elke plek.",
+    "line4": "Elk doel.",
+    "description": "Libo is de trainingsclub voor het echte leven: thuis, in de gym, op kantoor of ergens daartussen. Geen excuses. Gewoon resultaat."
+  },
+  "features": {
+    "eyebrow": "Wat erin zit",
+    "headline": "Alles wat\nje nodig hebt.",
+    "description": "820+ oefeningen · 140 workouts · 4 challengeprogramma's. Elke trainingsvorm, van barbell-kracht tot ademhaling en ochtendroutines.",
+    "exerciseLibrary": "Oefeningenbibliotheek",
+    "exerciseLibraryDesc": "820+ oefeningen: 432 voor de gym, 396 voor thuis. Elk met materiaal, doelspieren en techniektips.",
+    "workoutLibrary": "Workoutbibliotheek",
+    "workoutLibraryDesc": "140 kant-en-klare sessies: gym, thuis, cardio, stretchen, ochtendroutines en challengeprogramma's. 5 tot 60 minuten.",
+    "programs": "Programma's",
+    "programsDesc": "Gestructureerde plannen van meerdere weken voor echt, meetbaar resultaat. Volg het plan, vertrouw op het proces.",
+    "progressTracking": "Voortgang bijhouden",
+    "progressTrackingDesc": "Log elke set, herhaling en elk gewicht. Libo onthoudt je geschiedenis en laat precies zien hoeveel je gegroeid bent.",
+    "customBuilder": "Workoutbouwer",
+    "customBuilderDesc": "Bouw je eigen workout uit de volledige oefeningenbibliotheek. Kies je volgorde, sets en rusttijd. Opslaan en opnieuw gebruiken.",
+    "moneyChallenges": "Geldchallenges",
+    "moneyChallengesDesc": "Doe mee aan challenges van 30 dagen, haal je dagelijkse herhalingen, deel het in je stories en win echt geld. 100 herhalingen per dag, 30 dagen lang? Dat is €50 in je zak."
+  },
+  "photoBreak1": {
+    "eyebrow": "820+ oefeningen",
+    "headline": "Elke beweging.\nElke spier.\nEén app."
+  },
+  "rewards": {
+    "eyebrow": "Geldchallenges",
+    "headline": "Je herhalingen\nbetalen echt geld.",
+    "description": "30 dagen. Dagelijkse herhalingen. Laat het bewijs zien. Cash uit. Geen punten, geen cadeaukaarten: gewoon geld in je zak.",
+    "chip1": "Echte uitbetalingen",
+    "chip2": "Reeksen van 30 dagen",
+    "chip3": "Beperkt aantal plekken",
+    "badge": "Challenge van 30 dagen",
+    "challengeName": "100 herh. x 30 dagen",
+    "challengeSubtitle": "Doe je dagelijkse herhalingen, film jezelf, deel het in je stories",
+    "flowStep1": "Herhalingen",
+    "flowStep2": "Filmen",
+    "flowStep3": "Delen",
+    "flowStep4": "Cash uit",
+    "spots": "Beperkt aantal plekken"
+  },
+  "categories": {
+    "eyebrow": "Trainingsvormen",
+    "headline": "Gemaakt voor\nelk moment.",
+    "description": "Elke vorm, elke plek, elk moment van de dag. Geregeld.",
+    "homeWorkouts": "Thuisworkouts",
+    "homeWorkoutsDesc": "Lichaamsgewicht · Geen materiaal nodig",
+    "gymTraining": "Gymtraining",
+    "gymTrainingDesc": "Machines · Vrije gewichten · Volledige sessies",
+    "mobilityStretch": "Mobiliteit & stretchen",
+    "mobilityStretchDesc": "Flexibiliteit · Gezonde gewrichten · Herstel",
+    "functional": "Functionele fitness",
+    "functionalDesc": "Bewegingen uit het echte leven",
+    "morningRoutines": "Ochtendroutines",
+    "morningRoutinesDesc": "Energie · Activeren · Focus zetten",
+    "eveningWindDown": "Avondrust",
+    "eveningWindDownDesc": "Ontspannen · Herstellen · Beter slapen",
+    "breathing": "Ademhaling",
+    "breathingDesc": "Rust · Focus · Reset voor je zenuwstelsel",
+    "goalPrograms": "Doelprogramma's",
+    "goalProgramsDesc": "Gestructureerde transformatieplannen van 4-12 weken"
+  },
+  "goals": {
+    "eyebrow": "Op maat voor jou",
+    "headline": "Eén app.\nElk\ndoel.",
+    "description": "Vertel Libo wat je wilt. Wij bouwen een plan rond je doel, je niveau en het materiaal dat je hebt. Jouw traject, jouw regels.",
+    "loseWeight": "Afvallen",
+    "loseWeightDesc": "Calorieën verbranden, volhouden, resultaat zien",
+    "buildMuscle": "Spieren opbouwen",
+    "buildMuscleDesc": "Progressieve overload, gestructureerd volume",
+    "improveMobility": "Mobiliteit verbeteren",
+    "improveMobilityDesc": "Beter bewegen, beter voelen, blessures voorkomen",
+    "stayActive": "Actief blijven",
+    "stayActiveDesc": "Gezonde gewoontes die echt blijven hangen",
+    "reduceStress": "Minder stress",
+    "reduceStressDesc": "Ademhaling, beweging, bewuste routines"
+  },
+  "photoBreak2": {
+    "tagline": "Geen excuses. Gewoon resultaat."
+  },
+  "proof": {
+    "eyebrow": "Eerste feedback",
+    "headline": "Mensen trainen\ngraag met Libo.",
+    "card1Quote": "\"Ik deed de challenge van 100 herhalingen en kreeg echt betaald. Door het dagelijkse filmen blijf je eerlijk. Valsspelen gaat niet. De beste motivatie die ik ooit had.\"",
+    "card1Author": "Marco T.",
+    "card1Meta": "Challenge voltooid · Berlijn",
+    "card2Quote": "\"De ochtendroutines zijn een gamechanger. 15 minuten voor het werk en ik voel me de hele dag compleet anders.\"",
+    "card2Author": "Sophie K.",
+    "card2Meta": "Ochtendroutines · Londen",
+    "card3Quote": "\"Het programma van 8 weken is precies wat ik nodig had. Elke week zie ik mijn gelogde gewichten stijgen, en dat houdt me gaande als niets anders.\"",
+    "card3Author": "Lucas R.",
+    "card3Meta": "Volgt een programma · São Paulo"
+  },
+  "qrCloser": {
+    "eyebrow": "Klaar om te beginnen?",
+    "headline": "Train beter.",
+    "subline": "Altijd gratis. Premium wanneer je wilt.",
+    "qrAlt": "QR-code naar Libo in de App Store",
+    "scanCaption": "Scan om te downloaden",
+    "platformNote": "iPhone en Android"
+  },
+  "store": {
+    "appStore": "App Store",
+    "googlePlay": "Google Play",
+    "downloadAppStore": "Download in de App Store",
+    "appStoreShort": "App Store",
+    "downloadGooglePlay": "Ontdek het op Google Play",
+    "googlePlayShort": "Google Play",
+    "iosFirstNote": "Op iPhone en Android."
+  },
+  "countdown": {
+    "closed": "gesloten",
+    "closedLabel": "GESLOTEN",
+    "lessThanMinute": "Nog minder dan 1 minuut",
+    "lessThanHour": "Nog minder dan 1 uur",
+    "remaining": "resterend",
+    "founderLabel": "Founder-prijs eindigt op 13 oktober",
+    "unitDays": "DAGEN",
+    "unitHours": "UUR",
+    "unitMinutes": "MIN",
+    "unitSeconds": "SEC",
+    "foundingClosed": "Founding gesloten. Premium is €89.99/jaar"
+  },
+  "community": {
+    "eyebrow": "DE LIBO COMMUNITY",
+    "headline": "WORD LID VAN EEN COMMUNITY DIE MET JE MEETRAINT.",
+    "body": "Echte mensen die samen trainen. Herhalingen loggen, reeksen halen, cash-challenges delen. Geen coaches die cursussen verkopen. Geen fitnessinfluencers. Gewoon leden die elke dag komen opdagen."
+  },
+  "betaReviews": {
+    "eyebrow": "BETAPROGRAMMA",
+    "headline": "EERSTE REVIEWS.",
+    "subhead": "Eerlijke feedback van onze eerste betatesters."
+  },
+  "waitlist": {
+    "upsellHeading": "Sla de rij over",
+    "upsellBody": "Founding Members slaan de wachtlijst over en krijgen 50% korting op hun eerste jaar: €39.50 in plaats van €79.99. Alleen tot de lancering.",
+    "upsellCta": "Pak 50% korting →",
+    "buttonLabel": "OP DE WACHTLIJST",
+    "modalHeading": "OP DE WACHTLIJST",
+    "modalSubhead": "Krijg vroege toegang zodra Libo live gaat. We mailen je als het zover is.",
+    "emailPlaceholder": "Je e-mailadres",
+    "submitLabel": "VROEGE TOEGANG",
+    "disclosure": "Geen spam. Afmelden kan altijd.",
+    "successHeading": "JE BENT ERBIJ.",
+    "successBody": "We mailen je zodra Libo live gaat. Volg @libo voor een sneak peek.",
+    "duplicateMessage": "Je staat al op de wachtlijst!",
+    "errorMessage": "Er ging iets mis. Probeer het opnieuw.",
+    "heroIosFirstLabel": "Eerst op iOS. Altijd een gratis versie.",
+    "qrCloserEyebrow": "VROEGE TOEGANG",
+    "qrCloserHeading": "WEES ER ALS EERSTE.",
+    "qrCloserDisclosure": "We mailen je zodra de app live gaat. Geen spam."
+  },
+  "challengeWaitlist": {
+    "buttonLabel": "MELD ME BIJ DE LANCERING",
+    "modalHeading": "KRIJG DE LANCERINGSMELDING",
+    "modalSubhead": "Het aantal plekken is beperkt. Als iemand klaar is of stopt, komt die plek vrij. Iedereen die wacht krijgt op hetzelfde moment een melding, en wie er het eerst bij is, is binnen. Je 30 dagen beginnen zodra je binnen bent. Geen wachten op een nieuwe ronde.",
+    "emailPlaceholder": "Je e-mailadres",
+    "submitLabel": "MELD ME BIJ DE LANCERING",
+    "disclosure": "Geen spam. Afmelden kan altijd.",
+    "successHeading": "JE STAAT OP DE LIJST.",
+    "successBody": "Je staat op de lijst. We mailen je zodra Libo live gaat.",
+    "duplicateMessage": "Je staat al op de lijst!",
+    "errorMessage": "Er ging iets mis. Probeer het opnieuw.",
+    "cardDisclosure": "Consistentiechallenge van 30 dagen die in cash uitbetaalt. Eerst op iOS.",
+    "bodyParagraph": "Het aantal plekken is beperkt. Als iemand klaar is of stopt, komt die plek vrij. Iedereen die wacht krijgt op hetzelfde moment een melding, en wie er het eerst bij is, is binnen.",
+    "heroDiscoveryLink": "Uitbetalingen in cash? Zo werkt het →"
+  },
+  "blogPreview": {
+    "eyebrow": "Van de blog",
+    "headline": "Gidsen & inzichten.",
+    "seeAll": "Alle artikelen →",
+    "minRead": "min lezen"
+  },
+  "mobileMenu": {
+    "exerciseLibrary": "Oefeningenbibliotheek",
+    "workouts": "Workouts",
+    "blog": "Blog",
+    "getEarlyAccess": "Vroege toegang"
+  },
+  "photoBreak2Full": {
+    "line1": "Geen excuses.",
+    "line2": "Gewoon resultaat."
+  },
+  "footer": {
+    "copyright": "© 2026 Libo World",
+    "privacy": "Privacybeleid",
+    "rules": "Regels cash-challenges",
+    "giveawayRules": "Regels giveaways",
+    "rewardsRules": "Regels beloningen",
+    "deleteAccount": "Account verwijderen",
+    "terms": "Voorwaarden",
+    "contact": "Contact",
+    "instagram": "Instagram",
+    "tiktok": "TikTok",
+    "siteFooterLabel": "Footer van de site",
+    "footerNavigation": "Footernavigatie",
+    "productTitle": "Product",
+    "pricing": "Prijzen",
+    "companyTitle": "Bedrijf",
+    "resourcesTitle": "Bronnen",
+    "workoutsTitle": "Workouts",
+    "features": "Functies",
+    "rewardsLink": "Beloningen",
+    "workoutsLink": "Workouts",
+    "cashChallenges": "Cash-challenges",
+    "getStarted": "Begin nu",
+    "about": "Over ons",
+    "contactUs": "Neem contact op",
+    "blogLink": "Blog",
+    "exerciseLibrary": "Oefeningenbibliotheek",
+    "gymWorkouts": "Gymworkouts",
+    "homeWorkouts": "Thuisworkouts",
+    "stretching": "Stretchen",
+    "cardio": "Cardio",
+    "challenges": "Challenges",
+    "allRightsReserved": "Alle rechten voorbehouden.",
+    "termsAndConditions": "Algemene voorwaarden",
+    "founder": "Oprichter",
+    "moneyChallenges": "Geldchallenges",
+    "pressKit": "Perskit",
+    "copyrightTrainingClub": "© 2026 Libo World · Training Club",
+    "careers": "Vacatures",
+    "affiliate": "Affiliateprogramma",
+    "cashChallengesLink": "Cash-challenges",
+    "creatorProgram": "Creatorprogramma",
+    "press": "Pers",
+    "bestWorkoutsTitle": "Beste workouts",
+    "bestUpperBody": "Bovenlichaam",
+    "bestLowerBody": "Onderlichaam",
+    "bestBodyweight": "Lichaamsgewicht",
+    "bestDumbbell": "Dumbbell",
+    "best30Minute": "30 minuten",
+    "bestHome": "Thuisworkouts",
+    "copyrightShort": "© 2026 Libo World",
+    "tagline": "De trainingsclub die je betaalt om 30 dagen vol te houden.",
+    "popularLabel": "Populair:",
+    "cookieSettings": "Cookie-instellingen",
+    "discordTitle": "Praat met het team op Discord",
+    "discordSub": "Stel je vragen, volg hoe we bouwen en train mee met iedereen die de 30 dagen doet.",
+    "discordCta": "Doe mee",
+    "whatsappTitle": "Volg het Libo WhatsApp-kanaal",
+    "whatsappSub": "Nieuwe cash-challenges, giveaways en drops, als eerste.",
+    "whatsappCta": "Doe mee"
+  },
+  "onboarding": {
+    "topBar": {
+      "goBack": "Terug",
+      "menu": "Menu",
+      "closeMenu": "Menu sluiten"
+    },
+    "menu": {
+      "home": "Home",
+      "features": "Functies",
+      "rewards": "Beloningen",
+      "workouts": "Workouts",
+      "goals": "Doelen",
+      "getEarlyAccess": "Vroege toegang"
+    },
+    "sections": {
+      "myProfile": "Mijn profiel",
+      "activity": "Activiteit",
+      "lifestyle": "Leefstijl",
+      "yourPlan": "Je plan"
+    },
+    "buttons": {
+      "continue": "DOORGAAN",
+      "nextStep": "VOLGENDE STAP",
+      "getPlan": "KRIJG MIJN PLAN",
+      "sending": "VERZENDEN...",
+      "sent": "✓ CHECK JE INBOX"
+    },
+    "goalHeadings": {
+      "loseWeight": "Snel afvallen!",
+      "buildMuscle": "Snel spieren opbouwen!",
+      "improveMobility": "Elke dag beter bewegen!",
+      "stayActive": "Blijf actief en sterk!",
+      "reduceStress": "Voel je rustiger en sterker!"
+    },
+    "goalBody": {
+      "loseWeight": "Libo helpt je <strong>vet te verbranden en slanker te worden met training op lichaamsgewicht</strong>. We <strong>stemmen het plan af op je lichaam en je doel</strong>, zodat je steeds vooruitgaat.",
+      "buildMuscle": "Libo helpt je <strong>droge spiermassa op te bouwen met training op lichaamsgewicht</strong>. We <strong>stemmen het plan af op je lichaam en je doel</strong>, zodat je steeds vooruitgaat.",
+      "improveMobility": "Libo helpt je <strong>flexibeler te worden en beter te bewegen</strong>. We <strong>stemmen het plan af op je lichaam en je doel</strong>, zodat je steeds vooruitgaat.",
+      "stayActive": "Libo helpt je <strong>een actieve en gezonde leefstijl vol te houden</strong>. We <strong>stemmen het plan af op je lichaam en je doel</strong>, zodat je steeds vooruitgaat.",
+      "reduceStress": "Libo helpt je <strong>te ontspannen, te herstellen en je op je best te voelen</strong>. We <strong>stemmen het plan af op je lichaam en je doel</strong>, zodat je steeds vooruitgaat."
+    },
+    "goalLabels": {
+      "loseWeight": "afvallen",
+      "buildMuscle": "spieren opbouwen",
+      "improveMobility": "beter bewegen",
+      "stayActive": "actief blijven",
+      "reduceStress": "minder stress"
+    },
+    "step1": {
+      "heading": "Wat is je belangrijkste doel?",
+      "options": {
+        "loseWeight": "Afvallen",
+        "buildMuscle": "Spieren opbouwen",
+        "improveMobility": "Mobiliteit verbeteren",
+        "stayActive": "Actief blijven",
+        "reduceStress": "Minder stress"
+      }
+    },
+    "step3": {
+      "heading": "Wat wil je nog meer bereiken?",
+      "options": {
+        "loseFat": "Hardnekkig vet kwijtraken",
+        "increaseStamina": "Meer conditie en uithoudingsvermogen",
+        "improvePosture": "Betere houding en flexibiliteit",
+        "buildConfidence": "Meer zelfvertrouwen",
+        "none": "Geen van deze"
+      }
+    },
+    "step4": {
+      "heading": "Hoe zou je je fitnessniveau omschrijven?",
+      "options": {
+        "beginnerTitle": "Beginner",
+        "beginnerDesc": "Ik begin net",
+        "intermediateTitle": "Gemiddeld",
+        "intermediateDesc": "Ik train af en toe",
+        "advancedTitle": "Gevorderd",
+        "advancedDesc": "Ik train regelmatig"
+      }
+    },
+    "step5": {
+      "heading": "Hoe lang geleden was je in de beste vorm van je leven?",
+      "options": {
+        "lessThanYear": "Minder dan een jaar geleden",
+        "oneToTwoYears": "1 tot 2 jaar geleden",
+        "moreThanThreeYears": "Meer dan 3 jaar geleden",
+        "never": "Nog nooit"
+      }
+    },
+    "step6": {
+      "heading": "Hoeveel push-ups kun je achter elkaar doen?",
+      "options": {
+        "none": "Ik kan geen push-ups",
+        "oneToTen": "1-10 push-ups",
+        "elevenToTwenty": "11-20 push-ups",
+        "twentyPlus": "20+ push-ups"
+      }
+    },
+    "step7": {
+      "heading": "Hoe flexibel ben je?",
+      "options": {
+        "very": "Heel flexibel",
+        "pretty": "Best flexibel",
+        "notGood": "Niet zo goed",
+        "notSure": "Weet ik niet"
+      }
+    },
+    "step8": {
+      "heading": "Hoe vaak heb je de afgelopen 3 maanden getraind?",
+      "options": {
+        "daily": "Bijna elke dag",
+        "weekly": "Een paar keer per week",
+        "monthly": "Een paar keer per maand",
+        "none": "Ik train niet"
+      }
+    },
+    "step9": {
+      "heading": "Haal meer resultaat met Libo",
+      "body": "Onze workouts zijn simpel, leuk en passen in de drukste agenda. We houden rekening met je fitnessniveau, zodat je <strong>je doel sneller bereikt</strong>."
+    },
+    "step10": {
+      "heading": "Op welke zones wil je focussen?",
+      "options": {
+        "chest": "Borst",
+        "arms": "Armen",
+        "core": "Core",
+        "legs": "Benen",
+        "back": "Rug",
+        "fullBody": "Full body"
+      }
+    },
+    "step11": {
+      "heading": "Hoe vaak per week wil je trainen?",
+      "options": {
+        "oneToTwo": "1-2 keer",
+        "threeToFour": "3-4 keer",
+        "fivePlus": "5+ keer"
+      }
+    },
+    "step12": {
+      "heading": "Hoe lang wil je dat je workouts duren?",
+      "options": {
+        "tenToFifteen": "10-15 min",
+        "fifteenToTwenty": "15-20 min",
+        "twentyToThirty": "20-30 min",
+        "thirtyPlus": "30+ min",
+        "unsure": "Weet ik niet"
+      }
+    },
+    "step13": {
+      "heading": "Hoe ziet je werkrooster eruit?",
+      "options": {
+        "nineToFive": "9 tot 5",
+        "night": "Nachtdiensten",
+        "flexible": "Flexibele werktijden",
+        "retired": "Ik ben met pensioen / werk niet"
+      }
+    },
+    "step14": {
+      "heading": "Hoe is je energie overdag?",
+      "options": {
+        "low": "Laag en wisselend",
+        "steady": "Blijft stabiel",
+        "fluctuate": "Schommelt door de dag heen",
+        "high": "De hele dag hoog"
+      }
+    },
+    "step15": {
+      "heading": "Hoeveel slaap krijg je meestal?",
+      "options": {
+        "lessThanFive": "Minder dan 5 uur",
+        "fiveToSix": "5-6 uur",
+        "sevenToEight": "7-8 uur",
+        "moreThanEight": "Meer dan 8 uur"
+      }
+    },
+    "step16": {
+      "heading": "Libo geeft je meer energie",
+      "body": "Onze workouts verbeteren je conditie en uithoudingsvermogen. Je hebt <strong>meer energie en kracht</strong> voor alles wat je op een dag doet."
+    },
+    "step17": {
+      "heading": "Welk materiaal heb je tot je beschikking?",
+      "options": {
+        "none": "Geen (alleen lichaamsgewicht)",
+        "dumbbells": "Dumbbells",
+        "resistanceBands": "Weerstandsbanden",
+        "pullUpBar": "Optrekstang",
+        "fullGym": "Volledige gym",
+        "kettlebell": "Kettlebell"
+      }
+    },
+    "step18": {
+      "heading": "Wat hield je eerder tegen om je doelen te halen?",
+      "options": {
+        "motivation": "Gebrek aan motivatie",
+        "noPlan": "Geen duidelijk plan",
+        "time": "Gebrek aan tijd",
+        "injuries": "Blessures of pijn",
+        "none": "Geen van deze"
+      }
+    },
+    "loading": {
+      "preparing": "Je plan wordt klaargezet...",
+      "ready": "Je persoonlijke Libo-trainingsplan is klaar!",
+      "social": "10,000+ mensen kozen Libo om te helpen met {{goal}}",
+      "testimonialQuote": "\"Libo heeft mijn routine compleet veranderd. De workouts zijn kort en effectief, en ik kijk er nu echt naar uit.\"",
+      "testimonialAuthor": "- Marco T., geverifieerde gebruiker"
+    },
+    "email": {
+      "headingPrefix": "Krijg je persoonlijke",
+      "trainingPlan": "trainingsplan",
+      "headingMiddle": "voor",
+      "headingSuffix": "!",
+      "placeholder": "Vul je e-mailadres in",
+      "successMessage": "Je plan is onderweg. Libo is gratis in de App Store. Download de app en begin vandaag.",
+      "duplicateMessage": "Je staat al op de lijst. Check je inbox. Libo is gratis in de App Store.",
+      "errorMessage": "Er ging iets mis. Probeer het opnieuw.",
+      "connectionError": "Verbindingsfout. Probeer het opnieuw."
+    }
+  },
+  "exerciseLibrary": {
+    "title": "Oefeningenbibliotheek",
+    "breadcrumbLabel": "Kruimelpad",
+    "breadcrumbHome": "Home",
+    "breadcrumbResources": "Bronnen",
+    "exercisesWord": "Oefeningen",
+    "exerciseCount": "{{count}} oefeningen",
+    "heroSubtitle": "Filter op spiergroep of materiaal, of zoek op naam.",
+    "searchPlaceholder": "Zoek oefeningen...",
+    "searchAriaLabel": "Zoek oefeningen",
+    "muscleGroupLabel": "Spiergroep",
+    "equipmentLabel": "Materiaal",
+    "showingPrefix": "Toont",
+    "showingOf": "van",
+    "showingSuffix": "oefeningen",
+    "loading": "Oefeningen laden...",
+    "emptyState": {
+      "title": "Geen oefeningen voor deze combinatie",
+      "description": "Pas je zoekopdracht aan of wis de filters",
+      "descriptionCombo": "Er zijn geen {{equipment}}-oefeningen voor {{muscle}}. Probeer ander materiaal of een andere spiergroep."
+    },
+    "previousPage": "Vorige pagina",
+    "nextPage": "Volgende pagina",
+    "exploreByMuscleGroup": "Ontdek per spiergroep",
+    "filtersToggle": "Filters",
+    "settingLabel": "Locatie",
+    "typeLabel": "Type",
+    "setting": {
+      "all": "Alles",
+      "gym": "Gym",
+      "home": "Thuis"
+    },
+    "type": {
+      "all": "Alles",
+      "strength": "Kracht",
+      "cardio": "Cardio",
+      "hiit": "HIIT",
+      "power": "Explosiviteit",
+      "mobility": "Mobiliteit",
+      "stretching": "Stretchen",
+      "core": "Core",
+      "pelvicFloor": "Bekkenbodem",
+      "warmUp": "Warming-up"
+    },
+    "showingResults": "{{from}}-{{to}} van {{total}} oefeningen",
+    "showingResultsFiltered": "{{from}}-{{to}} van {{total}}{{context}}",
+    "filterContext": {
+      "muscle": " {{muscle}}-oefeningen",
+      "equipment": " {{equipment}}-oefeningen",
+      "muscleAndEquipment": " {{muscle}}-oefeningen met {{equipment}}"
+    },
+    "muscles": {
+      "all": "Alles",
+      "chest": "Borst",
+      "back": "Rug",
+      "shoulders": "Schouders",
+      "biceps": "Biceps",
+      "triceps": "Triceps",
+      "core": "Core",
+      "legs": "Benen",
+      "glutes": "Bilspieren",
+      "cardio": "Cardio",
+      "fullBody": "Full body",
+      "forearms": "Onderarmen",
+      "traps": "Trapezius",
+      "quads": "Quadriceps",
+      "hamstrings": "Hamstrings",
+      "calves": "Kuiten",
+      "frontDelts": "Voorste schouder",
+      "sideDelts": "Zijkant schouder",
+      "rearDelts": "Achterste schouder",
+      "lats": "Latissimus",
+      "rhomboids": "Rhomboïden",
+      "abs": "Buikspieren",
+      "obliques": "Schuine buikspieren",
+      "lowerBack": "Onderrug",
+      "hipFlexors": "Heupbuigers"
+    },
+    "equipment": {
+      "all": "Alles",
+      "bodyweight": "Lichaamsgewicht",
+      "barbell": "Barbell",
+      "dumbbell": "Dumbbell",
+      "cable": "Kabel",
+      "machine": "Machine",
+      "kettlebell": "Kettlebell",
+      "resistanceBands": "Weerstandsbanden",
+      "bar": "Stang",
+      "swissBall": "Fitnessbal"
+    }
+  },
+  "exerciseDetail": {
+    "loading": "Laden...",
+    "howToPerformTitle": "Zo voer je het uit",
+    "notFoundTitle": "Oefening niet gevonden",
+    "notFoundDescription": "De oefening die je zoekt bestaat niet of is verwijderd.",
+    "browseAll": "Bekijk alle oefeningen",
+    "breadcrumbLabel": "Kruimelpad",
+    "breadcrumbHome": "Home",
+    "breadcrumbExercises": "Oefeningen",
+    "muscleGroup": "Spiergroep",
+    "equipment": "Materiaal",
+    "difficulty": "Niveau",
+    "howToPerform": "Zo voer je het uit",
+    "quickFacts": "Kort samengevat",
+    "machineRequired": "Machine nodig",
+    "yes": "Ja",
+    "no": "Nee",
+    "category": "Categorie",
+    "variation": "Variant",
+    "ctaTitle": "Volg deze oefening in de Libo-app",
+    "ctaDescription": "Log sets, herhalingen en gewicht. Zie je voortgang over tijd.",
+    "ctaButton": "Op de wachtlijst",
+    "relatedTitle": "Gerelateerde {{muscle}}-oefeningen",
+    "instructions": "Instructies",
+    "tips": "Tips",
+    "breathing": "Ademhaling",
+    "commonMistakes": "Veelgemaakte fouten",
+    "alternativeExercisesTitle": "Alternatieve oefeningen voor {{name}}",
+    "voiceMaleHint": "Mannenstem (tik voor vrouwenstem)",
+    "voiceFemaleHint": "Vrouwenstem (tik voor mannenstem)",
+    "anatomy": {
+      "targetMuscle": "Doelspier",
+      "front": "Voor",
+      "back": "Achter",
+      "primary": "Primair",
+      "secondary": "Secundair"
+    },
+    "heuristics": {
+      "instructions": {
+        "press": [
+          "Span je core aan en houd de hele beweging een gecontroleerd tempo aan.",
+          "Laat het gewicht gecontroleerd zakken en druk het daarna explosief omhoog.",
+          "Strek volledig uit bovenin zonder je gewrichten op slot te zetten."
+        ],
+        "pull": [
+          "Start de beweging door je schouderbladen naar achteren te trekken.",
+          "Trek gecontroleerd naar je lichaam toe en knijp aan op het hoogste punt.",
+          "Laat gecontroleerd zakken tot je volledig gestrekt bent."
+        ],
+        "squat": [
+          "Houd je borst omhoog en je core aangespannen tijdens de hele beweging.",
+          "Zak gecontroleerd en houd je knieën in lijn met je tenen.",
+          "Duw door je hielen terug naar de beginpositie."
+        ],
+        "curl": [
+          "Houd je ellebogen tijdens de hele beweging tegen je zij.",
+          "Curl het gewicht gecontroleerd omhoog en knijp aan bovenin.",
+          "Laat langzaam en gecontroleerd zakken, zonder te zwaaien."
+        ],
+        "stretch": [
+          "Ga langzaam de stretch in en houd vast op het punt van lichte spanning.",
+          "Adem diep en ontspan in de positie. Forceer niets.",
+          "Houd de voorgeschreven tijd vast en laat dan rustig los."
+        ],
+        "hold": [
+          "Span je core aan en houd een rechte lijn van hoofd tot hielen.",
+          "Adem rustig door. Houd je adem niet in.",
+          "Houd de voorgeschreven tijd vast met goede techniek."
+        ],
+        "hinge": [
+          "Scharnier vanuit je heupen en houd je rug de hele tijd neutraal.",
+          "Duw door je hielen en knijp je bilspieren aan bovenin.",
+          "Laat gecontroleerd zakken en houd spanning op de doelspieren."
+        ],
+        "default": [
+          "Voer de beweging uit in een gecontroleerd tempo.",
+          "Focus op de verbinding tussen hoofd en spier in het doelgebied.",
+          "Doe alle herhalingen met goede techniek voordat je zwaarder gaat."
+        ]
+      },
+      "tips": {
+        "barbell": "Begin licht om je techniek te perfectioneren voordat je gewicht toevoegt.",
+        "advanced": "Dit is een gevorderde beweging. Zorg dat je eerst de basisversie beheerst.",
+        "unilateral": "Begin met je zwakkere kant voor een gebalanceerde ontwikkeling.",
+        "sided": "Doe aan beide kanten evenveel herhalingen voor een gebalanceerde ontwikkeling.",
+        "stretch": "Veer nooit in een stretch. Houd stil en adem door."
+      },
+      "mistakes": {
+        "squat": [
+          "Knieën naar binnen laten vallen: houd ze in lijn met je tenen.",
+          "Onderrug bol maken onderin: houd je borst hoog en je core aangespannen."
+        ],
+        "press": [
+          "Ellebogen op 90° naar buiten: houd ze op een comfortabele hoek van 45-60°.",
+          "Het gewicht van je borst laten stuiteren: controleer de neerwaartse fase."
+        ],
+        "pull": [
+          "Met vaart zwaaien: houd je romp stil.",
+          "Niet volledig aanspannen: trek de beweging helemaal af."
+        ],
+        "hinge": [
+          "Onderrug bol maken: houd je rug de hele tijd neutraal.",
+          "Overstrekken bovenin: eindig met aanknijpen, niet met achteroverleunen."
+        ],
+        "curl": [
+          "Met je rug zwaaien: zet je ellebogen vast en isoleer de biceps.",
+          "Herhalingen inkorten: strek onderin volledig uit voor de volle range."
+        ],
+        "hold": [
+          "Heupen laten zakken: houd een rechte lijn van hoofd tot hielen.",
+          "Je adem inhouden: adem de hele tijd rustig door."
+        ],
+        "stretch": [
+          "De stretch in veren: houd stil, veer nooit.",
+          "De range forceren: ontspan in lichte spanning, niet in pijn."
+        ]
+      }
+    },
+    "difficultyLevels": {
+      "beginner": "Beginner",
+      "intermediate": "Gemiddeld",
+      "advanced": "Gevorderd"
+    }
+  },
+  "blog": {
+    "title": "Artikelen",
+    "subtitle": "Trainingsgidsen, tips en inzichten om je fitness naar een hoger niveau te tillen.",
+    "breadcrumbAria": "Kruimelpad",
+    "breadcrumbHome": "Home",
+    "breadcrumbBlog": "Artikelen",
+    "filterAria": "Filter op categorie",
+    "categories": {
+      "all": "Alles",
+      "training": "Training",
+      "nutrition": "Voeding",
+      "lifestyle": "Leefstijl",
+      "guides": "Gidsen"
+    },
+    "empty": "Nog geen artikelen in deze categorie.",
+    "minRead": "{{count}} min lezen"
+  },
+  "blogPost": {
+    "breadcrumbAria": "Kruimelpad",
+    "breadcrumbHome": "Home",
+    "breadcrumbBlog": "Artikelen",
+    "notFoundTitle": "Artikel niet gevonden",
+    "notFoundBody": "Het artikel dat je zoekt bestaat niet.",
+    "backToBlog": "Terug naar artikelen",
+    "minRead": "{{count}} min lezen",
+    "writtenBy": "Geschreven door {{author}}",
+    "relatedTitle": "Meer ontdekken",
+    "relatedExerciseLabel": "Oefening",
+    "relatedProgramLabel": "Programma",
+    "ctaTitle": "Begin met trainen met Libo",
+    "ctaBody": "820+ oefeningen. 140 begeleide workouts. Gestructureerde programma's. Gratis om te beginnen.",
+    "ctaButton": "Begin nu",
+    "navAria": "Artikelnavigatie",
+    "previous": "Vorige",
+    "next": "Volgende"
+  },
+  "programLibrary": {
+    "documentTitle": "Workouts",
+    "breadcrumbAria": "Kruimelpad",
+    "breadcrumb": {
+      "home": "Home",
+      "resources": "Bronnen",
+      "workouts": "Workouts"
+    },
+    "title": "Workouts",
+    "subtitle": "{{count}} begeleide workouts. Bekijk een selectie en ontgrendel de volledige bibliotheek in de app.",
+    "subtitleAll": "{{count}} begeleide workouts. Kies op doel, op tijd of blader gewoon rond.",
+    "searchPlaceholder": "Zoek workouts...",
+    "searchAria": "Zoek workouts",
+    "viewAll": "Alles bekijken",
+    "filters": {
+      "category": "Categorie",
+      "goal": "Doel",
+      "duration": "Duur"
+    },
+    "goals": {
+      "all": "Alles",
+      "strength": "Kracht",
+      "cardio": "Cardio",
+      "mobility": "Mobiliteit",
+      "recovery": "Herstel",
+      "morning": "Ochtend",
+      "evening": "Avond"
+    },
+    "durations": {
+      "any": "Alle",
+      "short": "≤15 min",
+      "medium": "15-30 min",
+      "long": "30-45 min",
+      "xlong": "45+ min"
+    },
+    "categories": {
+      "all": "Alles",
+      "gym": "Gym",
+      "home": "Thuis",
+      "cardio": "Cardio",
+      "stretching": "Stretchen",
+      "morningRoutine": "Ochtendroutine"
+    },
+    "resultsCountPrefix": "Toont",
+    "resultsCountOf": "van",
+    "resultsCountSuffix": "workouts",
+    "loading": "Workouts laden...",
+    "empty": {
+      "title": "Geen workouts voor deze filters.",
+      "subtitle": "Pas je zoekopdracht aan of wis de filters",
+      "tryRemove": "Probeer een filter weg te halen →"
+    },
+    "previewFallback": "Geen exacte match in de preview. De volledige bibliotheek staat in de app.",
+    "card": {
+      "minutes": "{{count}} min"
+    },
+    "difficulty": {
+      "beginner": "Beginner",
+      "intermediate": "Gemiddeld",
+      "advanced": "Gevorderd"
+    },
+    "moreCta": {
+      "text": "+{{count}} extra workouts in de app",
+      "button": "Download de app"
+    },
+    "loadError": "Workouts konden niet laden. Check je verbinding en probeer het opnieuw.",
+    "retry": "Opnieuw proberen"
+  },
+  "programDetail": {
+    "loading": "Workout laden...",
+    "breadcrumbAria": "Kruimelpad",
+    "breadcrumb": {
+      "home": "Home",
+      "workouts": "Workouts"
+    },
+    "notFound": {
+      "title": "Workout niet gevonden",
+      "description": "Dit workoutprogramma bestaat niet of is mogelijk verwijderd.",
+      "backLink": "← Terug naar alle workouts"
+    },
+    "meta": {
+      "minutes": "{{count}} min",
+      "exercisesCount": "{{count}} oefeningen"
+    },
+    "phases": {
+      "warmup": "Warming-up",
+      "main": "Hoofdworkout",
+      "cooldown": "Cooling-down"
+    },
+    "difficulty": {
+      "beginner": "Beginner",
+      "intermediate": "Gemiddeld",
+      "advanced": "Gevorderd"
+    },
+    "cta": {
+      "title": "Probeer deze workout in de Libo-app",
+      "description": "Volg mee met begeleide timers, rustpauzes en oefendemonstraties. Houd je voortgang bij en bouw aan consistentie.",
+      "button": "Download de app"
+    },
+    "related": {
+      "title": "Meer {{category}}-workouts",
+      "cardMeta": "{{duration}} min · {{difficulty}} · {{count}} oef."
+    }
+  },
+  "earlyAccess": {
+    "announceText": "Founding Members: 50% korting tot 13 oktober",
+    "announceTextShort": "Founding Members: 50% korting tot 13 okt →",
+    "announceDismiss": "Sluiten",
+    "eyebrow": "FOUNDING MEMBER",
+    "headline": "Claim Libo voordat we live gaan",
+    "description": "Je bent er vroeg bij. Word Founding Member en krijg je eerste volledige jaar Premium (elke workout, elke functie) voor de helft van de prijs. Je 12 maanden beginnen op de dag dat we live gaan, dus je verliest geen dag met wachten.",
+    "bullet1": "12 maanden Premium: de volledige app, zonder limieten",
+    "bullet2": "Je jaar begint op de lanceringsdag, niet vandaag",
+    "bullet3": "Founding-prijs vastgezet: €39.50 in plaats van €79.99",
+    "reassurance": "Bedenk je je voor de lancering? Dan krijg je alles terug, zonder vragen.",
+    "badge": "50% KORTING · EERSTE JAAR",
+    "priceNote": "Eenmalige betaling · 12 maanden Premium",
+    "cta": "Word Founding Member",
+    "deadline": "Het founding-aanbod eindigt op de lanceringsdag",
+    "tierName": "FOUNDING MEMBER",
+    "tierSummary": "12 maanden Premium",
+    "alreadyPurchased": "Je bent al Founding Member. Check je inbox voor je inloglink.",
+    "offerEnded": "Het founding-aanbod is gesloten. De app is nu uit.",
+    "genericError": "Er ging iets mis. Probeer het opnieuw.",
+    "modal": {
+      "step1Label": "Gegevens",
+      "step1Subtitle": "Waar we je kunnen bereiken",
+      "step2Label": "Betaling",
+      "step2Subtitle": "Veilig afrekenen",
+      "mandatoryNote": "* Verplichte velden",
+      "fullNameLabel": "Volledige naam *",
+      "fullNamePlaceholder": "Je naam",
+      "emailLabel": "E-mail *",
+      "emailPlaceholder": "jij@email.com",
+      "phoneLabel": "Telefoonnummer *",
+      "phonePlaceholder": "Je telefoonnummer",
+      "cardLabel": "Kaartgegevens *",
+      "cardPlaceholder": "Kaartnummer",
+      "continueCta": "Door naar betalen",
+      "submitCta": "Betaal €39.50 en claim mijn jaar",
+      "secureCheckout": "100% gegarandeerd veilig afrekenen",
+      "orderItem": "{tier} | {summary}",
+      "orderSummaryItem": "Founding Member: 12 maanden Premium",
+      "orderTotal": "Totaal",
+      "backLabel": "Terug",
+      "successTitle": "Je bent Founding Member",
+      "successBody": "Je 12 maanden Premium staan vast tegen de founding-prijs, vanaf de dag dat we live gaan. Check je e-mail voor een inloglink. Premium is al ontgrendeld op je account.",
+      "duplicateTitle": "Je bent er al bij",
+      "duplicateBody": "Dit e-mailadres is al Founding Member. Check je inbox voor je inloglink.",
+      "errorMsg": "Er ging iets mis. Probeer het opnieuw."
+    }
+  },
+  "relaunchHome": {
+    "seo": {
+      "title": "Libo: Je herhalingen betalen echt geld.",
+      "descriptionV2": "Libo is een trainingsclub gebouwd voor consistentie. De sessie van de dag krijg je aangereikt, je reeks gaat nooit terug naar nul, en een cash-challenge betaalt €5, €15 of €50 voor 30 dagen op rij.",
+      "titleV2": "Libo: Houd 30 dagen vol. Wij betalen je tot €50."
+    },
+    "hero": {
+      "badgeFree": "Gratis versie",
+      "h1Line1": "Je herhalingen betalen",
+      "h1Accent": "echt geld.",
+      "sub": "820+ oefeningen. Gegenereerde plannen. Cash-challenges van 30 dagen. De enige trainingsclub die je betaalt om te komen opdagen.",
+      "ctaPrimary": "Word Founding Member →",
+      "ctaSecondary": "Zo werkt het ↓",
+      "captureConfirm": "Je bent erbij. We mailen je bij de lancering.",
+      "emailPlaceholder": "Je e-mailadres",
+      "captureButton": "Vroege toegang",
+      "captureNote": "Geen spam. Eén mail bij de lancering, dat is alles.",
+      "imgAltLeft": "Libo Ontdekken-tab",
+      "imgAltCenter": "Libo Home-tab met reeks en de workout van vandaag",
+      "imgAltRight": "Libo Beloningen-tab met 436 punten",
+      "pillLive": "Nu live",
+      "pillPlatforms": "iOS · Android",
+      "pillTier": "Gratis versie",
+      "h1a": "Houd 30 dagen",
+      "h1b": "vol.",
+      "h1c": "Wij betalen je",
+      "h1d": "tot €50.",
+      "body": "Kies een challenge. Haal 30 dagen lang je dagelijkse herhalingen, gefilmd en geverifieerd in de app. Maak je het af, dan betalen we je €5, €15 of €50 in echt geld, betaald door Libo. Geen loting, geen geluk. Mis je een dag, dan vangt een bescherming het op. Meedoen is gratis.",
+      "altLeft": "Libo Beloningen-tab: punten, reeks en de cash-challenges waar je aan mee kunt doen",
+      "altCenter": "Libo-homescherm: actief plan, vraag je coach en de workout van vandaag",
+      "altRight": "Libo-workoutspeler: oefendemo, sets, gewicht en herhalingen"
+    },
+    "heroStory": {
+      "film": "Film je herhalingen",
+      "days": "30 dagen",
+      "paid": "Word betaald",
+      "note": "€5 is gratis om mee te doen. €15 en €50 met Premium.",
+      "rules": "Regels",
+      "alt": "Een telefoon filmt push-ups in de Libo-app, de kalender van 30 dagen vult zich dag na dag en er vliegen munten uit"
+    },
+    "proof": {
+      "exercisesValue": "820+",
+      "exercisesLabel": "Oefeningen",
+      "workoutsValue": "140",
+      "workoutsLabel": "Workouts",
+      "payoutValue": "€50",
+      "payoutLabel": "Hoogste challenge-uitbetaling",
+      "spotsLabel": "Plekken tegelijk"
+    },
+    "mechanism": {
+      "eyebrow": "Waarom Libo anders is",
+      "h2Line1": "De meeste apps beloven motivatie.",
+      "h2Accent": "Libo betaalt ervoor.",
+      "body": "Doe mee aan een challenge van 30 dagen, haal je dagelijkse herhalingen, laat het bewijs zien en cash echt geld uit. Geen punten, geen cadeaukaarten. Gewoon geld in je zak. Het beperkte aantal plekken houdt het eerlijk.",
+      "quote": "Je hebt geen €15 verloren. Je hebt een lichaam gekocht voor €0.",
+      "quoteAuthor": "Noah F.",
+      "quoteSource": "30 dagen, één gewoonte, echt geld",
+      "steps": [
+        {
+          "num": "01",
+          "name": "Herhalingen",
+          "desc": "Haal je dagelijkse doel: 30 tot 100 herhalingen, afhankelijk van je challenge."
+        },
+        {
+          "num": "02",
+          "name": "Filmen",
+          "desc": "Film jezelf terwijl je de set doet. De camera houdt iedereen eerlijk."
+        },
+        {
+          "num": "03",
+          "name": "Delen",
+          "desc": "Zet het bewijs in je stories. Je reeks is openbaar. Daar gaat het om."
+        },
+        {
+          "num": "04",
+          "name": "Cash uit",
+          "desc": "30 dagen gehaald = echt geld in je zak. €5 tot €50 per challenge."
+        }
+      ]
+    },
+    "founderStrip": {
+      "quote": "Ik heb vaker een stap terug gezet dan ik kan tellen. De enige regel: je komt terug met twee stappen vooruit. Libo betaalt je precies daarvoor.",
+      "name": "Noah F., oprichter",
+      "link": "Lees het hele verhaal →",
+      "imgAlt": "Noah F., oprichter van Libo"
+    },
+    "library": {
+      "h2Line1": "Alles wat",
+      "h2Line2": "je nodig hebt.",
+      "desc": "820+ oefeningen: 432 voor de gym, 396 voor thuis. 140 workouts. Gegenereerde plannen. Elke vorm, van barbell-kracht tot ochtendroutines.",
+      "features": [
+        {
+          "num": "01",
+          "name": "Geldchallenges",
+          "desc": "Challenges van 30 dagen die echt geld uitbetalen. 100 herhalingen per dag, 30 dagen lang? Dat is €50 in je zak."
+        },
+        {
+          "num": "02",
+          "name": "Oefeningenbibliotheek",
+          "desc": "820+ oefeningen: 432 voor de gym, 396 voor thuis. Elk met materiaal en techniektips."
+        },
+        {
+          "num": "03",
+          "name": "Workoutbibliotheek",
+          "desc": "140 kant-en-klare sessies: gym, thuis, cardio, stretchen, ochtendroutines. 5 tot 60 minuten."
+        },
+        {
+          "num": "04",
+          "name": "Workoutgenerator",
+          "desc": "Vertel Libo hoeveel tijd en welk materiaal je hebt. Libo bouwt een echte sessie rond je doel en niveau."
+        },
+        {
+          "num": "05",
+          "name": "Voortgang bijhouden",
+          "desc": "Log elke set, herhaling en elk gewicht. Libo onthoudt je geschiedenis en laat zien hoeveel je gegroeid bent."
+        },
+        {
+          "num": "06",
+          "name": "Workoutbouwer",
+          "desc": "Bouw je eigen workout uit de volledige bibliotheek. Kies volgorde, sets en rust. Opslaan en opnieuw gebruiken."
+        }
+      ],
+      "c1Name": "Oefeningenbibliotheek",
+      "c1Desc": "820+ oefeningen: 432 voor de gym, 396 voor thuis. Elk met materiaal en techniektips.",
+      "c1DescMobile": "820+ oefeningen met materiaal en techniektips.",
+      "c2Name": "Workoutbibliotheek",
+      "c2Desc": "140 kant-en-klare sessies: gym, thuis, cardio, stretchen, ochtendroutines. 5 tot 60 minuten.",
+      "c2DescMobile": "140 kant-en-klare sessies, 5 tot 60 minuten.",
+      "c3Name": "Workoutgenerator",
+      "c3Desc": "Vertel Libo hoeveel tijd en welk materiaal je hebt. Libo bouwt een echte sessie rond je doel en niveau.",
+      "c3DescMobile": "Vertel Libo je tijd en materiaal, en Libo bouwt de sessie.",
+      "c4Name": "Voortgang bijhouden",
+      "c4Desc": "Elke set, herhaling en elk gewicht gelogd. Geschiedenis, PR's en reeksen in heldere grafieken.",
+      "c4DescMobile": "Elke set, herhaling en elk gewicht gelogd. PR's en reeksen.",
+      "c5Name": "Workoutbouwer",
+      "c5Desc": "Bouw je eigen workout uit de volledige bibliotheek. Kies volgorde, sets en rust. Opslaan en opnieuw gebruiken.",
+      "c5DescMobile": "Bouw je eigen workout uit de volledige bibliotheek.",
+      "c6Name": "Cash-challenges",
+      "c6Desc": "30 dagen dagelijkse herhalingen, met echt geld als bewijs van consistentie. Details op de challengepagina.",
+      "c6DescMobile": "30 dagen dagelijkse herhalingen, met echt geld als bewijs.",
+      "h2a": "Alles wat je krijgt",
+      "h2b": "met Libo World.",
+      "descMobile": "820+ oefeningen: 432 voor de gym, 396 voor thuis. 140 workouts. Gegenereerde plannen.",
+      "phoneAlt": "{{feature}} in de Libo-app",
+      "dotsLabel": "Functies van de app"
+    },
+    "community": {
+      "eyebrow": "De Libo community",
+      "h2Line1": "Een club die",
+      "h2Line2": "met je meetraint.",
+      "desc": "Echte mensen, echte gezichten. Herhalingen loggen, reeksen halen, cash-challenges delen. Geen coaches of influencers die cursussen verkopen. Gewoon leden die elke dag komen opdagen.",
+      "members": [
+        {
+          "photo": "beta-tao.png",
+          "name": "Thao",
+          "meta": "@redtao_ · 25, yoga + lichaamsgewicht"
+        },
+        {
+          "photo": "beta-sarah.png",
+          "name": "Somin",
+          "meta": "@somin · €15 verdiend, reeks vastgehouden"
+        },
+        {
+          "photo": "beta-danny.png",
+          "name": "Guilherme",
+          "meta": "@guilherme · 30 min + dumbbells"
+        },
+        {
+          "photo": "beta-marco.png",
+          "name": "Gabriel",
+          "meta": "@gabriel · fan van gegenereerde plannen"
+        },
+        {
+          "photo": "beta-paul.png",
+          "name": "Tony",
+          "meta": "@tony · 63, mobiliteitsplannen"
+        }
+      ],
+      "m1Name": "Thao",
+      "m1Meta": "@redtao_ · 25, yoga + lichaamsgewicht",
+      "m2Name": "Somin",
+      "m2Meta": "@somin · reeks vastgehouden",
+      "m3Name": "Guilherme",
+      "m3Meta": "@guilherme · 30 min + dumbbells",
+      "m4Name": "Gabriel",
+      "m4Meta": "@gabriel · fan van gegenereerde plannen",
+      "m5Name": "Tony",
+      "m5Meta": "@tony · 47, mobiliteitsplannen",
+      "eyebrowV2": "De Libo community",
+      "h2a": "Je community,",
+      "h2b": "al op Libo.",
+      "h2c": "met jou.",
+      "descV2": "Echte mensen, echte gezichten. Herhalingen loggen, reeksen vasthouden. Geen coaches of influencers die cursussen verkopen. Gewoon leden die elke dag komen opdagen.",
+      "railLabel": "Libo-leden"
+    },
+    "offer": {
+      "eyebrow": "Voorverkoop · Eindigt bij lancering",
+      "h2Line1": "Claim Libo",
+      "h2Line2": "voor de lancering.",
+      "body": "Founding Members krijgen 12 maanden Premium voor €39.50 in plaats van €79.99, en kunnen tot de lancering altijd hun geld terugkrijgen. Je 12 maanden beginnen op de dag dat we live gaan, dus je verliest geen dag met wachten.",
+      "cta": "Word Founding Member →",
+      "cardBadge": "Founding Member",
+      "price": "€39.50",
+      "priceStrike": "€89.99",
+      "cardSub": "12 maanden Premium · 50% korting · volledig terugbetaalbaar tot de lancering",
+      "perks": [
+        "Volledige bibliotheek: 820+ oefeningen, 140 workouts",
+        "Cash-challenges tot €50",
+        "Je jaar begint op de lanceringsdag, niet vandaag"
+      ]
+    },
+    "reviews": {
+      "eyebrow": "Betaprogramma",
+      "h2": "Eerste reviews.",
+      "items": [
+        {
+          "photo": "beta-tao.png",
+          "handle": "@redtao_",
+          "quote": "ben echt geen gymtype. kwam voor de yoga + lichaamsgewicht flows, bleef voor de reeksen. eindelijk een app die me geen barbells opdringt. mijn mobiliteit is beter dan ooit."
+        },
+        {
+          "photo": "beta-sarah.png",
+          "handle": "@somin",
+          "quote": "TEST LIBO AL 6 WEKEN IN DE BETA EN IK BEN VERSLAAFD. mijn squat-techniek is zoveel beter. €15 verdiend met de cash-challenge maar de reeks is wat me pakte"
+        },
+        {
+          "photo": "beta-danny.png",
+          "handle": "@guilherme",
+          "quote": "ik ben meestal echt slecht met apps maar de plannen van libo slaan echt ergens op. zei dat ik 30 min en dumbbells had en het bouwde iets echts voor me. geen onzin."
+        },
+        {
+          "photo": "beta-marco.png",
+          "handle": "@gabriel",
+          "quote": "deed mee met de libo beta zonder veel verwachtingen. de workoutgenerator is beter dan mijn oude PT, niet eens te vergelijken"
+        },
+        {
+          "photo": "beta-paul.png",
+          "handle": "@tony",
+          "quote": "63 en sceptisch over gym-bro apps. begon met libo in de beta en... de mobiliteitsplannen zijn ongelooflijk. dat beloningending is gewoon leuk. 2 maanden bezig"
+        }
+      ],
+      "q1": "ben echt geen gymtype. kwam voor de yoga + lichaamsgewicht flows, bleef voor de reeksen. eindelijk een app die me geen barbells opdringt. mijn mobiliteit is beter dan ooit.",
+      "q2": "TEST LIBO AL 6 WEKEN IN DE BETA EN IK BEN VERSLAAFD. mijn squat-techniek is zoveel beter. €15 verdiend met de cash-challenge maar de reeks is wat me pakte",
+      "q3": "ik ben meestal echt slecht met apps maar de plannen van libo slaan echt ergens op. zei dat ik 30 min en dumbbells had en het bouwde iets echts voor me. geen onzin.",
+      "q4": "deed mee met de libo beta zonder veel verwachtingen. de workoutgenerator is beter dan mijn oude PT, niet eens te vergelijken",
+      "q5": "63 en sceptisch over gym-bro apps. begon met libo in de beta en... de mobiliteitsplannen zijn ongelooflijk. dat beloningending is gewoon leuk. 2 maanden bezig",
+      "eyebrowV2": "Betaprogramma",
+      "h2V2": "Eerste reviews."
+    },
+    "videoReviews": {
+      "h2": "Wat mensen zoals jij zeggen.",
+      "play": "Afspelen: review van {{name}}, {{duration}}",
+      "pause": "Pauzeren: review van {{name}}"
+    },
+    "faq": {
+      "headline": "Veelgestelde vragen.",
+      "q1": "Wat maakt Libo anders dan andere fitnessapps?",
+      "a1": "Libo combineert een enorme oefeningenbibliotheek, gestructureerde programma's, voortgang bijhouden en echte cash-challenges in één app, met een strak donker design dat je niet in de weg zit. Geen advertenties, geen rommel. De meeste apps beloven motivatie; Libo betaalt letterlijk geld voor consistentie.",
+      "q2": "Hoe werken de cash-challenges?",
+      "a2": "Doe mee aan een challenge van 30 dagen (bijv. 100 herhalingen per dag), film jezelf elke dag terwijl je de herhalingen doet (geverifieerd in de app, valsspelen gaat niet) en cash echt geld uit als je klaar bent. Het aantal plekken is beperkt, en je 30 dagen beginnen zodra je meedoet.",
+      "q3": "Is Libo gratis?",
+      "a3": "Ja. Elk lid krijgt één keer 14 dagen Premium, zonder kaart, vanaf je eerste 5 herhalingen. Daarna blijft het Free-plan gratis: 1 workout per week, Libo Points bij elke workout, de cash-challenge van €5 en cadeau- of cashkaarten van €5. Met Free krijg je geen loten voor giveaways in de app, maar iedereen die in aanmerking komt kan gratis meedoen per post (zie de regels van de giveaway).",
+      "q4": "Welk materiaal heb ik nodig?",
+      "a4": "Niets, of alles. Libo heeft 396 oefeningen voor thuis (de meeste zonder materiaal) en 432 voor de gym, waaronder 50 mobiliteitsoefeningen. Filter op wat je hebt.",
+      "q5": "Kan ik mijn eigen workouts maken?",
+      "a5": "Ja. Met de Workoutbouwer kies je uit de volledige oefeningenbibliotheek, stel je je eigen sets, herhalingen en rusttijden in, en sla je je workouts op om ze altijd opnieuw te gebruiken.",
+      "q6": "Is Libo beschikbaar op Android?",
+      "a6": "Ja. Libo staat op Google Play voor Android en in de App Store voor iPhone, gratis te downloaden.",
+      "q7": "Kan ik gestructureerde programma's volgen?",
+      "a7": "Ja. Libo heeft programma's van meerdere weken voor specifieke doelen: spieropbouw, vetverlies, mobiliteit en meer. Volg het plan, log je voortgang en zie echt resultaat.",
+      "q8": "Houdt Libo mijn voortgang bij?",
+      "a8": "Elke set, herhaling en elk gewicht wordt gelogd. Libo houdt je workoutgeschiedenis, persoonlijke records en reeksen bij en laat je voortgang over tijd zien in heldere grafieken."
+    },
+    "finalCapture": {
+      "h2Line1": "Beperkt aantal plekken.",
+      "h2Accent": "Begin op de dag dat je meedoet.",
+      "body": "Het aantal plekken is beperkt. Als iemand klaar is of stopt, komt die plek vrij. Iedereen die wacht krijgt op hetzelfde moment een melding, en wie er het eerst bij is, is binnen.",
+      "confirm": "Je staat op de lijst.",
+      "emailPlaceholder": "Je e-mailadres",
+      "button": "Meld me bij de lancering",
+      "note": "Je 30 dagen beginnen zodra je meedoet. Geen wachten op een nieuwe ronde."
+    },
+    "blogTeaser": {
+      "h2": "Gidsen & inzichten.",
+      "seeAll": "Alle artikelen →",
+      "posts": [
+        {
+          "cat": "Verhaal van de oprichter",
+          "title": "30 dagen, één gewoonte, echt geld",
+          "meta": "Noah F. · 6 min lezen"
+        },
+        {
+          "cat": "Training",
+          "title": "Zo verlies je vet en blijf je slank",
+          "meta": "8 min lezen"
+        },
+        {
+          "cat": "Voeding",
+          "title": "Simpele eiwitrijke maaltijden in 15 minuten",
+          "meta": "5 min lezen"
+        }
+      ]
+    },
+    "affiliate": {
+      "eyebrow": "CREATORS & PARTNERS",
+      "h2Line1": "Je publiek traint.",
+      "h2Accent": "Jij verdient levenslang 25%.",
+      "body": "Verwijs mensen naar Libo en we betalen je 25% commissie op hun abonnement, zolang zij lid blijven en jij ook. Open voor iedereen die echt traint: creators, coaches, gyms en PT's, hoeveel volgers je ook hebt.",
+      "cta": "Word partner →",
+      "cards": [
+        {
+          "value": "25%",
+          "label": "Commissie die we betalen",
+          "desc": "Op elke abonnementsbetaling van je leden, niet alleen de eerste."
+        },
+        {
+          "value": "∞",
+          "label": "Terugkerend",
+          "desc": "Je verdient elke maand dat je lid geabonneerd blijft."
+        }
+      ]
+    },
+    "waitlist": {
+      "confirm": "Je staat op de lijst ✓",
+      "confirmNote": "Check je inbox. Daarna niets tot de lanceringsdag.",
+      "fmFootnote": "Wil je erbij voor de lancering? Word Founding Member →",
+      "label": "E-mailadres",
+      "placeholder": "Je e-mailadres",
+      "buttonBusy": "Verzenden…",
+      "button": "Op de wachtlijst",
+      "note": "We mailen je bij de lancering. Geen spam.",
+      "noteMerged": "Geen spam. Eén mail ter bevestiging, daarna één bij de lancering. Wil je er als eerste bij? ",
+      "fmInline": "Word Founding Member →",
+      "challengeLink": "Zo werkt de cash-challenge →",
+      "stickyButton": "Doe mee"
+    },
+    "different": {
+      "card1Name": "Geen keuzes meer",
+      "card1Desc": "De sessie van vandaag wordt voor je gekozen.",
+      "card2Name": "Reeks beschermd",
+      "card2Desc": "Een gemiste dag kost één dag, nooit terug naar nul.",
+      "card3Name": "Cash-challenge",
+      "card3Desc": "30 geverifieerde dagen. Echt geld. Geen loting, geen geluk.",
+      "card4Name": "Echt iets op het spel, als jij dat wilt",
+      "card4Desc": "Klaar voor druk? Een cash-challenge betaalt €5, €15 of €50 voor 30 dagen op rij, betaald door Libo en apart gezet zodra je meedoet.",
+      "eyebrow": "Waarom Libo anders is",
+      "h2a": "Consistentie,",
+      "h2b": "met bewijs.",
+      "body": "Eén loop: open de app, doe de sessie, houd de reeks vast. De cash-challenge is optioneel. Geld is het bewijs, niet de reden.",
+      "link": "Zo werkt de cash-challenge →",
+      "card3RewardsName": "Beloningssysteem",
+      "card3RewardsDesc": "+{{n}} punten bij elke workout. Wissel ze in voor cadeaukaarten en cash."
+    },
+    "insideApp": {
+      "cap1Title": "Verificatie van herhalingen",
+      "cap1Sub": "op camera · valsspelen gaat niet",
+      "cap2Title": "Echt geld",
+      "cap2Sub": "geen punten, geen cadeaukaarten",
+      "cap3Title": "30 dagen op rij",
+      "cap3Sub": "één doel · elke dag",
+      "cap4Title": "Beschermingen",
+      "cap4Sub": "vangen een gemiste dag op · je run blijft leven",
+      "eyebrow": "In de app",
+      "h2a": "Ervaar een club",
+      "h2b": "gebouwd",
+      "h2c": "voor consistentie.",
+      "phoneAlt": "Een challengedag in de Libo-app: 30 herh. × 30 dagen, dag 1 van 30, met Sessie opnemen klaar om te starten",
+      "cap3SubMobile": "één doel · elke dag · beschermingen vangen een gemiste dag op"
+    },
+    "creators": {
+      "c1Value": "25%",
+      "c1Label": "Levenslange commissie",
+      "c1Desc": "Op elke abonnementsbetaling van je leden, niet alleen de eerste.",
+      "c2Value": "∞",
+      "c2Label": "Terugkerend",
+      "c2Desc": "Je verdient elke maand dat je lid geabonneerd blijft. Geen plafond, geen einddatum.",
+      "c3Value": "60d",
+      "c3Label": "Cookieperiode",
+      "c3Desc": "Twee maanden voor een klik om lid te worden. Je krijgt het nog steeds toegekend.",
+      "eyebrow": "Creators & partners",
+      "h2a": "Je publiek traint.",
+      "h2b": "Jij verdient levenslang 25%.",
+      "body": "Verwijs mensen naar Libo en we betalen je 25% commissie op hun abonnement, zolang zij lid blijven en jij ook. Open voor iedereen die echt traint: creators, coaches, gyms en PT's, hoeveel volgers je ook hebt.",
+      "cta": "Word partner →"
+    },
+    "guides": {
+      "p1Cat": "Verhaal van de oprichter",
+      "p1Title": "30 dagen, één gewoonte, echt geld",
+      "p1Meta": "Noah F. · 6 min lezen",
+      "p2Cat": "Training",
+      "p2Title": "Zo verlies je vet en blijf je slank",
+      "p2Meta": "8 min lezen",
+      "p3Cat": "Voeding",
+      "p3Title": "Simpele eiwitrijke maaltijden in 15 minuten",
+      "p3Meta": "5 min lezen",
+      "h2": "Gidsen & inzichten.",
+      "seeAll": "Alle artikelen →"
+    },
+    "loop": {
+      "eyebrow": "De loop",
+      "h2a": "Gemotiveerd in week",
+      "h2b": "één.",
+      "h2c": "Weg in week vier.",
+      "body": "Het is geen discipline-probleem. Elke herstart dwingt je tot honderd kleine beslissingen: wat je traint, wanneer, of vandaag telt. Beslissingen putten uit. Libo haalt ze weg: de sessie van de dag is gekozen, een slechte week zet je reeks terug (nooit naar nul), en als je echt iets op het spel wilt zetten, wacht de cash-challenge op je."
+    },
+    "challenges": {
+      "eyebrow": "Cash-challenges",
+      "h2a": "Kies je",
+      "h2b": "challenge.",
+      "meta": "{{reps}} herh. / dag · {{days}} dagen",
+      "cardCta": "Bekijk challenge →",
+      "allCta": "Alle challenges →",
+      "allCtaShort": "Alle →"
+    },
+    "final": {
+      "h2a": "Je eerste challenge",
+      "h2b": "staat al open.",
+      "body": "Download Libo gratis op iPhone of Android, kies een challenge en begin vandaag. Houd 30 dagen op rij vol en we betalen je €5, €15 of €50 in echt geld, betaald door Libo."
+    },
+    "habit": {
+      "s1Name": "Kom opdagen",
+      "s1Desc": "Eén sessie, aangereikt. Geen planning, geen keuzes. Alleen het werk van vandaag.",
+      "s2Name": "Houd de reeks vast",
+      "s2Desc": "Dag na dag groeit je reeks, beschermd door beschermingen en nooit terug naar nul.",
+      "s3Name": "Word iemand die traint",
+      "s3Desc": "Na 30 dagen is het geen challenge meer. Het is wie je bent. Dat is het product.",
+      "h2a": "Van één herhaling naar een",
+      "h2b": "gewoonte."
+    },
+    "waitlistBar": {
+      "full": "Cash-challenges openen met de iOS-app. Zet je op de wachtlijst",
+      "short": "Cash-challenges op iOS →"
+    },
+    "liveBar": {
+      "full": "Libo is live in de App Store en op Google Play. Download gratis",
+      "short": "Download op iOS & Android →"
+    }
+  },
+  "relaunchPricing": {
+    "seo": {
+      "title": "Prijzen | Libo Training Club",
+      "description": "Een gratis versie, of €7.50/mnd voor alles. Geen kaart nodig om te beginnen, en de gratis versie is echt gratis, geen proefperiode."
+    },
+    "aria": {
+      "plans": "Abonnementen",
+      "guarantees": "Garanties",
+      "faq": "Veelgestelde vragen"
+    },
+    "hero": {
+      "badge": "Lidmaatschap",
+      "h1Pre": "Gratis versie. Of ",
+      "h1Accent": "€7.50/mnd",
+      "h1Post": " voor alles.",
+      "sub": "Geen kaart nodig om te beginnen. Train gratis zolang je wilt, of ga voor Premium vanaf €7.50/mnd."
+    },
+    "guarantee": [
+      {
+        "title": "Geen kaart nodig",
+        "body": "De gratis versie is voor altijd gratis, geen proefperiode."
+      },
+      {
+        "title": "Upgrade als je er klaar voor bent",
+        "body": "Geen aftelklok die je opjaagt. Train gratis zolang je wilt."
+      },
+      {
+        "title": "Voorverkoop met geld terug",
+        "body": "Founding Member is tot de lanceringsdag volledig terugbetaalbaar."
+      }
+    ],
+    "faq": {
+      "headline": "Veelgestelde vragen.",
+      "subhead": "Dezelfde antwoorden als op de homepage. Eén bron van waarheid.",
+      "qPrice": "Wat betekent €7.50/mnd?",
+      "aPrice": "Premium wordt jaarlijks gefactureerd voor €89.99, wat neerkomt op €7.50 per maand.",
+      "qRefund": "Is het Founding Member-aanbod echt terugbetaalbaar?",
+      "aRefund": "Volledig terugbetaalbaar tot de lancering, zonder vragen. En je 12 maanden beginnen op de dag dat we live gaan, dus je verliest geen dag met wachten."
+    }
+  },
+  "relaunchFounder": {
+    "seo": {
+      "title": "Oprichter | Libo World · Training Club"
+    },
+    "hero": {
+      "badge": "Over Libo",
+      "h1Line1": "Gebouwd op komen opdagen.",
+      "h1Accent": "Elke dag weer.",
+      "sub": "Libo is niet de fitnessapp van één oprichter. Het is een trainingsclub gebouwd op een simpel idee: mensen falen niet omdat ze geen workouts hebben. Ze falen omdat er niets op het spel staat als ze stoppen."
+    },
+    "why": {
+      "imgAlt": "Noah F., oprichter van Libo, draagt twee vrienden op zijn armen",
+      "badgeName": "Noah F.",
+      "badgeRole": "Oprichter",
+      "h2": "Waarom we dit bouwen",
+      "pillars": [
+        {
+          "num": "01",
+          "title": "Gevormd in de topsport",
+          "body": "Noah komt uit de topsport: jarenlang voetbal in de Regionalliga in Duitsland, geselecteerd voor het DFB Stützpunkt en de Westfalenauswahl met Bonner SC. De discipline hield stand omdat er altijd iets echts op het spel stond: een selectie, een plek in het team, een seizoen. Libo bouwt die inzet na voor iedereen."
+        },
+        {
+          "num": "02",
+          "title": "Eén stap terug, twee stappen vooruit",
+          "body": "Naast het veld bouwde Noah twee succesvolle bedrijven: het modelabel Mieuxnoir en het modeproductiebedrijf Manufactnow. Maar het leven zette hem meer dan eens een stap terug: verkeerde keuzes, zware herstarts. Elke keer kwam hij terug met twee stappen vooruit. Dat is het patroon dat Libo beloont. Niet perfectie, maar de comeback."
+        },
+        {
+          "num": "03",
+          "title": "Standaarden winnen van motivatie",
+          "body": "Wilskracht verdwijnt; standaarden blijven. Libo maakt van training een belofte die je voor de ogen van anderen nakomt: openbare reeksen, kleine groepen, een club die merkt wanneer je niet komt opdagen."
+        },
+        {
+          "num": "04",
+          "title": "Een club, geen publiek",
+          "body": "Geen coaches of influencers die cursussen verkopen. Wie er later ook bij de club komt, leden krijgen alles via Premium. Groepen blijven klein, reeksen zijn openbaar en leden houden elkaar scherp. Het product zijn de mensen die komen opdagen. De app houdt alleen de score bij."
+        }
+      ]
+    },
+    "pullQuote": {
+      "line1": "“Motivatie brengt je naar dag drie.",
+      "line2Pre": "",
+      "line2Accent": "Standaarden brengen je naar dag dertig.”",
+      "name": "Noah F.",
+      "source": "uit “30 dagen, één gewoonte”",
+      "cta": "Lees het hele artikel →"
+    },
+    "vision": {
+      "h2Line1": "Waar dit",
+      "h2Line2": "naartoe gaat.",
+      "desc": "Noahs visie is een club: een ecosysteem waarin komen opdagen zich opstapelt, met training, challenges, community en beloningen die elkaar versterken. We lanceren liever wat er komt dan dat we het aankondigen.",
+      "cardPre": "De app is hoofdstuk één. Wat daarna komt blijft binnen de club: ",
+      "cardAccent": "wat nooit verandert, is dat consistentie loont."
+    },
+    "joinCta": {
+      "h2Line1": "Wees onderdeel van",
+      "h2Accent": "hoofdstuk één.",
+      "body": "Een beperkt aantal plekken in de cash-challenge. Een Founding Member-prijs die eindigt bij de lancering. Dat is alles.",
+      "ctaPrimary": "Krijg de lanceringsmelding →",
+      "ctaSecondary": "Bekijk prijzen"
+    }
+  },
+  "relaunchChallenges": {
+    "seo": {
+      "title": "Geldchallenges: train 30 dagen, verdien echt geld | Libo",
+      "description": "30 dagen. Dagelijkse herhalingen. Laat het bewijs zien. Cash uit. Geen punten, geen cadeaukaarten. Gewoon echt geld. Het beperkte aantal plekken houdt het eerlijk."
+    },
+    "hero": {
+      "badge1": "Challenge van 30 dagen",
+      "badge2": "Beperkt aantal plekken",
+      "h1Line1": "Train 30 dagen.",
+      "h1Accent": "Verdien echt geld.",
+      "sub": "30 dagen. Dagelijkse herhalingen. Laat het bewijs zien. Cash uit. Geen punten, geen cadeaukaarten. Gewoon geld in je zak. Het beperkte aantal plekken houdt het eerlijk.",
+      "cta": "Krijg de lanceringsmelding →",
+      "imgAlt": "Libo-beloningsscherm: geldchallenge, 100 herhalingen in 30 dagen, beloning in cash"
+    },
+    "howItWorks": {
+      "h2": "Zo werkt het.",
+      "steps": [
+        {
+          "num": "01",
+          "name": "Herhalingen",
+          "desc": "Haal je dagelijkse doel: 30 tot 100 herhalingen, afhankelijk van je challenge."
+        },
+        {
+          "num": "02",
+          "name": "Filmen",
+          "desc": "Film jezelf in de app terwijl je de set doet. De camera houdt iedereen eerlijk."
+        },
+        {
+          "num": "03",
+          "name": "Delen",
+          "desc": "Zet het bewijs in je stories. Je reeks is openbaar. Daar gaat het om."
+        },
+        {
+          "num": "04",
+          "name": "Cash uit",
+          "desc": "30 dagen gehaald = echt geld in je zak. Uitbetaald aan het einde van de ronde."
+        }
+      ],
+      "quote": "Door het dagelijkse filmen blijf je eerlijk. Valsspelen gaat niet. De beste motivatie die ik ooit had.",
+      "quoteAuthor": "Gabriel, die in de beta de challenge van 100 herhalingen afmaakte"
+    },
+    "tiers": {
+      "h2": "Kies je niveau.",
+      "desc": "De uitbetaling groeit mee met je inzet. Maak alle 30 dagen af en het geld is van jou. Mis je dagen, dan blijft de pot in de club.",
+      "dailyLabel": "Dagelijkse inzet",
+      "items": [
+        {
+          "plan": "Gratis versie",
+          "payout": "€5",
+          "name": "Starter",
+          "desc": "De instapchallenge, open voor elk lid. Bewijs de gewoonte voordat je de inzet verhoogt.",
+          "daily": "30 herh. / dag",
+          "spots": "Beperkt aantal plekken"
+        },
+        {
+          "plan": "Premium",
+          "payout": "€15",
+          "name": "Toegewijd",
+          "desc": "Het middelste niveau, voor leden die al een reeks vasthouden en er echt iets op willen zetten.",
+          "daily": "50 herh. / dag",
+          "spots": "Beperkt aantal plekken"
+        },
+        {
+          "plan": "Premium",
+          "payout": "€50",
+          "name": "Topchallenge",
+          "desc": "100 herhalingen per dag, elke dag, 30 dagen lang. De challenge waar de hele club naar kijkt.",
+          "daily": "100 herh. / dag",
+          "spots": "Beperkt aantal plekken"
+        }
+      ]
+    },
+    "rules": {
+      "h2Line1": "Echte regels.",
+      "h2Line2": "Echte urgentie.",
+      "h2Accent": "Niets nep.",
+      "items": [
+        {
+          "title": "De plekken zijn echt beperkt",
+          "body": "Het aantal plekken is beperkt. Geen marketingteller: de uitbetalingspot is echt geld, dus de limiet is ook echt."
+        },
+        {
+          "title": "Het bewijs is echt verplicht",
+          "body": "Elke dag een opname, gedeeld in je stories. Mis je een dag, dan is de challenge voorbij voor deze ronde. Je kunt meedoen aan de volgende."
+        },
+        {
+          "title": "Het geld is echt geld",
+          "body": "Uitbetalingen van €5-€50 in cash per voltooide challenge, afhankelijk van je niveau. Geen punten, geen cadeaukaarten, geen winkeltegoed."
+        },
+        {
+          "title": "De deadline is echt de lancering",
+          "body": "Je 30 dagen beginnen zodra je meedoet. De enige aftelklok op deze pagina is de klok die we niet kunnen faken."
+        }
+      ]
+    },
+    "reserve": {
+      "h2Line1": "Beperkt aantal plekken.",
+      "h2Accent": "Begin op de dag dat je meedoet.",
+      "body": "Het aantal plekken is beperkt. Als iemand klaar is of stopt, komt die plek vrij. Iedereen die wacht krijgt op hetzelfde moment een melding, en wie er het eerst bij is, is binnen. Je 30 dagen beginnen zodra je binnen bent. Geen wachten op een nieuwe ronde.",
+      "confirm": "Je staat op de lijst.",
+      "emailPlaceholder": "Je e-mailadres",
+      "button": "Meld me bij de lancering",
+      "note": "Geen spam. Afmelden kan altijd."
+    }
+  },
+  "relaunchPress": {
+    "seo": {
+      "title": "Perskit | Libo"
+    },
+    "aria": {
+      "factSheet": "Factsheet",
+      "download": "Download {{label}}"
+    },
+    "hero": {
+      "badge": "Perskit",
+      "h1Line1": "Alles wat je nodig hebt",
+      "h1Line2": "om over Libo te schrijven.",
+      "subPre": "Logo's, screenshots, bio van de oprichter en de feiten, klaar voor gebruik. Voor interviews, beta-toegang of iets anders: ",
+      "email": "press@liboworld.com"
+    },
+    "facts": [
+      {
+        "label": "Wat",
+        "value": "Trainingsclub die in cash uitbetaalt"
+      },
+      {
+        "label": "Platform",
+        "value": "iOS"
+      },
+      {
+        "label": "Fase",
+        "value": "Voor de lancering · wachtlijst open"
+      },
+      {
+        "label": "Prijzen",
+        "value": "Gratis versie + €89.99/jaar"
+      },
+      {
+        "label": "Oefeningen",
+        "value": "820+"
+      },
+      {
+        "label": "Workouts",
+        "value": "140"
+      },
+      {
+        "label": "Challenge-uitbetalingen",
+        "value": "€5-€50 / ronde"
+      },
+      {
+        "label": "Challengegroepen",
+        "value": "Beperkt aantal plekken / 30 dagen"
+      }
+    ],
+    "boilerplate": {
+      "title": "Over Libo",
+      "titleTag": "· boilerplate",
+      "body": "Libo is een trainingsclub die leden echt geld betaalt voor consistentie. Naast een bibliotheek met 820+ oefeningen, 140 workouts en gegenereerde trainingsplannen draait Libo geldchallenges van 30 dagen: leden halen een dagelijks doel aan herhalingen, nemen het bewijs op en cashen aan het einde van de ronde €5-€50 uit. De opname blijft op je toestel en delen is altijd optioneel. Het is nooit een voorwaarde om betaald te worden. Libo lanceert op iOS met een gratis versie en een Premium-abonnement van €89.99/jaar.",
+      "founderTitle": "Noah F.",
+      "founderTag": "· oprichter",
+      "founderBio": "Noah komt uit de Duitse topsport: jarenlang voetbal in de Regionalliga, met selecties voor het DFB Stützpunkt en de Westfalenauswahl met Bonner SC. Hij is ook de ontwerper achter het modelabel Mieuxnoir en oprichter van Manufactnow, een bedrijf voor modeproductie en advies. Zijn gok met Libo: echt iets op het spel werkt beter dan motivatie, dus zet de club echt geld op de consistentie van leden. Hij schrijft over de psychologie erachter op de Libo-blog (\"30 Days, One Habit, Real Money\").",
+      "founderLink": "Het hele verhaal van de oprichter →",
+      "founderImgAlt": "Noah F., oprichter van Libo"
+    },
+    "logos": {
+      "h2": "Logo's.",
+      "note": "SVG · Niet uitrekken, niet verkleuren, geen effecten toevoegen",
+      "downloadLabel": "Download SVG ↓",
+      "items": [
+        {
+          "label": "Limoen op donker (primair)",
+          "file": "brand/libo-dark.svg"
+        },
+        {
+          "label": "Zwart op licht",
+          "file": "brand/libo-light.svg"
+        },
+        {
+          "label": "Alleen het beeldmerk",
+          "file": "brand/libo-mark.svg"
+        }
+      ]
+    },
+    "shots": {
+      "h2": "Productbeelden.",
+      "note": "iPhone 15 Pro-frames · 3x PNG",
+      "items": [
+        {
+          "img": "hero-center.png",
+          "label": "Home & reeks"
+        },
+        {
+          "img": "hero-left.png",
+          "label": "Ontdekken & genereren"
+        },
+        {
+          "img": "hero-right.png",
+          "label": "Beloningen"
+        },
+        {
+          "img": "app-workout.png",
+          "label": "Workoutdetails"
+        },
+        {
+          "img": "app-rewards.png",
+          "label": "Geldchallenge"
+        }
+      ]
+    },
+    "contact": {
+      "h2": "Schrijf je over ons?",
+      "body": "We antwoorden snel, we geven echte cijfers en Noah doet interviews. Beta-toegang beschikbaar voor journalisten.",
+      "cta": "press@liboworld.com",
+      "email": "press@liboworld.com"
+    }
+  },
+  "cashChallenges": {
+    "seo": {
+      "title": "Cash-challenges: train 30 dagen, verdien echt geld | Libo",
+      "description": "Drie niveaus, één regel: 30 dagen dagelijkse herhalingen, bewijs op camera, echt geld als je het afmaakt. Je 30 dagen beginnen zodra je meedoet."
+    },
+    "eyebrow": "Cash-challenges",
+    "hero": {
+      "line1": "Kies je",
+      "line2": "challenge.",
+      "sub": "Drie niveaus, één regel: 30 dagen dagelijkse herhalingen, bewijs op camera, echt geld als je het afmaakt. Geen rondes, geen wachten. Je 30 dagen beginnen zodra je meedoet."
+    },
+    "gridLabel": "Challengeniveaus",
+    "rulesLink": "Lees alle regels →",
+    "card": {
+      "meta": "{{reps}} herh. / dag · {{days}} dagen",
+      "cta": "Bekijk challenge →"
+    }
+  },
+  "challengeFunnel": {
+    "cta": {
+      "free": "Gratis meedoen →",
+      "enter": "Doe mee →",
+      "checkout": "Doe mee: {{price}}/jaar →",
+      "freeApp": "Gratis meedoen in de app →",
+      "getApp": "Download de app →"
+    },
+    "bar": {
+      "full": "⚡ Beperkt aantal plekken. Je 30 dagen beginnen zodra je meedoet ⚡",
+      "short": "⚡ Beperkt aantal plekken. Je 30 dagen beginnen zodra je meedoet ⚡"
+    },
+    "back": "Terug naar challenges",
+    "hero": {
+      "line1": "Train 30 dagen.",
+      "line2": "Verdien €{{payout}} cash.",
+      "sub": "{{reps}} herhalingen per dag. Bewijs op camera. Echt geld als je het afmaakt. Geen punten, geen cadeaukaarten.",
+      "tierLabel": "Challenge {{name}}"
+    },
+    "stats": {
+      "payout": "Beloning in cash",
+      "reps": "Herh. per dag",
+      "days": "Dagen op rij",
+      "spots": "Plekken tegelijk",
+      "spotsValue": "Beperkt"
+    },
+    "pain": {
+      "title": "Je had nooit een plan nodig. Je had een reden nodig om er een af te maken.",
+      "body": "De eerste week lukt altijd. Het probleem is dag 19, als niemand merkt of je komt opdagen. In de challenge merkt iemand het wel: iedereen die meedoet, en je eigen geld.",
+      "line1": "Je hebt geen nieuw plan nodig.",
+      "line2": "Je hebt een reden nodig om er een af te maken."
+    },
+    "steps": {
+      "title": "Herhaling → bewijs → uitbetaling.",
+      "note": "Geen kosten per challenge: meedoen zit in je lidmaatschap. Je 30 dagen beginnen zodra je meedoet; zit een challenge vol, vraag dan een plek aan en je krijgt meteen een melding zodra er een vrijkomt. In de app staan challenges in de Beloningen-tab.",
+      "s1": {
+        "title": "Herhalingen",
+        "body": "{{reps}} herhalingen, elke dag, 30 dagen lang."
+      },
+      "s2": {
+        "title": "Filmen",
+        "body": "Film de set in de app. De camera houdt het eerlijk."
+      },
+      "s3": {
+        "title": "Bewijs het",
+        "body": "Je dagelijkse opname is het bewijs: geverifieerd in de app, valsspelen gaat niet."
+      },
+      "s4": {
+        "title": "Cash uit",
+        "body": "30 dagen gehaald = €{{payout}} in je zak."
+      }
+    },
+    "inside": {
+      "eyebrow": "In de challenge",
+      "line1": "Je 30 dagen,",
+      "line2": "op je scherm.",
+      "pill1": "Live herhalingenteller",
+      "pill2": "Verificatie met camera",
+      "pill3": "Echte uitbetaling in cash",
+      "bridge": "In de app staan challenges in de Beloningen-tab.",
+      "altSummary": "Samenvatting na de workout in de Libo-app"
+    },
+    "winners": {
+      "title": "Ze maakten het af. Ze werden betaald.",
+      "earned": "verdiende €{{amount}} · 30 dagen"
+    },
+    "offer": {
+      "freeTitle": "Starter is gratis.",
+      "freeBody": "Het niveau van €5 zit in de gratis versie. Doe mee bij de lancering en begin je 30 dagen op de dag dat je binnen bent.",
+      "upsell": "Wil je de niveaus van €15 en €50? Neem Premium →",
+      "title": "Claim het jaar voor de lancering.",
+      "per": "/ jaar",
+      "body": "Betaald Premium ontgrendelt dit niveau. Het reserveert geen plek. Het aantal plekken is beperkt, wie het eerst komt, het eerst maalt. Zit de challenge vol, vraag dan een plek aan en je krijgt meteen een melding zodra er een vrijkomt.",
+      "note": "Volledig terugbetaalbaar tot de lancering.",
+      "eyebrowFree": "Optionele upgrade · 50% korting tot de lancering",
+      "eyebrow": "Premium · 50% korting tot de lancering",
+      "sub": "Eerste jaar Premium · 50% korting · volledig terugbetaalbaar tot de lancering",
+      "tick1": "Volledige bibliotheek: 820+ oefeningen, 140 workouts",
+      "tick2": "Ontgrendelt deze challenge, wie het eerst komt, het eerst maalt",
+      "tick3": "Je jaar begint op de lanceringsdag, niet vandaag",
+      "titleFree": "Ontgrendel de challenge van €15.",
+      "ledeFree": "De Starter van €5 is gratis voor elk lid. Betaald Premium opent de challenge van €15 (50 herhalingen per dag), en nu is het eerste jaar half geld.",
+      "ledeFreeClosed": "De Starter van €5 is gratis voor elk lid. Betaald Premium opent de challenge van €15 (50 herhalingen per dag) en de challenge van €50 (100 herhalingen per dag).",
+      "tickUnlock": "De cash-challenge van €15 ontgrendeld: 50 herhalingen per dag, 30 dagen lang",
+      "tickFreeze": "1 bescherming per challenge, +1 die je kunt verdienen",
+      "ctaFree": "Neem Premium: {{price}}/jaar →",
+      "eyebrowClosed": "Premium · nu in de app",
+      "titleClosed": "Neem Premium in de app.",
+      "perYear": "/ jaar",
+      "perMonth": "/ maand",
+      "subApp": "of {{year}} per jaar · Premium in de app",
+      "tick3App": "Altijd opzegbaar in de App Store of Google Play",
+      "eyebrowClosedElite": "Elite · nu in de app",
+      "titleClosedElite": "Neem Elite in de app.",
+      "subAppElite": "of {{year}} per jaar · Elite in de app"
+    },
+    "faq": {
+      "title": "Nog vragen?",
+      "scam": {
+        "q": "Is dit oplichting? Waarom zou een app mij betalen?",
+        "a": "Je uitbetaling wordt in cash apart gezet zodra je meedoet, betaald door Libo, en hangt nooit af van andere leden die falen. Geen loting, geen geluk: doe het werk en word betaald."
+      },
+      "pay": {
+        "q": "Moet ik betalen om mee te doen?",
+        "aFree": "Nee. Deze challenge zit in de gratis versie. Er zijn geen kosten per challenge en je hebt geen kaart nodig.",
+        "aPremium": "Er zijn geen kosten per challenge. Betaald Premium ontgrendelt deze challenge, en meedoen zit in je lidmaatschap.",
+        "aElite": "Er zijn geen kosten per challenge. Betaald Elite ontgrendelt deze challenge, en meedoen zit in je lidmaatschap."
+      },
+      "tooGood": {
+        "q": "\"Gratis geld\": te mooi om waar te zijn?",
+        "a": "De meeste mensen houden geen 30 dagen op rij vol. Daar draait het om: het geld maakt de laatste tien dagen te overleven, en het wordt hoe dan ook door Libo betaald."
+      },
+      "miss": {
+        "q": "Wat gebeurt er als ik een dag mis?",
+        "a": "Een bescherming vangt het op. Premium heeft er 1 per challenge, en iedereen, gratis of betalend, kan een tweede verdienen door 60 van de laatste 90 dagen te trainen. Geen beschermingen meer, dan beëindigt een gemiste dag de run. Daardoor is het afmaken geld waard. Je kunt opnieuw meedoen zodra er een plek vrijkomt."
+      },
+      "equipment": {
+        "q": "Heb ik materiaal nodig?",
+        "a": "Nee. Elke challengebeweging is op lichaamsgewicht: push-ups, squats, mountain climbers, burpees en de rest. Je kiest zelf welke je elke dag doet."
+      },
+      "when": {
+        "q": "Wanneer krijg ik het geld?",
+        "a": "Zodra dag 30 door de verificatie is. Het wordt uitbetaald in echt geld. Geen punten, geen cadeaukaarten, geen winkeltegoed."
+      }
+    },
+    "close": {
+      "line1": "Beperkt aantal plekken.",
+      "line2": "Begin op de dag dat je meedoet.",
+      "sub": "Betaald Premium ontgrendelt dit niveau. Wie het eerst komt, het eerst maalt, en het aantal plekken is beperkt. Zit het vol, dan krijg je meteen een melding zodra er een plek vrijkomt. Eerste jaar 50% korting tot de lancering, volledig terugbetaalbaar.",
+      "waitlist": "Zet je liever gratis op de wachtlijst",
+      "subFree": "De Starter-challenge van €5 is gratis voor elk lid. Laat je e-mailadres achter en we houden je plek vast. Wie het eerst komt, het eerst maalt.",
+      "upsell": "Wil je de niveaus van €15 en €50? Neem Premium →",
+      "upsellClosed": "Wil je de niveaus van €15 en €50? Neem Premium →",
+      "subClosed": "Betaald Premium ontgrendelt dit niveau. Wie het eerst komt, het eerst maalt, en het aantal plekken is beperkt. Zit het vol, dan krijg je meteen een melding zodra er een plek vrijkomt.",
+      "subFreeApp": "De Starter-challenge van €5 is gratis voor elk lid. Download Libo, open Beloningen en doe mee: wie het eerst komt, het eerst maalt.",
+      "subClosedElite": "Betaald Elite ontgrendelt dit niveau. Wie het eerst komt, het eerst maalt, en het aantal plekken is beperkt. Zit het vol, dan krijg je meteen een melding zodra er een plek vrijkomt."
+    },
+    "footerNote": "Challengevoorwaarden van toepassing",
+    "seo": {
+      "title": "Train 30 dagen. Verdien €{{payout}} cash. | Libo",
+      "description": "{{reps}} herhalingen per dag, 30 dagen lang. Bewijs op camera. Echt geld als je het afmaakt. Geen punten, geen cadeaukaarten."
+    },
+    "video": {
+      "title": "Kijk hoe het werkt.",
+      "playLabel": "Afspelen: de cash-challenge, 2 minuten 24 seconden",
+      "caption": "De cash-challenge (2:24)",
+      "rulesLink": "Lees alle regels",
+      "schemaDescription": "Zo werkt de cash-challenge van Libo: kies een challenge, log 30 dagen lang je herhalingen in de app, lever je bewijs in en word betaald als je het afmaakt."
+    },
+    "social": {
+      "title": "Mensen die echt betaald zijn.",
+      "titleV2": "Mensen die het echt volhielden."
+    },
+    "capture": {
+      "confirm": "Je staat op de lijst ✓",
+      "label": "Je e-mailadres",
+      "placeholder": "Je e-mailadres",
+      "btn": "Gratis meedoen →"
+    }
+  },
+  "joinFunnel": {
+    "screens": {
+      "home": {
+        "alt": "Libo-homescherm met het actieve plan en de workout van vandaag",
+        "caption": "Workout van vandaag"
+      },
+      "run": {
+        "alt": "Een challengedag in een cash-challenge met de tracker van 30 dagen",
+        "caption": "Challengedag"
+      },
+      "rewards": {
+        "alt": "De Beloningen-tab met punten, reeks en open challenges",
+        "caption": "Reeks & beloningen"
+      },
+      "titleLine1": "Dit is",
+      "titleLine2": "de app.",
+      "lede": "Echte schermen uit de app. Niets hiervan is een mock-up."
+    },
+    "pills": {
+      "session": "De sessie van de dag, voor je gekozen",
+      "streak": "Een reeks die een slechte week overleeft",
+      "cash": "Cash-challenges met echt geld op het spel"
+    },
+    "stats": {
+      "exercises": {
+        "value": "820+",
+        "label": "Oefeningen"
+      },
+      "workouts": {
+        "value": "140",
+        "label": "Begeleide workouts"
+      },
+      "platforms": {
+        "value": "iOS",
+        "label": "Beide stores bij lancering"
+      },
+      "freeTier": {
+        "value": "Gratis versie",
+        "label": "Geen kaart nodig om te beginnen"
+      },
+      "s1": "Oefeningen",
+      "s2": "Workouts",
+      "s3": "Niveaus van cash-challenges",
+      "s3Mobile": "Challengeniveaus",
+      "s4": "Gratis versie",
+      "label": "Libo in cijfers"
+    },
+    "offer": {
+      "benefit1": "12 maanden Premium",
+      "benefit2": "Als eerste binnen bij de lancering",
+      "benefit3": "Elk niveau van de cash-challenges ontgrendeld",
+      "benefit4": "1 bescherming per challenge, +1 die je kunt verdienen",
+      "benefit5": "Volledig terugbetaalbaar tot de lancering",
+      "titleLine1": "Eén aanbod.",
+      "titleLine2": "Eén prijs.",
+      "badge": "Alleen voor de lancering",
+      "per": "eerste jaar",
+      "note": "Je jaar begint bij de lancering, niet op de dag dat je betaalt.",
+      "unavailable": "Het afrekenen voor Founding Members opent zo. Kom zo even terug.",
+      "fine": "Afrekenen opent alleen vanaf deze kaart, de prijs staat altijd eerst. Wil je alleen lanceringsnieuws? De wachtlijst staat op de ",
+      "tick1": "Alles van Free, plus de volledige bibliotheek",
+      "tick2": "Toegang tot elk challengeniveau, wie het eerst komt, het eerst maalt",
+      "tick3": "1 bescherming per challenge, +1 die je kunt verdienen",
+      "tick4": "Founding Member-badge · als eerste binnen bij de lancering",
+      "tick5": "Je jaar begint op de lanceringsdag · volledig terugbetaalbaar tot de lancering",
+      "eyebrow": "Voorverkoop · eindigt bij lancering",
+      "h2a": "Claim het jaar",
+      "h2b": "voor de lancering.",
+      "badgeMobile": "Voor lancering",
+      "title": "Founding Member",
+      "fineLink": "homepage",
+      "eyebrowClosed": "Lidmaatschap",
+      "h2aClosed": "De hele club,",
+      "h2bClosed": "één lidmaatschap.",
+      "fineClosed": "Premium koop je in de app. Deze kaart toont de prijs, geen kassa."
+    },
+    "faq": {
+      "q1": "Wat is Libo?",
+      "a1": "Een trainingsclub: 820+ oefeningen, 140 workouts, gegenereerde plannen, een reeks die nooit terug naar nul gaat, en cash-challenges van 30 dagen die echt geld betalen voor consistentie.",
+      "q2": "Wat kost een lidmaatschap?",
+      "a2": "Er is een gratis versie, geen kaart nodig. Premium kost €89.99 per jaar (ongeveer €7.50/mnd) of €17.99 per maand.",
+      "q3": "Wat is een Founding Member?",
+      "a3": "Het aanbod voor de lancering: 12 maanden Premium met 50% korting, als eerste binnen op de lanceringsdag, elk challengeniveau ontgrendeld en volledig terugbetaalbaar tot de lancering.",
+      "q4": "Is Libo al uit?",
+      "a4": "Ja. Libo staat in de App Store voor iPhone en op Google Play voor Android, gratis te downloaden.",
+      "q5": "Hoe werken cash-challenges?",
+      "a5": "30 dagen dagelijkse herhalingen, opgenomen en geverifieerd in de app, uitbetaald in echt geld als je het afmaakt: €5, €15 of €50, afhankelijk van het niveau. Geen loting, geen geluk.",
+      "titleLine1": "Voordat je",
+      "titleLine2": "meedoet.",
+      "title": "Nog vragen?"
+    },
+    "seo": {
+      "title": "Word Founding Member | Libo Training Club",
+      "description": "Word Founding Member van Libo voor €39.50: 50% korting op het eerste jaar, volledig terugbetaalbaar tot de lancering. Je jaar begint op de dag dat de app live gaat.",
+      "titleClosed": "Lidmaatschap | Libo Training Club",
+      "descriptionClosed": "Premium ontgrendelt de volledige bibliotheek, de cash-challenges van €15 en €50 en 2× punten. Er is ook een gratis versie, geen kaart nodig."
+    },
+    "contextBar": "Founding-aanbod · 50% korting op het eerste jaar · tot 13 oktober",
+    "contextBarShort": "50% korting op het eerste jaar · tot 13 okt",
+    "hero": {
+      "eyebrow": "De trainingsclub",
+      "titleLine1": "Kom binnen",
+      "titleLine2": "in de club.",
+      "body": "De training van de dag aangereikt, een reeks die nooit terug naar nul gaat, en cash-challenges met echt geld op het spel.",
+      "footnote": "50% korting op het eerste jaar · volledig terugbetaalbaar tot de lancering",
+      "photoAlt": "Een Libo-lid midden in een sessie",
+      "photoCaption": "Binnen in de club",
+      "h1a": "Kom binnen",
+      "h1b": "in de club.",
+      "caption": "Binnen in de club",
+      "footnoteClosed": "Een volledig jaar Premium · nu in de app",
+      "videoPlayLabel": "Afspelen: word Founding Member, 2 minuten 44 seconden",
+      "videoCaption": "Binnen in de club (2:44)",
+      "rulesLink": "Lees alle voorwaarden",
+      "videoSchemaDescription": "Noah, de oprichter van Libo, over wat het Founding Member-aanbod is, wat Premium ontgrendelt en waarom het alleen voor de lancering bestaat."
+    },
+    "pocket": {
+      "titleLine1": "Je hele club",
+      "titleLine2": "in je zak.",
+      "body": "Plannen, begeleide sessies, reeksen, cash-challenges en beloningen. Eén app, op iOS, vanaf de lanceringsdag.",
+      "photoAlt": "Een samenvatting van een afgeronde Libo-sessie, klaar om te delen",
+      "h2a": "Je hele club,",
+      "h2b": "in je zak.",
+      "lede": "Alles in één app: je sessie, je reeks, je challenges, je voortgang. Eén tik verwijderd, elke dag.",
+      "alt": "Libo-homescherm met het actieve plan en de workout van vandaag",
+      "pill1": "Workout van vandaag",
+      "pill2": "Reeks & beschermingen",
+      "pill3": "Voortgang bijhouden"
+    },
+    "close": {
+      "titleLine1": "Begin vandaag.",
+      "titleLine2": "Niet ooit.",
+      "body": "50% korting op het eerste jaar, terugbetaalbaar tot de lancering. Het enige wat je verliest door te wachten, is de korting.",
+      "waitlistLink": "Nog niet klaar? Zet je gratis op de wachtlijst →",
+      "h2a": "Begin vandaag.",
+      "h2b": "Niet ooit.",
+      "fine": "50% korting op het eerste jaar · je jaar begint op de lanceringsdag · volledig terugbetaalbaar tot de lancering",
+      "fineMobile": "50% korting op het eerste jaar · je jaar begint op de lanceringsdag · terugbetaalbaar tot de lancering",
+      "fineClosed": "Gratis versie, geen kaart nodig. Premium altijd opzegbaar.",
+      "fineMobileClosed": "Gratis versie, geen kaart nodig. Premium altijd opzegbaar."
+    },
+    "cta": {
+      "sticky": "Word Founding Member →",
+      "primary": "Word Founding Member: {{price}} →",
+      "unpriced": "Word Founding Member →"
+    },
+    "proof": {
+      "m1Name": "Thao",
+      "m1Meta": "@redtao_ · yoga + lichaamsgewicht",
+      "m2Name": "Somin",
+      "m2Meta": "@somin · €15 verdiend, reeks vastgehouden",
+      "m3Name": "Guilherme",
+      "m3Meta": "@guilherme · 30 min + dumbbells",
+      "m4Name": "Tony",
+      "m4Meta": "@tony · 47, mobiliteitsplannen",
+      "label": "Echte leden uit de beta"
+    },
+    "holds": {
+      "c1Title": "Geen keuzes meer",
+      "c1Body": "Open de app. De sessie van vandaag is al gekozen voor je doel, je tijd en je materiaal. Nooit meer planningsstress.",
+      "c2Title": "Voortgang stapelt op",
+      "c2Body": "De reeks gaat nooit terug naar nul. Een gemiste dag kost één dag, en beschermingen vangen het echte leven op.",
+      "c3Title": "Echt geld, echte regels",
+      "c3Body": "Cash-challenges betalen echt geld voor 30 geverifieerde dagen. Geen loting, geen geluk. Doe het werk en word betaald.",
+      "h2a": "Waarom de club",
+      "h2b": "werkt."
+    },
+    "stores": {
+      "ios": "In de App Store",
+      "android": "Op Google Play"
+    },
+    "capture": {
+      "confirm": "Je staat op de lijst ✓",
+      "aria": "E-mailadres",
+      "placeholder": "Je e-mailadres",
+      "btn": "Op de wachtlijst"
+    }
+  },
+  "membershipV2": {
+    "plans": {
+      "free": {
+        "name": "Free",
+        "price": "€0",
+        "per": "voor altijd",
+        "blurb": "Alles wat je nodig hebt om vandaag te beginnen met trainen. Geen kaart, geen proefperiode die afloopt.",
+        "perk1": "De volledige bibliotheek met 820+ oefeningen",
+        "perk2": "80 van de 140 begeleide workouts",
+        "perk3": "Plangenerator: houd één plan, tot 4 weken",
+        "perk4": "Alles wat je logt, plus trends van 7 dagen",
+        "perk5": "De cash-challenge van €5, gratis meedoen",
+        "cta": "Begin gratis",
+        "perk6": "{{count}} lot in elke giveaway, +{{loyalty}} voor elke maand dat je traint"
+      },
+      "founding": {
+        "name": "Founding Member",
+        "badge": "Voorverkoop · 50% korting",
+        "price": "€39.50",
+        "per": "12 maanden · Founding-prijs tot 13 oktober",
+        "strike": "€89.99",
+        "strikeNote": "terugbetaalbaar tot de lancering",
+        "blurb": "Claim een volledig jaar Premium voor de lancering. Je jaar begint op de lanceringsdag, niet vandaag.",
+        "perk1": "Alles van Premium, met 50% korting",
+        "perk2": "Je jaar begint op de lanceringsdag",
+        "perk3": "Volledig terugbetaalbaar tot de lancering",
+        "perk4": "Founding Member-badge",
+        "perk5": "Als eerste binnen bij de lancering",
+        "cta": "Word Founding Member →"
+      },
+      "premium": {
+        "name": "Premium",
+        "price": "€89.99",
+        "per": "/jaar · €7.50/mnd",
+        "monthly": "of €17.99/mnd per maand, altijd opzegbaar",
+        "blurb": "Dezelfde app, zonder plafonds. Diepgang, geen toegang.",
+        "perk1": "Alle 140 begeleide workouts",
+        "perk2": "Houd zoveel plannen als je wilt, elke lengte",
+        "perk3": "Trends van 30 en 90 dagen, plus de spier-heatmap",
+        "perk4": "De cash-challenges van €15 en €50",
+        "perk5": "1 bescherming per challenge, +1 die je kunt verdienen, en 2× punten",
+        "cta": "Download Libo in de App Store →",
+        "perk6": "{{count}} loten in elke giveaway, +{{loyalty}} voor elke maand dat je traint"
+      }
+    },
+    "guarantee": {
+      "g1": {
+        "title": "Geen kaart nodig",
+        "body": "De gratis versie is echt gratis, geen proefperiode."
+      },
+      "g2": {
+        "title": "Upgrade als je er klaar voor bent",
+        "body": "Geen aftelklok die je opjaagt. Train gratis zolang je wilt."
+      },
+      "g3": {
+        "title": "Voorverkoop met geld terug",
+        "body": "Founding Member is tot de lanceringsdag volledig terugbetaalbaar."
+      }
+    },
+    "faq": {
+      "free": {
+        "q": "Is Libo gratis?",
+        "a": "Ja. Elk lid krijgt één keer 14 dagen Premium, zonder kaart, vanaf je eerste 5 herhalingen. Daarna blijft het Free-plan gratis: 1 workout per week, Libo Points bij elke workout, de cash-challenge van €5 en cadeau- of cashkaarten van €5. Met Free krijg je geen loten voor giveaways in de app, maar iedereen die in aanmerking komt kan gratis meedoen per post (zie de regels van de giveaway)."
+      },
+      "challenges": {
+        "q": "Hoe werken de cash-challenges?",
+        "a": "Kies een challenge en haal 30 dagen lang het dagelijkse doel aan herhalingen. Je neemt elke sessie op in de app, dus je run wordt geverifieerd. Faken gaat niet. Je 30 dagen beginnen zodra je meedoet, en afmaken levert echt geld op. Betaald Premium ontgrendelt de challenge van €15 (50 herhalingen per dag) en de challenge van €50 (100 herhalingen per dag); het aantal plekken is beperkt, wie het eerst komt, het eerst maalt."
+      },
+      "monthlyPrice": {
+        "q": "Wat betekent €7.50/mnd?",
+        "a": "Premium kost €17.99 per maand, of €89.99 per jaar, wat neerkomt op €7.50 per maand. Je betaalt per maand of per jaar, en je neemt een abonnement en zegt op in de App Store of Google Play."
+      },
+      "subhead": "Dezelfde antwoorden als op de homepage. Eén bron van waarheid."
+    },
+    "seo": {
+      "title": "Lidmaatschap | Libo Training Club",
+      "description": "Premium kost €17.99 per maand of €89.99 per jaar (ongeveer €7.50 per maand). Je eerste 14 dagen krijg je elke Premium-functie, zonder kaart. Daarna houdt Free 1 workout per week."
+    },
+    "billing": {
+      "label": "Betaalperiode",
+      "monthly": "Maandelijks",
+      "yearly": "Jaarlijks",
+      "perMonth": "/maand",
+      "perYear": "/jaar · {{pm}}/mnd",
+      "noteMonthly": "Per maand. Altijd opzegbaar.",
+      "noteYearly": "Bespaar {{pct}}% t.o.v. maandelijks."
+    },
+    "hero": {
+      "eyebrow": "Lidmaatschap",
+      "h1Pre": "Train en ",
+      "h1Accent": "verdien",
+      "h1Post": ". Op jouw niveau.",
+      "sub": "Je eerste 14 dagen krijg je elke Premium-functie, geen kaart nodig. Blijf daarna Premium, per maand of per jaar. Je neemt een abonnement en zegt op in de App Store of Google Play."
+    },
+    "choose": {
+      "h2": "Kies je lidmaatschap",
+      "save": "Bespaar {{pct}}%",
+      "perMonth": "/maand",
+      "perYear": "/jaar",
+      "yearlyNote": "{{pm}}/mnd, jaarlijks gefactureerd",
+      "monthlyNote": "Maandelijks gefactureerd. Altijd opzegbaar.",
+      "freePer": "gratis versie",
+      "freeNote": "Geen kaart nodig.",
+      "mostPopular": "Populairst",
+      "seeAll": "Bekijk alles wat erbij zit",
+      "buyNote": "Je neemt een abonnement in de app, via de App Store of Google Play.",
+      "cashNote": "Cash-challenges betalen alleen uit als je alle 30 dagen je dagelijkse herhalingen haalt, opgenomen in de app.",
+      "rulesLink": "Regels cash-challenges",
+      "comingSoon": "Binnenkort",
+      "saveUpTo": "Bespaar tot {{pct}}%"
+    },
+    "tiers": {
+      "free": {
+        "name": "Free",
+        "tagline": "Begin vandaag met trainen. Geen kaart, geen proefperiode die afloopt.",
+        "cta": "Begin gratis in de app",
+        "h1": "820+ oefeningen en 80 van de 140 begeleide workouts",
+        "h2": "AI-coach: 1 bericht per dag",
+        "h3": "€5 cash voor 30 herhalingen per dag, 30 dagen op rij",
+        "h4": "Punten bij elke workout",
+        "h5": "{{count}} lot per giveawayronde, +{{loyalty}} per maand dat je traint",
+        "i1": "De volledige bibliotheek met 820+ oefeningen",
+        "i2": "80 van de 140 begeleide workouts",
+        "i3": "Plangenerator: houd één plan, tot 4 weken",
+        "i4": "Alles wat je logt, plus trends van 7 dagen",
+        "i5": "AI-coach: 1 tekstbericht per dag",
+        "i6": "De cash-challenge van €5: 30 herhalingen per dag, 30 dagen lang, gratis meedoen",
+        "i7": "Punten bij elke workout, voor cadeaukaarten van €5 en €10",
+        "i8": "{{count}} lot per giveawayronde, +{{loyalty}} voor elke maand dat je traint"
+      },
+      "training": {
+        "name": "Training",
+        "tagline": "De volledige trainingsapp, zonder de extra beloningen.",
+        "cta": "Neem Training in de app",
+        "h1": "Alle 140 begeleide workouts, onbeperkt plannen",
+        "h2": "Trends van 30 en 90 dagen, plus de spier-heatmap",
+        "h3": "AI-coach: 1 bericht per dag",
+        "h4": "Punten, giveaways en cash-challenges zoals bij Free",
+        "i1": "Alles van Free",
+        "i2": "Alle 140 begeleide workouts",
+        "i3": "Houd zoveel plannen als je wilt, elke lengte",
+        "i4": "Trends van 30 en 90 dagen, plus de spier-heatmap",
+        "i5": "AI-coach: 1 tekstbericht per dag, zoals bij Free",
+        "i6": "Punten, loten voor giveaways en cash-challenges blijven op Free-niveau"
+      },
+      "premium": {
+        "name": "Premium",
+        "tagline": "De volledige app, zonder plafonds.",
+        "cta": "Neem Premium in de app",
+        "h1": "Alle 140 begeleide workouts, onbeperkt plannen",
+        "h2": "AI-coach: 10 berichten per dag + spraakberichten",
+        "h3": "Cash-challenges van €15 en €50: 50 of 100 herhalingen per dag, 30 dagen",
+        "h4": "2× punten en community-events",
+        "h5": "{{count}} loten per giveawayronde, +{{loyalty}} per maand dat je traint",
+        "i1": "Alles van Free",
+        "i2": "Alle 140 begeleide workouts",
+        "i3": "Houd zoveel plannen als je wilt, elke lengte",
+        "i4": "Trends van 30 en 90 dagen, plus de spier-heatmap",
+        "i5": "AI-coach: 10 berichten per dag, plus spraakberichten",
+        "i6": "De cash-challenges van €15 en €50: 50 of 100 herhalingen per dag, 30 dagen lang",
+        "i7": "1 bescherming per challenge, +1 die je kunt verdienen",
+        "i8": "2× punten bij elke workout, plus de cadeaukaart van €20",
+        "i9": "Community-events",
+        "i10": "{{count}} loten per giveawayronde, +{{loyalty}} voor elke maand dat je traint",
+        "h6": "Fysieke beloningen van elke waarde",
+        "i11": "Fysieke beloningen van elke waarde",
+        "i12": "Vroege toegang tot nieuwe functies"
+      },
+      "elite": {
+        "name": "Elite",
+        "tagline": "Meer coaching, challenges alleen voor Elite en VIP-events.",
+        "cta": "Neem Elite in de app",
+        "h0": "Alles van Premium",
+        "h1": "AI-coach: 10 berichten per dag + spraakberichten",
+        "h2": "Cash-challenge van €50 (100 herhalingen per dag) + creatorchallenges alleen voor Elite",
+        "h3": "VIP-events en vroege toegang tot nieuwe functies",
+        "h4": "3× punten bij elke workout",
+        "h5": "{{count}} loten per giveawayronde, +{{loyalty}} per maand dat je traint",
+        "i1": "Alles van Premium",
+        "i2": "AI-coach: 10 berichten per dag, plus spraakberichten",
+        "i3": "Challenges alleen voor Elite: de cash-challenge van €50 (100 herhalingen per dag, 30 dagen lang) en creatorchallenges",
+        "i4": "VIP-events",
+        "i5": "Vroege toegang tot nieuwe functies",
+        "i6": "3× punten bij elke workout",
+        "i7": "{{count}} loten per giveawayronde, +{{loyalty}} voor elke maand dat je traint",
+        "h6": "Fysieke beloningen van elke waarde",
+        "i8": "Fysieke beloningen van elke waarde"
+      }
+    },
+    "inclusions": {
+      "eyebrow": "Alles wat erbij zit",
+      "h2": "Alles in {{tier}}",
+      "label": "Abonnement"
+    },
+    "loyalty": {
+      "eyebrow": "Loyaliteit",
+      "h2": "Train langer. Meer loten.",
+      "sub": "Loten voor giveaways zijn een bonus bovenop je lidmaatschap. Elke maand op rij dat je traint, krijg je de loten van je abonnement opnieuw.",
+      "month": "Maand {{n}}",
+      "unit": "loten per ronde",
+      "aria": "Loten per giveawayronde bij {{tier}}, per maand",
+      "foot": "Een maand telt als je minstens één workout van {{min}}+ minuten afrondt. Telt op tot {{max}} maanden; een maand overslaan zet de teller terug. Elk lot heeft dezelfde kans."
+    },
+    "more": {
+      "h2": "Meer dan een lidmaatschap",
+      "t1": "Altijd opzegbaar",
+      "b1": "Beheer of zeg op in je instellingen van de App Store of Google Play. Geen e-mails, geen telefoontjes.",
+      "t2": "Een echte coach in je zak",
+      "b2": "Vraag de AI-coach alles over je training, je techniek of je plan. Tekst bij elk abonnement, spraakberichten met Premium.",
+      "t3": "Beloningen die je kunt uitgeven",
+      "b3": "Elke workout levert punten op. Wissel ze in voor cadeaukaarten in de beloningenshop, en met Premium voor fysieke beloningen.",
+      "t4": "Challenges & events alleen voor leden",
+      "b4": "Community-events met Premium."
+    },
+    "final": {
+      "h2": "Begin vandaag.",
+      "sub": "Download Libo en doe je eerste 5 herhalingen. Daar beginnen je 14 dagen, geen kaart nodig."
+    },
+    "ladder": {
+      "starter": {
+        "name": "{{days}} dagen gratis",
+        "tagline": "Elke Premium-functie voor je eerste {{days}} dagen.",
+        "per": "voor {{days}} dagen",
+        "note": "Geen kaart nodig. Begint met je eerste 5 herhalingen in de app.",
+        "fine": "Voor de cash-challenges van €15 en €50 heb je betaald Premium nodig.",
+        "cta": "Download de app"
+      },
+      "monthly": {
+        "name": "Premium maandelijks",
+        "tagline": "Per maand. Altijd opzegbaar."
+      },
+      "yearly": {
+        "name": "Premium jaarlijks",
+        "tagline": "Een heel jaar Premium voor minder."
+      },
+      "bestValue": "Beste deal",
+      "perksH": "Bij elk Premium-abonnement",
+      "perks": {
+        "p1": "AI-coach: 10 berichten per dag, plus spraakberichten",
+        "p2": "2× punten bij elke workout",
+        "p3": "De cash-challenges van €15 en €50: 50 of 100 herhalingen per dag, 30 dagen lang",
+        "p4": "{{count}} loten in elke giveaway, +{{loyalty}} voor elke maand dat je traint",
+        "p5": "Fysieke beloningen van elke waarde, tot onze grootste beloning",
+        "p6": "Alle 140 begeleide workouts, onbeperkt workouts en plannen",
+        "p7": "1 bescherming per challenge, +1 die je kunt verdienen",
+        "p8": "Vroege toegang tot nieuwe functies"
+      },
+      "afterFree": "Na {{days}} dagen zonder Premium: {{n}} workout per week, gratis."
+    }
+  },
+  "founderV2": {
+    "pillars": {
+      "03": {
+        "body": "Wilskracht verdwijnt; standaarden blijven. Libo maakt van training een belofte met echt iets op het spel: een reeks die nooit terug naar nul gaat, en cash-challenges waarin afmaken echt geld waard is.",
+        "title": "Standaarden winnen van motivatie"
+      },
+      "04": {
+        "body": "Geen coaches of influencers die cursussen verkopen. Leden krijgen alles via hun lidmaatschap. Het product zijn de mensen die komen opdagen, dag na dag. De app houdt alleen de score bij en betaalt de bonnetjes uit."
+      },
+      "01": {
+        "body": "Het DNA van Libo is competitie en jezelf verbeteren: de beste versie van jezelf worden, in training en overal daarbuiten. Consistentie brengt je daar, en die houdt stand als er echt iets op het spel staat. Libo bouwt die inzet in je dagelijkse training."
+      },
+      "02": {
+        "title": "Gebouwd om af te maken",
+        "body": "Naast het veld bouwde Noah twee succesvolle bedrijven: het modelabel Mieuxnoir en het modeproductiebedrijf Manufactnow. Elk bedrijf vroeg hetzelfde als sport: elke dag komen opdagen, de standaard vasthouden, afmaken waar je aan begint. Dat is het patroon dat Libo beloont: consistentie die zich opstapelt."
+      }
+    },
+    "seo": {
+      "title": "Over Libo | Libo World · Training Club"
+    },
+    "vision": {
+      "desc": "Noahs visie is een club: een ecosysteem waarin komen opdagen zich opstapelt, met training, challenges, community en beloningen die elkaar versterken. We lanceren liever wat er komt dan dat we het aankondigen.",
+      "cardPre": "De app is hoofdstuk één. Wat daarna komt blijft binnen de club: ",
+      "cardAccent": "wat nooit verandert, is dat komen opdagen telt."
+    },
+    "joinCta": {
+      "body": "Cash-challenges openen op de lanceringsdag. Je 30 dagen beginnen zodra je meedoet. Founding Members zijn als eerste binnen.",
+      "ctaPrimary": "Word Founding Member →",
+      "ctaSecondary": "Bekijk het lidmaatschap"
+    }
+  },
+  "pressKit": {
+    "facts": {
+      "whatLabel": "Wat",
+      "whatValue": "Trainingsclub die in cash uitbetaalt",
+      "platformLabel": "Platform",
+      "platformValue": "iOS en Android",
+      "stageLabel": "Fase",
+      "stageValue": "Live in de App Store en op Google Play",
+      "pricingLabel": "Prijzen",
+      "pricingValue": "Gratis versie + €89.99/jaar",
+      "exercisesLabel": "Oefeningen",
+      "exercisesValue": "820+",
+      "workoutsLabel": "Workouts",
+      "workoutsValue": "140",
+      "payoutLabel": "Challenge-uitbetalingen",
+      "payoutValue": "€5-€50 / ronde",
+      "cohortLabel": "Challengegroepen",
+      "cohortValue": "Beperkt aantal plekken / 30 dagen"
+    },
+    "shots": {
+      "streak": "Reeks gestart",
+      "goal": "Reeksdoelen",
+      "calendar": "Reekskalender",
+      "rewards": "Cash-challenges",
+      "summary": "Workoutsamenvatting",
+      "share": "Delen in je story",
+      "h2": "Productbeelden.",
+      "note": "Echte schermopnames uit de app · PNG · geen mock-ups",
+      "home": "Home · workout van vandaag",
+      "run": "Challengedag 2"
+    },
+    "seo": {
+      "title": "Pers | Libo"
+    },
+    "hero": {
+      "badge": "Perskit",
+      "h1Line1": "Alles wat je",
+      "h1Line2": "nodig hebt",
+      "h1Line3": "om over Libo te schrijven.",
+      "subPre": "Logo's, screenshots, bio van de oprichter en de feiten, klaar voor gebruik. Voor interviews, beta-toegang of iets anders: "
+    },
+    "boilerplate": {
+      "title": "Over Libo",
+      "titleTag": "· boilerplate"
+    },
+    "founder": {
+      "title": "Noah F.",
+      "titleTag": "· oprichter",
+      "imgAlt": "Noah F., oprichter van Libo",
+      "bio": "Noah komt uit de Duitse topsport: jarenlang voetbal in de Regionalliga, met selecties voor het DFB Stützpunkt en de Westfalenauswahl met Bonner SC. Hij is ook de ontwerper achter het modelabel Mieuxnoir en oprichter van Manufactnow, een bedrijf voor modeproductie en advies. Zijn gok met Libo: echt iets op het spel werkt beter dan motivatie, dus zet de club echt geld op de consistentie van leden.",
+      "link": "Het hele verhaal van de oprichter →"
+    }
+  },
+  "affiliate": {
+    "ctaBtn": "Meld je aan voor het programma →",
+    "trustCommission": "Levenslange commissie",
+    "trustFollowers": "Min. aantal volgers",
+    "trustCookie": "Cookieperiode",
+    "seoTitle": "Creatorprogramma: verdien levenslang 25% | Libo",
+    "seoDescription": "Verwijs je publiek naar Libo en verdien 25% commissie op elke abonnementsbetaling die ze doen, zolang ze lid blijven.",
+    "contextBar": "Levenslang 25% commissie op elke betaling, niet alleen de eerste",
+    "contextBarShort": "Levenslang 25% commissie op elke betaling",
+    "headlineLine1": "Je publiek traint.",
+    "headlineLine2": "Jij verdient levenslang 25%.",
+    "subhead": "Verwijs je publiek naar de trainingsapp die je zelf gebruikt. 25% commissie op elke abonnementsbetaling die ze doen, zolang zij lid blijven en jij ook.",
+    "calcHeading": "Wat levert het op?",
+    "calcSub": "Maak van je toewijding een bron van inkomsten die zowel je inzet als je invloed beloont.",
+    "calcUsersLabel": "Betalende leden die je aanbrengt",
+    "calcEarningsLabel": "Geschatte jaarlijkse inkomsten",
+    "calcTooltip": "Geschat als 25% commissie op het jaarabonnement van €89.99. Echte inkomsten hangen af van het abonnement en hoe lang leden blijven.",
+    "howHeading": "Link → leden → uitbetaling.",
+    "step1Title": "Meld je aan",
+    "step1Body": "Train je, coach je, run je een gym of post je over fitness? Meld je aan in minder dan 2 minuten. Geen minimum aantal volgers.",
+    "step2Title": "Deel je link",
+    "step2Body": "Je unieke verwijslink, overal: bio, captions, beschrijvingen, nieuwsbrief.",
+    "step3Title": "Verdien elke maand",
+    "step3Body": "25% op elk nieuw abonnement en elke verlenging. Maandelijks uitbetaald.",
+    "faqHeading": "Nog vragen?",
+    "ctaHeadline": "Klaar om vanaf dag één te verdienen?",
+    "ctaSub": "Meld je nu aan en je link is live voor de lancering. Elke Founding Member die je aanbrengt telt vanaf de eerste betaling.",
+    "trustFollowersMobile": "Min. volgers",
+    "trustPayoutValue": "Maandelijks",
+    "trustPayout": "Uitbetalingen",
+    "calcCaption": "25% van €89.99/jaar per lid, elk jaar dat ze verlengen."
+  },
+  "affiliateApply": {
+    "errFirstName": "Voornaam is verplicht.",
+    "errLastName": "Achternaam is verplicht.",
+    "errEmail": "E-mailadres is verplicht.",
+    "errEmailFormat": "Vul een geldig e-mailadres in.",
+    "errEmailMatch": "De e-mailadressen komen niet overeen.",
+    "errMainChannel": "Voeg een link naar je belangrijkste kanaal toe.",
+    "errAudience": "Vertel ons hoe groot je publiek is.",
+    "errSubmit": "We konden je aanmelding niet versturen. Probeer het opnieuw, of mail ons direct op affiliates@liboworld.com.",
+    "seoTitle": "Meld je aan voor het Libo Creatorprogramma",
+    "seoDescription": "Meld je aan voor het Libo Creatorprogramma en verdien 25% commissie op elke abonnementsbetaling van je publiek.",
+    "contextBar": "Levenslang 25% commissie op elke betaling, niet alleen de eerste",
+    "contextBarShort": "Levenslang 25% commissie",
+    "back": "Terug naar het programma",
+    "headlineLine1": "Meld je aan voor het Libo",
+    "headlineLine2": "Creatorprogramma.",
+    "sub": "Vertel ons over je publiek. Als je past, nemen we binnen 5 werkdagen contact op.",
+    "sentTitle": "Aanmelding ontvangen ✓",
+    "sentBody": "We lezen elke aanmelding. Als je past, nemen we binnen 5 werkdagen contact op via het adres dat je hebt opgegeven.",
+    "hint": "Velden met een sterretje (*) zijn verplicht.",
+    "generalTitle": "Algemeen",
+    "firstName": "Voornaam",
+    "lastName": "Achternaam",
+    "email": "E-mail",
+    "emailConfirm": "Bevestig e-mail",
+    "companyTitle": "Bedrijf",
+    "companyName": "Naam bedrijf / persoon / website",
+    "audienceTitle": "Publiek",
+    "mainChannel": "Belangrijkste website / social media waarop je adverteert (link)",
+    "audienceSize": "Grootte van je publiek (optioneel)",
+    "audienceSizePlaceholder": "Elke grootte is prima. Laat leeg als je wilt",
+    "otherChannels": "Andere websites / social media (voeg alles toe)",
+    "termsBoxAria": "Voorwaarden van het creatorprogramma",
+    "submitting": "Versturen…",
+    "submit": "Aanmelden"
+  },
+  "consent": {
+    "aria": "Cookiekeuzes",
+    "title": "Jij beslist over cookies",
+    "intro": "Niets dat je volgt draait voordat jij het zegt. Kies waar je mee akkoord bent. Je kunt het altijd aanpassen.",
+    "necessaryLabel": "Noodzakelijk",
+    "necessaryAlways": "Altijd aan",
+    "necessaryBody": "Houdt de site werkend en onthoudt deze keuze. Geen tracking, niets gedeeld.",
+    "analyticsLabel": "Analyse",
+    "analyticsBody": "Google Analytics 4 (Google). Telt welke pagina's bezocht worden, ongeveer vanaf waar en op wat voor toestel, en plaatst daarvoor cookies.",
+    "marketingLabel": "Marketing",
+    "marketingBody": "Meta Pixel (Meta). Laat ons zien welke advertenties echt tot aanmeldingen leiden, plaatst cookies en deelt je bezoek met Meta.",
+    "reject": "Alles weigeren",
+    "accept": "Alles accepteren",
+    "manage": "Voorkeuren beheren",
+    "save": "Mijn keuzes opslaan",
+    "privacyLink": "Hoe we met je gegevens omgaan",
+    "note": "Er staat niets voor je aangevinkt. Verander altijd van gedachten via “Cookie-instellingen” in de footer."
+  },
+  "earnPages": {
+    "common": {
+      "free": "Free",
+      "premium": "Premium",
+      "elite": "Elite",
+      "points": "punten",
+      "ctaTitle": "Train en verdien.",
+      "ctaSub": "Gratis op iPhone en Android."
+    },
+    "nav": {
+      "earn": "Verdienen",
+      "howItWorks": "Zo werkt het",
+      "challenges": "Cash-challenges",
+      "giveaway": "Giveaway",
+      "rewards": "Beloningen",
+      "features": "Functies",
+      "exercises": "Oefeningen",
+      "membership": "Lidmaatschap",
+      "faq": "FAQ",
+      "earnMenu": "Menu verdienen",
+      "allFeatures": "Alle functies",
+      "blueprint": "The 12-Month Blueprint",
+      "creatorProgram": "Creatorprogramma"
+    },
+    "premiumStrip": {
+      "title": "Premium verdient 2× punten",
+      "text": "En ze blijven 90 dagen geldig in plaats van 30."
+    },
+    "next": {
+      "heading": "Meer manieren om te verdienen",
+      "cta": "Meer bekijken",
+      "earn": {
+        "title": "Libo Points",
+        "text": "Wat elke workout oplevert."
+      },
+      "challenges": {
+        "title": "Cash-challenges",
+        "text": "30 dagen dagelijkse herhalingen, echt geld als je het afmaakt."
+      },
+      "giveaway": {
+        "title": "Giveaway",
+        "text": "Elke maand één grote prijs. Premium-leden doen automatisch mee."
+      },
+      "rewards": {
+        "title": "Beloningenshop",
+        "text": "Wissel punten in voor cadeaukaarten of cash."
+      }
+    },
+    "earn": {
+      "seo": {
+        "title": "Libo Points: train, verdien, geef uit | Libo",
+        "description": "Elke workout levert Libo Points op. Wissel ze in voor cadeaukaarten en cash in de beloningenshop. Premium verdient 2×."
+      },
+      "eyebrow": "Libo Points",
+      "title1": "Train. Verdien.",
+      "title2": "Geef uit.",
+      "sub": "Elke workout levert punten op. Wissel ze in voor cadeaukaarten en cash.",
+      "ctaRewards": "Bekijk de beloningen",
+      "steps": {
+        "heading": "Zo werkt het",
+        "s1": {
+          "title": "Train",
+          "text": "Rond een workout af in de app."
+        },
+        "s2": {
+          "title": "Verdien",
+          "text": "De punten staan meteen op je saldo."
+        },
+        "s3": {
+          "title": "Geef uit",
+          "text": "Wissel ze in voor cadeaukaarten of cash."
+        }
+      },
+      "table": {
+        "heading": "Wat je verdient",
+        "toggleLabel": "Toon punten voor",
+        "fine": "Basiswaarden. Heel korte of heel makkelijke workouts leveren minder op.",
+        "screenAlt": "Geschiedenis van Libo Points in de app"
+      },
+      "actions": {
+        "workout": "Rond een workout af",
+        "challengeDay": "Dag van een cash-challenge",
+        "achievement": "Ontgrendel een prestatie",
+        "friend": "Een vriend die je uitnodigt traint",
+        "streak": "Mijlpalen in je reeks"
+      },
+      "streakDays_one": "{{count}} dag",
+      "streakDays_other": "{{count}} dagen",
+      "expiry": "Punten vervallen pas na {{months}} maanden zonder workout",
+      "rules": "Regels beloningen"
+    },
+    "rewards": {
+      "seo": {
+        "title": "Beloningenshop: cadeaukaarten en cash voor je workouts | Libo",
+        "description": "Wissel Libo Points in voor cadeaukaarten of cash van €5, €10 of €20. Geen loting, geen geluk: een vaste prijs in punten."
+      },
+      "eyebrow": "Beloningenshop",
+      "title1": "Jouw punten.",
+      "title2": "Echte beloningen.",
+      "sub": "Wissel Libo Points in voor cadeaukaarten of cash. Een vaste prijs, geen loting.",
+      "ctaEarn": "Zo verdien je punten",
+      "challengeLink": "Kom je voor de cash-challenge van 30 dagen?",
+      "gift": {
+        "heading": "Cadeaukaarten",
+        "lead": "Je kiest het merk als je inwisselt.",
+        "alt": "Cadeaukaart van €{{value}}"
+      },
+      "cash": {
+        "heading": "Cash",
+        "lead": "Uitbetaald via PayPal, Revolut, Wise of je bank.",
+        "alt": "€{{value}} cash"
+      },
+      "items": {
+        "heading": "Grote beloningen",
+        "cash": "Of in plaats daarvan €{{cash}} cash",
+        "trademark": "iPhone is een handelsmerk van Apple Inc. Libo is niet verbonden aan Apple."
+      },
+      "steps": {
+        "heading": "Zo wissel je in",
+        "s1": {
+          "title": "Verdien",
+          "text": "Train en verzamel Libo Points."
+        },
+        "s2": {
+          "title": "Kies",
+          "text": "Kies een kaart in de Beloningen-tab van de app."
+        },
+        "s3": {
+          "title": "Ontvang",
+          "text": "Je code of cash komt binnen {{days}} dagen binnen."
+        }
+      },
+      "premiumText": "Premium verdient 2× punten en ontgrendelt de kaart van €20.",
+      "rules": "Regels beloningen"
+    },
+    "giveaway": {
+      "seo": {
+        "title": "Win een {{prize}}: de giveaway van Libo | Libo",
+        "description": "Premium-leden doen automatisch mee. Train één keer tijdens de ronde om je loten te activeren. Win een {{prize}}."
+      },
+      "eyebrow": "Giveaway · Ronde {{n}}",
+      "eyebrowNone": "Giveaway",
+      "title1": "Win een",
+      "titleNone": "Binnenkort de volgende giveaway.",
+      "sub": "Premium-leden doen automatisch mee. Train één keer tijdens de ronde om je loten te activeren.",
+      "status": {
+        "open": "Nu open · sluit {{closes}}, 23:59 Berlijn",
+        "upcoming": "Opent {{opens}} · sluit {{closes}}",
+        "closed": "Gesloten op {{closes}}"
+      },
+      "cash": "Liever cash? Neem €{{cash}} in plaats van de {{prize}}.",
+      "steps": {
+        "heading": "Zo doe je mee",
+        "s1": {
+          "title": "Train één keer",
+          "text": "Eén workout tijdens de ronde activeert je loten."
+        },
+        "s2": {
+          "title": "Je doet mee",
+          "text": "Geen formulier. Met Premium worden je loten voor je toegevoegd."
+        },
+        "s3": {
+          "title": "Trekking",
+          "text": "De winnaar wordt getrokken als de ronde sluit."
+        }
+      },
+      "entries": {
+        "heading": "Je loten",
+        "lead": "Elke maand op rij dat je traint, komt er hetzelfde aantal bij.",
+        "caption": "Loten per ronde, per abonnement en aantal maanden op rij getraind",
+        "months": "Maanden op rij",
+        "firstRound": "Eerste ronde",
+        "monthsInRow_one": "{{count}} maand",
+        "monthsInRow_other": "{{count}} maanden"
+      },
+      "screenAlt": "De giveaway in de app",
+      "premiumText": "Premium krijgt elke ronde 3 loten, plus 3 voor elke maand op rij dat je traint.",
+      "rules": "Officiële regels van de giveaway",
+      "countdown": {
+        "opensIn": "Opent over",
+        "closesIn": "Sluit over"
+      },
+      "chip": {
+        "open": "Nu open",
+        "upcoming": "Opent {{date}}",
+        "closed": "Gesloten"
+      },
+      "timeline": {
+        "draw": "Getrokken bij sluiting",
+        "announced": "Winnaar bekend op {{date}}"
+      },
+      "trust": {
+        "label": "Hoe de giveaway verloopt",
+        "random": "Willekeurig getrokken door een computer",
+        "promoter": "Georganiseerd door Noah Fofana, handelend als Libo World, Andernach",
+        "post": "Gratis meedoen per post",
+        "noCancel": "Nooit geannuleerd bij weinig deelnemers",
+        "link": "Lees de regels"
+      },
+      "prize": {
+        "eyebrow": "De prijs",
+        "cash": "Of in plaats daarvan €{{cash}} cash, als de winnaar dat liever heeft.",
+        "rules": "Regels"
+      },
+      "next": {
+        "eyebrow": "Hierna",
+        "meta": "Opent {{opens}}"
+      }
+    },
+    "features": {
+      "seo": {
+        "title": "Functies: workouts, plannen, coach en 820+ oefeningen | Libo",
+        "description": "De workout van vandaag voor je gekozen, 820+ oefeningen, workouts voor gym en thuis, cardio, stretchen en herstel, plannen die je kunt aanpassen en een coach die je training kent."
+      },
+      "eyebrow": "De app",
+      "title1": "Alles wat je nodig hebt",
+      "title2": "om te trainen.",
+      "sub": "Workouts voor je gekozen, 820+ oefeningen en een coach die je training kent. Gym, thuis, cardio, stretchen en herstel.",
+      "items": {
+        "today": {
+          "title": "De workout van vandaag, gekozen",
+          "text": "Open de app en de sessie van vandaag staat klaar.",
+          "alt": "Homescherm met de workout van vandaag"
+        },
+        "library": {
+          "title": "820+ oefeningen",
+          "text": "Bijna elke beweging op video, per spier, stijl en plek. Gym, thuis of buiten.",
+          "alt": "Ontdekken-scherm met spiergroepen",
+          "link": "Bekijk de bibliotheek"
+        },
+        "player": {
+          "title": "Volg mee, log elke set",
+          "text": "Video, sets, herhalingen en gewicht op één plek, met je vorige en beste resultaat erbij.",
+          "alt": "Workoutspeler die sets logt"
+        },
+        "coach": {
+          "title": "Vraag het je coach",
+          "text": "Vragen over je training, beantwoord met je eigen data. Typ of praat.",
+          "alt": "Coachchat die een vraag beantwoordt"
+        },
+        "generator": {
+          "title": "Gemaakt voor jou",
+          "text": "Kies je doel, tijd en materiaal. Krijg in een paar seconden een workout of een volledig plan.",
+          "alt": "Workoutgenerator",
+          "link": "Bekijk de workouts"
+        },
+        "editor": {
+          "title": "Maak het van jou",
+          "text": "Verplaats, wissel, voeg toe of haal weg. Pas sets, herhalingen en rust aan. Warming-up en cooling-down inbegrepen.",
+          "alt": "Plan-editor"
+        },
+        "earn": {
+          "title": "Train en verdien",
+          "text": "Workouts leveren punten op, punten kopen beloningen, en de cash-challenge betaalt uit.",
+          "alt": "Beloningen-tab",
+          "link": "Zo werken punten"
+        },
+        "plan": {
+          "title": "Volg een plan",
+          "text": "Plannen van meerdere weken voor spieren, vetverlies of mobiliteit. Elke sessie uitgestippeld, week na week.",
+          "alt": "Een actief plan in de app",
+          "link": "Vind je plan"
+        },
+        "phases": {
+          "title": "Warming-up en cooling-down, jij kiest",
+          "text": "Elke workout heeft een warming-up en een cooling-down. Houd ze, zet er een uit voordat je begint, of sla warming-ups standaard over.",
+          "alt": "Een plansessie met de warming-up aan"
+        }
+      },
+      "extras": {
+        "heading": "Ook in de app",
+        "offline": {
+          "title": "Offline",
+          "text": "Sla een plan op en train zonder bereik."
+        },
+        "languages": {
+          "title": "15 talen",
+          "text": "Gesproken aanwijzingen in 15 talen, van Engels en Spaans tot Chinees en Hindi."
+        },
+        "notes": {
+          "title": "Instelnotities",
+          "text": "Hoe je elke oefening opzet."
+        },
+        "equipment": {
+          "title": "Elk materiaal",
+          "text": "Lichaamsgewicht, dumbbells of een volledige gym."
+        },
+        "streak": {
+          "title": "Reeksbescherming",
+          "text": "Een gemiste dag wordt opgevangen. Je reeks gaat nooit terug naar nul."
+        },
+        "settings": {
+          "title": "Instellingen die blijven",
+          "text": "Warming-ups standaard overslaan, eenheden, gesproken aanwijzingen en meer."
+        }
+      },
+      "premiumText": "Premium ontgrendelt de volledige bibliotheek en verdient 2× punten.",
+      "ctaSub": "Gratis te downloaden. Geen kaart nodig.",
+      "formats": {
+        "heading": "Train op jouw manier",
+        "sub": "Gym of thuis, zwaar of licht. Kies de vorm, Libo doet de rest.",
+        "link": "Bekijk workouts",
+        "app": "In de app",
+        "gym": {
+          "title": "Gym",
+          "text": "Machines, kabels en vrije gewichten."
+        },
+        "home": {
+          "title": "Thuis",
+          "text": "Lichaamsgewicht of een paar dumbbells."
+        },
+        "cardio": {
+          "title": "Cardio en HIIT",
+          "text": "Fiets, roeier of helemaal geen materiaal."
+        },
+        "stretching": {
+          "title": "Stretchen en herstel",
+          "text": "Mobiliteit, cooling-downs en rustige dagen."
+        },
+        "routines": {
+          "title": "Ochtend en avond",
+          "text": "Korte routines om wakker te worden of tot rust te komen."
+        },
+        "programs": {
+          "title": "Programma's van 30 dagen",
+          "text": "Hele lichaam, core, je eerste pull-up. Dag na dag."
+        }
+      },
+      "moreHeading": "Meer van Libo"
+    },
+    "faq": {
+      "seo": {
+        "title": "FAQ: punten, cash-challenges, giveaway en lidmaatschap | Libo",
+        "description": "Antwoorden over Libo Points, cash-challenges, de maandelijkse giveaway, het lidmaatschap en de app."
+      },
+      "eyebrow": "FAQ",
+      "title": "Vragen, beantwoord.",
+      "tabsLabel": "Onderwerpen",
+      "tabs": {
+        "points": "Punten",
+        "challenges": "Challenges",
+        "giveaway": "Giveaway",
+        "membership": "Lidmaatschap",
+        "app": "De app"
+      },
+      "rulesLinks": {
+        "rewardsRules": "Regels beloningen",
+        "challengeRules": "Regels cash-challenges",
+        "giveawayRules": "Officiële regels van de giveaway"
+      },
+      "contact": "Kom je er nog niet uit? Schrijf ons op",
+      "qPointsWhat": "Wat zijn Libo Points?",
+      "aPointsWhat": "Punten die je verdient door te trainen in de app. Je wisselt ze in de beloningenshop in voor cadeaukaarten of cash.",
+      "qPointsEarn": "Hoe verdien ik punten?",
+      "aPointsEarn": "Rond een workout af, haal een mijlpaal in je reeks, maak een dag van een cash-challenge af, ontgrendel een prestatie of nodig een vriend uit die traint. Premium verdient 2×.",
+      "qPointsExpire": "Vervallen punten?",
+      "aPointsExpire": "Alleen als je stopt met trainen. Je punten vervallen pas na 6 maanden zonder workout, bij elk abonnement. Eén workout zet de 6 maanden opnieuw in gang en je houdt al je punten. Ontvang je onze e-mails, dan waarschuwen we je 2 weken van tevoren, en de app toont de datum in de laatste 2 weken.",
+      "qPointsSpend": "Waar kan ik ze aan uitgeven?",
+      "aPointsSpend": "Cadeaukaarten en cash vanaf €5 (5,000 punten). De kaart van €20 en fysieke beloningen zijn voor Premium-leden.",
+      "qPointsBuy": "Kan ik punten kopen?",
+      "aPointsBuy": "Nee. Punten komen alleen van trainen.",
+      "qChallengeMiss": "Wat als ik een dag mis?",
+      "aChallengeMiss": "Een bescherming vangt één gemiste dag op. Premium krijgt er één per challenge, en iedereen die 60 van de laatste 90 dagen trainde verdient er nog één. Mis je een dag zonder bescherming, dan eindigt de run.",
+      "qChallengePaid": "Hoe word ik betaald?",
+      "aChallengePaid": "Als je klaar bent, claim je je cash in de app en kies je PayPal, Revolut, Wise of een bankoverschrijving.",
+      "qGiveawayEnter": "Hoe doe ik mee aan de giveaway?",
+      "aGiveawayEnter": "Met Premium hoef je niets te doen: je doet automatisch mee, en één workout tijdens de ronde activeert je loten. Iedereen die in aanmerking komt kan ook gratis meedoen per post.",
+      "qGiveawayPay": "Moet ik betalen om mee te doen?",
+      "aGiveawayPay": "Je hoeft niets te kopen: iedereen die in aanmerking komt kan gratis meedoen per post. In de app krijgen Premium-leden 3 loten, plus hetzelfde aantal voor elke maand op rij dat ze getraind hebben.",
+      "qGiveawayWho": "Wie kan meedoen?",
+      "aGiveawayWho": "Leden van 16 jaar of ouder. Winnaars van 16 of 17 worden betaald via een ouder of voogd. Sommige landen zijn uitgesloten: zie de regels.",
+      "qGiveawayCash": "Kan ik cash nemen in plaats van de prijs?",
+      "aGiveawayCash": "Ja. Elke prijs heeft een cash-alternatief van 80% van de prijs.",
+      "qCancel": "Kan ik Premium opzeggen?",
+      "aCancel": "Ja, altijd, in je abonnementsinstellingen van de App Store of Google Play. Premium loopt door tot het einde van de periode waarvoor je betaald hebt.",
+      "qChallengeHow": "Hoe werken cash-challenges?",
+      "aChallengeHow": "Doe mee aan een challenge van 30 dagen, film elke dag je herhalingen zodat de app ze kan verifiëren, en word in cash betaald als je het afmaakt. €5 is gratis om mee te doen; de challenges van €15 en €50 zijn voor Premium-leden."
+    },
+    "footer": {
+      "trainTitle": "Trainen"
+    },
+    "big": {
+      "earn": "punten per workout",
+      "rewards": "punten = €{{value}} als cadeaukaart of cash",
+      "giveaway": "loten per ronde, Premium na 12 maanden",
+      "features": "oefeningen in de bibliotheek"
+    },
+    "navDesc": {
+      "features": "Alles in de app, scherm voor scherm.",
+      "blueprint": "Noahs gratis plan: 69 → 77 kg, in de app.",
+      "creator": "Maak Libo-video's, verdien levenslang 25%."
+    }
+  },
+  "homeEarn": {
+    "eyebrow": "Train en verdien",
+    "h2a": "Je training",
+    "h2b": "levert je wat op.",
+    "sub": "Libo is meer dan een trainingsapp. Elke workout levert punten op voor cadeaukaarten en cash, met Premium doe je mee aan de maandelijkse giveaway, en de cash-challenges betalen echt geld.",
+    "points": {
+      "title": "Punten",
+      "text": "+{{n}} punten voor elke workout die je afrondt. Premium verdient 2×.",
+      "link": "Zo werken punten"
+    },
+    "rewards": {
+      "title": "Beloningenshop",
+      "text": "Wissel punten in voor cadeaukaarten en cash, vanaf {{pts}} punten.",
+      "link": "Bekijk de shop"
+    },
+    "giveaway": {
+      "title": "Giveaway",
+      "text": "Deze ronde: {{prize}}. Met Premium train je één keer en je doet mee.",
+      "textNone": "Elke maand één grote giveaway. Met Premium train je één keer en je doet mee.",
+      "link": "Bekijk de giveaway"
+    },
+    "challenges": {
+      "title": "Cash-challenges",
+      "text": "Houd 30 dagen op rij vol en word betaald tot €{{max}}.",
+      "link": "Kies een challenge"
+    },
+    "stats": {
+      "exercises": "{{n}} oefeningen",
+      "l1": "Oefeningen in de bibliotheek",
+      "l2": "Begeleide workouts",
+      "l3": "Hoogste uitbetaling, 30 dagen op rij",
+      "l4": "Punten per workout"
+    }
+  },
+  "findPlan": {
+    "seo": {
+      "title": "Vind je plan | Libo",
+      "description": "Zes korte vragen. Zie het trainingsplan dat de Libo-app voor je bouwt, voor gym of thuis, en gratis workouts waarmee je vandaag kunt beginnen."
+    },
+    "intro": {
+      "eyebrow": "Vind je plan",
+      "title1": "Vind een plan",
+      "title2": "gemaakt voor jou.",
+      "sub": "Zes korte vragen. Zie het plan dat de Libo-app voor je bouwt, plus gratis workouts die erbij passen.",
+      "start": "Vind je plan",
+      "note": "Ongeveer een minuut. Er wordt niets opgeslagen."
+    },
+    "progress": "Vraag {{n}} van {{total}}",
+    "back": "Terug",
+    "result": {
+      "eyebrow": "Je plan",
+      "days": "{{count}} dagen per week",
+      "weeks": "{{count}} weken",
+      "split": {
+        "full_body": "Full body",
+        "upper_lower": "Boven / onder",
+        "push_pull_legs": "Push / pull / legs"
+      },
+      "level": {
+        "beginner": "Niveau beginner",
+        "intermediate": "Niveau gemiddeld",
+        "advanced": "Niveau gevorderd"
+      },
+      "ramped": "Begint met {{count}} dagen per week, passend bij hoe je de laatste tijd getraind hebt.",
+      "phases": "Warming-up en cooling-down in elke sessie. Zet ze uit wanneer je wilt.",
+      "appTitle": "Krijg het volledige plan in de app",
+      "appText": "De Libo-app stelt dezelfde vragen en zet elke sessie van je plan voor je klaar, week na week. Gratis te downloaden.",
+      "restart": "Opnieuw beginnen",
+      "qrCaption": "Scan met de camera van je telefoon om de app te downloaden.",
+      "qrAlt": "QR-code om de Libo-app te downloaden"
+    },
+    "questions": {
+      "goal": {
+        "section": "Wat het belangrijkst is",
+        "title": "Je belangrijkste doel",
+        "options": {
+          "lose_weight": {
+            "label": "Afvallen",
+            "sub": "Vet verbranden en slanker worden"
+          },
+          "build_muscle": {
+            "label": "Spieren opbouwen",
+            "sub": "Sterker en groter worden"
+          },
+          "improve_mobility": {
+            "label": "Mobiliteit verbeteren",
+            "sub": "Beter bewegen, beter voelen"
+          },
+          "stay_active": {
+            "label": "Actief blijven",
+            "sub": "Een gezonde leefstijl volhouden"
+          },
+          "reduce_stress": {
+            "label": "Minder stress",
+            "sub": "Mentale en fysieke balans"
+          }
+        }
+      },
+      "equipment": {
+        "section": "Zodat elke beweging past",
+        "title": "Waarmee je traint",
+        "subtitle": "Kies het meeste dat je kunt gebruiken. Dat bepaalt welke oefeningen in je plan komen.",
+        "options": {
+          "bodyweight": {
+            "label": "Alleen lichaamsgewicht",
+            "sub": "Geen materiaal nodig"
+          },
+          "resistance_bands": {
+            "label": "Weerstandsbanden",
+            "sub": "Banden thuis of onderweg"
+          },
+          "dumbbells": {
+            "label": "Dumbbells",
+            "sub": "Dumbbells, een barbell of een optrekstang"
+          },
+          "full_gym": {
+            "label": "Volledige gym",
+            "sub": "Machines, kabels en vrije gewichten"
+          }
+        }
+      },
+      "experience": {
+        "section": "Zodat we het niveau bepalen",
+        "title": "Je ervaring",
+        "options": {
+          "beginner": {
+            "label": "Beginner",
+            "sub": "Nieuw met trainen"
+          },
+          "intermediate": {
+            "label": "Gemiddeld",
+            "sub": "1-2 jaar training"
+          },
+          "advanced": {
+            "label": "Gevorderd",
+            "sub": "3+ jaar consequent trainen"
+          }
+        }
+      },
+      "recentTraining": {
+        "section": "Waar je vandaan komt",
+        "title": "Train je de laatste tijd?",
+        "subtitle": "De afgelopen 3 maanden, eerlijk. Dat bepaalt hoe snel we opbouwen.",
+        "options": {
+          "regular": {
+            "label": "Ik train regelmatig",
+            "sub": "3+ sessies in de meeste weken"
+          },
+          "onAndOff": {
+            "label": "Af en aan",
+            "sub": "Sommige weken wel, sommige niets"
+          },
+          "comingBack": {
+            "label": "Ik kom terug",
+            "sub": "Pauze gehad (maanden of langer)"
+          },
+          "startingFresh": {
+            "label": "Ik begin opnieuw",
+            "sub": "Eerste echte trainingsblok"
+          }
+        }
+      },
+      "days": {
+        "section": "Je inzet",
+        "title": "Dagen per week",
+        "options": {
+          "2": {
+            "label": "2 dagen",
+            "sub": "Licht en vol te houden"
+          },
+          "3": {
+            "label": "3 dagen",
+            "sub": "Top voor de meeste doelen"
+          },
+          "4": {
+            "label": "4 dagen",
+            "sub": "Stevige inzet"
+          },
+          "5": {
+            "label": "5 dagen",
+            "sub": "Grote toewijding"
+          },
+          "6": {
+            "label": "6+ dagen",
+            "sub": "Atleetmodus"
+          }
+        }
+      },
+      "minutes": {
+        "section": "Je inzet",
+        "title": "Duur van een sessie",
+        "options": {
+          "20": {
+            "label": "15-20 min",
+            "sub": "Snel en efficiënt"
+          },
+          "45": {
+            "label": "30-45 min",
+            "sub": "Gebalanceerde sessies"
+          },
+          "60": {
+            "label": "45-60 min",
+            "sub": "Volledige workouts"
+          },
+          "75": {
+            "label": "60+ min",
+            "sub": "Diepe trainingssessies"
+          }
+        }
+      }
+    },
+    "theme": {
+      "lose_weight": {
+        "name": "LEAN BURN",
+        "blurb": "Kracht plus conditie om spieren te behouden terwijl het vet eraf gaat."
+      },
+      "build_muscle": {
+        "name": "MASS BUILDER",
+        "blurb": "Progressieve overload voor meer massa en pure kracht."
+      },
+      "improve_mobility": {
+        "name": "MOVE FREELY",
+        "blurb": "Mobiliteit en controle, zodat je elke dag beter beweegt."
+      },
+      "stay_active": {
+        "name": "STAY STRONG",
+        "blurb": "Gebalanceerde sessies die je consistent en vol energie houden."
+      },
+      "reduce_stress": {
+        "name": "CALM & STRONG",
+        "blurb": "Bewust bewegen om spanning los te laten en te resetten."
+      }
+    }
+  },
+  "giveawayBar": {
+    "open": {
+      "full": "{{prize}}-giveaway is live: Premium-leden doen automatisch mee, eindigt {{date}}",
+      "short": "{{prize}}-giveaway is live →"
+    },
+    "upcoming": {
+      "full": "Volgende giveaway: {{prize}}, opent {{date}}. Premium-leden doen automatisch mee",
+      "short": "Volgende giveaway: {{prize}} →"
+    }
+  },
+  "homeAd": {
+    "label": "Libo: Train en verdien, de reclame",
+    "soundOn": "Geluid aan",
+    "soundOff": "Geluid uit"
+  },
+  "halfPrice": {
+    "eyebrow": "Voordat je gaat",
+    "title1": "Train en verdien voor",
+    "titleHot": "de halve prijs",
+    "badgeTop": "50% korting",
+    "badgeBottom": "3 maanden",
+    "body": "Je training levert wat op. Met Premium krijg je:",
+    "label": "E-mailadres",
+    "placeholder": "jij@email.com",
+    "cta": "Pak mijn aanbod",
+    "sending": "Verzenden",
+    "price": "€8.99 per maand voor 3 maanden, daarna €17.99 per maand. Altijd opzegbaar. Voor nieuwe Premium-leden.",
+    "privacy": "Privacybeleid",
+    "close": "Sluiten",
+    "photoAlt": "Noah van Libo spant zijn spieren met aan elke arm iemand die hangt, op straat in Porto",
+    "sentTitle": "Check je e-mail",
+    "sentBody": "We hebben een link gestuurd naar {{email}}. Tik op de knop erin om je 50% korting te krijgen.",
+    "sentHint": "Niets ontvangen? Kijk in je spammap.",
+    "errEmail": "Dat e-mailadres klopt niet helemaal. Controleer het en probeer het opnieuw.",
+    "errLimited": "We hebben je al een e-mail gestuurd. Check je inbox, of probeer het over een paar minuten opnieuw.",
+    "errServer": "Dat lukte niet. Probeer het opnieuw.",
+    "page": {
+      "loading": "Je e-mailadres wordt bevestigd",
+      "okEyebrow": "E-mailadres bevestigd",
+      "okTitle": "Je 50% korting staat klaar",
+      "step1": "Download Libo",
+      "step2": "Maak je account aan met hetzelfde e-mailadres",
+      "step3": "Tik op \"50% korting voor 3 maanden\" in de Libo-tab",
+      "badTitle": "Deze link werkt niet",
+      "badBody": "Hij is misschien onvolledig of oud. Vraag een nieuwe aan en gebruik de nieuwste e-mail.",
+      "errTitle": "Er ging iets mis",
+      "errBody": "We konden je e-mailadres nu niet bevestigen.",
+      "retry": "Opnieuw proberen",
+      "again": "Nieuwe link aanvragen",
+      "qr": "Scan met de camera van je telefoon"
+    },
+    "perk1": "2× punten bij elke workout, voor cadeaukaarten, cash of Libo kleding",
+    "perk2": "€15 cash als je de Premium-challenge van 30 dagen afmaakt",
+    "perk3": "3 loten in elke giveaway",
+    "rules": "Bekijk de regels"
+  },
+  "blueprintApp": {
+    "eyebrow": "Gratis in de Libo-app",
+    "title": "Krijg je gratis 12-Month Blueprint",
+    "body": "Hoe Noah een jaar lang trainde en at, 69 → 77 kg, op papier gezet. Het is gratis in de app: download Libo en open het via Home.",
+    "qrAlt": "QR-code om de Libo-app te downloaden",
+    "qrCaption": "Scan met de camera van je telefoon",
+    "close": "Sluiten",
+    "before": "2023 · 69 kg",
+    "after": "Mei 2024 · na 7 maanden",
+    "beforeAlt": "Noah in 2023 met 69 kg",
+    "afterAlt": "Noah in mei 2024, na zeven maanden"
+  },
+  "blueprintVideos": {
+    "h2": "Bekijk het verhaal",
+    "sub": "Noah vertelt over het jaar op YouTube.",
+    "long": "Het hele verhaal",
+    "longMeta": "12 min · Bekijk op YouTube →",
+    "shortMeta": "Bekijk op YouTube →",
+    "short1": "Zeven jaar op 69 kg",
+    "short2": "Blijf altijd in beweging",
+    "short3": "De havermout die ik elke dag at",
+    "short4": "Wat ik verkeerd deed met zware sets",
+    "soon": "Op YouTube op 3 dec"
+  },
+  "shop": {
+    "seo": {
+      "title": "Libo Essentials | Shop",
+      "description": "Dagelijkse trainingskleding van Libo. Betaal met je kaart, met je Libo Points of met allebei."
+    },
+    "eyebrow": "Libo Essentials",
+    "title1": "Train erin.",
+    "title2": "Betaal met punten.",
+    "sub": "Onze eerste drop met trainingskleding voor elke dag. Betaal met je kaart, met je Libo Points of met allebei.",
+    "rate": "{{points}} Libo Points = {{eur}}",
+    "comingSoon": {
+      "title": "De eerste drop komt eraan",
+      "sub": "We schieten nu de foto's. Blijf trainen: je punten staan er klaar voor."
+    },
+    "loadError": "De shop kon niet laden. Probeer het zo opnieuw.",
+    "orPoints": "of {{points}} ptn",
+    "soldOut": "Uitverkocht",
+    "bag": "Tas",
+    "bagCount": "Tas ({{count}})",
+    "product": {
+      "colour": "Kleur",
+      "size": "Maat",
+      "pickSize": "Kies een maat",
+      "add": "In je tas",
+      "added": "Toegevoegd aan je tas",
+      "viewBag": "Naar je tas",
+      "memberPrice": "Ledenprijs",
+      "memberPriceNote": "Betaal met je Libo Points: {{points}} punten = {{eur}}. Betaal alles in punten, of combineer met je kaart.",
+      "notFound": "Dit product is niet beschikbaar.",
+      "back": "Alle essentials"
+    },
+    "checkout": {
+      "title": "Je tas",
+      "empty": "Je tas is leeg.",
+      "continue": "Verder winkelen",
+      "remove": "Verwijderen",
+      "less": "Eén minder",
+      "more": "Eén meer",
+      "signinTitle": "Log in met je Libo-account",
+      "signinSub": "Je Libo Points staan op je account. We mailen je een code van 6 cijfers.",
+      "email": "E-mail",
+      "sendCode": "Code versturen",
+      "code": "Code van 6 cijfers",
+      "verify": "Inloggen",
+      "noAccount": "We konden geen code versturen. Controleer het e-mailadres, of meld je eerst aan in de Libo-app.",
+      "badCode": "Die code werkte niet. Controleer hem of vraag een nieuwe aan.",
+      "signedInAs": "Ingelogd als {{email}}",
+      "signOut": "Uitloggen",
+      "changeEmail": "Ander e-mailadres gebruiken",
+      "addressTitle": "Bezorgadres",
+      "name": "Volledige naam",
+      "line1": "Straat en huisnummer",
+      "line2": "Appartement, verdieping (optioneel)",
+      "postcode": "Postcode",
+      "city": "Plaats",
+      "country": "Land",
+      "pointsTitle": "Gebruik je Libo Points",
+      "balance": "Je hebt {{points}} punten",
+      "noPoints": "Je hebt nog geen punten om te gebruiken. Train in de app om ze te verdienen.",
+      "pointsWorth": "{{points}} punten = {{eur}}",
+      "usePoints": "Te gebruiken punten",
+      "subtotal": "Subtotaal",
+      "shipping": "Verzending",
+      "free": "Gratis",
+      "pointsLine": "Libo Points ({{points}})",
+      "toPay": "Te betalen met kaart",
+      "total": "Totaal",
+      "placeOrder": "Bestellen en betalen",
+      "payTitle": "Betaling",
+      "pay": "Betaal {{eur}}",
+      "changeOrder": "Bestelling wijzigen",
+      "cardClosed": "Betalen met kaart kan binnenkort. Nu kun je bestellen als je punten de hele bestelling dekken.",
+      "gbCard": "We kunnen alleen naar het VK verzenden als je punten de hele bestelling dekken.",
+      "paymentFailed": "De betaling is niet gelukt. Probeer het opnieuw of gebruik een andere kaart.",
+      "errors": {
+        "out_of_stock": "Iets in je tas is net uitverkocht.",
+        "insufficient_points": "Je hebt niet zoveel punten.",
+        "invalid_address": "Controleer het bezorgadres.",
+        "ship_country": "We kunnen deze bestelling niet naar dat land verzenden.",
+        "card_amount_too_small": "Het deel met kaart moet minstens 0.50 euro zijn. Gebruik een paar punten minder of meer.",
+        "card_checkout_closed": "Betalen met kaart kan binnenkort. Nu kun je bestellen als je punten de hele bestelling dekken.",
+        "not_authenticated": "Je sessie is verlopen. Log opnieuw in.",
+        "not_available": "Iets in je tas kan nu niet besteld worden. Laad de pagina opnieuw om je tas bij te werken.",
+        "generic": "Er ging iets mis en er is niets afgeschreven. Probeer het opnieuw."
+      },
+      "successTitle": "Bestelling geplaatst",
+      "successSub": "We mailen je nu een bevestiging, en het trackingnummer zodra het verzonden is.",
+      "successCta": "Terug naar de shop"
+    },
+    "preview": {
+      "soon": "Binnenkort"
+    },
+    "orders": {
+      "link": "Mijn bestellingen",
+      "title": "Mijn bestellingen",
+      "loadError": "Je bestellingen konden niet laden. Probeer het zo opnieuw.",
+      "empty": "Je hebt nog niets besteld.",
+      "ordered": "Besteld",
+      "shipped": "Verzonden",
+      "delivered": "Bezorgd",
+      "paidPoints": "{{points}} punten",
+      "paidCard": "{{eur}} met kaart",
+      "number": "Bestelling {{id}}",
+      "oneSize": "One size",
+      "refunded": "Terugbetaald. Je punten staan weer op je account; een deel met kaart komt binnen een paar dagen terug op je kaart.",
+      "pendingPayment": "Wacht op je betaling.",
+      "track": "Pakket volgen"
+    }
+  },
+  "whatsappPage": {
+    "eyebrow": "WhatsApp-kanaal",
+    "headline": "Volg het Libo-kanaal",
+    "reason1": "Nieuwe cash-challenges, eerder dan wie dan ook",
+    "reason2": "Giveaways en drops van beloningen",
+    "reason3": "Korte updates, geen spam, altijd te verlaten",
+    "cta": "Volg op WhatsApp",
+    "hint": "Opent de knop niet? Tik bovenaan op ⋯ en kies \"Openen in browser\".",
+    "soon": "Het kanaal opent binnenkort.",
+    "appTitle": "Of begin nu met trainen en verdienen"
+  }
+}

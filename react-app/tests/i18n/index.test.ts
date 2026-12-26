@@ -22,12 +22,44 @@ afterEach(() => {
 });
 
 describe('SUPPORTED_LANGUAGES export', () => {
-  it('lists exactly five languages with stable codes', async () => {
+  it('lists the fifteen site languages with stable codes', async () => {
     const { SUPPORTED_LANGUAGES } = await import('../../src/i18n/index');
-    expect(Object.keys(SUPPORTED_LANGUAGES).sort()).toEqual(['de', 'en', 'es', 'fr', 'pt']);
+    expect(Object.keys(SUPPORTED_LANGUAGES).sort()).toEqual(
+      ['de', 'en', 'es', 'fr', 'hi', 'id', 'it', 'ja', 'ko', 'nl', 'pl', 'pt', 'ru', 'tr', 'zh'],
+    );
     expect(SUPPORTED_LANGUAGES.en.code).toBe('EN');
     expect(SUPPORTED_LANGUAGES.de.label).toBe('Deutsch');
     expect(SUPPORTED_LANGUAGES.fr.flag).toBe('🇫🇷');
+    expect(SUPPORTED_LANGUAGES.zh.html).toBe('zh-Hans');
+  });
+
+  it('only offers languages that have a locale file, English first', async () => {
+    const { AVAILABLE_LANGUAGES } = await import('../../src/i18n/index');
+    const files = Object.keys(import.meta.glob('../../src/i18n/locales/*.json'))
+      .map((p) => p.slice(p.lastIndexOf('/') + 1, -'.json'.length))
+      .sort();
+    expect([...AVAILABLE_LANGUAGES].sort()).toEqual(files);
+    expect(AVAILABLE_LANGUAGES[0]).toBe('en');
+  });
+});
+
+describe('code-split languages', () => {
+  it('loads a lazy bundle on demand and switches to it', async () => {
+    const { default: i18n, AVAILABLE_LANGUAGES, changeSiteLanguage } = await import('../../src/i18n/index');
+    const lazy = AVAILABLE_LANGUAGES.find((c) => !['en', 'de', 'fr', 'es', 'pt'].includes(c));
+    if (!lazy) return; // no newer locale file present
+    await changeSiteLanguage(lazy);
+    expect(i18n.hasResourceBundle(lazy, 'translation')).toBe(true);
+    expect(i18n.resolvedLanguage).toBe(lazy);
+    expect(i18n.t('nav.home')).not.toBe('nav.home');
+    await i18n.changeLanguage('en');
+  });
+
+  it('treats a language without a locale file as English', async () => {
+    const { normalizeLanguage, AVAILABLE_LANGUAGES } = await import('../../src/i18n/index');
+    expect(normalizeLanguage('xx')).toBe('en');
+    expect(normalizeLanguage('de-CH')).toBe('de');
+    for (const c of AVAILABLE_LANGUAGES) expect(normalizeLanguage(c)).toBe(c);
   });
 });
 

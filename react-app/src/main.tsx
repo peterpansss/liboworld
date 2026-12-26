@@ -18,13 +18,27 @@ import '@fontsource/barlow-condensed/800.css'
 import '@fontsource/barlow-condensed/900.css'
 
 import './index.css'
-import './i18n'
+import { i18nReady } from './i18n'
 import App from './App'
 
-createRoot(document.getElementById('root')!).render(
-  <StrictMode>
-    <HelmetProvider>
-      <App />
-    </HelmetProvider>
-  </StrictMode>,
-)
+const mount = () =>
+  createRoot(document.getElementById('root')!).render(
+    <StrictMode>
+      <HelmetProvider>
+        <App />
+      </HelmetProvider>
+    </StrictMode>,
+  )
+
+// A visitor whose saved language is code-split (it, nl, zh, ...) would see one
+// English frame before their bundle arrives. Wait for it, but never longer
+// than 1.5 s: on a slow or failed fetch the page renders in English and the
+// bundle swaps in when it lands. Inlined languages resolve immediately.
+let mounted = false
+const mountOnce = () => {
+  if (mounted) return
+  mounted = true
+  mount()
+}
+void i18nReady.then(mountOnce)
+setTimeout(mountOnce, 1500)

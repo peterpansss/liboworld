@@ -12,7 +12,7 @@ describe('train and earn ad', () => {
     expect(adForLanguage(undefined)).toEqual({ lang: 'en', cues: null });
   });
 
-  it.each(['es', 'fr', 'pt'])('gives %s the English cut with 12 subtitles in order', (lng) => {
+  it.each(['es', 'fr', 'pt', 'it', 'nl', 'pl', 'ru', 'zh'])('gives %s the English cut with 12 subtitles in order', (lng) => {
     const { lang, cues } = adForLanguage(lng);
     expect(lang).toBe('en');
     expect(cues).toHaveLength(12);
@@ -23,7 +23,7 @@ describe('train and earn ad', () => {
   });
 
   it('keeps amount and condition together in every cash line', () => {
-    for (const lng of ['es', 'fr', 'pt']) {
+    for (const lng of ['es', 'fr', 'pt', 'it', 'nl', 'pl', 'ru', 'zh']) {
       const cash = adForLanguage(lng).cues!.find((c) => c.text.includes('50 €'));
       expect(cash?.text).toMatch(/30/);
     }
