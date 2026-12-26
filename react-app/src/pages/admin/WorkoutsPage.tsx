@@ -12,6 +12,9 @@ import {
   deleteWorkoutWithReauth as deleteWorkout,
   listWorkouts,
   listExercises,
+  TRANSLATED_LANGS,
+  translateWorkoutNames,
+  type TranslatedLang,
   type WorkoutOverride,
   type WorkoutRow,
   type WorkoutBlockEntry,
@@ -23,6 +26,7 @@ import { DataTable, type Column } from '../../components/admin/DataTable';
 import { Field, TextInput, Select, Button } from '../../components/admin/FormField';
 import { Modal } from '../../components/admin/Modal';
 import { StatusChip } from '../../components/admin/StatusChip';
+import { LangChips } from '../../components/admin/LangChips';
 import { colors } from '../../theme';
 import { exerciseNameKey } from '../../utils/exerciseNameFormat';
 import { safeUrl } from '../../utils/safeUrl';
@@ -50,15 +54,12 @@ type Phase = 'warmup' | 'main' | 'cooldown';
 
 // Translated workout names (workouts.name_<lang>). Blank in the editor = NULL in
 // the database = the app and web fall back to the English name.
-const NAME_LANG_KEYS = ['name_de', 'name_es', 'name_fr', 'name_pt'] as const;
-type NameTranslations = Record<(typeof NAME_LANG_KEYS)[number], string>;
+// One per app language (TRANSLATED_LANGS: 15 today, incl. the hidden Arabic).
+type NameLangKey = `name_${TranslatedLang}`;
+const NAME_LANG_KEYS: readonly NameLangKey[] = TRANSLATED_LANGS.map((l) => `name_${l}` as const);
+type NameTranslations = Record<NameLangKey, string>;
 function namesFrom(row: WorkoutRow | null): NameTranslations {
-  return {
-    name_de: row?.name_de ?? '',
-    name_es: row?.name_es ?? '',
-    name_fr: row?.name_fr ?? '',
-    name_pt: row?.name_pt ?? '',
-  };
+  return Object.fromEntries(NAME_LANG_KEYS.map((k) => [k, row?.[k] ?? ''])) as NameTranslations;
 }
 
 type DurationBucket = 'all' | 'short' | 'medium' | 'long';
@@ -1091,6 +1092,34 @@ function EditWorkoutModal({
   // Translated names — canonical columns, so (like free_tier) they save through
   // updateWorkout, never into the override patch. '' clears back to English.
   const [names, setNames] = useState<NameTranslations>(() => namesFrom(canonical));
+  const [nameLang, setNameLang] = useState<TranslatedLang>('de');
+  const [fillingNames, setFillingNames] = useState(false);
+  const [fillNamesMsg, setFillNamesMsg] = useState<string | null>(null);
+  const emptyNameCount = NAME_LANG_KEYS.filter((k) => names[k].trim() === '').length;
+
+  const fillEmptyNames = async () => {
+    if (!canonical) return;
+    setFillingNames(true);
+    setFillNamesMsg(null);
+    try {
+      const filled = await translateWorkoutNames(canonical.id);
+      // Only fill boxes that are still empty here, so anything typed but not
+      // yet saved wins on Save.
+      setNames((prev) => {
+        const next = { ...prev };
+        for (const k of NAME_LANG_KEYS) {
+          if (!next[k].trim() && filled[k]) next[k] = filled[k];
+        }
+        return next;
+      });
+      const n = Object.keys(filled).length;
+      setFillNamesMsg(n === 0 ? 'Nothing to fill: every saved name is set.' : `Filled ${n} name${n === 1 ? '' : 's'} and saved them.`);
+    } catch (e) {
+      setFillNamesMsg(errMessage(e));
+    } finally {
+      setFillingNames(false);
+    }
+  };
   // Creator box — canonical columns, saved through updateWorkout like free_tier.
   const [code, setCode] = useState<string>(canonical?.required_code ?? '');
   const [introUrl, setIntroUrl] = useState<string>(canonical?.intro_video_url ?? '');
@@ -1331,30 +1360,45 @@ function EditWorkoutModal({
         </div>
       </div>
 
-      {/* Translated names (canonical columns; blank = English fallback) */}
-      <div
-        style={{
-          display: 'grid',
-          gridTemplateColumns: 'repeat(12, 1fr)',
-          gap: 12,
-          marginBottom: 8,
-        }}
-      >
-        {NAME_LANG_KEYS.map((k) => (
-          <div key={k} style={{ gridColumn: 'span 3' }}>
-            <Field
-              label={`Name · ${k.slice(-2).toUpperCase()}`}
-              hint={canonical ? 'Blank = English name.' : 'Bundled-only. Save another change first to make it editable.'}
-            >
-              <TextInput
-                value={names[k]}
-                placeholder={form.name}
-                disabled={!canonical}
-                onChange={(e) => setNames((prev) => ({ ...prev, [k]: e.target.value }))}
-              />
-            </Field>
+      {/* Translated names (canonical columns; blank = English fallback).
+          One box, switched by the language chips, so 15 languages stay compact. */}
+      <div style={{ marginBottom: 8 }}>
+        <Field
+          label={`Translated names · ${NAME_LANG_KEYS.filter((k) => names[k].trim() !== '').length}/${NAME_LANG_KEYS.length}`}
+          hint={canonical ? 'Blank = English name.' : 'Bundled-only. Save another change first to make it editable.'}
+        >
+          <div>
+            <LangChips
+              langs={TRANSLATED_LANGS}
+              active={nameLang}
+              onChange={setNameLang}
+              isFilled={(l) => names[`name_${l}`].trim() !== ''}
+              ariaLabel="Translated name language"
+            />
+            <TextInput
+              aria-label={`Name ${nameLang.toUpperCase()}`}
+              value={names[`name_${nameLang}`]}
+              placeholder={form.name}
+              disabled={!canonical}
+              onChange={(e) => setNames((prev) => ({ ...prev, [`name_${nameLang}`]: e.target.value }))}
+            />
+            {canonical && (
+              <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginTop: 8 }}>
+                <Button
+                  type="button"
+                  variant="secondary"
+                  onClick={() => void fillEmptyNames()}
+                  disabled={fillingNames || emptyNameCount === 0}
+                >
+                  {fillingNames ? 'Translating…' : `Translate empty names (${emptyNameCount})`}
+                </Button>
+                <span style={{ fontSize: 11, color: colors.muted }}>
+                  {fillNamesMsg ?? 'Uses the saved English name. Never replaces a name you set.'}
+                </span>
+              </div>
+            )}
           </div>
-        ))}
+        </Field>
       </div>
 
       {/* Creator box: code lock + intro video (canonical columns) */}
