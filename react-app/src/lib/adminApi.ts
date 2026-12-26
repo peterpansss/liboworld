@@ -126,6 +126,20 @@ export const APP_LANG_LABEL: Record<AppLang, string> = {
   nl: 'Dutch', pl: 'Polish', tr: 'Turkish', id: 'Indonesian', ja: 'Japanese', ko: 'Korean', hi: 'Hindi', ar: 'Arabic',
 };
 
+/** Every non-English app language: the ones with name_/setup_notes_ columns. */
+export type TranslatedLang = Exclude<AppLang, 'en'>;
+export const TRANSLATED_LANGS: readonly TranslatedLang[] = APP_LANGS.filter(
+  (l): l is TranslatedLang => l !== 'en',
+);
+/**
+ * Languages the admin voiceover button queues. Arabic is shipped but hidden in
+ * the app, so it gets no voiceover from the button.
+ */
+export const VOICEOVER_LANGS: readonly AppLang[] = APP_LANGS.filter((l) => l !== 'ar');
+
+/** `{prefix}{lang}` columns for every translated language, e.g. name_zh. */
+type LangColumns<P extends string> = { [K in TranslatedLang as `${P}${K}`]?: string | null };
+
 export type GiveawayTextField = 'title' | 'prize_description' | 'description';
 /**
  * giveaways.translations (supabase-migration-giveaway-offer-translations.sql):
@@ -651,6 +665,27 @@ export async function translateTexts(fields: Record<string, string>): Promise<Re
   return (data as { translations: Record<string, Record<string, string>> }).translations;
 }
 
+/**
+ * Fill a workout's EMPTY translated names from its English name (edge function
+ * translate-exercise, `workout_id` mode). Writes straight to the workouts row
+ * and never overwrites a name that is already set. Returns the columns it
+ * filled, e.g. `{ name_zh: '胸部：杠铃基础' }`.
+ */
+export async function translateWorkoutNames(workoutId: string): Promise<Record<string, string>> {
+  const { data, error } = await supabase.functions.invoke('translate-exercise', { body: { workout_id: workoutId } });
+  if (error) {
+    let code = error.message;
+    try {
+      const body = await (error as { context?: Response }).context?.json();
+      if (body?.error) code = body.error;
+    } catch {
+      /* keep the generic message */
+    }
+    throw new Error(`Translation failed (${code}).`);
+  }
+  return ((data as { names?: Record<string, string> })?.names ?? {}) as Record<string, string>;
+}
+
 export async function createGiveaway(input: GiveawayInput): Promise<Giveaway> {
   const { data, error } = await supabase.from('giveaways').insert(input).select().single();
   if (error) throw error;
@@ -1127,7 +1162,7 @@ export type ExerciseRow = {
   origin: string;
   created_at: string;
   updated_at: string;
-};
+} & LangColumns<'name_'> & LangColumns<'setup_notes_'>;
 
 export type WorkoutBlockEntry = {
   exercise_id: string | null;
@@ -1174,7 +1209,7 @@ export type WorkoutRow = {
   origin: string;
   created_at: string;
   updated_at: string;
-};
+} & LangColumns<'name_'>;
 
 export type ProgramRow = WorkoutRow & { days: number; blocks: unknown[] };
 

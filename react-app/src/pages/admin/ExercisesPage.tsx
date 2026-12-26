@@ -17,6 +17,9 @@ import {
   updateExercise,
   uploadExerciseVideoRaw,
   createMediaJob,
+  TRANSLATED_LANGS,
+  VOICEOVER_LANGS,
+  type TranslatedLang,
   type ExerciseOverride,
   type ExerciseRow,
   type ContentStatus,
@@ -25,6 +28,7 @@ import { safeUrl } from '../../utils/safeUrl';
 import { errMessage } from '../../lib/errors';
 import { VideoUpload, MediaJobStatus } from '../../components/admin/VideoUpload';
 import { StatusChip } from '../../components/admin/StatusChip';
+import { LangChips } from '../../components/admin/LangChips';
 import { supabase } from '../../lib/supabase';
 import {
   SIDE_SUFFIX_RE,
@@ -48,21 +52,11 @@ type Exercise = {
   emoji?: string;
   trackingType?: string;
   setupNotes?: string;
-  // Phase 3 multilingual setup_notes mirrors. Each maps to the matching
-  // `setup_notes_{lang}` column on the canonical row. Empty string when
-  // the column is NULL (admin form treats '' as "clear / unset").
-  setupNotesDe?: string;
-  setupNotesEs?: string;
-  setupNotesFr?: string;
-  setupNotesPt?: string;
-  // Translated display names, mirroring the `name_{lang}` columns
-  // (supabase-migration-exercise-name-translations.sql). Empty string when the
-  // column is NULL. Canonical-only: they are NOT part of the legacy override
-  // patch (see CANONICAL_ONLY_KEYS).
-  nameDe?: string;
-  nameEs?: string;
-  nameFr?: string;
-  namePt?: string;
+  // Multilingual mirrors, one per TRANSLATED_LANGS entry: `setupNotes{Lang}`
+  // maps to `setup_notes_{lang}`, `name{Lang}` to `name_{lang}` on the
+  // canonical row (e.g. setupNotesZh / nameZh). Empty string when the column
+  // is NULL (admin form treats '' as "clear / unset"). Carried by the index
+  // signature below; see NAME_LANG_FIELDS / notesFormKey.
   videoUrl?: string;
   videoUrlAlt?: string;
   animationUrl?: string;
@@ -74,17 +68,19 @@ type Exercise = {
   [k: string]: unknown;
 };
 
+// `zh` → `Zh`: the camelCase suffix of a per-language form key.
+type LangSuffix = Capitalize<TranslatedLang>;
+type NameLangKey = `name${LangSuffix}`;
+type NotesLangKey = `setupNotes${LangSuffix}`;
+const langSuffix = (l: TranslatedLang) => (l.charAt(0).toUpperCase() + l.slice(1)) as LangSuffix;
+const nameKeyOf = (l: TranslatedLang): NameLangKey => `name${langSuffix(l)}`;
+const notesKeyOf = (l: TranslatedLang): NotesLangKey => `setupNotes${langSuffix(l)}`;
+
 type EditableKey =
   | 'name'
-  | 'nameDe'
-  | 'nameEs'
-  | 'nameFr'
-  | 'namePt'
+  | NameLangKey
   | 'setupNotes'
-  | 'setupNotesDe'
-  | 'setupNotesEs'
-  | 'setupNotesFr'
-  | 'setupNotesPt'
+  | NotesLangKey
   | 'bodyFocus'
   | 'equipment'
   | 'primaryCat'
@@ -101,15 +97,9 @@ type EditableKey =
 
 const EDITABLE_KEYS: EditableKey[] = [
   'name',
-  'nameDe',
-  'nameEs',
-  'nameFr',
-  'namePt',
+  ...TRANSLATED_LANGS.map(nameKeyOf),
   'setupNotes',
-  'setupNotesDe',
-  'setupNotesEs',
-  'setupNotesFr',
-  'setupNotesPt',
+  ...TRANSLATED_LANGS.map(notesKeyOf),
   'bodyFocus',
   'equipment',
   'primaryCat',
@@ -132,40 +122,35 @@ const EDITABLE_KEYS: EditableKey[] = [
  * doesn't match the field the app actually reads (`name_de`, not `nameDe`)
  * would look saved in admin and do nothing on the device. Names go through
  * updateExercise → admin_update_exercise → the real column instead, which is
- * also why the four fields are disabled for a row that has no canonical row.
+ * also why the translated-name box is disabled for a row that has no canonical row.
  */
-const CANONICAL_ONLY_KEYS: readonly EditableKey[] = ['nameDe', 'nameEs', 'nameFr', 'namePt'];
+// The legacy override patch has only ever carried setup notes for the first
+// four languages (setupNotesDe..Pt). Setup notes in the newer languages and
+// every translated name are canonical-only, same reason as above.
+const LEGACY_OVERRIDE_NOTES_LANGS: readonly TranslatedLang[] = ['de', 'es', 'fr', 'pt'];
+const CANONICAL_ONLY_KEYS: readonly EditableKey[] = [
+  ...TRANSLATED_LANGS.map(nameKeyOf),
+  ...TRANSLATED_LANGS.filter((l) => !LEGACY_OVERRIDE_NOTES_LANGS.includes(l)).map(notesKeyOf),
+];
 
-// The four translated-name fields, in the order they render. `col` is the
-// canonical column; `key` the FormState field; the label suffix is the badge.
-const NAME_LANG_FIELDS = [
-  { lang: 'DE', key: 'nameDe', col: 'name_de' },
-  { lang: 'ES', key: 'nameEs', col: 'name_es' },
-  { lang: 'FR', key: 'nameFr', col: 'name_fr' },
-  { lang: 'PT', key: 'namePt', col: 'name_pt' },
-] as const satisfies readonly { lang: string; key: EditableKey; col: keyof ExerciseRow }[];
+// Translated-name fields, one per app language, in app-language order. `col`
+// is the canonical column; `key` the FormState field.
+type NameLangField = { lang: TranslatedLang; key: NameLangKey; col: `name_${TranslatedLang}` };
+const NAME_LANG_FIELDS: readonly NameLangField[] = TRANSLATED_LANGS.map((l) => ({
+  lang: l,
+  key: nameKeyOf(l),
+  col: `name_${l}` as const,
+}));
 
 // Languages whose translations live in `setup_notes_{lang}` columns and
 // surface as tabs in the Edit modal. EN is the source-of-truth column
-// (`setup_notes`); the other four are auto-populated by the
+// (`setup_notes`); every other language is auto-populated by the
 // `translate-exercise` Edge Function and overridable by the admin.
-type SetupNotesLang = 'en' | 'de' | 'es' | 'fr' | 'pt';
-const SETUP_NOTES_LANGS: SetupNotesLang[] = ['en', 'de', 'es', 'fr', 'pt'];
-const SETUP_NOTES_LANG_LABEL: Record<SetupNotesLang, string> = {
-  en: 'EN',
-  de: 'DE',
-  es: 'ES',
-  fr: 'FR',
-  pt: 'PT',
-};
+type SetupNotesLang = 'en' | TranslatedLang;
+const SETUP_NOTES_LANGS: readonly SetupNotesLang[] = ['en', ...TRANSLATED_LANGS];
+const notesLabel = (l: SetupNotesLang) => l.toUpperCase();
 // Map a lang code to the FormState key that holds its text.
-const SETUP_NOTES_FORM_KEY: Record<SetupNotesLang, EditableKey> = {
-  en: 'setupNotes',
-  de: 'setupNotesDe',
-  es: 'setupNotesEs',
-  fr: 'setupNotesFr',
-  pt: 'setupNotesPt',
-};
+const notesFormKey = (l: SetupNotesLang): EditableKey => (l === 'en' ? 'setupNotes' : notesKeyOf(l));
 
 type FormState = Record<EditableKey, string>;
 
@@ -746,14 +731,12 @@ export function ExercisesPage() {
       emoji: r.emoji ?? '',
       trackingType: r.tracking_type ?? 'reps',
       setupNotes: r.setup_notes ?? '',
-      nameDe: r.name_de ?? '',
-      nameEs: r.name_es ?? '',
-      nameFr: r.name_fr ?? '',
-      namePt: r.name_pt ?? '',
-      setupNotesDe: r.setup_notes_de ?? '',
-      setupNotesEs: r.setup_notes_es ?? '',
-      setupNotesFr: r.setup_notes_fr ?? '',
-      setupNotesPt: r.setup_notes_pt ?? '',
+      ...Object.fromEntries(
+        TRANSLATED_LANGS.flatMap((l) => [
+          [nameKeyOf(l), r[`name_${l}`] ?? ''],
+          [notesKeyOf(l), r[`setup_notes_${l}`] ?? ''],
+        ]),
+      ),
       videoUrl: r.video_url ?? '',
       videoUrlAlt: r.video_url_alt ?? '',
       thumbnailUrl: r.thumbnail_url ?? undefined,
@@ -912,21 +895,21 @@ export function ExercisesPage() {
       return;
     }
 
-    // Variant matrix: 5 langs × 2 voices = up to 10 media_jobs per click.
-    // All five language sources now live on the canonical row directly:
-    // `setup_notes` (EN) + `setup_notes_{de,es,fr,pt}`. The non-EN columns
-    // are populated asynchronously by the translate-exercise Edge Function
-    // after every EN save. A lang whose column is NULL/empty is silently
-    // skipped — we do not block the EN queue on missing translations, and
-    // a follow-up click after translations land will queue the remaining
-    // variants.
-    const LANGS: { code: SetupNotesLang; sourceText: string }[] = [
-      { code: 'en', sourceText: canonical.setup_notes ?? form.setupNotes ?? '' },
-      { code: 'de', sourceText: canonical.setup_notes_de ?? '' },
-      { code: 'es', sourceText: canonical.setup_notes_es ?? '' },
-      { code: 'fr', sourceText: canonical.setup_notes_fr ?? '' },
-      { code: 'pt', sourceText: canonical.setup_notes_pt ?? '' },
-    ];
+    // Variant matrix: every VOICEOVER_LANGS entry (all app languages except
+    // the hidden Arabic, 15 today) × 2 voices = up to 30 media_jobs per click.
+    // All language sources live on the canonical row directly: `setup_notes`
+    // (EN) + `setup_notes_{lang}`. The non-EN columns are populated
+    // asynchronously by the translate-exercise Edge Function after every EN
+    // save. A lang whose column is NULL/empty is silently skipped — we do not
+    // block the EN queue on missing translations, and a follow-up click after
+    // translations land will queue the remaining variants.
+    const LANGS: { code: SetupNotesLang; sourceText: string }[] = VOICEOVER_LANGS.map((code) => ({
+      code,
+      sourceText:
+        code === 'en'
+          ? canonical.setup_notes ?? form.setupNotes ?? ''
+          : canonical[`setup_notes_${code}`] ?? '',
+    }));
     const VOICES: TtsVoice[] = ['onyx', 'nova'];
 
     try {
@@ -1236,7 +1219,7 @@ export function ExercisesPage() {
       // Capture whether EN setup_notes is part of this patch BEFORE the
       // save so the post-save fan-out trigger can decide whether to fire
       // the translate-exercise Edge Function. EN change → re-translate
-      // the 4 non-EN columns; non-EN edits alone never trigger the
+      // every non-EN column; non-EN edits alone never trigger the
       // function (they're treated as manual overrides).
       const enChanged = Object.prototype.hasOwnProperty.call(patch, 'setup_notes');
       try {
@@ -1258,7 +1241,8 @@ export function ExercisesPage() {
 
         // Fire-and-forget: trigger the translate-exercise Edge Function
         // when the admin changed the English setup_notes. We do not await
-        // the call — the function writes setup_notes_{de,es,fr,pt} to
+        // the call — the function writes setup_notes_{lang} (and any empty
+        // name_{lang}) for every non-EN language to
         // Supabase directly, and the next refreshCanonical surfaces them.
         if (enChanged) {
           triggerTranslateExercise(res.row.id, res.row.setup_notes);
@@ -1297,7 +1281,8 @@ export function ExercisesPage() {
   /**
    * Fire-and-forget call into the translate-exercise Edge Function. The
    * Edge Function reads `en_text`, runs it through the translation
-   * pipeline, and writes the 4 non-EN columns directly on the row. We
+   * pipeline, and writes every non-EN setup_notes_{lang} column (plus any
+   * empty name_{lang}) directly on the row. We
    * don't await — admin save returns immediately. A brief
    * "Translations updating…" hint clears on a 5s timer.
    */
@@ -1353,10 +1338,9 @@ export function ExercisesPage() {
       setIfChanged(col, f[key].trim(), row[col] ?? null);
     }
     setIfChanged('setup_notes', f.setupNotes, row.setup_notes);
-    setIfChanged('setup_notes_de', f.setupNotesDe, row.setup_notes_de);
-    setIfChanged('setup_notes_es', f.setupNotesEs, row.setup_notes_es);
-    setIfChanged('setup_notes_fr', f.setupNotesFr, row.setup_notes_fr);
-    setIfChanged('setup_notes_pt', f.setupNotesPt, row.setup_notes_pt);
+    for (const l of TRANSLATED_LANGS) {
+      setIfChanged(`setup_notes_${l}`, f[notesKeyOf(l)], row[`setup_notes_${l}`] ?? null);
+    }
     setIfChanged('body_focus', f.bodyFocus, row.body_focus);
     setIfChanged('equipment', f.equipment, row.equipment);
     setIfChanged('primary_cat', f.primaryCat, row.primary_cat);
@@ -2818,6 +2802,10 @@ function EditForm({
   }
   const update = (k: EditableKey, v: string) =>
     setForm((prev) => (prev ? { ...prev, [k]: v } : prev));
+  // Which translated name is open in the single name box under the chips.
+  const [nameLang, setNameLang] = useState<TranslatedLang>('de');
+  const nameField = NAME_LANG_FIELDS.find((f) => f.lang === nameLang) ?? NAME_LANG_FIELDS[0];
+  const namesFilled = NAME_LANG_FIELDS.filter((f) => form[f.key].trim() !== '').length;
 
   const diff = diffAgainstBase(base, form);
   const diffCount = Object.keys(diff).length;
@@ -3235,26 +3223,31 @@ function EditForm({
               different (riskier) act than translating it. Convention:
               "Base: Equipment, Setup, Grip, Execution, Side" (French "Base :
               …"); no em dashes since 25 Nov 2026 (utils/exerciseNameFormat). */}
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 12 }}>
-            {NAME_LANG_FIELDS.map(({ lang, key }) => (
-              <Field
-                key={key}
-                label={`Name · ${lang}`}
-                hint={
-                  isCanonical
-                    ? 'Blank = English name.'
-                    : 'Needs a canonical row. Save another change first.'
-                }
-              >
-                <TextInput
-                  value={form[key]}
-                  placeholder={form.name}
-                  disabled={!isCanonical}
-                  onChange={(e) => update(key, e.target.value)}
-                />
-              </Field>
-            ))}
-          </div>
+          <Field
+            label={`Translated names · ${namesFilled}/${NAME_LANG_FIELDS.length}`}
+            hint={
+              isCanonical
+                ? 'Blank = English name. Empty ones auto-fill when the EN setup notes are saved.'
+                : 'Needs a canonical row. Save another change first.'
+            }
+          >
+            <div>
+              <LangChips
+                langs={TRANSLATED_LANGS}
+                active={nameLang}
+                onChange={setNameLang}
+                isFilled={(l) => form[nameKeyOf(l)].trim() !== ''}
+                ariaLabel="Translated name language"
+              />
+              <TextInput
+                aria-label={`Name ${nameField.lang.toUpperCase()}`}
+                value={form[nameField.key]}
+                placeholder={form.name}
+                disabled={!isCanonical}
+                onChange={(e) => update(nameField.key, e.target.value)}
+              />
+            </div>
+          </Field>
 
           <Field
             label="Setup Notes"
@@ -3521,8 +3514,9 @@ function VoiceoverPanel({
 
 // ── Setup-notes language tabs (lives inside EditForm) ────────────────────
 //
-// Renders 5 tabs (EN/DE/ES/FR/PT) with a shared textarea below. EN is the
-// source of truth — the four non-EN columns are auto-populated by the
+// Renders one chip per language (EN + every TRANSLATED_LANGS entry) with a
+// shared textarea below. EN is the source of truth — the non-EN columns are
+// auto-populated by the
 // translate-exercise Edge Function on EN save. Admin can manually edit a
 // non-EN tab to override the auto-translation; the override sticks until
 // the next EN edit re-triggers translation (matching the brief: "If
@@ -3542,30 +3536,10 @@ function SetupNotesTabs({
   onChange: (k: EditableKey, v: string) => void;
   translationsUpdating: boolean;
 }) {
-  const activeKey = SETUP_NOTES_FORM_KEY[activeLang];
+  const activeKey = notesFormKey(activeLang);
   const value = form[activeKey];
   const isEn = activeLang === 'en';
 
-  const tabsRowStyle: React.CSSProperties = {
-    display: 'flex',
-    gap: 4,
-    marginBottom: 8,
-    borderBottom: `1px solid ${colors.border}`,
-  };
-  const tabStyle = (active: boolean): React.CSSProperties => ({
-    padding: '6px 12px',
-    fontSize: 12,
-    fontWeight: 700,
-    letterSpacing: 0.5,
-    background: 'transparent',
-    border: 'none',
-    borderBottom: active
-      ? `2px solid ${colors.accent}`
-      : '2px solid transparent',
-    color: active ? colors.text : colors.muted,
-    cursor: 'pointer',
-    marginBottom: -1,
-  });
   const hintStyle: React.CSSProperties = {
     fontSize: 11,
     color: colors.muted,
@@ -3589,23 +3563,13 @@ function SetupNotesTabs({
 
   return (
     <div>
-      <div style={tabsRowStyle} role="tablist" aria-label="Setup notes language">
-        {SETUP_NOTES_LANGS.map((l) => {
-          const active = l === activeLang;
-          return (
-            <button
-              key={l}
-              type="button"
-              role="tab"
-              aria-selected={active}
-              onClick={() => onLangChange(l)}
-              style={tabStyle(active)}
-            >
-              {SETUP_NOTES_LANG_LABEL[l]}
-            </button>
-          );
-        })}
-      </div>
+      <LangChips
+        langs={SETUP_NOTES_LANGS}
+        active={activeLang}
+        onChange={onLangChange}
+        isFilled={(l) => form[notesFormKey(l)].trim() !== ''}
+        ariaLabel="Setup notes language"
+      />
       <TextArea
         value={value}
         onChange={(e) => onChange(activeKey, e.target.value)}
@@ -3614,7 +3578,7 @@ function SetupNotesTabs({
         placeholder={
           isEn
             ? 'English setup notes: source of truth for translations and voiceover.'
-            : `${SETUP_NOTES_LANG_LABEL[activeLang]} translation. Auto-filled on EN save; edit to override.`
+            : `${notesLabel(activeLang)} translation. Auto-filled on EN save; edit to override.`
         }
       />
       {!isEn && (

@@ -14,7 +14,7 @@
 /// <reference types="@testing-library/jest-dom" />
 import * as React from 'react';
 import { describe, expect, it, vi, beforeEach, afterEach } from 'vitest';
-import { render, screen, fireEvent, waitFor, act } from '@testing-library/react';
+import { render, screen, fireEvent, waitFor, act, within } from '@testing-library/react';
 
 void React;
 
@@ -28,6 +28,13 @@ const listExercisesMock = vi.fn();
 const updateExerciseMock = vi.fn();
 
 vi.mock('../../src/lib/adminApi', () => ({
+  // Language constants the admin pages and LangChips read (real values).
+  TRANSLATED_LANGS: ['de', 'es', 'fr', 'pt', 'zh', 'ru', 'it', 'nl', 'pl', 'tr', 'id', 'ja', 'ko', 'hi', 'ar'],
+  VOICEOVER_LANGS: ['en', 'de', 'es', 'fr', 'pt', 'zh', 'ru', 'it', 'nl', 'pl', 'tr', 'id', 'ja', 'ko', 'hi'],
+  APP_LANG_LABEL: {
+    en: 'English', de: 'German', es: 'Spanish', fr: 'French', pt: 'Portuguese', zh: 'Chinese', ru: 'Russian', it: 'Italian',
+    nl: 'Dutch', pl: 'Polish', tr: 'Turkish', id: 'Indonesian', ja: 'Japanese', ko: 'Korean', hi: 'Hindi', ar: 'Arabic',
+  },
   listExerciseOverrides: () => listExerciseOverridesMock(),
   replaceExerciseOverride: (...a: unknown[]) => replaceExerciseOverrideMock(...a),
   // Page imports the *WithReauth wrapper under the original name.
@@ -273,14 +280,19 @@ describe('ExercisesPage', () => {
     render(<ExercisesPage />);
     await openPushupsEditor();
 
-    const deField = screen.getByText('Name · DE').closest('div')!.querySelector('input')!;
+    // One name box, switched by language chips. DE is open by default.
+    const deField = screen.getByLabelText('Name DE') as HTMLInputElement;
     expect(deField.disabled).toBe(false);
     fireEvent.change(deField, { target: { value: 'Liegestütz' } });
+    // A newer language goes to its own column too.
+    const nameTabs = screen.getByRole('tablist', { name: 'Translated name language' });
+    fireEvent.click(within(nameTabs).getByRole('tab', { name: 'zh' }));
+    fireEvent.change(screen.getByLabelText('Name ZH'), { target: { value: '俯卧撑' } });
     fireEvent.click(screen.getByRole('button', { name: 'Save' }));
 
     await waitFor(() => expect(updateExerciseMock).toHaveBeenCalledTimes(1));
     expect(updateExerciseMock.mock.calls[0][0]).toBe('pushup');
-    expect(updateExerciseMock.mock.calls[0][1]).toEqual({ name_de: 'Liegestütz' });
+    expect(updateExerciseMock.mock.calls[0][1]).toEqual({ name_de: 'Liegestütz', name_zh: '俯卧撑' });
     expect(replaceExerciseOverrideMock).not.toHaveBeenCalled();
   });
 
@@ -290,8 +302,12 @@ describe('ExercisesPage', () => {
     listExerciseOverridesMock.mockResolvedValue([]);
     render(<ExercisesPage />);
     await openPushupsEditor();
-    for (const lang of ['DE', 'ES', 'FR', 'PT']) {
-      const input = screen.getByText(`Name · ${lang}`).closest('div')!.querySelector('input')!;
+    const nameTabs = screen.getByRole('tablist', { name: 'Translated name language' });
+    // Every non-English app language has a chip.
+    expect(within(nameTabs).getAllByRole('tab')).toHaveLength(15);
+    for (const lang of ['de', 'es', 'fr', 'pt', 'zh', 'hi', 'ar']) {
+      fireEvent.click(within(nameTabs).getByRole('tab', { name: lang }));
+      const input = screen.getByLabelText(`Name ${lang.toUpperCase()}`) as HTMLInputElement;
       expect(input.disabled).toBe(true);
     }
   });

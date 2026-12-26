@@ -24,6 +24,13 @@ const deleteWorkoutOverrideMock = vi.fn();
 const listWorkoutsMock = vi.fn();
 
 vi.mock('../../src/lib/adminApi', () => ({
+  // Language constants the admin pages and LangChips read (real values).
+  TRANSLATED_LANGS: ['de', 'es', 'fr', 'pt', 'zh', 'ru', 'it', 'nl', 'pl', 'tr', 'id', 'ja', 'ko', 'hi', 'ar'],
+  VOICEOVER_LANGS: ['en', 'de', 'es', 'fr', 'pt', 'zh', 'ru', 'it', 'nl', 'pl', 'tr', 'id', 'ja', 'ko', 'hi'],
+  APP_LANG_LABEL: {
+    en: 'English', de: 'German', es: 'Spanish', fr: 'French', pt: 'Portuguese', zh: 'Chinese', ru: 'Russian', it: 'Italian',
+    nl: 'Dutch', pl: 'Polish', tr: 'Turkish', id: 'Indonesian', ja: 'Japanese', ko: 'Korean', hi: 'Hindi', ar: 'Arabic',
+  },
   listWorkoutOverrides: () => listWorkoutOverridesMock(),
   replaceWorkoutOverride: (...a: unknown[]) => replaceWorkoutOverrideMock(...a),
   // Page imports the *WithReauth wrapper under the original name.
@@ -35,6 +42,7 @@ vi.mock('../../src/lib/adminApi', () => ({
   createWorkout: () => Promise.resolve({ ok: true }),
   updateWorkout: () => Promise.resolve({ ok: true }),
   deleteWorkoutWithReauth: () => Promise.resolve({ ok: true }),
+  translateWorkoutNames: () => Promise.resolve({}),
 }));
 
 import { WorkoutsPage } from '../../src/pages/admin/WorkoutsPage';
