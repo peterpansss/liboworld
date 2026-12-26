@@ -1191,7 +1191,7 @@
       "q2": "¿Cómo funcionan los Cash Challenges?",
       "a2": "Únete a un reto de 30 días (por ejemplo, 100 reps al día), grábate completando las reps cada día, compártelo en tus stories y cobra dinero real cuando termines. Las plazas son limitadas, y tus 30 días empiezan en el momento en que entras.",
       "q3": "¿Libo es gratis?",
-      "a3": "Libo ofrece un plan gratuito con acceso a entrenamientos, ejercicios, seguimiento básico, una racha de actividad con puntos y un reto de dinero de nivel inicial. Premium desbloquea la biblioteca completa, analíticas avanzadas, una ficha de congelación en cada reto y, con una suscripción de pago, los retos de €15 y €50.",
+      "a3": "Sí. Cada miembro recibe 14 días de Premium una vez, sin tarjeta, desde tus primeras 5 reps. Después, el plan Free sigue siendo gratis: 1 entreno a la semana, puntos Libo en cada entreno, el reto en efectivo de €5 y tarjetas regalo o dinero de €5. Free no tiene participaciones en sorteos dentro de la app, pero cualquier persona que cumpla los requisitos puede participar gratis por correo (consulta las reglas del sorteo).",
       "q4": "¿Qué equipo necesito?",
       "a4": "Ninguno, o todo. Libo tiene 396 ejercicios para casa (la mayoría sin equipo) y 432 de gimnasio, incluidos 50 de movilidad. Filtra por lo que tengas disponible.",
       "q5": "¿Puedo crear mis propios entrenamientos?",
@@ -2042,7 +2042,7 @@
     "faq": {
       "free": {
         "q": "¿Libo es gratis?",
-        "a": "Sí. El plan gratuito te da la biblioteca básica de entrenamientos y ejercicios, seguimiento básico de progreso, tu racha de actividad con puntos y el cash challenge de nivel inicial de €5. Premium desbloquea la biblioteca completa, analíticas avanzadas y una ficha de congelación en cada reto y, con una suscripción de pago, los cash challenges de €15 y €50."
+        "a": "Sí. Cada miembro recibe 14 días de Premium una vez, sin tarjeta, desde tus primeras 5 reps. Después, el plan Free sigue siendo gratis: 1 entreno a la semana, puntos Libo en cada entreno, el reto en efectivo de €5 y tarjetas regalo o dinero de €5. Free no tiene participaciones en sorteos dentro de la app, pero cualquier persona que cumpla los requisitos puede participar gratis por correo (consulta las reglas del sorteo)."
       },
       "challenges": {
         "q": "¿Cómo funcionan los cash challenges?",

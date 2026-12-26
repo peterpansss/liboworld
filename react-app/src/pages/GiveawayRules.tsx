@@ -192,6 +192,11 @@ export default function GiveawayRules() {
             <ul>
               <li><strong>Free plan:</strong> no entries in the app. You can enter free by post, see <a href="#post">Free Entry by Post</a></li>
               <li><strong>Training:</strong> the same as the Free plan</li>
+              {/* Mirrors supabase-migration-starter-premium-14d.sql (GIVEAWAYS): on a
+                  Premium draw, a member whose Premium is only the first 14 days gets
+                  exactly 1 entry if the 14 days overlap the draw's month, no loyalty
+                  months, kept for that month. */}
+              <li><strong>Your first 14 days of Premium:</strong> 1 entry in each Premium draw whose month overlaps your 14 days, with no loyalty entries. You keep it for that month, even if your 14 days end before the draw</li>
               <li><strong>Premium:</strong> {GIVEAWAY_ENTRIES.premium} entries per round</li>
               <li><strong>Elite:</strong> {GIVEAWAY_ENTRIES.elite} entries per round</li>
             </ul>

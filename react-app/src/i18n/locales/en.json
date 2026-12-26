@@ -1191,7 +1191,7 @@
       "q2": "How do the Cash Challenges work?",
       "a2": "Join a 30-day challenge (e.g. 100 reps daily), record yourself completing the reps each day (verified in-app, no way to cheat it) and cash out real money when you finish. Spots are limited, and your 30 days start the moment you join.",
       "q3": "Is Libo free?",
-      "a3": "Libo offers a free tier with access to workouts, exercises, basic tracking, an activity streak and points, and an entry-level cash challenge. Premium unlocks the full library, advanced analytics, a freeze token for every challenge and, with a paid subscription, the €15 and €50 challenges.",
+      "a3": "Yes. Every member gets 14 days of Premium once, with no card, starting with your first 5 reps. After that the Free plan stays free: 1 workout a week, Libo Points on every workout, the €5 cash challenge and €5 gift or cash cards. Free has no giveaway entries in the app, but anyone eligible can enter free by post (see the giveaway rules).",
       "q4": "What equipment do I need?",
       "a4": "None, or everything. Libo has 396 home exercises (most need no equipment) and 432 gym exercises, including 50 mobility moves. Filter by what you have available.",
       "q5": "Can I build my own workouts?",
@@ -2103,7 +2103,7 @@
     "faq": {
       "free": {
         "q": "Is Libo free?",
-        "a": "Yes. The free tier gets you the core workout and exercise library, basic progress tracking, your activity streak and points, and the entry-level €5 cash challenge. Premium unlocks the full library, advanced analytics and a freeze token for every challenge, and, with a paid subscription, the €15 and €50 cash challenges."
+        "a": "Yes. Every member gets 14 days of Premium once, with no card, starting with your first 5 reps. After that the Free plan stays free: 1 workout a week, Libo Points on every workout, the €5 cash challenge and €5 gift or cash cards. Free has no giveaway entries in the app, but anyone eligible can enter free by post (see the giveaway rules)."
       },
       "challenges": {
         "q": "How do the cash challenges work?",

@@ -1165,7 +1165,7 @@
       "q2": "Comment fonctionnent les Cash Challenges ?",
       "a2": "Rejoins un challenge de 30 jours (ex. 100 reps par jour), filme-toi en train de finir tes reps chaque jour, partage dans tes stories, et encaisse du vrai argent une fois terminé. Les places sont limitées, et tes 30 jours commencent dès que tu t'inscris.",
       "q3": "Libo est-il gratuit ?",
-      "a3": "Libo propose une offre gratuite avec accès aux entraînements, aux exercices, au suivi de base, à une série d'activité avec des points, et à un cash challenge d'entrée de gamme. Premium débloque la bibliothèque complète, des analyses avancées, un jeton freeze pour chaque challenge et, avec un abonnement payant, les challenges à €15 et à €50.",
+      "a3": "Oui. Chaque membre a droit une fois à 14 jours de Premium, sans carte, dès tes 5 premières reps. Ensuite, l'offre Free reste gratuite : 1 séance par semaine, des points Libo à chaque séance, le cash challenge à €5 et des cartes cadeaux ou du cash de €5. Free n'a pas de participation aux tirages dans l'app, mais toute personne éligible peut participer gratuitement par courrier (voir le règlement des tirages).",
       "q4": "De quel matériel ai-je besoin ?",
       "a4": "Aucun. Ou tout. Libo compte 396 exercices à la maison (la plupart sans matériel) et 432 exercices en salle, dont 50 mouvements de mobilité. Filtre selon ce que tu as sous la main.",
       "q5": "Puis-je créer mes propres entraînements ?",
@@ -2042,7 +2042,7 @@
     "faq": {
       "free": {
         "q": "Libo est gratuit ?",
-        "a": "Oui, le niveau Free te donne la bibliothèque d'entraînements et d'exercices de base, le suivi de progression de base, ta série d'activité et tes points, et le cash challenge d'entrée à €5. Premium débloque la bibliothèque complète, les statistiques avancées et un jeton freeze pour chaque challenge et, avec un abonnement payant, les cash challenges à €15 et à €50."
+        "a": "Oui. Chaque membre a droit une fois à 14 jours de Premium, sans carte, dès tes 5 premières reps. Ensuite, l'offre Free reste gratuite : 1 séance par semaine, des points Libo à chaque séance, le cash challenge à €5 et des cartes cadeaux ou du cash de €5. Free n'a pas de participation aux tirages dans l'app, mais toute personne éligible peut participer gratuitement par courrier (voir le règlement des tirages)."
       },
       "challenges": {
         "q": "Comment marchent les cash challenges ?",
