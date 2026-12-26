@@ -1,4 +1,4 @@
-import { useRef, useState } from 'react';
+import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import SiteNav from '../components/SiteNav';
@@ -7,22 +7,8 @@ import { SeoHead } from '../components/SeoHead';
 import { PRICING_FAQ } from '../data/faq';
 import StoreBadges from '../components/StoreBadges';
 import { storeUrlWithSource } from '../utils/storeRedirect';
-import {
-  MONTHLY_PRICE,
-  YEARLY_PRICE,
-  REWARDS_LEVEL,
-  TRAINING_AVAILABLE,
-  VISIBLE_TIER_IDS,
-  type BillingCycle,
-  type TierId,
-} from '../data/tiers';
-import {
-  GIVEAWAY_ENTRIES,
-  LOYALTY_PER_MONTH,
-  LOYALTY_MAX_MONTHS,
-  LOYALTY_MIN_WORKOUT_MINUTES,
-} from '../data/giveawayRounds';
-import { ITEM_TIER_VALUE_CAP_EUR } from '../data/rewardsCatalog';
+import { MONTHLY_PRICE, YEARLY_PRICE, YEARLY_DISCOUNT } from '../data/tiers';
+import { GIVEAWAY_ENTRIES, LOYALTY_PER_MONTH, LOYALTY_MAX_MONTHS, LOYALTY_MIN_WORKOUT_MINUTES } from '../data/giveawayRounds';
 import './Pricing.css';
 
 // /membership (route /pricing redirects here) — the Membership page.
@@ -30,8 +16,10 @@ import './Pricing.css';
 // Structure follows LMCT+'s membership page (hero → plan cards with a billing
 // toggle → full inclusions → loyalty ladder → "more than a membership" →
 // FAQ → CTA); the look is Libo's own. Decisions (Noah, 19 Nov 2026):
-//   • Three tiers: Free, Premium (€19.99/mo · €119.99/yr), Elite (€29.99/mo ·
-//     €179.99/yr). Prices come from data/tiers.ts, never typed here.
+//   • Two tiers since 21 Dec 2026: Free and Premium (€17.99/mo · €89.99/yr).
+//     Elite (€29.99/mo · €179.99/yr, 19 Nov 2026) is no longer sold; its
+//     €50 challenge and iPhone reward moved to Premium. Prices come from
+//     data/tiers.ts, never typed here.
 //   • Billing is monthly or yearly only. The 3-month plan is withdrawn.
 //   • Purchases happen in the app (App Store / Google Play): CTAs go to
 //     /get-app or the store badges, never to a web checkout.
@@ -57,60 +45,37 @@ import './Pricing.css';
 //     VISIBLE_TIER_IDS, so this page shows Free, Premium and Elite only.
 //     The Training branches below stay inert for the admin-era tier id.
 
-const TIER_IDS: readonly TierId[] = VISIBLE_TIER_IDS;
-/** The loyalty ladder is about giveaway entries, so Training (Free level) sits out. */
-const LADDER_TIER_IDS: readonly TierId[] = TIER_IDS.filter((id) => id !== 'training');
+// LADDER-STYLE (Noah, 26 Dec 2026, modelled on joinladder.com/pricing): no
+// Free plan card. Three cards in a row: the first 14 days (Premium, no card,
+// from the first 5 reps), Premium monthly and Premium yearly ("Best value").
+// One shared Premium perk list under them, and one muted line for what Free
+// keeps after the 14 days (1 workout a week). Giveaways are paid-only since
+// 21 Dec 2026, so Free shows no entries anywhere. Never write "Premium for
+// free": the 14 days are named as "14 days free" / "your first 14 days".
+
 const GET_APP = '/get-app?ct=membership&medium=web';
 const LADDER_MONTHS = [1, 2, 3, 4, 5, 6];
+/** Free workouts a week after the 14 days (supabase-migration-workout-credits-limit-1.sql). */
+const FREE_WORKOUTS_PER_WEEK = 1;
+/** The first 14 days (supabase-migration-starter-premium-14d.sql). */
+const STARTER_DAYS = 14;
 
 type IconName = 'dumbbell' | 'coach' | 'cash' | 'points' | 'ticket' | 'star' | 'events' | 'check' | 'gift';
 
-/** Card bullets: icon + i18n key under membershipV2.tiers.<id>. */
-const HIGHLIGHTS: Record<TierId, Array<{ icon: IconName; key: string }>> = {
-  free: [
-    { icon: 'dumbbell', key: 'h1' },
-    { icon: 'coach', key: 'h2' },
-    { icon: 'cash', key: 'h3' },
-    { icon: 'points', key: 'h4' },
-    { icon: 'ticket', key: 'h5' },
-  ],
-  training: [
-    { icon: 'dumbbell', key: 'h1' },
-    { icon: 'check', key: 'h2' },
-    { icon: 'coach', key: 'h3' },
-    { icon: 'points', key: 'h4' },
-  ],
-  premium: [
-    { icon: 'dumbbell', key: 'h1' },
-    { icon: 'coach', key: 'h2' },
-    { icon: 'cash', key: 'h3' },
-    { icon: 'events', key: 'h4' },
-    { icon: 'ticket', key: 'h5' },
-    { icon: 'gift', key: 'h6' },
-  ],
-  elite: [
-    { icon: 'check', key: 'h0' },
-    { icon: 'coach', key: 'h1' },
-    { icon: 'star', key: 'h2' },
-    { icon: 'events', key: 'h3' },
-    { icon: 'points', key: 'h4' },
-    { icon: 'ticket', key: 'h5' },
-    { icon: 'gift', key: 'h6' },
-  ],
-};
-
-/** Number of inclusion lines (i1..iN) per tier in the locale files. */
-const INCLUSION_COUNT: Record<TierId, number> = { free: 8, training: 6, premium: 11, elite: 8 };
+/** The one Premium perk list: icon + i18n key under membershipV2.ladder.perks. */
+const PREMIUM_PERKS: Array<{ icon: IconName; key: string }> = [
+  { icon: 'coach', key: 'p1' },
+  { icon: 'points', key: 'p2' },
+  { icon: 'cash', key: 'p3' },
+  { icon: 'ticket', key: 'p4' },
+  { icon: 'gift', key: 'p5' },
+  { icon: 'dumbbell', key: 'p6' },
+  { icon: 'check', key: 'p7' },
+  { icon: 'star', key: 'p8' },
+];
 
 const eur = (n: number) => `€${n.toFixed(2)}`;
-const savePct = (id: Exclude<TierId, 'free'>) =>
-  Math.round((1 - YEARLY_PRICE[id] / (MONTHLY_PRICE[id] * 12)) * 100);
-/** Best yearly saving across the paid plans shown, for the billing toggle ("Save up to"). */
-const MAX_SAVE_PCT = Math.max(
-  ...TIER_IDS.filter((id): id is Exclude<TierId, 'free'> => id !== 'free').map(savePct),
-);
-/** Training is listed before it can be bought: no download CTA until the flag flips. */
-const isComingSoon = (id: TierId) => id === 'training' && !TRAINING_AVAILABLE;
+const PREMIUM_SAVE_PCT = YEARLY_DISCOUNT.premium;
 
 function Icon({ name }: { name: IconName }) {
   const paths: Record<IconName, string> = {
@@ -135,63 +100,10 @@ function Icon({ name }: { name: IconName }) {
 export default function Pricing() {
   const { t } = useTranslation();
   const [openFaq, setOpenFaq] = useState<number | null>(null);
-  // Yearly is the anchor, as before.
-  const [billing, setBilling] = useState<BillingCycle>('yearly');
-  const [inclusionTier, setInclusionTier] = useState<TierId>('premium');
-  const [ladderTier, setLadderTier] = useState<TierId>('premium');
-  const inclusionsRef = useRef<HTMLElement>(null);
 
-  const tierName = (id: TierId) => t(`membershipV2.tiers.${id}.name`);
-  // Interpolation for card + inclusion lines: giveaway entries and the
-  // physical-item tier (cap is null on Elite: any value).
-  // Read through REWARDS_LEVEL: Training uses the Free rewards numbers.
-  const entryVars = (id: TierId) => {
-    const level = REWARDS_LEVEL[id];
-    return {
-      count: GIVEAWAY_ENTRIES[level],
-      loyalty: LOYALTY_PER_MONTH[level],
-      cap: ITEM_TIER_VALUE_CAP_EUR[level] ?? '',
-    };
-  };
-
-  // The tier's call to action: a link to /get-app, or a "Coming soon" label
-  // while the plan cannot be bought yet.
-  const tierCta = (id: TierId, className: string) =>
-    isComingSoon(id) ? (
-      <span className="pr-btn pr-btn--soon" aria-disabled="true">
-        {t('membershipV2.choose.comingSoon')}
-      </span>
-    ) : (
-      <Link to={GET_APP} className={`pr-btn ${className}`}>
-        {t(`membershipV2.tiers.${id}.cta`)}
-      </Link>
-    );
-
-  const showInclusions = (id: TierId) => {
-    setInclusionTier(id);
-    const reduce = typeof window !== 'undefined' && window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
-    inclusionsRef.current?.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
-    inclusionsRef.current?.focus({ preventScroll: true });
-  };
-
-  const priceFor = (id: TierId) => {
-    if (id === 'free') {
-      return { price: '€0', per: t('membershipV2.choose.freePer'), strike: '', note: t('membershipV2.choose.freeNote') };
-    }
-    if (billing === 'monthly') {
-      return {
-        price: eur(MONTHLY_PRICE[id]),
-        per: t('membershipV2.choose.perMonth'),
-        strike: '',
-        note: t('membershipV2.choose.monthlyNote'),
-      };
-    }
-    return {
-      price: eur(YEARLY_PRICE[id]),
-      per: t('membershipV2.choose.perYear'),
-      strike: eur(MONTHLY_PRICE[id] * 12),
-      note: t('membershipV2.choose.yearlyNote', { pm: eur(YEARLY_PRICE[id] / 12) }),
-    };
+  const premiumVars = {
+    count: GIVEAWAY_ENTRIES.premium,
+    loyalty: LOYALTY_PER_MONTH.premium,
   };
 
   // The FAQ structure is shared (src/data/faq.ts). Some shared answers carry
@@ -199,8 +111,8 @@ export default function Pricing() {
   const faqOverride: Record<string, { q: string; a: string }> = {
     free: { q: t('membershipV2.faq.free.q'), a: t('membershipV2.faq.free.a') },
     challenges: { q: t('membershipV2.faq.challenges.q'), a: t('membershipV2.faq.challenges.a') },
-    // Training was withdrawn on 21 Dec 2026, so the answer names Premium and
-    // Elite only.
+    // Training and Elite were withdrawn on 21 Dec 2026, so the answer names
+    // Premium only.
     monthlyPrice: {
       q: t('membershipV2.faq.monthlyPrice.q'),
       a: t('membershipV2.faq.monthlyPrice.a'),
@@ -209,24 +121,59 @@ export default function Pricing() {
   // The refundable question was about the closed Founding pre-sale.
   const faqItems = PRICING_FAQ.filter((item) => item.id !== 'refundable');
 
-  const ladderLevel = REWARDS_LEVEL[ladderTier];
-  const ladderBase = GIVEAWAY_ENTRIES[ladderLevel];
-  const ladderMax = ladderBase + LOYALTY_PER_MONTH[ladderLevel] * (LADDER_MONTHS.length - 1);
+  const ladderBase = GIVEAWAY_ENTRIES.premium;
+  const ladderMax = ladderBase + LOYALTY_PER_MONTH.premium * (LADDER_MONTHS.length - 1);
 
-  const tierToggle = (
-    value: TierId,
-    onChange: (id: TierId) => void,
-    label: string,
-    ids: readonly TierId[] = TIER_IDS,
-  ) => (
-    <div className="pr-seg" role="group" aria-label={label}>
-      {ids.map((id) => (
-        <button key={id} type="button" aria-pressed={value === id} onClick={() => onChange(id)}>
-          {tierName(id)}
-        </button>
-      ))}
-    </div>
-  );
+  const cards: Array<{
+    id: 'starter' | 'monthly' | 'yearly';
+    name: string;
+    tagline: string;
+    price: string;
+    per: string;
+    badge?: string;
+    note: React.ReactNode;
+    fine?: string;
+    cta: string;
+    ghost: boolean;
+  }> = [
+    {
+      id: 'starter',
+      name: t('membershipV2.ladder.starter.name', { days: STARTER_DAYS }),
+      tagline: t('membershipV2.ladder.starter.tagline', { days: STARTER_DAYS }),
+      price: '€0',
+      per: t('membershipV2.ladder.starter.per', { days: STARTER_DAYS }),
+      note: t('membershipV2.ladder.starter.note'),
+      fine: t('membershipV2.ladder.starter.fine'),
+      cta: t('membershipV2.ladder.starter.cta'),
+      ghost: true,
+    },
+    {
+      id: 'monthly',
+      name: t('membershipV2.ladder.monthly.name'),
+      tagline: t('membershipV2.ladder.monthly.tagline'),
+      price: eur(MONTHLY_PRICE.premium),
+      per: t('membershipV2.choose.perMonth'),
+      note: t('membershipV2.choose.monthlyNote'),
+      cta: t('membershipV2.tiers.premium.cta'),
+      ghost: true,
+    },
+    {
+      id: 'yearly',
+      name: t('membershipV2.ladder.yearly.name'),
+      tagline: t('membershipV2.ladder.yearly.tagline'),
+      price: eur(YEARLY_PRICE.premium),
+      per: t('membershipV2.choose.perYear'),
+      badge: t('membershipV2.ladder.bestValue'),
+      note: (
+        <>
+          <span className="pr-card__save">{t('membershipV2.choose.save', { pct: PREMIUM_SAVE_PCT })}</span>
+          <span>{t('membershipV2.choose.yearlyNote', { pm: eur(YEARLY_PRICE.premium / 12) })}</span>
+        </>
+      ),
+      cta: t('membershipV2.tiers.premium.cta'),
+      ghost: false,
+    },
+  ];
 
   return (
     <>
@@ -252,69 +199,50 @@ export default function Pricing() {
           <p className="pr-hero__sub">{t('membershipV2.hero.sub')}</p>
         </header>
 
-        {/* ── (b) Choose your membership ── */}
+        {/* ── (b) Choose your membership: three cards, Ladder-style ── */}
         <section className="pr-section pr-choose" aria-labelledby="pr-choose-h">
           <div className="pr-section__head">
             <h2 id="pr-choose-h" className="pr-h2">{t('membershipV2.choose.h2')}</h2>
-            <div className="pr-seg pr-seg--billing" role="group" aria-label={t('membershipV2.billing.label')}>
-              {(['monthly', 'yearly'] as const).map((b) => (
-                <button key={b} type="button" aria-pressed={billing === b} onClick={() => setBilling(b)}>
-                  {t(`membershipV2.billing.${b}`)}
-                  {b === 'yearly' ? (
-                    <span className="pr-seg__save">{t('membershipV2.choose.saveUpTo', { pct: MAX_SAVE_PCT })}</span>
-                  ) : null}
-                </button>
-              ))}
-            </div>
           </div>
 
           <div className="pr-cards">
-            {TIER_IDS.map((id) => {
-              const p = priceFor(id);
-              return (
-                <article key={id} className={`pr-card pr-card--${id}`}>
-                  {id === 'elite' ? (
-                    <img className="pr-prop pr-prop--card" src="/props/trophy-lime-360.webp?v=2" alt="" aria-hidden="true" width={96} height={96} />
-                  ) : null}
-                  <div className="pr-card__head">
-                    <h3 className="pr-card__name">{tierName(id)}</h3>
-                    {id === 'premium' ? <span className="pr-card__badge">{t('membershipV2.choose.mostPopular')}</span> : null}
-                  </div>
-                  <p className="pr-card__tagline">{t(`membershipV2.tiers.${id}.tagline`)}</p>
+            {cards.map((c) => (
+              <article key={c.id} className={`pr-card pr-card--${c.id}`}>
+                {c.id === 'yearly' ? (
+                  <img className="pr-prop pr-prop--card" src="/props/trophy-lime-360.webp?v=2" alt="" aria-hidden="true" width={96} height={96} />
+                ) : null}
+                <div className="pr-card__head">
+                  <h3 className="pr-card__name">{c.name}</h3>
+                  {c.badge ? <span className="pr-card__badge">{c.badge}</span> : null}
+                </div>
+                <p className="pr-card__tagline">{c.tagline}</p>
+                <div className="pr-card__price">
+                  <span className="pr-card__amount">{c.price}</span>
+                  <span className="pr-card__per">{c.per}</span>
+                </div>
+                <div className="pr-card__note">{c.note}</div>
+                {c.fine ? <p className="pr-card__fine">{c.fine}</p> : null}
+                <Link to={GET_APP} className={`pr-btn ${c.ghost ? 'pr-btn--ghost' : 'pr-btn--accent'} pr-card__cta`}>
+                  {c.cta}
+                </Link>
+              </article>
+            ))}
+          </div>
 
-                  <div className="pr-card__price" aria-live="polite">
-                    <span className="pr-card__amount">{p.price}</span>
-                    <span className="pr-card__per">{p.per}</span>
-                  </div>
-                  <div className="pr-card__note">
-                    {p.strike ? (
-                      <>
-                        <s className="pr-card__strike">{p.strike}</s>
-                        <span className="pr-card__save">
-                          {t('membershipV2.choose.save', { pct: savePct(id as Exclude<TierId, 'free'>) })}
-                        </span>
-                      </>
-                    ) : null}
-                    <span>{p.note}</span>
-                  </div>
-
-                  {tierCta(id, id === 'free' || id === 'training' ? 'pr-btn--ghost' : 'pr-btn--accent')}
-
-                  <ul className="pr-card__list">
-                    {HIGHLIGHTS[id].map((h) => (
-                      <li key={h.key}>
-                        <Icon name={h.icon} />
-                        <span>{t(`membershipV2.tiers.${id}.${h.key}`, entryVars(id))}</span>
-                      </li>
-                    ))}
-                  </ul>
-
-                  <button type="button" className="pr-card__more" onClick={() => showInclusions(id)}>
-                    {t('membershipV2.choose.seeAll')} <span aria-hidden="true">→</span>
-                  </button>
-                </article>
-              );
-            })}
+          {/* ── (c) One shared Premium perk list ── */}
+          <div className="pr-perks" aria-labelledby="pr-perks-h">
+            <h3 id="pr-perks-h" className="pr-perks__h">{t('membershipV2.ladder.perksH')}</h3>
+            <ul className="pr-perks__list">
+              {PREMIUM_PERKS.map((p) => (
+                <li key={p.key}>
+                  <Icon name={p.icon} />
+                  <span>{t(`membershipV2.ladder.perks.${p.key}`, premiumVars)}</span>
+                </li>
+              ))}
+            </ul>
+            <p className="pr-perks__after">
+              {t('membershipV2.ladder.afterFree', { days: STARTER_DAYS, n: FREE_WORKOUTS_PER_WEEK })}
+            </p>
           </div>
 
           <p className="pr-fine">
@@ -324,42 +252,6 @@ export default function Pricing() {
           </p>
         </section>
 
-        {/* ── (c) Full inclusions ── */}
-        <section
-          ref={inclusionsRef}
-          tabIndex={-1}
-          className="pr-section pr-incl-wrap"
-          aria-labelledby="pr-incl-h"
-        >
-          <div className="pr-incl">
-            <div className="pr-incl__head">
-              <div>
-                <span className="pr-eyebrow">{t('membershipV2.inclusions.eyebrow')}</span>
-                <h2 id="pr-incl-h" className="pr-h2" aria-live="polite">
-                  {t('membershipV2.inclusions.h2', { tier: tierName(inclusionTier) })}
-                </h2>
-              </div>
-              {tierToggle(inclusionTier, setInclusionTier, t('membershipV2.inclusions.label'))}
-            </div>
-            <ul className="pr-incl__list">
-              {Array.from({ length: INCLUSION_COUNT[inclusionTier] }, (_, i) => (
-                <li key={`${inclusionTier}-${i}`}>
-                  <Icon name="check" />
-                  <span>{t(`membershipV2.tiers.${inclusionTier}.i${i + 1}`, entryVars(inclusionTier))}</span>
-                </li>
-              ))}
-            </ul>
-            <div className="pr-incl__foot">
-              <span className="pr-incl__price">
-                {inclusionTier === 'free'
-                  ? `€0 · ${t('membershipV2.choose.freePer')}`
-                  : `${eur(MONTHLY_PRICE[inclusionTier])}${t('membershipV2.choose.perMonth')} · ${eur(YEARLY_PRICE[inclusionTier])}${t('membershipV2.choose.perYear')}`}
-              </span>
-              {tierCta(inclusionTier, 'pr-btn--accent')}
-            </div>
-          </div>
-        </section>
-
         {/* ── (d) Loyalty ladder ── */}
         <section className="pr-section pr-loyal" aria-labelledby="pr-loyal-h">
           <div className="pr-loyal__intro">
@@ -367,11 +259,10 @@ export default function Pricing() {
             <span className="pr-eyebrow">{t('membershipV2.loyalty.eyebrow')}</span>
             <h2 id="pr-loyal-h" className="pr-h2">{t('membershipV2.loyalty.h2')}</h2>
             <p className="pr-lead">{t('membershipV2.loyalty.sub')}</p>
-            {tierToggle(ladderTier, setLadderTier, t('membershipV2.inclusions.label'), LADDER_TIER_IDS)}
           </div>
-          <div className="pr-bars" role="list" aria-label={t('membershipV2.loyalty.aria', { tier: tierName(ladderTier) })}>
+          <div className="pr-bars" role="list" aria-label={t('membershipV2.loyalty.aria', { tier: t('membershipV2.tiers.premium.name') })}>
             {LADDER_MONTHS.map((m) => {
-              const entries = ladderBase + LOYALTY_PER_MONTH[ladderLevel] * (m - 1);
+              const entries = ladderBase + LOYALTY_PER_MONTH.premium * (m - 1);
               return (
                 <div key={m} className="pr-bar" role="listitem">
                   <span className="pr-bar__label">{t('membershipV2.loyalty.month', { n: m })}</span>

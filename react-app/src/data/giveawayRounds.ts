@@ -4,7 +4,7 @@
  *
  * Model decided by Noah on 10 Nov 2026 — canon LEGAL-COMPETITIONS.md §4b/§5/§8
  * and REWARDS-ECONOMY-RULES.md §8.1/§8.4. One open draw per round, every
- * eligible member entered automatically (Free 1 entry, Premium 3, Elite 9
+ * eligible paying member entered automatically (Free 0 since 21 Dec 2026, Premium 3, Elite 9
  * — Elite added 19 Nov 2026 — plus the same again per loyalty month — Noah,
  * 13 Nov 2026), entries activate on one completed workout while the round
  * is open.
@@ -57,8 +57,14 @@ export const GIVEAWAY_ROUNDS: GiveawayRound[] = [
   },
 ];
 
-/** Entries per member per round, by plan. Same activation rule for every plan. */
-export const GIVEAWAY_ENTRIES = { free: 1, premium: 3, elite: 9 } as const;
+/**
+ * Entries per member per round, by plan. Same activation rule for every plan.
+ * Free is 0 since 21 Dec 2026 (Noah): the monthly draw is for paying members
+ * only, plus the free postal route (the server's entry function returns 0 for
+ * Free). Was free: 1. The postal cap below is derived, so letters still reach
+ * Elite parity: 9 base + 9 per loyalty month on Free.
+ */
+export const GIVEAWAY_ENTRIES = { free: 0, premium: 3, elite: 9 } as const;
 
 /**
  * Loyalty entries (Noah, 10 Nov 2026; computed server-side). For every

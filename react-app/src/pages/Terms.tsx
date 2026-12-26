@@ -45,7 +45,7 @@ export default function Terms() {
             <div className="legal-label">Legal</div>
             <h1 className="font-display">Terms &amp; Conditions</h1>
             <p className="legal-meta">
-              Last updated: <span>16 November 2026</span> &middot; Effective date: <span>May 2026</span>
+              Last updated: <span>26 December 2026</span> &middot; Effective date: <span>May 2026</span>
             </p>
           </div>
 
@@ -149,7 +149,17 @@ export default function Terms() {
                 §3 "Exception — creator offer codes". A free period is not paid
                 Premium for the cash gate (supabase-migration-paid-premium-cash-gate.sql). */}
             <p>Libo Premium does not include a free trial by default: unless an offer applies, your subscription begins and your payment method is charged as soon as you subscribe.</p>
+            {/* 14 days of Premium from the first 5 reps (Noah, 21 Dec 2026; live
+                25 Dec, supabase-migration-starter-premium-14d.sql): a Libo grant,
+                not a store trial. Nothing renews or is charged. */}
+            <p><strong>Your first 14 days.</strong> Every member gets 14 days of Premium once, without payment details, starting with their first 5 reps or first counted workout in the app. It ends on its own: nothing renews and nothing is charged. It is not a paid Premium membership for the purposes of the cash challenges (see <a href="#challenge-rules">Cash Challenges</a>). After it ends, the Free plan includes 1 workout a week.</p>
             <p>From time to time we may make <strong>promotional offer codes</strong> available that give new subscribers a free Premium period (for example, two weeks) on a specified plan. When the free period ends, your subscription automatically renews at the standard price for that plan unless you cancel it through your Apple account settings before the free period ends. A free Premium period is not a paid Premium subscription for the purposes of the cash challenges (see <a href="#challenge-rules">Cash Challenges</a>).</p>
+
+            {/* Elite was sold 19 Nov to 21 Dec 2026 (Noah). Withdrawn, not
+                cancelled: members who hold it keep it to the end of their
+                subscription. Its €50 challenge and iPhone reward moved to Premium. */}
+            <h3>Elite Subscription</h3>
+            <p>Libo Elite was a paid plan sold from 19 November to 26 December 2026. It is no longer sold. Members who hold Elite keep it, with its features, until their subscription ends or they cancel it, on the terms that applied when they subscribed.</p>
 
             <h3>Auto-Renewal</h3>
             {/* "All" used to read as absolute, which is wrong for the Founding
@@ -391,7 +401,7 @@ export default function Terms() {
           <section className="legal-section" id="giveaways">
             <div className="legal-section-num">{n('giveaways')}</div>
             <h2>Giveaways</h2>
-            <p>Libo runs a <strong>giveaway</strong>: a cash prize draw held in rounds. There is one open draw per round, and every eligible member is entered automatically. <strong>Free members get 1 entry per round, Premium members get 3 and Elite members get 9, and the same again for every month in a row they have trained</strong> (Training members get the same entries as Free members), as set out in the <Link to="/giveaway-rules">Official Giveaway Rules</Link>. Some draws are <strong>Premium draws</strong>: in the app only Premium and Elite members are entered, and anyone eligible can enter them free by post, as set out in the Official Giveaway Rules.</p>
+            <p>Libo runs a <strong>giveaway</strong>: a cash prize draw held in rounds. There is one open draw per round, and every eligible paying member is entered automatically. <strong>Premium members get 3 entries per round and Elite members (a plan no longer sold) get 9, and the same again for every month in a row they have trained.</strong> Free members (and Training members) get no entries in the app, and anyone eligible can enter free by post, as set out in the <Link to="/giveaway-rules">Official Giveaway Rules</Link>. Some draws are <strong>Premium draws</strong>: in the app only Premium and Elite members are entered, and anyone eligible can enter them free by post, as set out in the Official Giveaway Rules.</p>
             <p>Entries for a round only become active when the member <strong>completes one workout in the app while that round is open</strong>. This rule is the same on every plan.</p>
             <ul>
               <li><strong>No purchase necessary.</strong> The Free plan is free.</li>

@@ -186,7 +186,8 @@
 }
 .pr-cards {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  /* Ladder-style since 26 Dec 2026: 14 days free, Premium monthly, Premium yearly. */
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 20px;
   align-items: stretch;
 }
@@ -200,7 +201,8 @@
   border: 1px solid var(--border);
   border-radius: 16px;
 }
-.pr-card--premium {
+.pr-card--yearly {
+  background: linear-gradient(160deg, #161a0a 0%, var(--bg2) 55%);
   border-color: var(--accent-line);
   box-shadow: 0 0 0 1px var(--accent-line), 0 24px 60px rgba(202, 255, 0, 0.06);
 }
@@ -237,8 +239,44 @@
   font-size: 52px;
   line-height: 1;
 }
-.pr-card--premium .pr-card__amount,
-.pr-card--elite .pr-card__amount { color: var(--accent); }
+.pr-card--yearly .pr-card__amount { color: var(--accent); }
+.pr-card__fine { margin: 0; font-size: 12px; line-height: 1.5; color: var(--dim); }
+.pr-card__cta { margin-top: auto; }
+
+/* One shared Premium perk list under the three cards. */
+.pr-perks {
+  margin-top: 28px;
+  padding: 32px;
+  background: var(--bg-deep);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+}
+.pr-perks__h {
+  font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+  font-weight: 800;
+  text-transform: uppercase;
+  font-size: 26px;
+  line-height: 1;
+  margin: 0 0 18px;
+}
+.pr-perks__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 40px;
+}
+.pr-perks__list li {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 15px;
+  line-height: 1.5;
+}
+.pr-perks__after { margin: 18px 0 0; font-size: 13px; color: var(--muted); }
 .pr-card__per { color: var(--muted); font-size: 14px; }
 .pr-card__note {
   display: flex;
@@ -462,17 +500,10 @@
 .pr-final__badges { justify-content: center; }
 
 /* ── Responsive ── */
-/* Four plans in a row: tighter card padding so the CTAs stay on one line. */
-@media (min-width: 1280px) {
-  .pr-card { padding: 28px 18px 22px; }
-  .pr-card .pr-btn { padding-inline: 10px; font-size: 16px; }
-}
-/* Four plans: 2 x 2 until there is room for four columns. */
-@media (min-width: 1024px) and (max-width: 1279px) {
-  .pr-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-}
 @media (max-width: 1023px) {
   .pr-cards { grid-template-columns: minmax(0, 560px); justify-content: center; }
+  .pr-perks { max-width: 560px; margin-inline: auto; }
+  .pr-perks__list { grid-template-columns: 1fr; }
   .pr-loyal { grid-template-columns: 1fr; gap: 32px; }
   .pr-prop--hero-l, .pr-prop--hero-r { opacity: 0.35; }
 }
@@ -486,6 +517,8 @@
   .pr-prop--loyal { display: none; }
   .pr-section__head { flex-direction: column; align-items: flex-start; }
   .pr-incl { padding: 24px 18px; }
+  .pr-perks { padding: 22px 18px; }
+  .pr-card__tagline { min-height: 0; }
   .pr-incl__list { columns: 1; }
   .pr-incl__foot .pr-btn { width: 100%; }
   .pr-more__list { grid-template-columns: 1fr; }

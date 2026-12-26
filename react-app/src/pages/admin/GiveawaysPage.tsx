@@ -161,7 +161,7 @@ const EMPTY_FORM: FormState = {
   starts_at: '',
   ends_at: '',
   featured: false,
-  min_tier: 'free',
+  min_tier: 'premium', // draws are paid-only since 21 Dec 2026 (Noah); Free is the exception, not the default
   translations: {},
 };
 

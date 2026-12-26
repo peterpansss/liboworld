@@ -940,7 +940,7 @@
       "film": "Filme tes reps",
       "days": "30 jours",
       "paid": "Encaisse",
-      "note": "€5 : gratuit. €15 avec Premium, €50 avec Elite.",
+      "note": "€5 : gratuit. €15 et €50 avec Premium.",
       "rules": "Règlement",
       "alt": "Un téléphone filme des pompes dans l’app Libo, le calendrier de 30 jours se remplit jour après jour et des pièces en sortent"
     },
@@ -1107,7 +1107,7 @@
       "cta": "Devenir Founding Member →",
       "cardBadge": "Founding Member",
       "price": "€39.50",
-      "priceStrike": "€119.99",
+      "priceStrike": "€89.99",
       "cardSub": "12 mois de Premium · -50% · entièrement remboursable jusqu'au lancement",
       "perks": [
         "Bibliothèque complète : 820+ exercices, 140 entraînements",
@@ -1165,7 +1165,7 @@
       "q2": "Comment fonctionnent les Cash Challenges ?",
       "a2": "Rejoins un challenge de 30 jours (ex. 100 reps par jour), filme-toi en train de finir tes reps chaque jour, partage dans tes stories, et encaisse du vrai argent une fois terminé. Les places sont limitées, et tes 30 jours commencent dès que tu t'inscris.",
       "q3": "Libo est-il gratuit ?",
-      "a3": "Libo propose une offre gratuite avec accès aux entraînements, aux exercices, au suivi de base, à une série d'activité avec des points, et à un cash challenge d'entrée de gamme. Premium débloque la bibliothèque complète, des analyses avancées, un jeton freeze pour chaque challenge et, avec un abonnement payant, le challenge à €15. Elite ajoute le challenge à €50.",
+      "a3": "Oui. Chaque membre a droit une fois à 14 jours de Premium, sans carte, dès tes 5 premières reps. Ensuite, l'offre Free reste gratuite : 1 séance par semaine, des points Libo à chaque séance, le cash challenge à €5 et des cartes cadeaux ou du cash de €5. Free n'a pas de participation aux tirages dans l'app, mais toute personne éligible peut participer gratuitement par courrier (voir le règlement des tirages).",
       "q4": "De quel matériel ai-je besoin ?",
       "a4": "Aucun. Ou tout. Libo compte 396 exercices à la maison (la plupart sans matériel) et 432 exercices en salle, dont 50 mouvements de mobilité. Filtre selon ce que tu as sous la main.",
       "q5": "Puis-je créer mes propres entraînements ?",
@@ -1351,9 +1351,9 @@
     "hero": {
       "badge": "Abonnement",
       "h1Pre": "Offre gratuite. Ou ",
-      "h1Accent": "€10.00/mois",
+      "h1Accent": "€7.50/mois",
       "h1Post": " pour tout.",
-      "sub": "Aucune carte pour commencer. Entraîne-toi gratuitement aussi longtemps que tu veux, ou passe à Premium dès €10.00/mois."
+      "sub": "Aucune carte pour commencer. Entraîne-toi gratuitement aussi longtemps que tu veux, ou passe à Premium dès €7.50/mois."
     },
     "guarantee": [
       {
@@ -1372,14 +1372,14 @@
     "faq": {
       "headline": "Questions fréquentes.",
       "subhead": "Les mêmes réponses que sur la page d'accueil : une seule source de vérité.",
-      "qPrice": "Que veut dire €10.00/mois ?",
-      "aPrice": "Premium est facturé chaque année à €119.99, soit €10.00 par mois.",
+      "qPrice": "Que veut dire €7.50/mois ?",
+      "aPrice": "Premium est facturé chaque année à €89.99, soit €7.50 par mois.",
       "qRefund": "L'offre Founding Member est-elle vraiment remboursable ?",
       "aRefund": "Entièrement remboursable à tout moment avant le lancement, sans poser de questions. Et tes 12 mois commencent le jour du lancement, donc tu ne perds pas un seul jour à attendre."
     },
     "seo": {
       "title": "Tarifs | Libo Training Club",
-      "description": "Une offre gratuite, ou €10.00/mois pour tout. Aucune carte pour commencer, et le niveau Free est vraiment gratuit, pas un essai."
+      "description": "Une offre gratuite, ou €7.50/mois pour tout. Aucune carte pour commencer, et le niveau Free est vraiment gratuit, pas un essai."
     },
     "aria": {
       "plans": "Offres",
@@ -1515,7 +1515,7 @@
       },
       {
         "label": "Tarifs",
-        "value": "Offre gratuite + €119.99/an"
+        "value": "Offre gratuite + €89.99/an"
       },
       {
         "label": "Exercices",
@@ -1622,7 +1622,7 @@
     "unitHours": "H",
     "unitMinutes": "MIN",
     "unitSeconds": "SEC",
-    "foundingClosed": "Founding terminé. Premium à €119.99/an"
+    "foundingClosed": "Founding terminé. Premium à €89.99/an"
   },
   "cashChallenges": {
     "seo": {
@@ -1711,7 +1711,7 @@
     "offer": {
       "freeTitle": "Starter est gratuit.",
       "freeBody": "Le palier €5 est inclus dans le niveau Free : inscris-toi au lancement et démarre tes 30 jours le jour où tu entres.",
-      "upsell": "Tu veux le palier €15 ? Passe à Premium. Le palier €50 est avec Elite →",
+      "upsell": "Tu veux les paliers €15 et €50 ? Passe à Premium →",
       "title": "Bloque l'année avant le lancement.",
       "per": "/ an",
       "body": "Le Premium payant débloque ce palier. Il ne réserve pas de place. Les places sont limitées et c'est premier arrivé, premier servi. Si le challenge est complet, demande à rejoindre et tu es prévenu à la seconde où une place se libère.",
@@ -1724,7 +1724,7 @@
       "tick3": "Ton année commence le jour du lancement, pas aujourd'hui",
       "titleFree": "Débloque le challenge €15.",
       "ledeFree": "Le Starter à €5 est gratuit pour chaque membre. Le Premium payant ouvre le challenge €15 (50 reps par jour), et là, la première année est à moitié prix.",
-      "ledeFreeClosed": "Le Starter à €5 est gratuit pour chaque membre. Le Premium payant ouvre le challenge €15 (50 reps par jour) ; le challenge €50 (100 reps par jour) est avec Elite payant.",
+      "ledeFreeClosed": "Le Starter à €5 est gratuit pour chaque membre. Le Premium payant ouvre le challenge €15 (50 reps par jour) et le challenge €50 (100 reps par jour).",
       "tickUnlock": "Le challenge €15 débloqué : 50 reps par jour pendant 30 jours",
       "tickFreeze": "1 jeton freeze par challenge, +1 à gagner",
       "ctaFree": "Passe à Premium : {{price}}/an →",
@@ -1747,7 +1747,7 @@
       "pay": {
         "q": "Je dois payer pour participer ?",
         "aFree": "Non. Ce challenge est inclus dans le niveau Free : pas de frais par challenge, pas de carte.",
-        "aPremium": "Il n'y a pas de frais par challenge. Premium ou Elite payant débloque ce challenge, et l'entrée est incluse dans ton abonnement.",
+        "aPremium": "Il n'y a pas de frais par challenge. Premium payant débloque ce challenge, et l'entrée est incluse dans ton abonnement.",
         "aElite": "Il n'y a pas de frais par challenge. Elite payant débloque ce challenge, et l'entrée est incluse dans ton abonnement."
       },
       "tooGood": {
@@ -1773,8 +1773,8 @@
       "sub": "Le Premium payant débloque ce palier : l'entrée est premier arrivé, premier servi, et les places sont limitées. Si c'est complet, tu es prévenu à la seconde où une place se libère. Première année à -50% jusqu'au lancement, intégralement remboursable.",
       "waitlist": "Rejoins plutôt la liste d'attente gratuite",
       "subFree": "Le Challenge Starter à 5 € est gratuit pour tous les membres. Laisse ton e-mail et on te garde ta place, premier arrivé, premier servi.",
-      "upsell": "Tu veux le palier €15 ? Passe à Premium. Le palier €50 est avec Elite →",
-      "upsellClosed": "Tu veux le palier €15 ? Prends Premium. Le palier €50 est avec Elite →",
+      "upsell": "Tu veux les paliers €15 et €50 ? Passe à Premium →",
+      "upsellClosed": "Tu veux les paliers €15 et €50 ? Prends Premium →",
       "subClosed": "Le Premium payant débloque ce palier : premier arrivé, premier servi, et les places sont limitées. Si c’est complet, tu es prévenu dès qu’une place se libère.",
       "subFreeApp": "Le défi Starter à 5 € est gratuit pour tous les membres. Télécharge Libo, ouvre Rewards et rejoins-le : premier arrivé, premier servi.",
       "subClosedElite": "L’Elite payant débloque ce palier : premier arrivé, premier servi, et les places sont limitées. Si c’est complet, tu es prévenu dès qu’une place se libère."
@@ -1882,7 +1882,7 @@
       "q1": "C'est quoi Libo ?",
       "a1": "Un club d'entraînement : 820+ exercices, 140 entraînements, des plans générés, une série qui ne retombe jamais à zéro, et des cash challenges de 30 jours qui paient du vrai argent pour ta régularité.",
       "q2": "Combien coûte l'adhésion ?",
-      "a2": "Il y a un niveau Free, pas de carte nécessaire. Premium coûte €119.99 par an (environ €10.00/mois) ou €19.99 au mois. Elite coûte €179.99 par an (€15.00/mois) ou €29.99 au mois.",
+      "a2": "Il y a un niveau Free, pas de carte nécessaire. Premium coûte €89.99 par an (environ €7.50/mois) ou €17.99 au mois.",
       "q3": "C'est quoi un Founding Member ?",
       "a3": "L'offre pré-lancement : 12 mois de Premium à -50%, premier à entrer le jour du lancement, tous les paliers de challenge débloqués, et intégralement remboursable jusqu'au lancement.",
       "q4": "Libo est déjà disponible ?",
@@ -1897,7 +1897,7 @@
       "title": "Deviens Founding Member | Libo Training Club",
       "description": "Rejoins Libo comme Founding Member pour €39.50 : -50% sur la première année, intégralement remboursable jusqu'au lancement. Ton année commence le jour où l'app est en ligne.",
       "titleClosed": "Abonnement | Libo Training Club",
-      "descriptionClosed": "Premium débloque toute la bibliothèque, le défi en argent de €15 et 2x les points ; Elite ajoute le défi de €50 et 3x les points. Il y a aussi un niveau gratuit, sans carte."
+      "descriptionClosed": "Premium débloque toute la bibliothèque, les défis en argent de €15 et €50 et 2x les points. Il y a aussi un niveau gratuit, sans carte."
     },
     "contextBar": "Offre Founding · -50% sur la première année · jusqu’au 13 octobre",
     "contextBarShort": "-50% sur la première année · jusqu’au 13 oct",
@@ -2000,7 +2000,7 @@
         "badge": "Prévente · -50%",
         "price": "€39.50",
         "per": "12 mois · tarif Founding jusqu’au 13 octobre",
-        "strike": "€119.99",
+        "strike": "€89.99",
         "strikeNote": "remboursable jusqu'au lancement",
         "blurb": "Bloque une année complète de Premium avant le lancement. Ton année commence le jour du lancement, pas aujourd'hui.",
         "perk1": "Tout Premium, à -50%",
@@ -2012,14 +2012,14 @@
       },
       "premium": {
         "name": "Premium",
-        "price": "€119.99",
-        "per": "/an · €10.00/mois",
-        "monthly": "ou €19.99/mois sans engagement, annulable à tout moment",
+        "price": "€89.99",
+        "per": "/an · €7.50/mois",
+        "monthly": "ou €17.99/mois sans engagement, annulable à tout moment",
         "blurb": "La même app, sans plafonds : plus de profondeur, pas plus d'accès.",
         "perk1": "Les 140 séances guidées",
         "perk2": "Garde autant de plans que tu veux, de n'importe quelle durée",
         "perk3": "Tendances sur 30 et 90 jours, plus la heatmap musculaire",
-        "perk4": "Le défi cash à 15 €",
+        "perk4": "Les défis cash à 15 € et à 50 €",
         "perk5": "1 jeton de pause par défi, +1 à gagner, et 2× points",
         "cta": "Télécharger Libo sur l'App Store →",
         "perk6": "{{count}} participations à chaque tirage, +{{loyalty}} par mois d'entraînement"
@@ -2042,21 +2042,21 @@
     "faq": {
       "free": {
         "q": "Libo est gratuit ?",
-        "a": "Oui, le niveau Free te donne la bibliothèque d'entraînements et d'exercices de base, le suivi de progression de base, ta série d'activité et tes points, et le cash challenge d'entrée à €5. Premium débloque la bibliothèque complète, les statistiques avancées et un jeton freeze pour chaque challenge et, avec un abonnement payant, le cash challenge à €15. Le challenge à €50 fait partie d'Elite."
+        "a": "Oui. Chaque membre a droit une fois à 14 jours de Premium, sans carte, dès tes 5 premières reps. Ensuite, l'offre Free reste gratuite : 1 séance par semaine, des points Libo à chaque séance, le cash challenge à €5 et des cartes cadeaux ou du cash de €5. Free n'a pas de participation aux tirages dans l'app, mais toute personne éligible peut participer gratuitement par courrier (voir le règlement des tirages)."
       },
       "challenges": {
         "q": "Comment marchent les cash challenges ?",
-        "a": "Choisis un challenge et atteins son objectif de reps quotidien pendant 30 jours. Tu enregistres chaque séance dans l'app, donc le run est vérifié : impossible de tricher. Tes 30 jours commencent dès que tu t'inscris, et finir paie en vrai cash. Le Premium payant débloque le défi à 15 € (50 reps par jour) et l'Elite payant celui à 50 € (100 reps par jour) ; les places sont limitées et c'est premier arrivé, premier servi."
+        "a": "Choisis un challenge et atteins son objectif de reps quotidien pendant 30 jours. Tu enregistres chaque séance dans l'app, donc le run est vérifié : impossible de tricher. Tes 30 jours commencent dès que tu t'inscris, et finir paie en vrai cash. Le Premium payant débloque le défi à 15 € (50 reps par jour) et celui à 50 € (100 reps par jour) ; les places sont limitées et c'est premier arrivé, premier servi."
       },
       "monthlyPrice": {
-        "q": "Ça veut dire quoi, €10.00/mois ?",
-        "a": "Premium coûte €19.99 par mois ou €119.99 par an, soit €10.00 par mois. Elite coûte €29.99 par mois ou €179.99 par an (€15.00 par mois). La facturation est mensuelle ou annuelle, et tu t'abonnes et résilies dans l'App Store ou sur Google Play."
+        "q": "Ça veut dire quoi, €7.50/mois ?",
+        "a": "Premium coûte €17.99 par mois ou €89.99 par an, soit €7.50 par mois. La facturation est mensuelle ou annuelle, et tu t'abonnes et résilies dans l'App Store ou sur Google Play."
       },
       "subhead": "Les mêmes réponses que sur la page d'accueil : une seule source de vérité."
     },
     "seo": {
       "title": "Adhésion | Libo Training Club",
-      "description": "Free, Premium ou Elite. Premium dès €10.00/mois et Elite dès €15.00/mois avec facturation annuelle, ou au mois. Sans carte pour commencer, et l'offre gratuite est vraiment gratuite, pas un essai."
+      "description": "Premium coûte €17.99 par mois ou €89.99 par an (environ €7.50 par mois). Tes 14 premiers jours viennent avec toutes les fonctions Premium et sans carte. Ensuite, Free garde 1 séance par semaine."
     },
     "billing": {
       "label": "Période de facturation",
@@ -2072,7 +2072,7 @@
       "h1Pre": "Entraîne-toi et ",
       "h1Accent": "gagne",
       "h1Post": ". À ton niveau.",
-      "sub": "Commence gratuitement. Passe à Premium pour l'app complète, ou à Elite pour plus de coaching, des défis réservés à Elite et des événements VIP. Tu t'abonnes et tu résilies dans l'App Store ou sur Google Play."
+      "sub": "Tes 14 premiers jours viennent avec toutes les fonctions Premium, sans carte. Ensuite, reste sur Premium au mois ou à l'année. Tu t'abonnes et tu résilies dans l'App Store ou sur Google Play."
     },
     "choose": {
       "h2": "Choisis ton abonnement",
@@ -2130,22 +2130,23 @@
         "tagline": "L'app complète, sans plafonds.",
         "cta": "Passer à Premium dans l'app",
         "h1": "Les 140 séances guidées, plans illimités",
-        "h2": "Coach IA : 3 messages par jour + messages vocaux",
-        "h3": "Défi cash à 15 € : 50 reps par jour, 30 jours",
+        "h2": "Coach IA : 10 messages par jour + messages vocaux",
+        "h3": "Défis cash à 15 € et à 50 € : 50 ou 100 reps par jour, 30 jours",
         "h4": "Points ×2 et événements de la communauté",
         "h5": "{{count}} participations par tirage, +{{loyalty}} par mois d'entraînement",
         "i1": "Tout ce qu'inclut Free",
         "i2": "Les 140 séances guidées",
         "i3": "Autant de plans que tu veux, de n'importe quelle durée",
         "i4": "Tendances sur 30 et 90 jours, plus la carte musculaire",
-        "i5": "Coach IA : 3 messages par jour, plus les messages vocaux",
-        "i6": "Le défi cash à 15 € : 50 reps par jour pendant 30 jours",
+        "i5": "Coach IA : 10 messages par jour, plus les messages vocaux",
+        "i6": "Les défis cash à 15 € et à 50 € : 50 ou 100 reps par jour pendant 30 jours",
         "i7": "1 jeton de gel par défi, +1 à gagner",
         "i8": "Points ×2 à chaque séance, plus la carte cadeau de 20 €",
         "i9": "Événements de la communauté",
         "i10": "{{count}} participations par tirage, +{{loyalty}} par mois d'entraînement",
-        "h6": "Récompenses physiques jusqu'à {{cap}} €",
-        "i11": "Récompenses physiques jusqu'à {{cap}} €"
+        "h6": "Récompenses physiques de toute valeur",
+        "i11": "Récompenses physiques de toute valeur",
+        "i12": "Accès anticipé aux nouvelles fonctionnalités"
       },
       "elite": {
         "name": "Elite",
@@ -2187,15 +2188,46 @@
       "t1": "Résiliable à tout moment",
       "b1": "Gère ou résilie depuis les réglages de l'App Store ou de Google Play. Pas d'e-mails, pas d'appels.",
       "t2": "Un vrai coach dans ta poche",
-      "b2": "Pose tes questions au coach IA sur ton entraînement, ta technique ou ton plan. Texte avec chaque abonnement, messages vocaux avec Premium et Elite.",
+      "b2": "Pose tes questions au coach IA sur ton entraînement, ta technique ou ton plan. Texte avec chaque abonnement, messages vocaux avec Premium.",
       "t3": "Des récompenses à dépenser",
-      "b3": "Chaque séance te rapporte des points. Échange-les contre des cartes cadeaux dans la boutique de récompenses, et contre des récompenses physiques avec Premium ou Elite.",
+      "b3": "Chaque séance te rapporte des points. Échange-les contre des cartes cadeaux dans la boutique de récompenses, et contre des récompenses physiques avec Premium.",
       "t4": "Défis et événements réservés aux membres",
-      "b4": "Événements de la communauté avec Premium. Défis réservés à Elite, dont des défis de créateurs, et événements VIP avec Elite."
+      "b4": "Événements de la communauté avec Premium."
     },
     "final": {
-      "h2": "Commence gratuitement aujourd'hui.",
-      "sub": "Télécharge Libo, entraîne-toi avec l'offre gratuite et passe à la vitesse supérieure dans l'app quand tu veux."
+      "h2": "Commence aujourd'hui.",
+      "sub": "Télécharge Libo et fais tes 5 premières reps. Tes 14 jours commencent là, sans carte."
+    },
+    "ladder": {
+      "starter": {
+        "name": "{{days}} jours offerts",
+        "tagline": "Toutes les fonctions Premium pendant tes {{days}} premiers jours.",
+        "per": "pendant {{days}} jours",
+        "note": "Aucune carte nécessaire. Commence avec tes 5 premières reps dans l'app.",
+        "fine": "Les cash challenges à €15 et à €50 nécessitent un Premium payant.",
+        "cta": "Télécharger l'app"
+      },
+      "monthly": {
+        "name": "Premium mensuel",
+        "tagline": "Au mois. Résiliable à tout moment."
+      },
+      "yearly": {
+        "name": "Premium annuel",
+        "tagline": "Une année entière de Premium pour moins cher."
+      },
+      "bestValue": "Meilleur prix",
+      "perksH": "Chaque offre Premium inclut",
+      "perks": {
+        "p1": "Coach IA : 10 messages par jour, plus les messages vocaux",
+        "p2": "Points ×2 à chaque séance",
+        "p3": "Les défis cash à 15 € et à 50 € : 50 ou 100 reps par jour pendant 30 jours",
+        "p4": "{{count}} participations à chaque tirage, +{{loyalty}} par mois d'entraînement",
+        "p5": "Récompenses physiques de toute valeur, jusqu'à notre plus grosse récompense",
+        "p6": "Les 140 séances guidées, séances et plans illimités",
+        "p7": "1 jeton de gel par défi, +1 à gagner",
+        "p8": "Accès anticipé aux nouvelles fonctionnalités"
+      },
+      "afterFree": "Après {{days}} jours sans Premium : {{n}} séance par semaine, gratuite."
     }
   },
   "relaunchFounder": {
@@ -2299,7 +2331,7 @@
       "stageLabel": "Phase",
       "stageValue": "En ligne sur l’App Store et Google Play",
       "pricingLabel": "Prix",
-      "pricingValue": "Niveau Free + €119.99/an",
+      "pricingValue": "Niveau Free + €89.99/an",
       "exercisesLabel": "Exercices",
       "exercisesValue": "820+",
       "workoutsLabel": "Entraînements",
@@ -2359,7 +2391,7 @@
     "calcSub": "Transforme ton engagement en source de revenus qui récompense ton travail et ton influence.",
     "calcUsersLabel": "Membres payants que tu amènes",
     "calcEarningsLabel": "Gains annuels estimés",
-    "calcTooltip": "Estimé comme 25% de commission sur l'abonnement annuel à €119.99. Les gains réels dépendent du forfait et de la durée d'abonnement des membres.",
+    "calcTooltip": "Estimé comme 25% de commission sur l'abonnement annuel à €89.99. Les gains réels dépendent du forfait et de la durée d'abonnement des membres.",
     "howHeading": "Lien → membres → paiement.",
     "step1Title": "Postule",
     "step1Body": "Tu t'entraînes, tu coaches, tu gères une salle ou tu postes sur le fitness ? Postule en moins de 2 minutes, aucun minimum d'abonnés.",
@@ -2373,7 +2405,7 @@
     "trustFollowersMobile": "Abonnés min.",
     "trustPayoutValue": "Mensuel",
     "trustPayout": "Paiements",
-    "calcCaption": "25% de €119.99/an par membre, chaque année où il renouvelle."
+    "calcCaption": "25% de €89.99/an par membre, chaque année où il renouvelle."
   },
   "affiliateApply": {
     "errFirstName": "Le prénom est requis.",
@@ -2458,7 +2490,7 @@
       "creatorProgram": "Programme créateurs"
     },
     "premiumStrip": {
-      "title": "Premium gagne 2× plus de points, Elite 3×",
+      "title": "Premium gagne 2× plus de points",
       "text": "Et ils durent 90 jours au lieu de 30."
     },
     "next": {
@@ -2474,7 +2506,7 @@
       },
       "giveaway": {
         "title": "Concours",
-        "text": "Un gros lot par mois. Chaque membre participe."
+        "text": "Un gros lot par mois. Les membres Premium participent automatiquement."
       },
       "rewards": {
         "title": "Boutique de récompenses",
@@ -2484,7 +2516,7 @@
     "earn": {
       "seo": {
         "title": "Points Libo : entraîne-toi, gagne, dépense | Libo",
-        "description": "Chaque séance rapporte des points Libo. Échange-les contre des cartes cadeaux et du cash dans la boutique. Premium gagne 2×, Elite 3×."
+        "description": "Chaque séance rapporte des points Libo. Échange-les contre des cartes cadeaux et du cash dans la boutique. Premium gagne 2×."
       },
       "eyebrow": "Points Libo",
       "title1": "Entraîne-toi. Gagne.",
@@ -2565,19 +2597,19 @@
           "text": "Ton code ou ton cash arrive sous {{days}} jours."
         }
       },
-      "premiumText": "Premium gagne 2× plus de points (Elite 3×) et débloque la carte de 20 €.",
+      "premiumText": "Premium gagne 2× plus de points et débloque la carte de 20 €.",
       "rules": "Règles des récompenses"
     },
     "giveaway": {
       "seo": {
         "title": "Gagne une {{prize}} : le concours Libo | Libo",
-        "description": "Chaque membre Libo participe automatiquement. Une séance pendant la manche active tes participations. Gagne une {{prize}}."
+        "description": "Les membres Premium participent automatiquement. Une séance pendant la manche active tes participations. Gagne une {{prize}}."
       },
       "eyebrow": "Concours · Manche {{n}}",
       "eyebrowNone": "Concours",
       "title1": "Gagne une",
       "titleNone": "Prochain concours bientôt.",
-      "sub": "Chaque membre participe automatiquement. Une séance pendant la manche active tes participations.",
+      "sub": "Les membres Premium participent automatiquement. Une séance pendant la manche active tes participations.",
       "status": {
         "open": "Ouvert · se termine le {{closes}}, 23h59 heure de Berlin",
         "upcoming": "Ouvre le {{opens}} · se termine le {{closes}}",
@@ -2592,7 +2624,7 @@
         },
         "s2": {
           "title": "Tu participes",
-          "text": "Pas de formulaire, pas d'achat. Les participations sont ajoutées pour toi."
+          "text": "Pas de formulaire. Avec Premium, les participations sont ajoutées pour toi."
         },
         "s3": {
           "title": "Tirage",
@@ -2610,7 +2642,7 @@
         "fine": "16 ans et plus. La participation gratuite par courrier est aussi ouverte : voir le règlement."
       },
       "screenAlt": "Le concours dans l'app",
-      "premiumText": "Premium reçoit 3 participations par manche et Elite 9, au lieu d'1.",
+      "premiumText": "Premium reçoit 3 participations par manche, plus 3 pour chaque mois d'affilée où tu t'entraînes.",
       "rules": "Règlement officiel du concours",
       "trademark": "PlayStation est une marque de Sony Interactive Entertainment. Libo n'est pas affilié aux marques présentées.",
       "countdown": {
@@ -2731,7 +2763,7 @@
           "text": "Sauter l’échauffement par défaut, unités, consignes vocales et plus."
         }
       },
-      "premiumText": "Premium débloque toute la bibliothèque et gagne 2× plus de points, Elite 3×.",
+      "premiumText": "Premium débloque toute la bibliothèque et gagne 2× plus de points.",
       "ctaSub": "Téléchargement gratuit. Sans carte.",
       "formats": {
         "heading": "Entraîne-toi à ta façon",
@@ -2789,23 +2821,23 @@
       "qPointsWhat": "C'est quoi, les points Libo ?",
       "aPointsWhat": "Des points que tu gagnes en t'entraînant dans l'app. Tu les échanges dans la boutique contre des cartes cadeaux ou du cash.",
       "qPointsEarn": "Comment gagner des points ?",
-      "aPointsEarn": "Termine une séance, atteins un palier de série, valide un jour de challenge cash, débloque un succès ou invite un ami qui s'entraîne. Premium gagne 2×, Elite 3×.",
+      "aPointsEarn": "Termine une séance, atteins un palier de série, valide un jour de challenge cash, débloque un succès ou invite un ami qui s'entraîne. Premium gagne 2×.",
       "qPointsExpire": "Les points expirent-ils ?",
       "aPointsExpire": "Seulement si tu arrêtes de t'entraîner. Tes points n'expirent qu'après 6 mois sans séance, quel que soit ton abonnement. Une séance relance les 6 mois et tu gardes tous tes points. Si tu reçois nos e-mails, on te prévient 2 semaines avant, et l'app affiche la date pendant les 2 dernières semaines.",
       "qPointsSpend": "Contre quoi les échanger ?",
-      "aPointsSpend": "Des cartes cadeaux et du cash dès 5 € (5 000 points). La carte de 20 € et les récompenses physiques sont réservées aux membres Premium et Elite.",
+      "aPointsSpend": "Des cartes cadeaux et du cash dès 5 € (5 000 points). La carte de 20 € et les récompenses physiques sont réservées aux membres Premium.",
       "qPointsBuy": "Puis-je acheter des points ?",
       "aPointsBuy": "Non. Les points se gagnent uniquement en s'entraînant.",
       "qChallengeHow": "Comment marchent les challenges cash ?",
-      "aChallengeHow": "Rejoins un challenge de 30 jours, filme tes reps chaque jour pour que l'app les vérifie, et sois payé en cash à la fin. Celui à 5 € est gratuit ; celui à 15 € est pour les membres Premium et Elite, celui à 50 € pour Elite.",
+      "aChallengeHow": "Rejoins un challenge de 30 jours, filme tes reps chaque jour pour que l'app les vérifie, et sois payé en cash à la fin. Celui à 5 € est gratuit ; ceux à 15 € et à 50 € sont pour les membres Premium.",
       "qChallengeMiss": "Et si je rate un jour ?",
       "aChallengeMiss": "Un freeze couvre un jour manqué. Premium en a un par challenge, et toute personne qui s'est entraînée 60 des 90 derniers jours en gagne un de plus. Sans freeze, un jour manqué met fin au challenge.",
       "qChallengePaid": "Comment suis-je payé ?",
       "aChallengePaid": "À la fin, tu réclames ton cash dans l'app et tu choisis PayPal, Revolut, Wise ou un virement bancaire.",
       "qGiveawayEnter": "Comment participer au concours ?",
-      "aGiveawayEnter": "Tu n'as rien à faire. Chaque membre participe automatiquement. Une séance pendant la manche active tes participations.",
+      "aGiveawayEnter": "Avec Premium, tu n'as rien à faire : tu participes automatiquement, et une séance pendant la manche active tes participations. Toute personne éligible peut aussi participer gratuitement par courrier.",
       "qGiveawayPay": "Faut-il payer pour participer ?",
-      "aGiveawayPay": "Non. Les membres Free ont 1 participation, les Premium 3 et les Elite 9, plus autant pour chaque mois d'affilée où tu t'es entraîné. Tu peux aussi participer gratuitement par courrier.",
+      "aGiveawayPay": "Aucun achat n'est nécessaire : toute personne éligible peut participer gratuitement par courrier. Dans l'app, les membres Premium ont 3 participations, plus autant pour chaque mois d'affilée où ils se sont entraînés.",
       "qGiveawayWho": "Qui peut participer ?",
       "aGiveawayWho": "Les membres de 16 ans et plus. Les gagnants de 16 ou 17 ans sont payés via un parent ou tuteur. Certains pays sont exclus : voir le règlement.",
       "qGiveawayCash": "Puis-je prendre du cash à la place du lot ?",
@@ -2832,10 +2864,10 @@
     "eyebrow": "S’entraîner et gagner",
     "h2a": "Ton entraînement",
     "h2b": "te rapporte.",
-    "sub": "Libo, c’est plus qu’une app d’entraînement. Chaque séance rapporte des points pour des cartes cadeaux et du cash, te fait participer au tirage mensuel, et les défis cash paient pour de vrai.",
+    "sub": "Libo, c’est plus qu’une app d’entraînement. Chaque séance rapporte des points pour des cartes cadeaux et du cash, avec Premium tu participes au tirage mensuel, et les défis cash paient pour de vrai.",
     "points": {
       "title": "Points",
-      "text": "+{{n}} points pour chaque séance terminée. Premium gagne 2×, Elite 3×.",
+      "text": "+{{n}} points pour chaque séance terminée. Premium gagne 2×.",
       "link": "Comment marchent les points"
     },
     "rewards": {
@@ -2845,8 +2877,8 @@
     },
     "giveaway": {
       "title": "Tirage au sort",
-      "text": "Ce tour : {{prize}}. Une séance et tu participes.",
-      "textNone": "Un grand tirage chaque mois. Une séance et tu participes.",
+      "text": "Ce tour : {{prize}}. Avec Premium, une séance et tu participes.",
+      "textNone": "Un grand tirage chaque mois. Avec Premium, une séance et tu participes.",
       "link": "Voir le tirage"
     },
     "challenges": {
@@ -3064,11 +3096,11 @@
   },
   "giveawayBar": {
     "open": {
-      "full": "Le concours {{prize}} est ouvert : chaque membre participe automatiquement, jusqu’au {{date}}",
+      "full": "Le concours {{prize}} est ouvert : les membres Premium participent automatiquement, jusqu’au {{date}}",
       "short": "Concours {{prize}} ouvert →"
     },
     "upcoming": {
-      "full": "Prochain concours : {{prize}}, ouverture le {{date}}. Chaque membre participe automatiquement",
+      "full": "Prochain concours : {{prize}}, ouverture le {{date}}. Les membres Premium participent automatiquement",
       "short": "Prochain concours : {{prize}} →"
     }
   },
@@ -3088,7 +3120,7 @@
     "placeholder": "toi@email.com",
     "cta": "Obtenir mon offre",
     "sending": "Envoi en cours",
-    "price": "9,99 € par mois pendant 3 mois, puis 19,99 € par mois. Annulable à tout moment. Pour les nouveaux membres Premium.",
+    "price": "8,99 € par mois pendant 3 mois, puis 17,99 € par mois. Annulable à tout moment. Pour les nouveaux membres Premium.",
     "consent": "En continuant, tu acceptes de recevoir des e-mails de Libo sur les récompenses, les tirages au sort et les offres. Désabonnement à tout moment.",
     "privacy": "Politique de confidentialité",
     "close": "Fermer",
@@ -3116,7 +3148,7 @@
     },
     "perk1": "2× points à chaque séance, pour des cartes cadeaux, du cash ou des vêtements Libo",
     "perk2": "15 € en cash si tu termines le défi Premium de 30 jours",
-    "perk3": "3 participations à chaque tirage au sort au lieu de 1",
+    "perk3": "3 participations à chaque tirage au sort",
     "rules": "Voir les règles"
   },
   "blueprintApp": {

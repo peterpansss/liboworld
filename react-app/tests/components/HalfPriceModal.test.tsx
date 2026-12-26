@@ -21,7 +21,7 @@ describe('HalfPriceModal', () => {
 
   it('states the renewal price and the email consent before the visitor submits', () => {
     render(<MemoryRouter><HalfPriceModal open onClose={() => {}} /></MemoryRouter>);
-    expect(screen.getByText(/then €19\.99 a month/)).toBeTruthy();
+    expect(screen.getByText(/then €17\.99 a month/)).toBeTruthy();
     expect(screen.getByText(/you agree to get Libo emails/)).toBeTruthy();
   });
   it('sends the address with the consent version and asks to check the inbox', async () => {
