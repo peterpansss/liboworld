@@ -1,20 +1,28 @@
 {
-  "generatedAt": "2026-12-26T17:21:19.994Z",
+  "generatedAt": "2026-12-26T17:26:34.143Z",
   "langs": [
     "en",
     "de",
     "es",
     "fr",
+    "hi",
+    "id",
     "it",
+    "ja",
+    "ko",
     "nl",
     "pl",
     "pt",
     "ru",
+    "tr",
     "zh"
   ],
   "items": [
     {
-      "id": "different",
+      "id": {
+        "q": "Apa bedanya Libo dengan aplikasi fitness lain?",
+        "a": "Libo menggabungkan pustaka gerakan yang besar, program terstruktur, pelacakan progres, dan tantangan hadiah uang sungguhan dalam satu aplikasi, dengan tampilan gelap premium yang nggak mengganggu. Tanpa iklan, tanpa ribet. Kebanyakan aplikasi menjanjikan motivasi; Libo benar-benar membayar uang tunai untuk konsistensi."
+      },
       "en": {
         "q": "How is Libo different from other fitness apps?",
         "a": "Libo combines a massive exercise library, structured programs, progress tracking, and real cash challenges in one app, with a premium dark UI that stays out of your way. No ads, no clutter. Most apps promise motivation; Libo literally pays cash for consistency."
@@ -31,9 +39,21 @@
         "q": "En quoi Libo est différent des autres apps de fitness ?",
         "a": "Libo réunit une immense bibliothèque d'exercices, des programmes structurés, le suivi de progression et de vrais cash challenges dans une seule app, avec une interface sombre premium qui ne te gêne jamais. Pas de pubs, pas de fouillis. La plupart des apps promettent la motivation ; Libo paie littéralement en cash la régularité."
       },
+      "hi": {
+        "q": "Libo बाकी फ़िटनेस ऐप्स से अलग कैसे है?",
+        "a": "Libo एक बड़ी एक्सरसाइज़ लाइब्रेरी, स्ट्रक्चर्ड प्रोग्राम, प्रोग्रेस ट्रैकिंग और असली कैश चैलेंज को एक ऐप में लाता है, एक प्रीमियम डार्क UI के साथ जो बीच में नहीं आता। कोई ऐड नहीं, कोई भीड़-भाड़ नहीं। ज़्यादातर ऐप मोटिवेशन का वादा करते हैं; Libo सच में कंसिस्टेंसी के लिए कैश देता है।"
+      },
       "it": {
         "q": "In cosa Libo è diversa dalle altre app di fitness?",
         "a": "Libo unisce un'enorme libreria di esercizi, programmi strutturati, monitoraggio dei progressi e vere sfide a premi in denaro in un'unica app, con un'interfaccia scura premium che non ti intralcia. Niente pubblicità, niente confusione. Molte app promettono motivazione, Libo paga letteralmente in contanti la costanza."
+      },
+      "ja": {
+        "q": "Liboはほかのフィットネスアプリと何が違う？",
+        "a": "Liboは、膨大な種目ライブラリ、構成されたプログラム、進捗トラッキング、リアルな賞金チャレンジをひとつのアプリに。邪魔にならないプレミアムなダークUIで、広告も余計なものもなし。多くのアプリはモチベーションを約束するだけ。Liboは継続に本当にお金を払います。"
+      },
+      "ko": {
+        "q": "Libo는 다른 피트니스 앱과 뭐가 달라요?",
+        "a": "Libo는 방대한 동작 라이브러리, 체계적인 프로그램, 기록 추적, 진짜 상금 챌린지를 하나의 앱에 담았어요. 방해되지 않는 프리미엄 다크 UI까지. 광고도, 복잡함도 없어요. 대부분의 앱은 동기부여를 약속하지만, Libo는 꾸준함에 진짜 현금을 줘요."
       },
       "nl": {
         "q": "Wat maakt Libo anders dan andere fitnessapps?",
@@ -51,13 +71,20 @@
         "q": "Чем Libo отличается от других фитнес-приложений?",
         "a": "Libo объединяет огромную библиотеку упражнений, продуманные программы, учёт прогресса и реальные денежные челленджи в одном приложении, с премиальным тёмным интерфейсом, который не мешает. Без рекламы и лишнего. Большинство приложений обещают мотивацию, а Libo буквально платит деньги за регулярность."
       },
+      "tr": {
+        "q": "Libo'yu diğer fitness uygulamalarından farklı kılan ne?",
+        "a": "Libo dev bir egzersiz kütüphanesini, yapılandırılmış programları, ilerleme takibini ve gerçek nakit ödüllü meydan okumaları tek uygulamada birleştirir; üstelik yolunu kesmeyen premium, koyu bir arayüzle. Reklam yok, karmaşa yok. Çoğu uygulama motivasyon vaat eder; Libo istikrarın karşılığını gerçekten nakit olarak öder."
+      },
       "zh": {
         "q": "Libo 和其他健身 App 有什么不同？",
         "a": "Libo 把海量动作库、系统课程、进度追踪和真实现金挑战集合在一个 App 里，配上不打扰你的高级深色界面。没有广告，没有杂乱。大多数 App 承诺给你动力，Libo 真的为你的坚持付现金。"
       }
     },
     {
-      "id": "challenges",
+      "id": {
+        "q": "Bagaimana cara kerja Tantangan Hadiah Uang?",
+        "a": "Ikut tantangan 30 hari (misalnya 100 rep sehari), rekam dirimu menyelesaikan rep setiap hari (diverifikasi di aplikasi, nggak bisa curang) dan cairkan uang sungguhan saat kamu selesai. Slot terbatas, dan 30 harimu mulai begitu kamu bergabung."
+      },
       "en": {
         "q": "How do the Cash Challenges work?",
         "a": "Join a 30-day challenge (e.g. 100 reps daily), record yourself completing the reps each day (verified in-app, no way to cheat it) and cash out real money when you finish. Spots are limited, and your 30 days start the moment you join."
@@ -74,9 +101,21 @@
         "q": "Comment fonctionnent les Cash Challenges ?",
         "a": "Rejoins un challenge de 30 jours (ex. 100 reps par jour), filme-toi en train de finir tes reps chaque jour, partage dans tes stories, et encaisse du vrai argent une fois terminé. Les places sont limitées, et tes 30 jours commencent dès que tu t'inscris."
       },
+      "hi": {
+        "q": "कैश चैलेंज कैसे काम करते हैं?",
+        "a": "30 दिन का चैलेंज जॉइन करो (जैसे रोज़ 100 रेप्स), हर दिन रेप्स पूरे करते हुए खुद को रिकॉर्ड करो (ऐप में वेरिफ़ाई, चीटिंग का कोई रास्ता नहीं) और पूरा होने पर असली पैसे निकालो। स्पॉट सीमित हैं, और तुम्हारे 30 दिन जॉइन करते ही शुरू हो जाते हैं।"
+      },
       "it": {
         "q": "Come funzionano le sfide a premi?",
         "a": "Partecipa a una sfida di 30 giorni (ad es. 100 ripetizioni al giorno), filmati ogni giorno mentre completi le ripetizioni (verificate nell'app, impossibile barare) e incassa soldi veri quando finisci. I posti sono limitati e i tuoi 30 giorni iniziano nel momento in cui entri."
+      },
+      "ja": {
+        "q": "賞金チャレンジの仕組みは？",
+        "a": "30日間のチャレンジ（例：毎日100回）に参加して、毎日回数をこなす自分を撮影し（アプリ内で認証、ズルは不可能）、やり切ったらリアルなお金を受け取ろう。枠には限りがあり、参加した瞬間から30日間がスタートします。"
+      },
+      "ko": {
+        "q": "상금 챌린지는 어떻게 진행돼요?",
+        "a": "30일 챌린지(예: 매일 100회)에 참가하고, 매일 목표 횟수를 채우는 모습을 녹화하세요(앱에서 인증, 속일 방법 없음). 완주하면 진짜 돈을 받아요. 자리는 한정돼 있고, 참가하는 순간 30일이 시작돼요."
       },
       "nl": {
         "q": "Hoe werken de cash-challenges?",
@@ -94,13 +133,20 @@
         "q": "Как работают денежные челленджи?",
         "a": "Вступаешь в 30-дневный челлендж (например, 100 повторов в день), каждый день записываешь, как делаешь повторы (проверка в приложении, схитрить не получится), и забираешь реальные деньги, когда закончишь. Мест мало, а твои 30 дней начинаются в момент вступления."
       },
+      "tr": {
+        "q": "Nakit ödüllü meydan okumalar nasıl çalışır?",
+        "a": "30 günlük bir meydan okumaya katıl (ör. günde 100 tekrar), her gün tekrarlarını tamamlarken kendini kaydet (uygulamada doğrulanır, hile yapmanın yolu yok) ve bitirdiğinde gerçek parayı al. Yerler sınırlı ve 30 günün katıldığın anda başlar."
+      },
       "zh": {
         "q": "现金挑战怎么玩？",
         "a": "参加一个 30 天挑战（例如每天 100 次），每天录下自己完成次数（在 App 内验证，无法作弊），完成后提取真金白银。名额有限，你的 30 天从加入那一刻开始。"
       }
     },
     {
-      "id": "free",
+      "id": {
+        "q": "Apakah Libo gratis?",
+        "a": "Libo punya tier gratis dengan akses ke latihan, gerakan, pelacakan dasar, streak aktivitas dan poin, serta tantangan hadiah uang level awal. Premium membuka pustaka lengkap, analitik lanjutan, satu pelindung tantangan untuk setiap tantangan dan, dengan langganan berbayar, tantangan €15. Elite menambahkan tantangan €50."
+      },
       "en": {
         "q": "Is Libo free?",
         "a": "Yes. Every member gets 14 days of Premium once, with no card, starting with your first 5 reps. After that the Free plan stays free: 1 workout a week, Libo Points on every workout, the €5 cash challenge and €5 gift or cash cards. Free has no giveaway entries in the app, but anyone eligible can enter free by post (see the giveaway rules)."
@@ -117,9 +163,21 @@
         "q": "Libo est-il gratuit ?",
         "a": "Oui. Chaque membre a droit une fois à 14 jours de Premium, sans carte, dès tes 5 premières reps. Ensuite, l'offre Free reste gratuite : 1 séance par semaine, des points Libo à chaque séance, le cash challenge à €5 et des cartes cadeaux ou du cash de €5. Free n'a pas de participation aux tirages dans l'app, mais toute personne éligible peut participer gratuitement par courrier (voir le règlement des tirages)."
       },
+      "hi": {
+        "q": "क्या Libo फ्री है?",
+        "a": "Libo में एक फ्री टियर है, जिसमें वर्कआउट, एक्सरसाइज़, बेसिक ट्रैकिंग, एक्टिविटी स्ट्रीक और पॉइंट्स, और एक एंट्री-लेवल कैश चैलेंज मिलता है। Premium पूरी लाइब्रेरी, एडवांस्ड एनालिटिक्स, हर चैलेंज के लिए एक फ्रीज़ टोकन और, पेड सब्सक्रिप्शन के साथ, €15 वाला चैलेंज अनलॉक करता है। Elite में €50 वाला चैलेंज भी जुड़ता है।"
+      },
       "it": {
         "q": "Libo è gratis?",
         "a": "Sì. Ogni membro riceve una volta 14 giorni di Premium, senza carta, a partire dalle tue prime 5 ripetizioni. Dopo, il piano Free resta gratuito: 1 allenamento a settimana, Libo Points a ogni allenamento, la sfida a premi da €5 e gift card o carte cash da €5. Il piano Free non include partecipazioni ai giveaway nell'app, ma chiunque ne abbia i requisiti può partecipare gratis per posta (vedi il regolamento del giveaway)."
+      },
+      "ja": {
+        "q": "Liboは無料？",
+        "a": "Liboには無料プランがあり、ワークアウト、種目、基本的な記録、アクティビティの連続記録とポイント、エントリーレベルの賞金チャレンジが使えます。Premiumではライブラリ全体、高度な分析、チャレンジごとのストリーク保護1つ、さらに有料サブスクリプションで€15チャレンジがアンロック。Eliteでは€50チャレンジが加わります。"
+      },
+      "ko": {
+        "q": "Libo는 무료예요?",
+        "a": "Libo에는 운동, 동작, 기본 기록, 활동 연속 기록과 포인트, 입문용 상금 챌린지를 이용할 수 있는 Free 플랜이 있어요. Premium은 전체 라이브러리, 고급 분석, 챌린지마다 보호권 1개를 열어주고, 유료 구독 시 €15 챌린지도 열려요. Elite는 €50 챌린지를 추가해요."
       },
       "nl": {
         "q": "Is Libo gratis?",
@@ -137,13 +195,20 @@
         "q": "Libo бесплатный?",
         "a": "Да. Каждый участник один раз получает 14 дней Premium без карты, начиная с первых 5 повторов. После этого тариф Free остаётся бесплатным: 1 тренировка в неделю, Libo Points за каждую тренировку, денежный челлендж на €5 и подарочные или денежные карты на €5. На тарифе Free нет участия в розыгрышах в приложении, но любой, кто подходит по условиям, может участвовать бесплатно по почте (см. правила розыгрыша)."
       },
+      "tr": {
+        "q": "Libo ücretsiz mi?",
+        "a": "Libo; antrenmanlara, egzersizlere, temel takibe, aktivite serisine ve puanlara, bir de giriş seviyesi nakit ödüllü meydan okumaya erişim sunan bir Free paket sunar. Premium tüm kütüphaneyi, gelişmiş analizleri, her meydan okuma için bir seri korumasını ve ücretli abonelikle €15'lik meydan okumayı açar. Elite buna €50'lik meydan okumayı ekler."
+      },
       "zh": {
         "q": "Libo 免费吗？",
         "a": "是的。每位会员可获得一次 14 天 Premium，无需绑卡，从你的前 5 次开始计算。之后免费版继续免费：每周 1 个训练，每次训练都有 Libo 积分，€5 现金挑战，以及 €5 礼品卡或现金卡。免费版在 App 内没有抽奖机会，但任何符合条件的人都可以通过邮寄免费参加（见抽奖规则）。"
       }
     },
     {
-      "id": "equipment",
+      "id": {
+        "q": "Alat apa yang aku butuhkan?",
+        "a": "Nggak perlu apa-apa, atau semuanya. Libo punya 396 gerakan di rumah (kebanyakan tanpa alat) dan 432 gerakan gym, termasuk 50 gerakan mobilitas. Filter sesuai alat yang kamu punya."
+      },
       "en": {
         "q": "What equipment do I need?",
         "a": "None, or everything. Libo has 396 home exercises (most need no equipment) and 432 gym exercises, including 50 mobility moves. Filter by what you have available."
@@ -160,9 +225,21 @@
         "q": "De quel matériel ai-je besoin ?",
         "a": "Aucun. Ou tout. Libo compte 396 exercices à la maison (la plupart sans matériel) et 432 exercices en salle, dont 50 mouvements de mobilité. Filtre selon ce que tu as sous la main."
       },
+      "hi": {
+        "q": "मुझे कौन सा इक्विपमेंट चाहिए?",
+        "a": "कुछ नहीं, या सब कुछ। Libo में 396 घर वाली एक्सरसाइज़ (ज़्यादातर में इक्विपमेंट नहीं चाहिए) और 432 जिम एक्सरसाइज़ हैं, जिनमें 50 मोबिलिटी मूव्स भी हैं। जो तुम्हारे पास है, उससे फ़िल्टर करो।"
+      },
       "it": {
         "q": "Di quali attrezzi ho bisogno?",
         "a": "Nessuno, o tutti. Libo ha 396 esercizi a casa (la maggior parte senza attrezzi) e 432 esercizi in palestra, inclusi 50 movimenti di mobilità. Filtra in base a ciò che hai."
+      },
+      "ja": {
+        "q": "必要な器具は？",
+        "a": "なしでも、全部でもOK。Liboには自宅向け396種目（ほとんどが器具不要）とジム向け432種目があり、モビリティの動き50種も含まれます。手持ちの器具で絞り込もう。"
+      },
+      "ko": {
+        "q": "어떤 장비가 필요해요?",
+        "a": "아무것도 없어도, 전부 있어도 돼요. Libo에는 홈 동작 396개(대부분 장비 불필요)와 가동성 동작 50개를 포함한 헬스장 동작 432개가 있어요. 가진 장비로 필터링하세요."
       },
       "nl": {
         "q": "Welk materiaal heb ik nodig?",
@@ -180,13 +257,20 @@
         "q": "Какой нужен инвентарь?",
         "a": "Никакой или любой. В Libo 396 упражнений для дома (большинству инвентарь не нужен) и 432 для зала, включая 50 упражнений на мобильность. Фильтруй по тому, что у тебя есть."
       },
+      "tr": {
+        "q": "Hangi ekipmana ihtiyacım var?",
+        "a": "Hiçbirine ya da hepsine. Libo'da 396 ev egzersizi (çoğu ekipman gerektirmez) ve 50 mobilite hareketi dahil 432 salon egzersizi var. Elinde ne varsa ona göre filtrele."
+      },
       "zh": {
         "q": "我需要什么器械？",
         "a": "什么都不要，或者什么都行。Libo 有 396 个居家动作（大多无需器械）和 432 个健身房动作，其中包括 50 个灵活性动作。按你手头的器械筛选即可。"
       }
     },
     {
-      "id": "builder",
+      "id": {
+        "q": "Bisakah aku membuat latihanku sendiri?",
+        "a": "Bisa. Pembuat Latihan Custom memungkinkanmu memilih dari seluruh pustaka gerakan, mengatur set, rep, dan waktu istirahat sendiri, lalu menyimpan dan memakai lagi latihanmu kapan saja."
+      },
       "en": {
         "q": "Can I build my own workouts?",
         "a": "Yes. The Custom Builder lets you pick from the full exercise library, set your own sets, reps, and rest times, then save and reuse your workouts anytime."
@@ -203,9 +287,21 @@
         "q": "Puis-je créer mes propres entraînements ?",
         "a": "Oui. Le Custom Builder te permet de piocher dans toute la bibliothèque d'exercices, de définir tes séries, reps et temps de repos, puis d'enregistrer et de réutiliser tes entraînements quand tu veux."
       },
+      "hi": {
+        "q": "क्या मैं अपने वर्कआउट खुद बना सकता हूँ?",
+        "a": "हाँ। कस्टम बिल्डर से तुम पूरी एक्सरसाइज़ लाइब्रेरी में से चुन सकते हो, अपने सेट, रेप्स और आराम का टाइम तय कर सकते हो, फिर वर्कआउट सेव करके कभी भी दोबारा इस्तेमाल कर सकते हो।"
+      },
       "it": {
         "q": "Posso creare i miei allenamenti?",
         "a": "Sì. Con lo strumento di creazione scegli dall'intera libreria di esercizi, imposti serie, ripetizioni e recupero, poi salvi e riusi i tuoi allenamenti quando vuoi."
+      },
+      "ja": {
+        "q": "自分でワークアウトを作れる？",
+        "a": "はい。カスタムビルダーで種目ライブラリ全体から選び、セット数、回数、休憩時間を自分で設定して、ワークアウトを保存し、いつでも使えます。"
+      },
+      "ko": {
+        "q": "나만의 운동을 만들 수 있어요?",
+        "a": "네. 나만의 운동 만들기로 전체 동작 라이브러리에서 고르고, 세트, 횟수, 휴식 시간을 직접 정한 뒤 저장해서 언제든 다시 쓸 수 있어요."
       },
       "nl": {
         "q": "Kan ik mijn eigen workouts maken?",
@@ -223,13 +319,20 @@
         "q": "Можно собирать свои тренировки?",
         "a": "Да. В конструкторе выбираешь из всей библиотеки упражнений, задаёшь свои подходы, повторы и отдых, а потом сохраняешь и повторяешь тренировки когда угодно."
       },
+      "tr": {
+        "q": "Kendi antrenmanlarımı kurabilir miyim?",
+        "a": "Evet. Antrenman oluşturucu ile tüm egzersiz kütüphanesinden seçim yapar, set, tekrar ve dinlenme sürelerini kendin belirler, antrenmanlarını kaydedip istediğin zaman tekrar kullanırsın."
+      },
       "zh": {
         "q": "我可以自己搭建训练吗？",
         "a": "可以。训练编辑器让你从完整动作库中挑选动作，自行设定组数、次数和休息时间，保存后随时复用。"
       }
     },
     {
-      "id": "android",
+      "id": {
+        "q": "Apakah Libo tersedia di Android?",
+        "a": "Ya. Libo ada di Google Play untuk Android dan di App Store untuk iPhone, gratis diunduh."
+      },
       "en": {
         "q": "Is Libo available on Android?",
         "a": "Yes. Libo is on Google Play for Android and on the App Store for iPhone, free to download."
@@ -246,9 +349,21 @@
         "q": "Libo est-il disponible sur Android ?",
         "a": "Oui. Libo est gratuit sur Google Play pour Android et sur l’App Store pour iPhone."
       },
+      "hi": {
+        "q": "क्या Libo Android पर है?",
+        "a": "हाँ। Libo Android के लिए Google Play पर और iPhone के लिए App Store पर है, डाउनलोड फ्री है।"
+      },
       "it": {
         "q": "Libo è disponibile su Android?",
         "a": "Sì. Libo è su Google Play per Android e sull'App Store per iPhone, con download gratuito."
+      },
+      "ja": {
+        "q": "LiboはAndroidで使える？",
+        "a": "はい。LiboはAndroid向けにGoogle Play、iPhone向けにApp Storeで、無料でダウンロードできます。"
+      },
+      "ko": {
+        "q": "Android에서도 쓸 수 있어요?",
+        "a": "네. Libo는 Android용 Google Play와 iPhone용 App Store에 있고, 무료로 다운로드할 수 있어요."
       },
       "nl": {
         "q": "Is Libo beschikbaar op Android?",
@@ -266,13 +381,20 @@
         "q": "Libo есть на Android?",
         "a": "Да. Libo есть в Google Play для Android и в App Store для iPhone, скачать можно бесплатно."
       },
+      "tr": {
+        "q": "Libo Android'de var mı?",
+        "a": "Evet. Libo, Android için Google Play'de ve iPhone için App Store'da, ücretsiz olarak indirilebilir."
+      },
       "zh": {
         "q": "Libo 有 Android 版吗？",
         "a": "有。Libo 在 Google Play 上提供 Android 版，在 App Store 上提供 iPhone 版，免费下载。"
       }
     },
     {
-      "id": "programs",
+      "id": {
+        "q": "Bisakah aku mengikuti program terstruktur?",
+        "a": "Bisa. Libo punya program beberapa minggu untuk target tertentu: membangun otot, membakar lemak, mobilitas, dan lainnya. Ikuti rencananya, catat progresmu, dan lihat hasil nyata."
+      },
       "en": {
         "q": "Can I follow structured programs?",
         "a": "Yes. Libo includes multi-week programs designed for specific goals: muscle building, fat loss, mobility, and more. Follow the plan, log your progress, and see real results."
@@ -289,9 +411,21 @@
         "q": "Puis-je suivre des programmes structurés ?",
         "a": "Oui. Libo inclut des programmes de plusieurs semaines conçus pour des objectifs précis : prise de muscle, perte de gras, mobilité, et plus. Suis le plan, note ta progression, et vois de vrais résultats."
       },
+      "hi": {
+        "q": "क्या मैं स्ट्रक्चर्ड प्रोग्राम फ़ॉलो कर सकता हूँ?",
+        "a": "हाँ। Libo में खास गोल्स के लिए कई हफ़्तों के प्रोग्राम हैं: मसल बनाना, फ़ैट घटाना, मोबिलिटी और भी बहुत कुछ। प्लान फ़ॉलो करो, प्रोग्रेस लॉग करो और असली रिज़ल्ट देखो।"
+      },
       "it": {
         "q": "Posso seguire programmi strutturati?",
         "a": "Sì. Libo include programmi di più settimane pensati per obiettivi specifici: massa muscolare, perdita di grasso, mobilità e altro. Segui il piano, registra i progressi e vedi risultati reali."
+      },
+      "ja": {
+        "q": "構成されたプログラムに沿って進められる？",
+        "a": "はい。Liboには、筋肉づくり、脂肪燃焼、モビリティなど、特定の目標向けに作られた数週間のプログラムがあります。プランに従い、進捗を記録して、リアルな結果を出そう。"
+      },
+      "ko": {
+        "q": "체계적인 프로그램을 따라 할 수 있어요?",
+        "a": "네. Libo에는 근육 키우기, 체지방 감량, 가동성 등 특정 목표를 위해 설계된 여러 주짜리 프로그램이 있어요. 플랜을 따르고, 기록하고, 진짜 결과를 확인하세요."
       },
       "nl": {
         "q": "Kan ik gestructureerde programma's volgen?",
@@ -309,13 +443,20 @@
         "q": "Можно заниматься по программам?",
         "a": "Да. В Libo есть многонедельные программы под конкретные цели: набор мышц, сжигание жира, мобильность и другие. Следуй плану, записывай прогресс и видь реальный результат."
       },
+      "tr": {
+        "q": "Yapılandırılmış programları takip edebilir miyim?",
+        "a": "Evet. Libo belirli hedefler için tasarlanmış çok haftalık programlar içerir: kas yapma, yağ yakma, mobilite ve daha fazlası. Plana uy, ilerlemeni kaydet ve gerçek sonuçları gör."
+      },
       "zh": {
         "q": "我可以跟练系统课程吗？",
         "a": "可以。Libo 包含针对特定目标设计的多周课程：增肌、减脂、灵活性等。跟着计划练，记录进度，看到真实效果。"
       }
     },
     {
-      "id": "progress",
+      "id": {
+        "q": "Apakah Libo melacak progresku?",
+        "a": "Setiap set, rep, dan beban tercatat. Libo melacak riwayat latihan, rekor pribadi, streak, dan menunjukkan progresmu dari waktu ke waktu dengan grafik yang jelas."
+      },
       "en": {
         "q": "Does Libo track my progress?",
         "a": "Every set, rep, and weight is logged. Libo tracks your workout history, personal records, streaks, and shows your progress over time with clear charts."
@@ -332,9 +473,21 @@
         "q": "Libo suit-il ma progression ?",
         "a": "Chaque série, rep et charge est enregistrée. Libo suit ton historique d'entraînement, tes records perso, tes séries, et montre ta progression dans le temps avec des graphiques clairs."
       },
+      "hi": {
+        "q": "क्या Libo मेरी प्रोग्रेस ट्रैक करता है?",
+        "a": "हर सेट, रेप और वज़न लॉग होता है। Libo तुम्हारी वर्कआउट हिस्ट्री, पर्सनल रिकॉर्ड और स्ट्रीक ट्रैक करता है, और साफ़ चार्ट में समय के साथ तुम्हारी प्रोग्रेस दिखाता है।"
+      },
       "it": {
         "q": "Libo monitora i miei progressi?",
         "a": "Ogni serie, ripetizione e peso viene registrato. Libo tiene traccia dello storico degli allenamenti, dei record personali e delle serie, e mostra i tuoi progressi nel tempo con grafici chiari."
+      },
+      "ja": {
+        "q": "Liboは進捗を記録してくれる？",
+        "a": "すべてのセット、回数、重量が記録されます。Liboはワークアウト履歴、自己ベスト、連続記録を記録し、わかりやすいグラフで時間とともに進捗を見せてくれます。"
+      },
+      "ko": {
+        "q": "Libo가 내 기록을 추적해요?",
+        "a": "모든 세트, 횟수, 무게가 기록돼요. Libo는 운동 기록, 개인 최고 기록, 연속 기록을 추적하고, 시간에 따른 성장을 깔끔한 차트로 보여줘요."
       },
       "nl": {
         "q": "Houdt Libo mijn voortgang bij?",
@@ -352,13 +505,20 @@
         "q": "Libo отслеживает мой прогресс?",
         "a": "Каждый подход, повтор и вес записывается. Libo хранит историю тренировок, личные рекорды, серии и показывает прогресс во времени в понятных графиках."
       },
+      "tr": {
+        "q": "Libo ilerlememi takip ediyor mu?",
+        "a": "Her set, tekrar ve ağırlık kaydedilir. Libo antrenman geçmişini, kişisel rekorlarını ve serilerini takip eder, ilerlemeni zaman içinde net grafiklerle gösterir."
+      },
       "zh": {
         "q": "Libo 会追踪我的进度吗？",
         "a": "每一组、每一次和每个重量都会被记录。Libo 追踪你的训练历史、个人纪录和连续打卡，并用清晰的图表展示你的长期进步。"
       }
     },
     {
-      "id": "monthlyPrice",
+      "id": {
+        "q": "Apa maksud €10.00/bln?",
+        "a": "Premium ditagih tahunan €119.99, jadi sekitar €10.00 per bulan."
+      },
       "en": {
         "q": "What does €7.50/mo mean?",
         "a": "Premium is billed yearly at €89.99, which works out to €7.50 per month."
@@ -375,9 +535,21 @@
         "q": "Que veut dire €7.50/mois ?",
         "a": "Premium est facturé chaque année à €89.99, soit €7.50 par mois."
       },
+      "hi": {
+        "q": "€10.00/महीना का मतलब क्या है?",
+        "a": "Premium का बिल सालाना €119.99 आता है, जो हर महीने €10.00 बनता है।"
+      },
       "it": {
         "q": "Cosa significa €7.50/mese?",
         "a": "Premium si paga annualmente a €89.99, che corrisponde a €7.50 al mese."
+      },
+      "ja": {
+        "q": "月額€10.00とは？",
+        "a": "Premiumは年額€119.99の請求で、月あたり€10.00になります。"
+      },
+      "ko": {
+        "q": "월 €10.00은 무슨 뜻이에요?",
+        "a": "Premium은 연 €119.99로 청구되며, 월 €10.00 꼴이에요."
       },
       "nl": {
         "q": "Wat betekent €7.50/mnd?",
@@ -395,13 +567,20 @@
         "q": "Что значит €7.50/мес?",
         "a": "Premium оплачивается за год, €89.99, это выходит €7.50 в месяц."
       },
+      "tr": {
+        "q": "€10.00/ay ne demek?",
+        "a": "Premium yıllık €119.99 olarak faturalandırılır, bu da ayda €10.00'a denk gelir."
+      },
       "zh": {
         "q": "€7.50/月是什么意思？",
         "a": "Premium 按年付费 €89.99，折合每月 €7.50。"
       }
     },
     {
-      "id": "refundable",
+      "id": {
+        "q": "Apakah penawaran Founding Member benar-benar bisa direfund?",
+        "a": "Bisa direfund penuh kapan saja sebelum launching, tanpa banyak tanya. Dan 12 bulanmu mulai di hari kami launching, jadi kamu nggak kehilangan satu hari pun selama menunggu."
+      },
       "en": {
         "q": "Is the Founding Member offer really refundable?",
         "a": "Fully refundable any time before launch, no questions asked. And your 12 months start the day we launch, so you don't lose a single day waiting."
@@ -418,9 +597,21 @@
         "q": "L'offre Founding Member est-elle vraiment remboursable ?",
         "a": "Entièrement remboursable à tout moment avant le lancement, sans poser de questions. Et tes 12 mois commencent le jour du lancement, donc tu ne perds pas un seul jour à attendre."
       },
+      "hi": {
+        "q": "क्या फ़ाउंडिंग मेंबर ऑफ़र सच में रिफ़ंडेबल है?",
+        "a": "लॉन्च से पहले कभी भी पूरा रिफ़ंड, कोई सवाल नहीं। और तुम्हारे 12 महीने लॉन्च वाले दिन से शुरू होते हैं, तो इंतज़ार में एक भी दिन नहीं जाता।"
+      },
       "it": {
         "q": "L'offerta membro fondatore è davvero rimborsabile?",
         "a": "Interamente rimborsabile in qualsiasi momento prima del lancio, senza domande. E i tuoi 12 mesi iniziano il giorno del lancio, così non perdi neanche un giorno di attesa."
+      },
+      "ja": {
+        "q": "Founding Memberのオファーは本当に返金できる？",
+        "a": "ローンチ前ならいつでも、理由を問わず全額返金。さらに12か月はローンチ当日からスタートするので、待っている間も1日も無駄になりません。"
+      },
+      "ko": {
+        "q": "창립 멤버 혜택은 정말 환불돼요?",
+        "a": "출시 전이라면 언제든 묻지 않고 전액 환불해 드려요. 그리고 12개월은 출시일부터 시작되니까, 기다리는 동안 하루도 손해 보지 않아요."
       },
       "nl": {
         "q": "Is het Founding Member-aanbod echt terugbetaalbaar?",
@@ -437,6 +628,10 @@
       "ru": {
         "q": "Предложение для основателей правда можно вернуть?",
         "a": "Полный возврат в любой момент до запуска, без вопросов. А твои 12 месяцев начинаются в день запуска, так что ты не теряешь ни дня на ожидание."
+      },
+      "tr": {
+        "q": "Kurucu Üye teklifi gerçekten iade edilebilir mi?",
+        "a": "Lansmandan önce istediğin zaman, soru sorulmadan tamamen iade edilir. Ayrıca 12 ayın lansman gününde başlar, yani beklerken tek bir gün bile kaybetmezsin."
       },
       "zh": {
         "q": "创始会员优惠真的可以退款吗？",

@@ -1,0 +1,3284 @@
+{
+  "nav": {
+    "features": "Özellikler",
+    "rewards": "Ödüller",
+    "workouts": "Antrenmanlar",
+    "goals": "Hedefler",
+    "cta": "Erken erişim al",
+    "downloadCta": "İndir",
+    "home": "Ana Sayfa",
+    "exercises": "Egzersizler",
+    "blog": "Blog",
+    "careers": "Kariyer",
+    "cashChallenges": "Nakit ödüllü meydan okumalar",
+    "giveaways": "Çekilişler",
+    "getStarted": "Başla",
+    "openMenu": "Menüyü aç",
+    "closeMenu": "Menüyü kapat",
+    "skipToMain": "Ana içeriğe geç",
+    "mainNavigation": "Ana menü",
+    "navigationMenu": "Gezinme menüsü",
+    "changeLanguage": "Dili değiştir",
+    "moneyChallenges": "Para ödüllü meydan okumalar",
+    "library": "Egzersiz kütüphanesi",
+    "founder": "Kurucu",
+    "press": "Basın",
+    "joinClub": "Kulübe katıl →",
+    "foundingMember": "Kurucu Üye"
+  },
+  "common": {
+    "clearAll": "Tümünü temizle",
+    "clearFilters": "Filtreleri temizle"
+  },
+  "hero": {
+    "headline1": "Antrenman yap",
+    "headline2": "Her yerde.",
+    "headline3": "Her zaman.",
+    "iosOnly": "iPhone ve Android",
+    "seePlans": "Planları gör →",
+    "scrollIndicator": "Keşfetmek için kaydır"
+  },
+  "marquee": {
+    "bodyweight": "Vücut ağırlığı",
+    "gymTraining": "Spor salonu",
+    "mobility": "Mobilite",
+    "breathing": "Nefes",
+    "morningRoutines": "Sabah rutinleri",
+    "programs": "Programlar",
+    "progressTracking": "İlerleme takibi",
+    "customWorkouts": "Kendi antrenmanların",
+    "moneyChallenges": "Para ödüllü meydan okumalar",
+    "noEquipment": "Ekipmansız",
+    "homeGym": "Ev ve salon",
+    "guidedBreathing": "Rehberli nefes",
+    "goalPrograms": "Hedef programları",
+    "eveningRoutines": "Akşam rutinleri",
+    "flexibility": "Esneklik",
+    "strengthTraining": "Kuvvet antrenmanı"
+  },
+  "statement": {
+    "line1": "Tek kulüp.",
+    "line2": "Her format.",
+    "line3": "Her mekân.",
+    "line4": "Her hedef.",
+    "description": "Libo gerçek hayat için kurulmuş bir antrenman kulübü: evde, salonda, ofiste ya da arada herhangi bir yerde. Bahane yok. Sadece sonuç."
+  },
+  "features": {
+    "eyebrow": "İçinde neler var",
+    "headline": "İhtiyacın olan\nher şey.",
+    "description": "820+ egzersiz · 140 antrenman · 4 meydan okuma programı. Halterle kuvvetten nefese ve sabah rutinlerine kadar her antrenman formatı.",
+    "exerciseLibrary": "Egzersiz kütüphanesi",
+    "exerciseLibraryDesc": "820+ egzersiz: 432 salon, 396 ev. Her birinde ekipman notları, hedef kaslar ve form ipuçları.",
+    "workoutLibrary": "Antrenman kütüphanesi",
+    "workoutLibraryDesc": "140 hazır seans: salon, ev, kardiyo, esneme, sabah rutinleri ve meydan okuma programları. 5 ila 60 dakika.",
+    "programs": "Programlar",
+    "programsDesc": "Gerçek, ölçülebilir sonuçlar için tasarlanmış çok haftalık planlar. Plana uy, sürece güven.",
+    "progressTracking": "İlerleme takibi",
+    "progressTrackingDesc": "Her seti, tekrarı ve ağırlığı kaydet. Libo geçmişini hatırlar ve ne kadar geliştiğini tam olarak gösterir.",
+    "customBuilder": "Antrenman oluşturucu",
+    "customBuilderDesc": "Tüm egzersiz kütüphanesinden kendi antrenmanını kur. Sırayı, setleri, dinlenme süresini sen belirle. Kaydet, tekrar kullan.",
+    "moneyChallenges": "Para ödüllü meydan okumalar",
+    "moneyChallengesDesc": "30 günlük meydan okumalara katıl, günlük tekrarlarını tamamla, story'de paylaş ve gerçek nakit kazan. 30 gün boyunca günde 100 tekrar mı? Cebine €50."
+  },
+  "photoBreak1": {
+    "eyebrow": "820+ egzersiz",
+    "headline": "Her hareket.\nHer kas.\nTek uygulama."
+  },
+  "rewards": {
+    "eyebrow": "Para ödüllü meydan okumalar",
+    "headline": "Tekrarların\ngerçek nakit kazandırır.",
+    "description": "30 gün. Günlük tekrar. Kanıtını paylaş. Paranı al. Puan yok, hediye kartı yok: sadece cebine giren para.",
+    "chip1": "Gerçek nakit ödeme",
+    "chip2": "30 günlük seriler",
+    "chip3": "Sınırlı yer",
+    "badge": "30 günlük meydan okuma",
+    "challengeName": "100 tekrar x 30 gün",
+    "challengeSubtitle": "Günlük tekrarlarını tamamla, kendini kaydet, story'de paylaş",
+    "flowStep1": "Tekrar yap",
+    "flowStep2": "Kaydet",
+    "flowStep3": "Paylaş",
+    "flowStep4": "Paranı al",
+    "spots": "Sınırlı yer"
+  },
+  "categories": {
+    "eyebrow": "Antrenman formatları",
+    "headline": "Her an için\nhazır.",
+    "description": "Her format, her mekân, günün her saati. Hepsi var.",
+    "homeWorkouts": "Ev antrenmanları",
+    "homeWorkoutsDesc": "Vücut ağırlığı · Ekipman gerekmez",
+    "gymTraining": "Salon antrenmanı",
+    "gymTrainingDesc": "Makineler · Serbest ağırlıklar · Tam seanslar",
+    "mobilityStretch": "Mobilite ve esneme",
+    "mobilityStretchDesc": "Esneklik · Eklem sağlığı · Toparlanma",
+    "functional": "Fonksiyonel fitness",
+    "functionalDesc": "Gerçek hayattaki hareket kalıpları",
+    "morningRoutines": "Sabah rutinleri",
+    "morningRoutinesDesc": "Enerji topla · Aktifleş · Odaklan",
+    "eveningWindDown": "Akşam rahatlaması",
+    "eveningWindDownDesc": "Rahatla · Toparlan · Daha iyi uyu",
+    "breathing": "Nefes",
+    "breathingDesc": "Sakinlik · Odak · Sinir sistemini sıfırla",
+    "goalPrograms": "Hedef programları",
+    "goalProgramsDesc": "4-12 haftalık yapılandırılmış dönüşüm planları"
+  },
+  "goals": {
+    "eyebrow": "Sana özel",
+    "headline": "Tek uygulama.\nHer\nhedef.",
+    "description": "Libo'ya ne istediğini söyle. Hedefine, kondisyon seviyene ve elindeki ekipmana göre bir plan kuralım. Senin yolun, senin kuralların.",
+    "loseWeight": "Kilo ver",
+    "loseWeightDesc": "Kalori yak, düzenli kal, sonucu gör",
+    "buildMuscle": "Kas yap",
+    "buildMuscleDesc": "Kademeli yüklenme, yapılandırılmış hacim",
+    "improveMobility": "Mobiliteni geliştir",
+    "improveMobilityDesc": "Daha iyi hareket et, daha iyi hisset, sakatlığı önle",
+    "stayActive": "Aktif kal",
+    "stayActiveDesc": "Gerçekten kalıcı olan sağlıklı alışkanlıklar kur",
+    "reduceStress": "Stresi azalt",
+    "reduceStressDesc": "Nefes, hareket, bilinçli rutinler"
+  },
+  "photoBreak2": {
+    "tagline": "Bahane yok. Sadece sonuç."
+  },
+  "proof": {
+    "eyebrow": "İlk geri bildirimler",
+    "headline": "Libo ile antrenman\nyapmayı seviyorlar.",
+    "card1Quote": "\"100 tekrar meydan okumasını yaptım ve gerçekten ödeme aldım. Günlük kayıt seni dürüst tutuyor. Hile yapmanın yolu yok. Gördüğüm en iyi motivasyon.\"",
+    "card1Author": "Marco T.",
+    "card1Meta": "Meydan okuma tamamlandı · Berlin",
+    "card2Quote": "\"Sabah rutinleri oyunu değiştiriyor. İşten önce 15 dakika ve bütün gün kendimi bambaşka hissediyorum.\"",
+    "card2Author": "Sophie K.",
+    "card2Meta": "Sabah rutinleri · Londra",
+    "card3Quote": "\"8 haftalık program tam ihtiyacım olan şeydi. Kaydettiğim ağırlıkların her hafta arttığını görmek beni her şeyden çok motive ediyor.\"",
+    "card3Author": "Lucas R.",
+    "card3Meta": "Program takip ediyor · São Paulo"
+  },
+  "qrCloser": {
+    "eyebrow": "Başlamaya hazır mısın?",
+    "headline": "Daha iyi antrenman yap.",
+    "subline": "Sonsuza dek ücretsiz. İstediğinde Premium.",
+    "qrAlt": "App Store'da Libo'ya giden QR kod",
+    "scanCaption": "İndirmek için tara",
+    "platformNote": "iPhone ve Android"
+  },
+  "store": {
+    "appStore": "App Store",
+    "googlePlay": "Google Play",
+    "downloadAppStore": "App Store'dan indir",
+    "appStoreShort": "App Store",
+    "downloadGooglePlay": "Google Play'den edin",
+    "googlePlayShort": "Google Play",
+    "iosFirstNote": "iPhone ve Android'de."
+  },
+  "countdown": {
+    "closed": "kapandı",
+    "closedLabel": "KAPANDI",
+    "lessThanMinute": "1 dakikadan az kaldı",
+    "lessThanHour": "1 saatten az kaldı",
+    "remaining": "kaldı",
+    "founderLabel": "Kurucu fiyatı 13 Ekim'de bitiyor",
+    "unitDays": "GÜN",
+    "unitHours": "SA",
+    "unitMinutes": "DK",
+    "unitSeconds": "SN",
+    "foundingClosed": "Kurucu dönemi kapandı. Premium €89.99/yıl"
+  },
+  "community": {
+    "eyebrow": "LIBO TOPLULUĞU",
+    "headline": "SENİNLE ANTRENMAN YAPAN BİR TOPLULUĞA KATIL.",
+    "body": "Birlikte antrenman yapan gerçek insanlar. Tekrar kaydediyor, seri tutuyor, nakit ödüllü meydan okumalara giriyorlar. Kurs satan koçlar yok. Fitness influencer'ları yok. Sadece her gün gelen üyeler."
+  },
+  "betaReviews": {
+    "eyebrow": "BETA PROGRAMI",
+    "headline": "İLK YORUMLAR.",
+    "subhead": "İlk beta test kullanıcılarımızdan dürüst geri bildirimler."
+  },
+  "waitlist": {
+    "upsellHeading": "Sırayı atla",
+    "upsellBody": "Kurucu Üyeler bekleme listesini atlar ve ilk yıllarında %50 indirimi garantiler: €79.99 yerine €39.50. Sadece lansmana kadar.",
+    "upsellCta": "%50 indirimi kap →",
+    "buttonLabel": "BEKLEME LİSTESİNE KATIL",
+    "modalHeading": "BEKLEME LİSTESİNE KATIL",
+    "modalSubhead": "Libo çıktığında erken erişim al. Hazır olduğunda sana e-posta atarız.",
+    "emailPlaceholder": "E-posta adresin",
+    "submitLabel": "ERKEN ERİŞİM AL",
+    "disclosure": "Spam yok. İstediğin zaman abonelikten çıkabilirsin.",
+    "successHeading": "İÇERİDESİN.",
+    "successBody": "Libo çıktığında sana e-posta atarız. İlk bakışlar için @libo'yu takip et.",
+    "duplicateMessage": "Zaten bekleme listesindesin!",
+    "errorMessage": "Bir şeyler ters gitti. Lütfen tekrar dene.",
+    "heroIosFirstLabel": "Önce iOS. Sonsuza dek ücretsiz paket.",
+    "qrCloserEyebrow": "ERKEN ERİŞİM AL",
+    "qrCloserHeading": "İLK SEN OL.",
+    "qrCloserDisclosure": "Uygulama çıktığında sana e-posta atarız. Spam yok."
+  },
+  "challengeWaitlist": {
+    "buttonLabel": "LANSMANDA HABER VER",
+    "modalHeading": "LANSMAN BİLDİRİMİ AL",
+    "modalSubhead": "Yerler sınırlı. Biri bitirdiğinde ya da bıraktığında yeri boşalır. Bekleyen herkese aynı anda haber verilir ve ilk kapan girer. 30 günün girdiğin anda başlar. Tur beklemek yok.",
+    "emailPlaceholder": "E-posta adresin",
+    "submitLabel": "LANSMANDA HABER VER",
+    "disclosure": "Spam yok. İstediğin zaman abonelikten çıkabilirsin.",
+    "successHeading": "LİSTEDESİN.",
+    "successBody": "Listedesin. Libo çıktığı anda sana e-posta atarız.",
+    "duplicateMessage": "Zaten listedesin!",
+    "errorMessage": "Bir şeyler ters gitti. Lütfen tekrar dene.",
+    "cardDisclosure": "Nakit ödeyen 30 günlük istikrar meydan okuması. Önce iOS.",
+    "bodyParagraph": "Yerler sınırlı. Biri bitirdiğinde ya da bıraktığında yeri boşalır. Bekleyen herkese aynı anda haber verilir ve ilk kapan girer.",
+    "heroDiscoveryLink": "Nakit ödeme mi? Nasıl çalıştığını gör →"
+  },
+  "blogPreview": {
+    "eyebrow": "Blogdan",
+    "headline": "Rehberler ve içgörüler.",
+    "seeAll": "Tüm yazıları gör →",
+    "minRead": "dk okuma"
+  },
+  "mobileMenu": {
+    "exerciseLibrary": "Egzersiz kütüphanesi",
+    "workouts": "Antrenmanlar",
+    "blog": "Blog",
+    "getEarlyAccess": "Erken erişim al"
+  },
+  "photoBreak2Full": {
+    "line1": "Bahane yok.",
+    "line2": "Sadece sonuç."
+  },
+  "footer": {
+    "copyright": "© 2026 Libo World",
+    "privacy": "Gizlilik Politikası",
+    "rules": "Nakit Ödüllü Meydan Okuma Kuralları",
+    "giveawayRules": "Çekiliş Kuralları",
+    "rewardsRules": "Ödül Kuralları",
+    "deleteAccount": "Hesabı sil",
+    "terms": "Koşullar",
+    "contact": "İletişim",
+    "instagram": "Instagram",
+    "tiktok": "TikTok",
+    "siteFooterLabel": "Site alt bilgisi",
+    "footerNavigation": "Alt bilgi menüsü",
+    "productTitle": "Ürün",
+    "pricing": "Fiyatlar",
+    "companyTitle": "Şirket",
+    "resourcesTitle": "Kaynaklar",
+    "workoutsTitle": "Antrenmanlar",
+    "features": "Özellikler",
+    "rewardsLink": "Ödüller",
+    "workoutsLink": "Antrenmanlar",
+    "cashChallenges": "Nakit ödüllü meydan okumalar",
+    "getStarted": "Başla",
+    "about": "Hakkımızda",
+    "contactUs": "Bize ulaş",
+    "blogLink": "Blog",
+    "exerciseLibrary": "Egzersiz kütüphanesi",
+    "gymWorkouts": "Salon antrenmanları",
+    "homeWorkouts": "Ev antrenmanları",
+    "stretching": "Esneme",
+    "cardio": "Kardiyo",
+    "challenges": "Meydan okumalar",
+    "allRightsReserved": "Tüm hakları saklıdır.",
+    "termsAndConditions": "Şartlar ve Koşullar",
+    "founder": "Kurucu",
+    "moneyChallenges": "Para ödüllü meydan okumalar",
+    "pressKit": "Basın kiti",
+    "copyrightTrainingClub": "© 2026 Libo World · Training Club",
+    "careers": "Kariyer",
+    "affiliate": "Ortaklık programı",
+    "cashChallengesLink": "Nakit ödüllü meydan okumalar",
+    "creatorProgram": "İçerik üretici programı",
+    "press": "Basın",
+    "bestWorkoutsTitle": "En iyi antrenmanlar",
+    "bestUpperBody": "Üst vücut",
+    "bestLowerBody": "Alt vücut",
+    "bestBodyweight": "Vücut ağırlığı",
+    "bestDumbbell": "Dambıl",
+    "best30Minute": "30 dakikalık",
+    "bestHome": "Ev antrenmanları",
+    "copyrightShort": "© 2026 Libo World",
+    "tagline": "30 günü bitirdiğin için sana ödeme yapan antrenman kulübü.",
+    "popularLabel": "Popüler:",
+    "cookieSettings": "Çerez ayarları",
+    "discordTitle": "Discord'da ekiple konuş",
+    "discordSub": "Her şeyi sor, geliştirmeyi takip et, 30 günü yapan herkesle birlikte antrenman yap.",
+    "discordCta": "Katıl",
+    "whatsappTitle": "Libo WhatsApp kanalına katıl",
+    "whatsappSub": "Yeni nakit ödüllü meydan okumalar, çekilişler ve yenilikler ilk burada.",
+    "whatsappCta": "Katıl"
+  },
+  "onboarding": {
+    "topBar": {
+      "goBack": "Geri",
+      "menu": "Menü",
+      "closeMenu": "Menüyü kapat"
+    },
+    "menu": {
+      "home": "Ana Sayfa",
+      "features": "Özellikler",
+      "rewards": "Ödüller",
+      "workouts": "Antrenmanlar",
+      "goals": "Hedefler",
+      "getEarlyAccess": "Erken erişim al"
+    },
+    "sections": {
+      "myProfile": "Profilim",
+      "activity": "Aktivite",
+      "lifestyle": "Yaşam tarzı",
+      "yourPlan": "Planın"
+    },
+    "buttons": {
+      "continue": "DEVAM",
+      "nextStep": "SONRAKİ ADIM",
+      "getPlan": "PLANIMI AL",
+      "sending": "GÖNDERİLİYOR...",
+      "sent": "✓ GELEN KUTUNA BAK"
+    },
+    "goalHeadings": {
+      "loseWeight": "Hızla kilo ver!",
+      "buildMuscle": "Hızla kas yap!",
+      "improveMobility": "Her gün daha iyi hareket et!",
+      "stayActive": "Aktif ve güçlü kal!",
+      "reduceStress": "Daha sakin ve güçlü hisset!"
+    },
+    "goalBody": {
+      "loseWeight": "Libo, <strong>vücut ağırlığı antrenmanıyla yağ yakıp daha fit olmana</strong> yardım edecek. Sürekli ilerlemen için <strong>planı vücuduna ve hedefine göre uyarlayacağız</strong>.",
+      "buildMuscle": "Libo, <strong>vücut ağırlığı antrenmanıyla yağsız kas yapmana</strong> yardım edecek. Sürekli ilerlemen için <strong>planı vücuduna ve hedefine göre uyarlayacağız</strong>.",
+      "improveMobility": "Libo, <strong>esnekliğini ve hareket kaliteni geliştirmene</strong> yardım edecek. Sürekli ilerlemen için <strong>planı vücuduna ve hedefine göre uyarlayacağız</strong>.",
+      "stayActive": "Libo, <strong>aktif ve sağlıklı bir yaşam sürdürmene</strong> yardım edecek. Sürekli ilerlemen için <strong>planı vücuduna ve hedefine göre uyarlayacağız</strong>.",
+      "reduceStress": "Libo, <strong>rahatlamana, toparlanmana ve en iyi halinde hissetmene</strong> yardım edecek. Sürekli ilerlemen için <strong>planı vücuduna ve hedefine göre uyarlayacağız</strong>."
+    },
+    "goalLabels": {
+      "loseWeight": "kilo verme",
+      "buildMuscle": "kas yapma",
+      "improveMobility": "mobiliteyi geliştirme",
+      "stayActive": "aktif kalma",
+      "reduceStress": "stresi azaltma"
+    },
+    "step1": {
+      "heading": "Ana hedefin ne?",
+      "options": {
+        "loseWeight": "Kilo vermek",
+        "buildMuscle": "Kas yapmak",
+        "improveMobility": "Mobiliteyi geliştirmek",
+        "stayActive": "Aktif kalmak",
+        "reduceStress": "Stresi azaltmak"
+      }
+    },
+    "step3": {
+      "heading": "Başka neye ulaşmak istiyorsun?",
+      "options": {
+        "loseFat": "İnatçı yağlardan kurtulmak",
+        "increaseStamina": "Kondisyon ve dayanıklılığı artırmak",
+        "improvePosture": "Duruşu ve esnekliği geliştirmek",
+        "buildConfidence": "Özgüven kazanmak",
+        "none": "Hiçbiri"
+      }
+    },
+    "step4": {
+      "heading": "Kondisyon seviyeni nasıl tanımlarsın?",
+      "options": {
+        "beginnerTitle": "Başlangıç",
+        "beginnerDesc": "Yeni başlıyorum",
+        "intermediateTitle": "Orta",
+        "intermediateDesc": "Ara sıra spor yapıyorum",
+        "advancedTitle": "İleri",
+        "advancedDesc": "Düzenli antrenman yapıyorum"
+      }
+    },
+    "step5": {
+      "heading": "Hayatının en iyi formunda en son ne zaman olmuştun?",
+      "options": {
+        "lessThanYear": "Bir yıldan kısa süre önce",
+        "oneToTwoYears": "1-2 yıl önce",
+        "moreThanThreeYears": "3 yıldan uzun süre önce",
+        "never": "Hiç olmadım"
+      }
+    },
+    "step6": {
+      "heading": "Arka arkaya kaç şınav çekebiliyorsun?",
+      "options": {
+        "none": "Şınav çekemiyorum",
+        "oneToTen": "1-10 şınav",
+        "elevenToTwenty": "11-20 şınav",
+        "twentyPlus": "20+ şınav"
+      }
+    },
+    "step7": {
+      "heading": "Ne kadar esneksin?",
+      "options": {
+        "very": "Çok esneğim",
+        "pretty": "Oldukça esneğim",
+        "notGood": "Pek iyi değil",
+        "notSure": "Emin değilim"
+      }
+    },
+    "step8": {
+      "heading": "Son 3 ayda ne sıklıkla antrenman yaptın?",
+      "options": {
+        "daily": "Neredeyse her gün",
+        "weekly": "Haftada birkaç kez",
+        "monthly": "Ayda birkaç kez",
+        "none": "Antrenman yapmıyorum"
+      }
+    },
+    "step9": {
+      "heading": "Libo ile daha büyük sonuçlar al",
+      "body": "Antrenmanlarımız basit, eğlenceli ve en yoğun programa bile sığar. <strong>Hedefine daha hızlı ulaşman</strong> için kondisyon seviyeni hesaba katarız."
+    },
+    "step10": {
+      "heading": "Hedef bölgelerin neler?",
+      "options": {
+        "chest": "Göğüs",
+        "arms": "Kol",
+        "core": "Core",
+        "legs": "Bacak",
+        "back": "Sırt",
+        "fullBody": "Tüm vücut"
+      }
+    },
+    "step11": {
+      "heading": "Haftada kaç kez antrenman yapmak istersin?",
+      "options": {
+        "oneToTwo": "1-2 kez",
+        "threeToFour": "3-4 kez",
+        "fivePlus": "5+ kez"
+      }
+    },
+    "step12": {
+      "heading": "Antrenmanların ne kadar sürsün?",
+      "options": {
+        "tenToFifteen": "10-15 dk",
+        "fifteenToTwenty": "15-20 dk",
+        "twentyToThirty": "20-30 dk",
+        "thirtyPlus": "30+ dk",
+        "unsure": "Bilmiyorum"
+      }
+    },
+    "step13": {
+      "heading": "Çalışma düzenin nasıl?",
+      "options": {
+        "nineToFive": "9-5 mesai",
+        "night": "Gece vardiyası",
+        "flexible": "Saatlerim esnek",
+        "retired": "Emekliyim / çalışmıyorum"
+      }
+    },
+    "step14": {
+      "heading": "Gün içinde enerjin nasıl?",
+      "options": {
+        "low": "Düşük ve dengesiz",
+        "steady": "Sabit kalıyor",
+        "fluctuate": "Gün içinde iniş çıkış yapıyor",
+        "high": "Bütün gün yüksek"
+      }
+    },
+    "step15": {
+      "heading": "Genelde ne kadar uyursun?",
+      "options": {
+        "lessThanFive": "5 saatten az",
+        "fiveToSix": "5-6 saat",
+        "sevenToEight": "7-8 saat",
+        "moreThanEight": "8 saatten fazla"
+      }
+    },
+    "step16": {
+      "heading": "Libo daha enerjik hissetmene yardım edecek",
+      "body": "Antrenmanlarımız kondisyonunu ve dayanıklılığını geliştirmene yardım eder. Günlük işlerine yetişmek için <strong>daha fazla enerjin ve gücün</strong> olacak."
+    },
+    "step17": {
+      "heading": "Hangi ekipmanlara erişimin var?",
+      "options": {
+        "none": "Hiçbiri (sadece vücut ağırlığı)",
+        "dumbbells": "Dambıl",
+        "resistanceBands": "Direnç bandı",
+        "pullUpBar": "Barfiks barı",
+        "fullGym": "Tam donanımlı salon",
+        "kettlebell": "Kettlebell"
+      }
+    },
+    "step18": {
+      "heading": "Daha önce hedeflerine ulaşmanı ne engelledi?",
+      "options": {
+        "motivation": "Motivasyon eksikliği",
+        "noPlan": "Net bir planım yoktu",
+        "time": "Zaman eksikliği",
+        "injuries": "Sakatlık veya ağrı",
+        "none": "Hiçbiri"
+      }
+    },
+    "loading": {
+      "preparing": "Planın hazırlanıyor...",
+      "ready": "Sana özel Libo Antrenman Planın hazır!",
+      "social": "Birçok kişi {{goal}} için Libo'yu seçti",
+      "testimonialQuote": "\"Libo rutinimi tamamen değiştirdi. Antrenmanlar hızlı, etkili ve artık gerçekten dört gözle bekliyorum.\"",
+      "testimonialAuthor": "- Marco T., doğrulanmış kullanıcı"
+    },
+    "email": {
+      "headingPrefix": "Sana özel",
+      "trainingPlan": "Antrenman Planın",
+      "headingMiddle": "hazır, hedef:",
+      "headingSuffix": "!",
+      "placeholder": "E-posta adresini gir",
+      "successMessage": "Planın yolda. Libo App Store'da ücretsiz. İndir ve bugün başla.",
+      "duplicateMessage": "Zaten listedesin. Gelen kutuna bak. Libo App Store'da ücretsiz.",
+      "errorMessage": "Bir şeyler ters gitti. Lütfen tekrar dene.",
+      "connectionError": "Bağlantı hatası. Lütfen tekrar dene."
+    }
+  },
+  "exerciseLibrary": {
+    "title": "Egzersiz Kütüphanesi",
+    "breadcrumbLabel": "Sayfa yolu",
+    "breadcrumbHome": "Ana Sayfa",
+    "breadcrumbResources": "Kaynaklar",
+    "exercisesWord": "Egzersizler",
+    "exerciseCount": "{{count}} egzersiz",
+    "heroSubtitle": "Kas grubuna, ekipmana göre filtrele ya da isimle ara.",
+    "searchPlaceholder": "Egzersiz ara...",
+    "searchAriaLabel": "Egzersiz ara",
+    "muscleGroupLabel": "Kas grubu",
+    "equipmentLabel": "Ekipman",
+    "showingPrefix": "Gösterilen:",
+    "showingOf": "/",
+    "showingSuffix": "egzersiz",
+    "loading": "Egzersizler yükleniyor...",
+    "emptyState": {
+      "title": "Bu kombinasyona uyan egzersiz yok",
+      "description": "Aramanı değiştirmeyi ya da filtreleri temizlemeyi dene",
+      "descriptionCombo": "{{muscle}} bölgesini çalıştıran {{equipment}} egzersizi yok. Farklı bir ekipman ya da kas grubu dene."
+    },
+    "previousPage": "Önceki sayfa",
+    "nextPage": "Sonraki sayfa",
+    "exploreByMuscleGroup": "Kas grubuna göre keşfet",
+    "filtersToggle": "Filtreler",
+    "settingLabel": "Mekân",
+    "typeLabel": "Tür",
+    "setting": {
+      "all": "Tümü",
+      "gym": "Salon",
+      "home": "Ev"
+    },
+    "type": {
+      "all": "Tümü",
+      "strength": "Kuvvet",
+      "cardio": "Kardiyo",
+      "hiit": "HIIT",
+      "power": "Güç",
+      "mobility": "Mobilite",
+      "stretching": "Esneme",
+      "core": "Core",
+      "pelvicFloor": "Pelvik taban",
+      "warmUp": "Isınma"
+    },
+    "showingResults": "{{total}} egzersizden {{from}}-{{to}} gösteriliyor",
+    "showingResultsFiltered": "{{total}}{{context}} içinden {{from}}-{{to}} gösteriliyor",
+    "filterContext": {
+      "muscle": " {{muscle}} egzersizi",
+      "equipment": " {{equipment}} egzersizi",
+      "muscleAndEquipment": " {{muscle}} {{equipment}} egzersizi"
+    },
+    "muscles": {
+      "all": "Tümü",
+      "chest": "Göğüs",
+      "back": "Sırt",
+      "shoulders": "Omuz",
+      "biceps": "Biceps",
+      "triceps": "Triceps",
+      "core": "Core",
+      "legs": "Bacak",
+      "glutes": "Kalça",
+      "cardio": "Kardiyo",
+      "fullBody": "Tüm vücut",
+      "forearms": "Ön kol",
+      "traps": "Trapez",
+      "quads": "Ön bacak",
+      "hamstrings": "Arka bacak",
+      "calves": "Kalf",
+      "frontDelts": "Ön omuz",
+      "sideDelts": "Yan omuz",
+      "rearDelts": "Arka omuz",
+      "lats": "Kanat",
+      "rhomboids": "Rhomboid",
+      "abs": "Karın",
+      "obliques": "Yan karın",
+      "lowerBack": "Bel",
+      "hipFlexors": "Kalça fleksörleri"
+    },
+    "equipment": {
+      "all": "Tümü",
+      "bodyweight": "Vücut ağırlığı",
+      "barbell": "Halter",
+      "dumbbell": "Dambıl",
+      "cable": "Kablo",
+      "machine": "Makine",
+      "kettlebell": "Kettlebell",
+      "resistanceBands": "Direnç bandı",
+      "bar": "Bar",
+      "swissBall": "Pilates topu"
+    }
+  },
+  "exerciseDetail": {
+    "loading": "Yükleniyor...",
+    "howToPerformTitle": "Nasıl yapılır",
+    "notFoundTitle": "Egzersiz bulunamadı",
+    "notFoundDescription": "Aradığın egzersiz yok ya da kaldırılmış.",
+    "browseAll": "Tüm egzersizlere göz at",
+    "breadcrumbLabel": "Sayfa yolu",
+    "breadcrumbHome": "Ana Sayfa",
+    "breadcrumbExercises": "Egzersizler",
+    "muscleGroup": "Kas grubu",
+    "equipment": "Ekipman",
+    "difficulty": "Zorluk",
+    "howToPerform": "Nasıl yapılır",
+    "quickFacts": "Kısa bilgiler",
+    "machineRequired": "Makine gerekli",
+    "yes": "Evet",
+    "no": "Hayır",
+    "category": "Kategori",
+    "variation": "Varyasyon",
+    "ctaTitle": "Bu egzersizi Libo uygulamasında takip et",
+    "ctaDescription": "Setleri, tekrarları ve ağırlığı kaydet. Zaman içindeki ilerlemeni gör.",
+    "ctaButton": "Bekleme listesine katıl",
+    "relatedTitle": "Benzer {{muscle}} egzersizleri",
+    "instructions": "Talimatlar",
+    "tips": "İpuçları",
+    "breathing": "Nefes",
+    "commonMistakes": "Sık yapılan hatalar",
+    "alternativeExercisesTitle": "{{name}} yerine yapabileceğin alternatif egzersizler",
+    "voiceMaleHint": "Erkek sesi (kadın sesi için dokun)",
+    "voiceFemaleHint": "Kadın sesi (erkek sesi için dokun)",
+    "anatomy": {
+      "targetMuscle": "Hedef kas",
+      "front": "Ön",
+      "back": "Arka",
+      "primary": "Birincil",
+      "secondary": "İkincil"
+    },
+    "heuristics": {
+      "instructions": {
+        "press": [
+          "Core'unu sık ve hareket boyunca kontrollü bir tempo koru.",
+          "Ağırlığı kontrollü indir, sonra patlayıcı şekilde it.",
+          "Tepede eklemleri kilitlemeden tamamen uzat."
+        ],
+        "pull": [
+          "Harekete kürek kemiklerini geriye çekerek başla.",
+          "Kontrollü şekilde vücuduna doğru çek, en üst noktada sık.",
+          "Kontrollü indirerek tam uzanmaya dön."
+        ],
+        "squat": [
+          "Hareket boyunca göğsünü dik, core'unu sıkı tut.",
+          "Kontrollü in, dizlerin ayak parmaklarınla aynı hizada kalsın.",
+          "Topuklarından iterek başlangıç pozisyonuna dön."
+        ],
+        "curl": [
+          "Hareket boyunca dirseklerini yanlarına sabitle.",
+          "Ağırlığı kontrollü kaldır, tepede sık.",
+          "Yavaş ve kontrollü indir, sallanmaktan kaçın."
+        ],
+        "stretch": [
+          "Esnemeye yavaşça gir ve hafif gerginlik hissettiğin noktada tut.",
+          "Derin nefes al ve pozisyonda gevşe. Zorlama.",
+          "Belirtilen süre boyunca tut, sonra yavaşça bırak."
+        ],
+        "hold": [
+          "Core'unu çalıştır ve baştan topuklara düz bir çizgi koru.",
+          "Düzenli nefes al. Nefesini tutma.",
+          "Belirtilen süre boyunca formunu koruyarak tut."
+        ],
+        "hinge": [
+          "Kalçadan menteşe yap, omurganı baştan sona nötr tut.",
+          "Topuklarından it ve tepede kalçanı sık.",
+          "Hedef kaslardaki gerginliği koruyarak kontrollü in."
+        ],
+        "default": [
+          "Hareketi kontrollü bir tempoyla yap.",
+          "Hedef bölgeyle zihin-kas bağlantısına odaklan.",
+          "Ağırlığı artırmadan önce tüm tekrarları doğru formla tamamla."
+        ]
+      },
+      "tips": {
+        "barbell": "Yüklenmeden önce formunu oturtmak için hafif ağırlıkla başla.",
+        "advanced": "Bu ileri seviye bir hareket. Önce temel versiyonunu yapabildiğinden emin ol.",
+        "unilateral": "Dengeli gelişim için önce zayıf tarafınla başla.",
+        "sided": "Dengeli gelişim için iki tarafta da eşit tekrar yap.",
+        "stretch": "Esnerken asla yaylanma. Sabit tut ve nefes al."
+      },
+      "mistakes": {
+        "squat": [
+          "Dizlerin içe çökmesi: dizlerini ayak parmaklarınla aynı hizada tut.",
+          "Altta belin yuvarlanması: göğsünü dik, core'unu sıkı tut."
+        ],
+        "press": [
+          "Dirsekleri 90° açmak: rahat bir 45-60° açıda tut.",
+          "Ağırlığı göğsünden sektirmek: inişi kontrol et."
+        ],
+        "pull": [
+          "Ağırlığı savurmak için momentum kullanmak: gövdeni sabit tut.",
+          "Tam kasılmaya varmadan durmak: sonuna kadar çek."
+        ],
+        "hinge": [
+          "Belin yuvarlanması: omurganı baştan sona nötr tut.",
+          "Tepede aşırı geriye gitmek: geriye yaslanarak değil, sıkarak bitir."
+        ],
+        "curl": [
+          "Ağırlığı sırtınla savurmak: dirseklerini sabitle ve biceps'i izole et.",
+          "Tekrarları yarım bırakmak: tam hareket açıklığı için altta tamamen uzat."
+        ],
+        "hold": [
+          "Kalçanın düşmesi: baştan topuklara düz bir çizgi koru.",
+          "Nefesini tutmak: baştan sona düzenli nefes al."
+        ],
+        "stretch": [
+          "Esnemeye yaylanarak girmek: sabit tut, asla yaylanma.",
+          "Açıyı zorlamak: ağrıya değil, hafif gerginliğe doğru gevşe."
+        ]
+      }
+    },
+    "difficultyLevels": {
+      "beginner": "Başlangıç",
+      "intermediate": "Orta",
+      "advanced": "İleri"
+    }
+  },
+  "blog": {
+    "title": "Yazılar",
+    "subtitle": "Formunu bir üst seviyeye taşıyacak antrenman rehberleri, ipuçları ve içgörüler.",
+    "breadcrumbAria": "Sayfa yolu",
+    "breadcrumbHome": "Ana Sayfa",
+    "breadcrumbBlog": "Yazılar",
+    "filterAria": "Kategoriye göre filtrele",
+    "categories": {
+      "all": "Tümü",
+      "training": "Antrenman",
+      "nutrition": "Beslenme",
+      "lifestyle": "Yaşam tarzı",
+      "guides": "Rehberler"
+    },
+    "empty": "Bu kategoride henüz yazı yok.",
+    "minRead": "{{count}} dk okuma"
+  },
+  "blogPost": {
+    "breadcrumbAria": "Sayfa yolu",
+    "breadcrumbHome": "Ana Sayfa",
+    "breadcrumbBlog": "Yazılar",
+    "notFoundTitle": "Yazı bulunamadı",
+    "notFoundBody": "Aradığın yazı mevcut değil.",
+    "backToBlog": "Yazılara dön",
+    "minRead": "{{count}} dk okuma",
+    "writtenBy": "Yazan: {{author}}",
+    "relatedTitle": "İlgili içerikleri keşfet",
+    "relatedExerciseLabel": "Egzersiz",
+    "relatedProgramLabel": "Program",
+    "ctaTitle": "Libo ile antrenmana başla",
+    "ctaBody": "820+ egzersiz. 140 rehberli antrenman. Yapılandırılmış programlar. Başlamak tamamen ücretsiz.",
+    "ctaButton": "Başla",
+    "navAria": "Yazı gezinmesi",
+    "previous": "Önceki",
+    "next": "Sonraki"
+  },
+  "programLibrary": {
+    "documentTitle": "Antrenmanlar",
+    "breadcrumbAria": "Sayfa yolu",
+    "breadcrumb": {
+      "home": "Ana Sayfa",
+      "resources": "Kaynaklar",
+      "workouts": "Antrenmanlar"
+    },
+    "title": "Antrenmanlar",
+    "subtitle": "{{count}} rehberli antrenman. Bir seçkiye göz at, tüm kütüphanenin kilidini uygulamada aç.",
+    "subtitleAll": "{{count}} rehberli antrenman. Hedefe, süreye göre seç ya da sadece göz at.",
+    "searchPlaceholder": "Antrenman ara...",
+    "searchAria": "Antrenman ara",
+    "viewAll": "Tümünü gör",
+    "filters": {
+      "category": "Kategori",
+      "goal": "Hedef",
+      "duration": "Süre"
+    },
+    "goals": {
+      "all": "Tümü",
+      "strength": "Kuvvet",
+      "cardio": "Kardiyo",
+      "mobility": "Mobilite",
+      "recovery": "Toparlanma",
+      "morning": "Sabah",
+      "evening": "Akşam"
+    },
+    "durations": {
+      "any": "Fark etmez",
+      "short": "≤15 dk",
+      "medium": "15-30 dk",
+      "long": "30-45 dk",
+      "xlong": "45+ dk"
+    },
+    "categories": {
+      "all": "Tümü",
+      "gym": "Salon",
+      "home": "Ev",
+      "cardio": "Kardiyo",
+      "stretching": "Esneme",
+      "morningRoutine": "Sabah rutini"
+    },
+    "resultsCountPrefix": "Gösterilen:",
+    "resultsCountOf": "/",
+    "resultsCountSuffix": "antrenman",
+    "loading": "Antrenmanlar yükleniyor...",
+    "empty": {
+      "title": "Bu filtrelere uyan antrenman yok.",
+      "subtitle": "Aramanı değiştirmeyi ya da filtreleri temizlemeyi dene",
+      "tryRemove": "Bir filtreyi kaldırmayı dene →"
+    },
+    "previewFallback": "Önizlemede tam eşleşme yok. Tüm kütüphane uygulamada.",
+    "card": {
+      "minutes": "{{count}} dk"
+    },
+    "difficulty": {
+      "beginner": "Başlangıç",
+      "intermediate": "Orta",
+      "advanced": "İleri"
+    },
+    "moreCta": {
+      "text": "Uygulamada +{{count}} antrenman daha var",
+      "button": "Uygulamayı indir"
+    },
+    "loadError": "Antrenmanlar yüklenemedi. Bağlantını kontrol edip tekrar dene.",
+    "retry": "Tekrar dene"
+  },
+  "programDetail": {
+    "loading": "Antrenman yükleniyor...",
+    "breadcrumbAria": "Sayfa yolu",
+    "breadcrumb": {
+      "home": "Ana Sayfa",
+      "workouts": "Antrenmanlar"
+    },
+    "notFound": {
+      "title": "Antrenman bulunamadı",
+      "description": "Bu antrenman programı mevcut değil ya da kaldırılmış olabilir.",
+      "backLink": "← Tüm antrenmanlara dön"
+    },
+    "meta": {
+      "minutes": "{{count}} dk",
+      "exercisesCount": "{{count}} egzersiz"
+    },
+    "phases": {
+      "warmup": "Isınma",
+      "main": "Ana antrenman",
+      "cooldown": "Soğuma"
+    },
+    "difficulty": {
+      "beginner": "Başlangıç",
+      "intermediate": "Orta",
+      "advanced": "İleri"
+    },
+    "cta": {
+      "title": "Bu antrenmanı Libo uygulamasında dene",
+      "description": "Rehberli zamanlayıcılar, dinlenme süreleri ve egzersiz gösterimleriyle takip et. İlerlemeni izle, istikrar kazan.",
+      "button": "Uygulamayı indir"
+    },
+    "related": {
+      "title": "Daha fazla {{category}} antrenmanı",
+      "cardMeta": "{{duration}} dk · {{difficulty}} · {{count}} egz."
+    }
+  },
+  "earlyAccess": {
+    "announceText": "Kurucu Üyeler: 13 Ekim'e kadar %50 indirim",
+    "announceTextShort": "Kurucu Üyeler: 13 Ekim'e kadar %50 indirim →",
+    "announceDismiss": "Kapat",
+    "eyebrow": "KURUCU ÜYE",
+    "headline": "Lansmandan önce Libo'yu kap",
+    "description": "Bizi erkenden buldun. Kurucu Üye ol, ilk tam Premium yılını (her antrenman, her özellik) yarı fiyatına al. 12 ayın lansman gününde başlar, yani beklerken tek bir gün bile kaybetmezsin.",
+    "bullet1": "12 ay Premium: uygulamanın tamamı, sınırsız",
+    "bullet2": "Yılın bugün değil, lansman gününde başlar",
+    "bullet3": "Kurucu fiyatı sabit: €79.99 yerine €39.50",
+    "reassurance": "Lansmandan önce fikrin mi değişti? Soru sormadan paranın tamamını iade ederiz.",
+    "badge": "%50 İNDİRİM · İLK YIL",
+    "priceNote": "Tek seferlik ödeme · 12 ay Premium",
+    "cta": "Kurucu Üye ol",
+    "deadline": "Kurucu teklifi lansman gününde biter",
+    "tierName": "KURUCU ÜYE",
+    "tierSummary": "12 ay Premium",
+    "alreadyPurchased": "Zaten Kurucu Üyesin. Giriş bağlantın için gelen kutuna bak.",
+    "offerEnded": "Kurucu teklifi kapandı. Uygulama şimdi yayında.",
+    "genericError": "Bir şeyler ters gitti. Lütfen tekrar dene.",
+    "modal": {
+      "step1Label": "Bilgiler",
+      "step1Subtitle": "Sana nereden ulaşalım",
+      "step2Label": "Ödeme",
+      "step2Subtitle": "Güvenli ödeme",
+      "mandatoryNote": "* Zorunlu alanları belirtir",
+      "fullNameLabel": "Ad Soyad *",
+      "fullNamePlaceholder": "Adın",
+      "emailLabel": "E-posta *",
+      "emailPlaceholder": "sen@email.com",
+      "phoneLabel": "Telefon numarası *",
+      "phonePlaceholder": "Telefon numaran",
+      "cardLabel": "Kart bilgileri *",
+      "cardPlaceholder": "Kart numarası",
+      "continueCta": "Ödemeye geç",
+      "submitCta": "€39.50 öde ve yılımı sabitle",
+      "secureCheckout": "%100 güvenli ödeme",
+      "orderItem": "{tier} | {summary}",
+      "orderSummaryItem": "Kurucu Üye: 12 ay Premium",
+      "orderTotal": "Sipariş toplamı",
+      "backLabel": "Geri",
+      "successTitle": "Artık Kurucu Üyesin",
+      "successBody": "12 aylık Premium'un kurucu fiyatıyla sabitlendi ve lansman gününde başlıyor. Giriş bağlantısı için e-postana bak. Premium hesabında zaten açık.",
+      "duplicateTitle": "Zaten içeridesin",
+      "duplicateBody": "Bu e-posta zaten bir Kurucu Üyeye ait. Giriş bağlantın için gelen kutuna bak.",
+      "errorMsg": "Bir şeyler ters gitti. Lütfen tekrar dene."
+    }
+  },
+  "relaunchHome": {
+    "seo": {
+      "title": "Libo: Tekrarların gerçek nakit kazandırır.",
+      "descriptionV2": "Libo istikrar için kurulmuş bir antrenman kulübü. Günün seansı önüne hazır gelir, serin asla sıfırlanmaz ve nakit ödüllü meydan okuma, 30 gün aralıksız tamamladığında €5, €15 veya €50 öder.",
+      "titleV2": "Libo: 30 günü aralıksız bitir. Sana €50'ye kadar ödeyelim."
+    },
+    "hero": {
+      "badgeFree": "Free paket",
+      "h1Line1": "Tekrarların",
+      "h1Accent": "gerçek nakit kazandırır.",
+      "sub": "820+ egzersiz. Sana özel planlar. 30 günlük nakit ödüllü meydan okumalar. Gelip antrenman yaptığın için sana ödeme yapan tek antrenman kulübü.",
+      "ctaPrimary": "Kurucu Üye ol →",
+      "ctaSecondary": "Nasıl çalıştığını gör ↓",
+      "captureConfirm": "İçeridesin. Lansmanda sana e-posta atarız.",
+      "emailPlaceholder": "E-posta adresin",
+      "captureButton": "Erken erişim al",
+      "captureNote": "Spam yok. Lansmanda tek bir e-posta, o kadar.",
+      "imgAltLeft": "Libo Keşfet sekmesi",
+      "imgAltCenter": "Seri ve günün antrenmanıyla Libo Ana Sayfa sekmesi",
+      "imgAltRight": "436 puanla Libo Ödüller sekmesi",
+      "pillLive": "Şimdi yayında",
+      "pillPlatforms": "iOS · Android",
+      "pillTier": "Free paket",
+      "h1a": "30 günü",
+      "h1b": "aralıksız bitir.",
+      "h1c": "Sana",
+      "h1d": "€50'ye kadar ödeyelim.",
+      "body": "Bir meydan okuma seç. 30 gün boyunca günlük tekrarlarını yap, uygulamada kaydedilip doğrulansın. Bitir, Libo'nun karşıladığı €5, €15 veya €50 gerçek nakdi sana ödeyelim. Çekiliş yok, şans yok. Bir gün kaçırırsan seri koruması seni kurtarır. Katılım ücretsiz.",
+      "altLeft": "Libo Ödüller sekmesi: puanlar, seri ve katılabileceğin nakit ödüllü meydan okumalar",
+      "altCenter": "Libo ana ekranı: aktif plan, koçuna sor ve günün antrenmanı",
+      "altRight": "Libo antrenman oynatıcısı: egzersiz videosu, setler, ağırlık ve tekrarlar"
+    },
+    "heroStory": {
+      "film": "Tekrarlarını kaydet",
+      "days": "30 gün",
+      "paid": "Ödemeni al",
+      "note": "€5 için katılım ücretsiz. €15 ve €50 Premium ile.",
+      "rules": "Kurallar",
+      "alt": "Bir telefon Libo uygulamasında şınavları kaydediyor, 30 günlük takvim gün gün doluyor ve paralar saçılıyor"
+    },
+    "proof": {
+      "exercisesValue": "820+",
+      "exercisesLabel": "Egzersiz",
+      "workoutsValue": "140",
+      "workoutsLabel": "Antrenman",
+      "payoutValue": "€50",
+      "payoutLabel": "En yüksek meydan okuma ödemesi",
+      "spotsLabel": "Aynı anda açık yer"
+    },
+    "mechanism": {
+      "eyebrow": "Libo'yu farklı kılan ne",
+      "h2Line1": "Çoğu uygulama motivasyon vaat eder.",
+      "h2Accent": "Libo bunun parasını öder.",
+      "body": "30 günlük bir meydan okumaya katıl, günlük tekrarlarını yap, kanıtını paylaş ve gerçek parayı al. Puan yok, hediye kartı yok. Sadece cebine giren para. Sınırlı yer, işi dürüst tutar.",
+      "quote": "€15 kaybetmedin. €0'a kendine bir vücut aldın.",
+      "quoteAuthor": "Noah F.",
+      "quoteSource": "30 gün, tek alışkanlık, gerçek para",
+      "steps": [
+        {
+          "num": "01",
+          "name": "Tekrar yap",
+          "desc": "Günlük tekrar hedefini tuttur: meydan okuma seviyene göre 30 ila 100 tekrar."
+        },
+        {
+          "num": "02",
+          "name": "Kaydet",
+          "desc": "Seti tamamlarken kendini çek. Kamera herkesi dürüst tutar."
+        },
+        {
+          "num": "03",
+          "name": "Paylaş",
+          "desc": "Kanıtını story'ne at. Serin herkese açık. Olay da bu."
+        },
+        {
+          "num": "04",
+          "name": "Paranı al",
+          "desc": "30 gün tamam = cebinde gerçek para. Meydan okuma başına €5 ila €50."
+        }
+      ]
+    },
+    "founderStrip": {
+      "quote": "Sayamayacağım kadar çok kez bir adım geri düştüm. Tek kural, iki adım önde geri dönmek. Libo sana tam olarak bunun için ödeme yapar.",
+      "name": "Noah F., Kurucu",
+      "link": "Hikâyenin tamamını oku →",
+      "imgAlt": "Libo'nun kurucusu Noah F."
+    },
+    "library": {
+      "h2Line1": "İhtiyacın olan",
+      "h2Line2": "her şey.",
+      "desc": "820+ egzersiz: 432 salon, 396 ev. 140 antrenman. Sana özel planlar. Halterle kuvvetten sabah rutinlerine kadar her format.",
+      "features": [
+        {
+          "num": "01",
+          "name": "Para ödüllü meydan okumalar",
+          "desc": "Gerçek nakit ödeyen 30 günlük meydan okumalar. 30 gün boyunca günde 100 tekrar mı? Cebine €50."
+        },
+        {
+          "num": "02",
+          "name": "Egzersiz kütüphanesi",
+          "desc": "820+ egzersiz: 432 salon, 396 ev. Her birinde ekipman notları ve form ipuçları."
+        },
+        {
+          "num": "03",
+          "name": "Antrenman kütüphanesi",
+          "desc": "140 hazır seans: salon, ev, kardiyo, esneme, sabah rutinleri. 5 ila 60 dakika."
+        },
+        {
+          "num": "04",
+          "name": "Antrenman oluşturucu",
+          "desc": "Libo'ya süreni ve ekipmanını söyle. Hedefine ve seviyene göre gerçek bir seans kursun."
+        },
+        {
+          "num": "05",
+          "name": "İlerleme takibi",
+          "desc": "Her seti, tekrarı ve ağırlığı kaydet. Libo geçmişini hatırlar ve ne kadar geliştiğini gösterir."
+        },
+        {
+          "num": "06",
+          "name": "Kendi antrenmanın",
+          "desc": "Tüm kütüphaneden kendi antrenmanını kur. Sırayı, setleri, dinlenmeyi belirle. Kaydet, tekrar kullan."
+        }
+      ],
+      "c1Name": "Egzersiz kütüphanesi",
+      "c1Desc": "820+ egzersiz: 432 salon, 396 ev. Her birinde ekipman notları ve form ipuçları.",
+      "c1DescMobile": "Ekipman notları ve form ipuçlarıyla 820+ egzersiz.",
+      "c2Name": "Antrenman kütüphanesi",
+      "c2Desc": "140 hazır seans: salon, ev, kardiyo, esneme, sabah rutinleri. 5 ila 60 dakika.",
+      "c2DescMobile": "5 ila 60 dakikalık 140 hazır seans.",
+      "c3Name": "Antrenman oluşturucu",
+      "c3Desc": "Libo'ya süreni ve ekipmanını söyle. Hedefine ve seviyene göre gerçek bir seans kursun.",
+      "c3DescMobile": "Libo'ya süreni ve ekipmanını söyle, seansı o kursun.",
+      "c4Name": "İlerleme takibi",
+      "c4Desc": "Her set, tekrar ve ağırlık kayıtlı. Geçmiş, rekorlar ve seriler net grafiklerde.",
+      "c4DescMobile": "Her set, tekrar ve ağırlık kayıtlı. Rekorlar ve seriler.",
+      "c5Name": "Kendi antrenmanın",
+      "c5Desc": "Tüm kütüphaneden kendi antrenmanını kur. Sırayı, setleri, dinlenmeyi belirle. Kaydet, tekrar kullan.",
+      "c5DescMobile": "Tüm kütüphaneden kendi antrenmanını kur.",
+      "c6Name": "Nakit ödüllü meydan okumalar",
+      "c6Desc": "İstikrarın kanıtı gerçek para olan 30 günlük günlük tekrar. Detaylar meydan okuma sayfasında.",
+      "c6DescMobile": "Kanıtı gerçek para olan 30 günlük günlük tekrar.",
+      "h2a": "Libo World ile",
+      "h2b": "aldığın her şey.",
+      "descMobile": "820+ egzersiz: 432 salon, 396 ev. 140 antrenman. Sana özel planlar.",
+      "phoneAlt": "Libo uygulamasında {{feature}}",
+      "dotsLabel": "Uygulama özellikleri"
+    },
+    "community": {
+      "eyebrow": "Libo topluluğu",
+      "h2Line1": "Seninle antrenman",
+      "h2Line2": "yapan bir kulüp.",
+      "desc": "Gerçek insanlar, gerçek yüzler. Tekrar kaydediyor, seri tutuyor, nakit ödüllü meydan okumalara giriyorlar. Kurs satan koçlar ya da influencer'lar yok. Sadece her gün gelen üyeler.",
+      "members": [
+        {
+          "photo": "beta-tao.png",
+          "name": "Thao",
+          "meta": "@redtao_ · 25, yoga + vücut ağırlığı"
+        },
+        {
+          "photo": "beta-sarah.png",
+          "name": "Somin",
+          "meta": "@somin · €15 kazandı, seriyi korudu"
+        },
+        {
+          "photo": "beta-danny.png",
+          "name": "Guilherme",
+          "meta": "@guilherme · 30 dk + dambıl"
+        },
+        {
+          "photo": "beta-marco.png",
+          "name": "Gabriel",
+          "meta": "@gabriel · özel planlara geçti"
+        },
+        {
+          "photo": "beta-paul.png",
+          "name": "Tony",
+          "meta": "@tony · 63, mobilite planları"
+        }
+      ],
+      "m1Name": "Thao",
+      "m1Meta": "@redtao_ · 25, yoga + vücut ağırlığı",
+      "m2Name": "Somin",
+      "m2Meta": "@somin · seriyi korudu",
+      "m3Name": "Guilherme",
+      "m3Meta": "@guilherme · 30 dk + dambıl",
+      "m4Name": "Gabriel",
+      "m4Meta": "@gabriel · özel planlara geçti",
+      "m5Name": "Tony",
+      "m5Meta": "@tony · 47, mobilite planları",
+      "eyebrowV2": "Libo topluluğu",
+      "h2a": "Topluluğun",
+      "h2b": "zaten Libo'da.",
+      "h2c": "seninle.",
+      "descV2": "Gerçek insanlar, gerçek yüzler. Tekrar kaydediyor, seri tutuyorlar. Kurs satan koçlar ya da influencer'lar yok. Sadece her gün gelen üyeler.",
+      "railLabel": "Libo üyeleri"
+    },
+    "offer": {
+      "eyebrow": "Ön satış · Lansmanda biter",
+      "h2Line1": "Lansmandan önce",
+      "h2Line2": "Libo'yu kap.",
+      "body": "Kurucu Üyeler 12 aylık Premium'u €79.99 yerine €39.50'ye alır, lansmana kadar istedikleri zaman iade edilebilir. 12 ayın lansman gününde başlar, yani beklerken tek bir gün bile kaybetmezsin.",
+      "cta": "Kurucu Üye ol →",
+      "cardBadge": "Kurucu Üye",
+      "price": "€39.50",
+      "priceStrike": "€89.99",
+      "cardSub": "12 ay Premium · %50 indirim · lansmana kadar tam iade",
+      "perks": [
+        "Tüm kütüphane: 820+ egzersiz, 140 antrenman",
+        "€50'ye kadar nakit ödüllü meydan okumalar",
+        "Yılın bugün değil, lansman gününde başlar"
+      ]
+    },
+    "reviews": {
+      "eyebrow": "Beta programı",
+      "h2": "İlk yorumlar.",
+      "items": [
+        {
+          "photo": "beta-tao.png",
+          "handle": "@redtao_",
+          "quote": "hiç salon insanı değilim. yoga + vücut ağırlığı akışları için geldim, seriler için kaldım. sonunda önüme halter atmayan bir uygulama. mobilitem hiç bu kadar iyi olmamıştı."
+        },
+        {
+          "photo": "beta-sarah.png",
+          "handle": "@somin",
+          "quote": "6 HAFTADIR LIBO BETASINI TEST EDİYORUM VE BAĞIMLI OLDUM. squat formum çok daha iyi. nakit ödüllü meydan okumada €15 kazandım ama beni asıl yakalayan seri oldu"
+        },
+        {
+          "photo": "beta-danny.png",
+          "handle": "@guilherme",
+          "quote": "normalde uygulamalarla aram hiç iyi değildir ama libo'nun planları gerçekten mantıklı. 30 dakikam ve dambılım var dedim, bana gerçek bir şey kurdu. boş laf yok."
+        },
+        {
+          "photo": "beta-marco.png",
+          "handle": "@gabriel",
+          "quote": "libo betasına düşük beklentiyle katıldım. antrenman oluşturucu eski PT'mden daha iyi, kıyas bile değil"
+        },
+        {
+          "photo": "beta-paul.png",
+          "handle": "@tony",
+          "quote": "63 yaşındayım ve gym-bro uygulamalarına şüpheyle bakıyordum. betada libo'yu denedim ve... mobilite planları inanılmaz. ödül olayı saçma ama eğlenceli. 2 aydır kullanıyorum"
+        }
+      ],
+      "q1": "hiç salon insanı değilim. yoga + vücut ağırlığı akışları için geldim, seriler için kaldım. sonunda önüme halter atmayan bir uygulama. mobilitem hiç bu kadar iyi olmamıştı.",
+      "q2": "6 HAFTADIR LIBO BETASINI TEST EDİYORUM VE BAĞIMLI OLDUM. squat formum çok daha iyi. nakit ödüllü meydan okumada €15 kazandım ama beni asıl yakalayan seri oldu",
+      "q3": "normalde uygulamalarla aram hiç iyi değildir ama libo'nun planları gerçekten mantıklı. 30 dakikam ve dambılım var dedim, bana gerçek bir şey kurdu. boş laf yok.",
+      "q4": "libo betasına düşük beklentiyle katıldım. antrenman oluşturucu eski PT'mden daha iyi, kıyas bile değil",
+      "q5": "63 yaşındayım ve gym-bro uygulamalarına şüpheyle bakıyordum. betada libo'yu denedim ve... mobilite planları inanılmaz. ödül olayı saçma ama eğlenceli. 2 aydır kullanıyorum",
+      "eyebrowV2": "Beta programı",
+      "h2V2": "İlk yorumlar."
+    },
+    "videoReviews": {
+      "h2": "Senin gibi insanlar ne diyor.",
+      "play": "Oynat: {{name}} yorumu, {{duration}}",
+      "pause": "Duraklat: {{name}} yorumu"
+    },
+    "faq": {
+      "headline": "Sık sorulanlar.",
+      "q1": "Libo'yu diğer fitness uygulamalarından farklı kılan ne?",
+      "a1": "Libo dev bir egzersiz kütüphanesini, yapılandırılmış programları, ilerleme takibini ve gerçek nakit ödüllü meydan okumaları tek uygulamada birleştirir; üstelik yolunu kesmeyen premium, koyu bir arayüzle. Reklam yok, karmaşa yok. Çoğu uygulama motivasyon vaat eder; Libo istikrarın karşılığını gerçekten nakit olarak öder.",
+      "q2": "Nakit ödüllü meydan okumalar nasıl çalışır?",
+      "a2": "30 günlük bir meydan okumaya katıl (ör. günde 100 tekrar), her gün tekrarlarını tamamlarken kendini kaydet (uygulamada doğrulanır, hile yapmanın yolu yok) ve bitirdiğinde gerçek parayı al. Yerler sınırlı ve 30 günün katıldığın anda başlar.",
+      "q3": "Libo ücretsiz mi?",
+      "a3": "Evet. Her üye bir kez, kart gerekmeden 14 gün Premium alır; bu süre ilk 5 tekrarınla başlar. Sonrasında Free plan ücretsiz kalır: haftada 1 antrenman, her antrenmanda Libo Points, €5 nakit ödüllü meydan okuma ve €5 hediye ya da nakit kartları. Free planda uygulama içinde çekiliş katılım hakkı yok, ama uygun olan herkes posta ile ücretsiz katılabilir (çekiliş kurallarına bak).",
+      "q4": "Hangi ekipmana ihtiyacım var?",
+      "a4": "Hiçbirine ya da hepsine. Libo'da 396 ev egzersizi (çoğu ekipman gerektirmez) ve 50 mobilite hareketi dahil 432 salon egzersizi var. Elinde ne varsa ona göre filtrele.",
+      "q5": "Kendi antrenmanlarımı kurabilir miyim?",
+      "a5": "Evet. Antrenman oluşturucu ile tüm egzersiz kütüphanesinden seçim yapar, set, tekrar ve dinlenme sürelerini kendin belirler, antrenmanlarını kaydedip istediğin zaman tekrar kullanırsın.",
+      "q6": "Libo Android'de var mı?",
+      "a6": "Evet. Libo, Android için Google Play'de ve iPhone için App Store'da, ücretsiz olarak indirilebilir.",
+      "q7": "Yapılandırılmış programları takip edebilir miyim?",
+      "a7": "Evet. Libo belirli hedefler için tasarlanmış çok haftalık programlar içerir: kas yapma, yağ yakma, mobilite ve daha fazlası. Plana uy, ilerlemeni kaydet ve gerçek sonuçları gör.",
+      "q8": "Libo ilerlememi takip ediyor mu?",
+      "a8": "Her set, tekrar ve ağırlık kaydedilir. Libo antrenman geçmişini, kişisel rekorlarını ve serilerini takip eder, ilerlemeni zaman içinde net grafiklerle gösterir."
+    },
+    "finalCapture": {
+      "h2Line1": "Sınırlı yer.",
+      "h2Accent": "Katıldığın gün başla.",
+      "body": "Yerler sınırlı. Biri bitirdiğinde ya da bıraktığında yeri boşalır. Bekleyen herkese aynı anda haber verilir ve ilk kapan girer.",
+      "confirm": "Listedesin.",
+      "emailPlaceholder": "E-posta adresin",
+      "button": "Lansmanda haber ver",
+      "note": "30 günün katıldığın anda başlar. Tur beklemek yok."
+    },
+    "blogTeaser": {
+      "h2": "Rehberler ve içgörüler.",
+      "seeAll": "Tüm yazıları gör →",
+      "posts": [
+        {
+          "cat": "Kurucunun hikâyesi",
+          "title": "30 gün, tek alışkanlık, gerçek para",
+          "meta": "Noah F. · 6 dk okuma"
+        },
+        {
+          "cat": "Antrenman",
+          "title": "Yağ yakmak ve fit kalmak",
+          "meta": "8 dk okuma"
+        },
+        {
+          "cat": "Beslenme",
+          "title": "15 dakikada basit, yüksek proteinli öğünler",
+          "meta": "5 dk okuma"
+        }
+      ]
+    },
+    "affiliate": {
+      "eyebrow": "İÇERİK ÜRETİCİLER VE ORTAKLAR",
+      "h2Line1": "Kitlen antrenman yapar.",
+      "h2Accent": "Sen ömür boyu %25 kazanırsın.",
+      "body": "İnsanları Libo'ya yönlendir; onlar üye kaldıkça ve sen de üye kaldıkça aboneliklerinden sana %25 komisyon ödeyelim. Gerçekten antrenman yapan herkese açık: içerik üreticiler, koçlar, salonlar ve PT'ler, takipçi sayısı fark etmez.",
+      "cta": "Ortak ol →",
+      "cards": [
+        {
+          "value": "25%",
+          "label": "Ödediğimiz komisyon",
+          "desc": "Üyelerinin yaptığı her abonelik ödemesinden, sadece ilkinden değil."
+        },
+        {
+          "value": "∞",
+          "label": "Tekrarlayan",
+          "desc": "Üyen abone kaldığı her ay kazanırsın."
+        }
+      ]
+    },
+    "waitlist": {
+      "confirm": "Listedesin ✓",
+      "confirmNote": "Gelen kutuna bak. Sonra lansman gününe kadar sessizlik.",
+      "fmFootnote": "Lansmandan önce girmek mi istiyorsun? Kurucu Üye ol →",
+      "label": "E-posta adresi",
+      "placeholder": "E-posta adresin",
+      "buttonBusy": "Gönderiliyor…",
+      "button": "Bekleme listesine katıl",
+      "note": "Lansmanda sana e-posta atarız. Spam yok.",
+      "noteMerged": "Spam yok. Onay için bir e-posta, sonra lansmanda bir tane daha. İlk sen mi girmek istiyorsun? ",
+      "fmInline": "Kurucu Üye ol →",
+      "challengeLink": "Nakit ödüllü meydan okumanın nasıl çalıştığını gör →",
+      "stickyButton": "Katıl"
+    },
+    "different": {
+      "card1Name": "Karar vermek yok",
+      "card1Desc": "Günün seansı senin için seçilir.",
+      "card2Name": "Seri korumalı",
+      "card2Desc": "Kaçırdığın gün bir gün düşürür, asla sıfıra indirmez.",
+      "card3Name": "Nakit ödüllü meydan okuma",
+      "card3Desc": "30 doğrulanmış gün. Gerçek para. Çekiliş yok, şans yok.",
+      "card4Name": "İstediğinde gerçek iddia",
+      "card4Desc": "Baskıya hazır mısın? Nakit ödüllü meydan okuma, 30 gün aralıksız tamamladığında €5, €15 veya €50 öder; parayı Libo karşılar ve katıldığın anda ayrılır.",
+      "eyebrow": "Libo'yu farklı kılan ne",
+      "h2a": "İstikrar,",
+      "h2b": "kanıtıyla.",
+      "body": "Tek döngü: uygulamayı aç, seansı yap, seriyi koru. Nakit ödüllü meydan okuma isteğe bağlı. Para sebep değil, kanıt.",
+      "link": "Nakit ödüllü meydan okuma nasıl çalışır →",
+      "card3RewardsName": "Ödül sistemi",
+      "card3RewardsDesc": "Her antrenmanda +{{n}} puan. Hediye kartlarına ve nakde harca."
+    },
+    "insideApp": {
+      "cap1Title": "Tekrar doğrulama",
+      "cap1Sub": "kamerada · hile yapmanın yolu yok",
+      "cap2Title": "Gerçek nakit",
+      "cap2Sub": "puan yok, hediye kartı yok",
+      "cap3Title": "30 gün aralıksız",
+      "cap3Sub": "tek tekrar hedefi · her gün",
+      "cap4Title": "Seri korumaları",
+      "cap4Sub": "kaçırılan günü kapatır · seriyi yaşatır",
+      "eyebrow": "Uygulamanın içi",
+      "h2a": "İstikrar için",
+      "h2b": "kurulmuş",
+      "h2c": "bir kulübü deneyimle.",
+      "phoneAlt": "Uygulamada bir Libo meydan okuma günü: 30 tekrar × 30 gün, 30 günün 1. günü, Seansı kaydet başlamaya hazır",
+      "cap3SubMobile": "tek tekrar hedefi · her gün · seri korumaları kaçırılan günü kapatır"
+    },
+    "creators": {
+      "c1Value": "25%",
+      "c1Label": "Ömür boyu komisyon",
+      "c1Desc": "Üyelerinin yaptığı her abonelik ödemesinden, sadece ilkinden değil.",
+      "c2Value": "∞",
+      "c2Label": "Tekrarlayan",
+      "c2Desc": "Üyen abone kaldığı her ay kazanırsın. Üst sınır yok, süre sınırı yok.",
+      "c3Value": "60 gün",
+      "c3Label": "Çerez süresi",
+      "c3Desc": "Bir tıklamanın üyeye dönüşmesi için iki ay. Yine de sana yazılır.",
+      "eyebrow": "İçerik üreticiler ve ortaklar",
+      "h2a": "Kitlen antrenman yapar.",
+      "h2b": "Sen ömür boyu %25 kazanırsın.",
+      "body": "İnsanları Libo'ya yönlendir; onlar üye kaldıkça ve sen de üye kaldıkça aboneliklerinden sana %25 komisyon ödeyelim. Gerçekten antrenman yapan herkese açık: içerik üreticiler, koçlar, salonlar ve PT'ler, takipçi sayısı fark etmez.",
+      "cta": "Ortak ol →"
+    },
+    "guides": {
+      "p1Cat": "Kurucunun hikâyesi",
+      "p1Title": "30 gün, tek alışkanlık, gerçek para",
+      "p1Meta": "Noah F. · 6 dk okuma",
+      "p2Cat": "Antrenman",
+      "p2Title": "Yağ yakmak ve fit kalmak",
+      "p2Meta": "8 dk okuma",
+      "p3Cat": "Beslenme",
+      "p3Title": "15 dakikada basit, yüksek proteinli öğünler",
+      "p3Meta": "5 dk okuma",
+      "h2": "Rehberler ve içgörüler.",
+      "seeAll": "Tüm yazıları gör →"
+    },
+    "loop": {
+      "eyebrow": "Döngü",
+      "h2a": "İlk hafta",
+      "h2b": "motive.",
+      "h2c": "Dördüncü haftada yok.",
+      "body": "Sorun disiplin değil. Her yeniden başlangıç yüzlerce küçük karar ister: ne çalışacağım, ne zaman, bugün sayılır mı. Kararlar insanı tüketir. Libo onları ortadan kaldırır: günün seansı seçilmiştir, kötü bir hafta serini geriye atar (asla sıfıra değil) ve gerçek bir iddia istediğinde nakit ödüllü meydan okuma seni bekler."
+    },
+    "challenges": {
+      "eyebrow": "Nakit ödüllü meydan okumalar",
+      "h2a": "Meydan okumanı",
+      "h2b": "seç.",
+      "meta": "Günde {{reps}} tekrar · {{days}} gün",
+      "cardCta": "Meydan okumayı gör →",
+      "allCta": "Tüm meydan okumalar →",
+      "allCtaShort": "Tümü →"
+    },
+    "final": {
+      "h2a": "İlk meydan okuman",
+      "h2b": "zaten açık.",
+      "body": "Libo'yu iPhone veya Android'e ücretsiz indir, bir meydan okuma seç ve bugün başla. 30 günü aralıksız bitir, Libo'nun karşıladığı €5, €15 veya €50 gerçek nakdi sana ödeyelim."
+    },
+    "habit": {
+      "s1Name": "Gel",
+      "s1Desc": "Tek seans, önüne hazır gelir. Planlama yok, karar yok. Sadece bugünün işi.",
+      "s2Name": "Seriyi koru",
+      "s2Desc": "Seri gün gün büyür, seri korumalarıyla korunur ve asla sıfırlanmaz.",
+      "s3Name": "Antrenman yapan biri ol",
+      "s3Desc": "30 günün sonunda bu artık bir meydan okuma değil. Bu sensin. Ürün de bu.",
+      "h2a": "Tek tekrardan",
+      "h2b": "alışkanlığa."
+    },
+    "waitlistBar": {
+      "full": "Nakit ödüllü meydan okumalar iOS uygulamasıyla açılıyor. Bekleme listesine katıl",
+      "short": "iOS'ta nakit ödüllü meydan okumalar →"
+    },
+    "liveBar": {
+      "full": "Libo App Store ve Google Play'de yayında. Ücretsiz indir",
+      "short": "iOS ve Android'de indir →"
+    }
+  },
+  "relaunchPricing": {
+    "seo": {
+      "title": "Fiyatlar | Libo Training Club",
+      "description": "Bir Free paket ya da her şey için €7.50/ay. Başlamak için kart gerekmez ve Free paket gerçekten ücretsiz, deneme değil."
+    },
+    "aria": {
+      "plans": "Planlar",
+      "guarantees": "Güvenceler",
+      "faq": "Sık sorulan sorular"
+    },
+    "hero": {
+      "badge": "Üyelik",
+      "h1Pre": "Free paket. Ya da her şey için ",
+      "h1Accent": "€7.50/ay",
+      "h1Post": ".",
+      "sub": "Başlamak için kart gerekmez. İstediğin kadar ücretsiz antrenman yap ya da €7.50/ay'dan başlayan fiyatlarla Premium'a geç."
+    },
+    "guarantee": [
+      {
+        "title": "Başlamak için kart gerekmez",
+        "body": "Free paket sonsuza dek ücretsiz, deneme değil."
+      },
+      {
+        "title": "Hazır olduğunda yükselt",
+        "body": "Seni karar vermeye zorlayan geri sayım yok. İstediğin kadar ücretsiz antrenman yap."
+      },
+      {
+        "title": "İade edilebilir ön satış",
+        "body": "Kurucu Üyelik lansman gününe kadar tamamen iade edilebilir."
+      }
+    ],
+    "faq": {
+      "headline": "Sık sorulanlar.",
+      "subhead": "Ana sayfadaki cevapların aynısı. Tek doğru kaynak.",
+      "qPrice": "€7.50/ay ne demek?",
+      "aPrice": "Premium yıllık €89.99 olarak faturalandırılır, bu da ayda €7.50'ye denk gelir.",
+      "qRefund": "Kurucu Üye teklifi gerçekten iade edilebilir mi?",
+      "aRefund": "Lansmandan önce istediğin zaman, soru sorulmadan tamamen iade edilir. Ayrıca 12 ayın lansman gününde başlar, yani beklerken tek bir gün bile kaybetmezsin."
+    }
+  },
+  "relaunchFounder": {
+    "seo": {
+      "title": "Kurucu | Libo World · Training Club"
+    },
+    "hero": {
+      "badge": "Libo hakkında",
+      "h1Line1": "Gelmek üzerine kurulu.",
+      "h1Accent": "Her bir gün.",
+      "sub": "Libo tek bir kurucunun fitness uygulaması değil. Basit bir inanç üzerine kurulmuş bir antrenman kulübü: insanlar antrenman eksikliğinden başarısız olmaz. Bıraktıklarında kaybedecek hiçbir şeyleri olmadığı için başarısız olurlar."
+    },
+    "why": {
+      "imgAlt": "Libo'nun kurucusu Noah F., iki arkadaşını kollarında taşıyor",
+      "badgeName": "Noah F.",
+      "badgeRole": "Kurucu",
+      "h2": "Bunu neden kuruyoruz",
+      "pillars": [
+        {
+          "num": "01",
+          "title": "Leistungssport'ta pişti",
+          "body": "Noah yüksek performans sporundan geliyor: Almanya'da yıllarca Regionalliga futbolu, Bonner SC ile DFB Stützpunkt ve Westfalenauswahl seçmeleri. Disiplin ayakta kaldı çünkü her zaman ortada gerçek bir şey vardı: bir kadro, bir seçme, bir sezon. Libo bu iddiayı herkes için yeniden kuruyor."
+        },
+        {
+          "num": "02",
+          "title": "Bir adım geri, iki adım ileri",
+          "body": "Saha dışında Noah iki başarılı şirket kurdu: moda markası Mieuxnoir ve moda üretim şirketi Manufactnow. Ama hayat onu birden fazla kez bir adım geri attı: yanlış kararlar, zor yeniden başlangıçlar. Her seferinde iki adım önde geri döndü. Libo'nun ödüllendirdiği kalıp bu. Mükemmellik değil, geri dönüş."
+        },
+        {
+          "num": "03",
+          "title": "Standartlar motivasyonu yener",
+          "body": "İrade söner; standartlar kalır. Libo antrenmanı başkalarının önünde tuttuğun bir taahhüde dönüştürür: herkese açık seriler, küçük gruplar, gelmediğinde bunu fark eden bir kulüp."
+        },
+        {
+          "num": "04",
+          "title": "Seyirci değil, kulüp",
+          "body": "Kurs satan koçlar ya da influencer'lar yok. Kulübe sonradan kim katılırsa katılsın, üyeler her şeyi Premium ile alır. Gruplar küçük kalır, seriler herkese açıktır ve üyeler birbirini tutar. Ürün, gelen insanlar. Uygulama sadece skoru tutar."
+        }
+      ]
+    },
+    "pullQuote": {
+      "line1": "“Motivasyon seni üçüncü güne götürür.",
+      "line2Pre": "",
+      "line2Accent": "Standartlar otuzuncu güne.”",
+      "name": "Noah F.",
+      "source": "“30 gün, tek alışkanlık” yazısından",
+      "cta": "Yazının tamamını oku →"
+    },
+    "vision": {
+      "h2Line1": "Bu iş",
+      "h2Line2": "nereye gidiyor.",
+      "desc": "Noah'nın vizyonu bir kulüp: gelmenin katlanarak büyüdüğü bir ekosistem; antrenman, meydan okumalar, topluluk ve ödüller birbirini besler. Sıradakini duyurmaktansa yayınlamayı tercih ederiz.",
+      "cardPre": "Uygulama ilk bölüm. Sonrası kulübün içinde kalıyor: ",
+      "cardAccent": "asla değişmeyecek olan, istikrarın karşılığını alman."
+    },
+    "joinCta": {
+      "h2Line1": "İlk bölümün",
+      "h2Accent": "parçası ol.",
+      "body": "Nakit ödüllü meydan okumada sınırlı yer. Lansmanda biten bir Kurucu Üye fiyatı. Hepsi bu.",
+      "ctaPrimary": "Lansman bildirimini al →",
+      "ctaSecondary": "Fiyatları gör"
+    }
+  },
+  "relaunchChallenges": {
+    "seo": {
+      "title": "Para ödüllü meydan okumalar: 30 gün antrenman yap, gerçek nakit kazan | Libo",
+      "description": "30 gün. Günlük tekrar. Kanıtını paylaş. Paranı al. Puan yok, hediye kartı yok. Sadece gerçek para. Sınırlı yer, işi dürüst tutar."
+    },
+    "hero": {
+      "badge1": "30 günlük meydan okuma",
+      "badge2": "Sınırlı yer",
+      "h1Line1": "30 gün antrenman yap.",
+      "h1Accent": "Gerçek nakit kazan.",
+      "sub": "30 gün. Günlük tekrar. Kanıtını paylaş. Paranı al. Puan yok, hediye kartı yok. Sadece cebine giren para. Sınırlı yer, işi dürüst tutar.",
+      "cta": "Lansman bildirimini al →",
+      "imgAlt": "Libo ödül ekranı: para ödüllü meydan okuma, 30 günde 100 tekrar, nakit ödül"
+    },
+    "howItWorks": {
+      "h2": "Nasıl çalışır.",
+      "steps": [
+        {
+          "num": "01",
+          "name": "Tekrar yap",
+          "desc": "Günlük tekrar hedefini tuttur: meydan okuma seviyene göre 30 ila 100 tekrar."
+        },
+        {
+          "num": "02",
+          "name": "Kaydet",
+          "desc": "Seti tamamlarken kendini uygulamanın içinde çek. Kamera herkesi dürüst tutar."
+        },
+        {
+          "num": "03",
+          "name": "Paylaş",
+          "desc": "Kanıtını story'ne at. Serin herkese açık. Olay da bu."
+        },
+        {
+          "num": "04",
+          "name": "Paranı al",
+          "desc": "30 gün tamam = cebinde gerçek para. Tur sonunda ödenir."
+        }
+      ],
+      "quote": "Günlük kayıt seni dürüst tutuyor. Hile yapmanın yolu yok. Gördüğüm en iyi motivasyon.",
+      "quoteAuthor": "Betada 100 tekrar meydan okumasını tamamlayan Gabriel"
+    },
+    "tiers": {
+      "h2": "Seviyeni seç.",
+      "desc": "Ödeme, bağlılıkla birlikte büyür. 30 günün hepsini bitir, para senin. Gün kaçırırsan para kulüpte kalır.",
+      "dailyLabel": "Günlük taahhüt",
+      "items": [
+        {
+          "plan": "Free paket",
+          "payout": "€5",
+          "name": "Starter",
+          "desc": "Her üyeye açık giriş seviyesi meydan okuma. Çıtayı yükseltmeden önce alışkanlığını kanıtla.",
+          "daily": "Günde 30 tekrar",
+          "spots": "Sınırlı yer"
+        },
+        {
+          "plan": "Premium",
+          "payout": "€15",
+          "name": "Committed",
+          "desc": "Zaten seri tutan ve buna gerçek bir iddia koymak isteyen üyeler için orta seviye.",
+          "daily": "Günde 50 tekrar",
+          "spots": "Sınırlı yer"
+        },
+        {
+          "plan": "Premium",
+          "payout": "€50",
+          "name": "Flagship",
+          "desc": "30 gün boyunca her gün günde 100 tekrar. Bütün kulübün izlediği meydan okuma.",
+          "daily": "Günde 100 tekrar",
+          "spots": "Sınırlı yer"
+        }
+      ]
+    },
+    "rules": {
+      "h2Line1": "Gerçek kurallar.",
+      "h2Line2": "Gerçek aciliyet.",
+      "h2Accent": "Sahte hiçbir şey yok.",
+      "items": [
+        {
+          "title": "Yerler gerçekten sınırlı",
+          "body": "Yerler sınırlı. Pazarlama sayacı değil: ödeme havuzu gerçek para, o yüzden sınır da gerçek."
+        },
+        {
+          "title": "Kanıt gerçekten zorunlu",
+          "body": "Story'de paylaşılan günlük bir kayıt. Bir gün kaçırırsan meydan okuma bu tur için biter. Bir sonrakine katılabilirsin."
+        },
+        {
+          "title": "Para gerçekten para",
+          "body": "Seviyene göre tamamlanan meydan okuma başına €5-€50 nakit ödeme. Puan yok, hediye kartı yok, mağaza kredisi yok."
+        },
+        {
+          "title": "Son tarih gerçekten lansman",
+          "body": "30 günün katıldığın anda başlar. Bu sayfadaki tek geri sayım, sahtesini yapamayacağımız geri sayım."
+        }
+      ]
+    },
+    "reserve": {
+      "h2Line1": "Sınırlı yer.",
+      "h2Accent": "Katıldığın gün başla.",
+      "body": "Yerler sınırlı. Biri bitirdiğinde ya da bıraktığında yeri boşalır. Bekleyen herkese aynı anda haber verilir ve ilk kapan girer. 30 günün girdiğin anda başlar. Tur beklemek yok.",
+      "confirm": "Listedesin.",
+      "emailPlaceholder": "E-posta adresin",
+      "button": "Lansmanda haber ver",
+      "note": "Spam yok. İstediğin zaman abonelikten çıkabilirsin."
+    }
+  },
+  "relaunchPress": {
+    "seo": {
+      "title": "Basın kiti | Libo"
+    },
+    "aria": {
+      "factSheet": "Bilgi notu",
+      "download": "{{label}} indir"
+    },
+    "hero": {
+      "badge": "Basın kiti",
+      "h1Line1": "Libo'yu haberleştirmek için",
+      "h1Line2": "ihtiyacın olan her şey.",
+      "subPre": "Logolar, ekran görüntüleri, kurucu biyografisi ve bilgiler, kullanıma hazır. Röportaj, beta erişimi ya da başka her şey için: ",
+      "email": "press@liboworld.com"
+    },
+    "facts": [
+      {
+        "label": "Ne",
+        "value": "Nakit ödeyen antrenman kulübü"
+      },
+      {
+        "label": "Platform",
+        "value": "iOS"
+      },
+      {
+        "label": "Aşama",
+        "value": "Lansman öncesi · bekleme listesi açık"
+      },
+      {
+        "label": "Fiyat",
+        "value": "Free paket + €89.99/yıl"
+      },
+      {
+        "label": "Egzersizler",
+        "value": "820+"
+      },
+      {
+        "label": "Antrenmanlar",
+        "value": "140"
+      },
+      {
+        "label": "Meydan okuma ödemeleri",
+        "value": "€5-€50 / tur"
+      },
+      {
+        "label": "Meydan okuma grupları",
+        "value": "Sınırlı yer / 30 gün"
+      }
+    ],
+    "boilerplate": {
+      "title": "Libo hakkında",
+      "titleTag": "· kurumsal metin",
+      "body": "Libo, üyelerine istikrarları için gerçek nakit ödeyen bir antrenman kulübü. 820+ egzersizlik bir kütüphane, 140 antrenman ve otomatik oluşturulan antrenman planlarının yanında Libo 30 günlük para ödüllü meydan okumalar düzenler: üyeler günlük tekrar hedefini tutturur, kanıtı kaydeder ve tur sonunda €5-€50 alır. Kayıt cihazında kalır ve paylaşmak her zaman isteğe bağlıdır. Ödeme almanın asla şartı değildir. Libo iOS'ta bir Free paket ve €89.99/yıl Premium abonelikle çıkıyor.",
+      "founderTitle": "Noah F.",
+      "founderTag": "· kurucu",
+      "founderBio": "Noah Alman yüksek performans sporundan geliyor: yıllarca Regionalliga futbolu, Bonner SC ile DFB Stützpunkt ve Westfalenauswahl seçmeleri. Aynı zamanda moda markası Mieuxnoir'ın tasarımcısı ve moda üretim ve danışmanlık şirketi Manufactnow'ın kurucusu. Libo ile bahsi şu: gerçek iddia motivasyonu yener, bu yüzden kulüp üyelerin istikrarına gerçek para koyuyor. Bunun arkasındaki psikolojiyi Libo blogunda yazıyor (\"30 gün, tek alışkanlık, gerçek para\").",
+      "founderLink": "Kurucunun hikâyesinin tamamı →",
+      "founderImgAlt": "Libo'nun kurucusu Noah F."
+    },
+    "logos": {
+      "h2": "Logolar.",
+      "note": "SVG · Esnetme, rengini değiştirme, efekt ekleme",
+      "downloadLabel": "SVG indir ↓",
+      "items": [
+        {
+          "label": "Koyu üzerine lime (ana)",
+          "file": "brand/libo-dark.svg"
+        },
+        {
+          "label": "Açık üzerine siyah",
+          "file": "brand/libo-light.svg"
+        },
+        {
+          "label": "Sadece amblem",
+          "file": "brand/libo-mark.svg"
+        }
+      ]
+    },
+    "shots": {
+      "h2": "Ürün görselleri.",
+      "note": "iPhone 15 Pro çerçeveleri · 3x PNG",
+      "items": [
+        {
+          "img": "hero-center.png",
+          "label": "Ana Sayfa ve seri"
+        },
+        {
+          "img": "hero-left.png",
+          "label": "Keşfet ve oluştur"
+        },
+        {
+          "img": "hero-right.png",
+          "label": "Ödüller"
+        },
+        {
+          "img": "app-workout.png",
+          "label": "Antrenman detayı"
+        },
+        {
+          "img": "app-rewards.png",
+          "label": "Para ödüllü meydan okuma"
+        }
+      ]
+    },
+    "contact": {
+      "h2": "Hakkımızda mı yazıyorsun?",
+      "body": "Hızlı cevap veririz, gerçek rakamlar veririz ve Noah röportaj yapar. Gazeteciler için beta erişimi mevcut.",
+      "cta": "press@liboworld.com",
+      "email": "press@liboworld.com"
+    }
+  },
+  "cashChallenges": {
+    "seo": {
+      "title": "Nakit ödüllü meydan okumalar: 30 gün antrenman yap, gerçek para kazan | Libo",
+      "description": "Üç seviye, tek kural: 30 gün boyunca her gün tekrarlar, kamerada kanıt, bitirince gerçek nakit. 30 günün katıldığın an başlar."
+    },
+    "eyebrow": "Nakit ödüllü meydan okumalar",
+    "hero": {
+      "line1": "Meydan okumanı",
+      "line2": "seç.",
+      "sub": "Üç seviye, tek kural: 30 gün boyunca her gün tekrarlar, kamerada kanıt, bitirince gerçek nakit. Tur yok, bekleme yok. 30 günün katıldığın an başlar."
+    },
+    "gridLabel": "Meydan okuma seviyeleri",
+    "rulesLink": "Tüm kuralları oku →",
+    "card": {
+      "meta": "Günde {{reps}} tekrar · {{days}} gün",
+      "cta": "Meydan okumayı gör →"
+    }
+  },
+  "challengeFunnel": {
+    "cta": {
+      "free": "Ücretsiz katıl →",
+      "enter": "Katılmak için tıkla →",
+      "checkout": "Katılmak için tıkla: {{price}}/yıl →",
+      "freeApp": "Uygulamada ücretsiz katıl →",
+      "getApp": "Uygulamayı indir →"
+    },
+    "bar": {
+      "full": "⚡ Yer sınırlı. 30 günün katıldığın an başlar ⚡",
+      "short": "⚡ Yer sınırlı. 30 günün katıldığın an başlar ⚡"
+    },
+    "back": "Meydan okumalara dön",
+    "hero": {
+      "line1": "30 gün antrenman yap.",
+      "line2": "€{{payout}} nakit kazan.",
+      "sub": "Günde {{reps}} tekrar. Kamerada kanıt. Bitirince gerçek para. Puan yok, hediye kartı yok.",
+      "tierLabel": "{{name}} meydan okuması"
+    },
+    "stats": {
+      "payout": "Nakit ödül",
+      "reps": "Günlük tekrar",
+      "days": "Aralıksız gün",
+      "spots": "Aynı anda yer",
+      "spotsValue": "Sınırlı"
+    },
+    "pain": {
+      "title": "Hiçbir zaman plana ihtiyacın yoktu. Birini bitirmek için bir sebebe ihtiyacın vardı.",
+      "body": "İlk hafta hep iyi gider. Sorun 19. gün, gelip gelmediğini kimsenin fark etmediği gün. Meydan okumada biri fark eder: içindeki herkes ve kendi paran.",
+      "line1": "Yeni bir plana ihtiyacın yok.",
+      "line2": "Birini bitirmek için bir sebebe ihtiyacın var."
+    },
+    "steps": {
+      "title": "Tekrar → kanıt → ödeme.",
+      "note": "Meydan okuma başına ücret yok: katılım üyeliğine dahil. 30 günün katıldığın an başlar; meydan okuma doluysa katılma isteği gönder, bir yer açıldığı an haber alırsın. Uygulamada meydan okumalar Ödüller sekmesinde.",
+      "s1": {
+        "title": "Tekrar yap",
+        "body": "30 gün boyunca her gün {{reps}} tekrar."
+      },
+      "s2": {
+        "title": "Kaydet",
+        "body": "Seti uygulamada çek. Kamera her şeyi dürüst tutar."
+      },
+      "s3": {
+        "title": "Kanıtla",
+        "body": "Günlük kaydın kanıtın: uygulamada doğrulanır, hile yapmanın yolu yok."
+      },
+      "s4": {
+        "title": "Paranı al",
+        "body": "30 gün tamam = €{{payout}} cebinde."
+      }
+    },
+    "inside": {
+      "eyebrow": "Meydan okumanın içi",
+      "line1": "30 günün,",
+      "line2": "ekranda.",
+      "pill1": "Canlı tekrar sayacı",
+      "pill2": "Kamera doğrulaması",
+      "pill3": "Gerçek nakit ödeme",
+      "bridge": "Uygulamada meydan okumalar Ödüller sekmesinde.",
+      "altSummary": "Libo uygulamasında antrenman sonrası özet"
+    },
+    "winners": {
+      "title": "Bitirdiler. Parayı aldılar.",
+      "earned": "€{{amount}} kazandı · 30 gün"
+    },
+    "offer": {
+      "freeTitle": "Starter ücretsiz.",
+      "freeBody": "€5 seviyesi ücretsiz planla gelir. Lansmanda katıl, girdiğin gün 30 gününe başla.",
+      "upsell": "€15 ve €50 seviyelerini mi istiyorsun? Premium al →",
+      "title": "Lansmandan önce yılını garantile.",
+      "per": "/ yıl",
+      "body": "Ücretli Premium bu seviyenin kilidini açar. Yer ayırmaz. Yerler sınırlı ve ilk gelen alır. Meydan okuma doluysa katılma isteği gönder, bir yer açıldığı an haber alırsın.",
+      "note": "Lansmana kadar tamamen iade edilebilir.",
+      "eyebrowFree": "İsteğe bağlı yükseltme · lansmana kadar %50 indirim",
+      "eyebrow": "Premium · lansmana kadar %50 indirim",
+      "sub": "Premium'un ilk yılı · %50 indirim · lansmana kadar tamamen iade edilebilir",
+      "tick1": "Tüm kütüphane: 820+ egzersiz, 140 antrenman",
+      "tick2": "Bu meydan okumanın kilidini açar, ilk gelen alır",
+      "tick3": "Yılın bugün değil, lansman günü başlar",
+      "titleFree": "€15 meydan okumasının kilidini aç.",
+      "ledeFree": "€5 Starter her üye için ücretsiz. Ücretli Premium €15 meydan okumasını açar (günde 50 tekrar) ve şu an ilk yıl yarı fiyatına.",
+      "ledeFreeClosed": "€5 Starter her üye için ücretsiz. Ücretli Premium, €15 meydan okumasını (günde 50 tekrar) ve €50 meydan okumasını (günde 100 tekrar) açar.",
+      "tickUnlock": "€15 nakit ödüllü meydan okuma açık: 30 gün boyunca günde 50 tekrar",
+      "tickFreeze": "Meydan okuma başına 1 koruma, +1 kazanabilirsin",
+      "ctaFree": "Premium al: {{price}}/yıl →",
+      "eyebrowClosed": "Premium · şimdi uygulamada",
+      "titleClosed": "Premium'u uygulamada al.",
+      "perYear": "/ yıl",
+      "perMonth": "/ ay",
+      "subApp": "veya yılda {{year}} · Premium uygulamada",
+      "tick3App": "App Store veya Google Play'den istediğin zaman iptal et",
+      "eyebrowClosedElite": "Elite · şimdi uygulamada",
+      "titleClosedElite": "Elite'i uygulamada al.",
+      "subAppElite": "veya yılda {{year}} · Elite uygulamada"
+    },
+    "faq": {
+      "title": "Sorun mu var?",
+      "scam": {
+        "q": "Bu bir dolandırıcılık mı? Bir uygulama bana neden para ödesin?",
+        "a": "Ödemen, katıldığın an nakit olarak ayrılır. Parayı Libo karşılar, asla diğer üyelerin başarısız olmasına bağlı değildir. Çekiliş yok, şans yok: işi bitir, paranı al."
+      },
+      "pay": {
+        "q": "Katılmak için ödeme yapmam gerekiyor mu?",
+        "aFree": "Hayır. Bu meydan okuma ücretsiz planla gelir. Meydan okuma başına ücret yok, kart da gerekmez.",
+        "aPremium": "Meydan okuma başına ücret yok. Ücretli Premium bu meydan okumanın kilidini açar ve katılım üyeliğine dahildir.",
+        "aElite": "Meydan okuma başına ücret yok. Ücretli Elite bu meydan okumanın kilidini açar ve katılım üyeliğine dahildir."
+      },
+      "tooGood": {
+        "q": "\"Bedava para\": gerçek olamayacak kadar iyi mi?",
+        "a": "Çoğu kişi 30 günü aralıksız bitiremez. Bütün mesele bu: son on günü dayanılır kılan para, ve her durumda parayı Libo karşılar."
+      },
+      "miss": {
+        "q": "Bir günü kaçırırsam ne olur?",
+        "a": "Bir koruma onu kapatır. Premium'da meydan okuma başına 1 tane var ve ücretsiz ya da ücretli herkes, son 90 günün 60'ında antrenman yaparak ikincisini kazanabilir. Koruman kalmadıysa kaçırılan gün turu bitirir. Bitirmeyi paraya değer kılan da bu. Bir yer açıldığında yeniden katılabilirsin."
+      },
+      "equipment": {
+        "q": "Ekipman gerekiyor mu?",
+        "a": "Hayır. Her meydan okuma hareketi vücut ağırlığıyla: şınav, squat, mountain climber, burpee ve diğerleri. Her gün hangisini yapacağını sen seçersin."
+      },
+      "when": {
+        "q": "Parayı ne zaman alırım?",
+        "a": "30. gün doğrulamadan geçtikten sonra. Gerçek nakit olarak ödenir. Puan yok, hediye kartı yok, mağaza kredisi yok."
+      }
+    },
+    "close": {
+      "line1": "Yer sınırlı.",
+      "line2": "Katıldığın gün başla.",
+      "sub": "Ücretli Premium bu seviyenin kilidini açar. Katılım ilk gelen alır usulüdür ve yerler sınırlıdır. Doluysa bir yer açıldığı an haber alırsın. Lansmana kadar ilk yıl %50 indirimli, tamamen iade edilebilir.",
+      "waitlist": "Bunun yerine ücretsiz bekleme listesine katıl",
+      "subFree": "€5 Starter meydan okuması her üye için ücretsiz. E-postanı bırak, yerini ayıralım. İlk gelen alır.",
+      "upsell": "€15 ve €50 seviyelerini mi istiyorsun? Premium al →",
+      "upsellClosed": "€15 ve €50 seviyelerini mi istiyorsun? Premium al →",
+      "subClosed": "Ücretli Premium bu seviyenin kilidini açar. Katılım ilk gelen alır usulüdür ve yerler sınırlıdır. Doluysa bir yer açıldığı an haber alırsın.",
+      "subFreeApp": "€5 Starter meydan okuması her üye için ücretsiz. Libo'yu indir, Ödüller'i aç ve katıl: ilk gelen alır.",
+      "subClosedElite": "Ücretli Elite bu seviyenin kilidini açar. Katılım ilk gelen alır usulüdür ve yerler sınırlıdır. Doluysa bir yer açıldığı an haber alırsın."
+    },
+    "footerNote": "Meydan okuma koşulları geçerlidir",
+    "seo": {
+      "title": "30 gün antrenman yap. €{{payout}} nakit kazan. | Libo",
+      "description": "30 gün boyunca günde {{reps}} tekrar. Kamerada kanıt. Bitirince gerçek para. Puan yok, hediye kartı yok."
+    },
+    "video": {
+      "title": "Nasıl çalıştığını izle.",
+      "playLabel": "Oynat: nakit ödüllü meydan okuma, 2 dakika 24 saniye",
+      "caption": "Nakit ödüllü meydan okuma (2:24)",
+      "rulesLink": "Tüm kuralları oku",
+      "schemaDescription": "Libo nakit ödüllü meydan okuması nasıl çalışır: bir meydan okuma seç, 30 gün boyunca tekrarlarını uygulamaya kaydet, kanıtını gönder ve bitirince paranı al."
+    },
+    "social": {
+      "title": "Gerçekten parasını alanlar.",
+      "titleV2": "Gerçekten devam edenler."
+    },
+    "capture": {
+      "confirm": "Listedesin ✓",
+      "label": "E-postan",
+      "placeholder": "E-postan",
+      "btn": "Ücretsiz katıl →"
+    }
+  },
+  "joinFunnel": {
+    "screens": {
+      "home": {
+        "alt": "Aktif planı ve günün antrenmanını gösteren Libo ana ekranı",
+        "caption": "Günün antrenmanı"
+      },
+      "run": {
+        "alt": "30 günlük takipçiyle bir nakit ödüllü meydan okuma günü ekranı",
+        "caption": "Meydan okuma günü"
+      },
+      "rewards": {
+        "alt": "Puanları, seriyi ve açık meydan okumaları gösteren ödüller sekmesi",
+        "caption": "Seri ve ödüller"
+      },
+      "titleLine1": "İşte",
+      "titleLine2": "uygulama.",
+      "lede": "Gerçek uygulamadan gerçek ekranlar. Burada hiçbir şey maket değil."
+    },
+    "pills": {
+      "session": "Günün antrenmanı, senin için seçildi",
+      "streak": "Kötü bir haftayı atlatan bir seri",
+      "cash": "Ortada gerçek para olan nakit ödüllü meydan okumalar"
+    },
+    "stats": {
+      "exercises": {
+        "value": "820+",
+        "label": "Egzersiz"
+      },
+      "workouts": {
+        "value": "140",
+        "label": "Rehberli antrenman"
+      },
+      "platforms": {
+        "value": "iOS",
+        "label": "Lansmanda iki mağazada"
+      },
+      "freeTier": {
+        "value": "Ücretsiz plan",
+        "label": "Başlamak için kart gerekmez"
+      },
+      "s1": "Egzersiz",
+      "s2": "Antrenman",
+      "s3": "Nakit ödüllü meydan okuma seviyesi",
+      "s3Mobile": "Meydan okuma seviyesi",
+      "s4": "Ücretsiz plan",
+      "label": "Rakamlarla Libo"
+    },
+    "offer": {
+      "benefit1": "12 ay Premium",
+      "benefit2": "Lansmanda kapıdan ilk giren",
+      "benefit3": "Tüm nakit ödüllü meydan okuma seviyeleri açık",
+      "benefit4": "Meydan okuma başına 1 koruma, +1 kazanabilirsin",
+      "benefit5": "Lansmana kadar tamamen iade edilebilir",
+      "titleLine1": "Tek teklif.",
+      "titleLine2": "Tek fiyat.",
+      "badge": "Sadece lansman öncesi",
+      "per": "ilk yıl",
+      "note": "Yılın ödeme yaptığın gün değil, lansmanda başlar.",
+      "unavailable": "Kurucu Üye ödemesi birazdan açılıyor. Az sonra tekrar bak.",
+      "fine": "Ödeme yalnızca bu karttan açılır, fiyat her zaman önce gösterilir. Sadece lansman haberlerini mi istiyorsun? Bekleme listesi şurada: ",
+      "tick1": "Free'deki her şey, artı tüm kütüphane",
+      "tick2": "Tüm meydan okuma seviyelerine katılabilirsin, ilk gelen alır",
+      "tick3": "Meydan okuma başına 1 koruma, +1 kazanabilirsin",
+      "tick4": "Kurucu Üye rozeti · lansmanda kapıdan ilk giren",
+      "tick5": "Yıl lansman günü başlar · lansmana kadar tamamen iade edilebilir",
+      "eyebrow": "Ön satış · lansmanda biter",
+      "h2a": "Yılını garantile,",
+      "h2b": "lansmandan önce.",
+      "badgeMobile": "Lansman öncesi",
+      "title": "Kurucu Üye",
+      "fineLink": "ana sayfa",
+      "eyebrowClosed": "Üyelik",
+      "h2aClosed": "Tüm kulüp,",
+      "h2bClosed": "tek üyelik.",
+      "fineClosed": "Premium uygulama içinden satın alınır. Bu kart fiyatı gösterir, ödeme sayfası değildir."
+    },
+    "faq": {
+      "q1": "Libo nedir?",
+      "a1": "Bir antrenman kulübü: 820+ egzersiz, 140 antrenman, oluşturulan planlar, asla sıfırlanmayan bir seri ve istikrar için gerçek para ödeyen 30 günlük nakit ödüllü meydan okumalar.",
+      "q2": "Üyelik ne kadar?",
+      "a2": "Kart gerektirmeyen ücretsiz bir plan var. Premium yıllık €89.99 (ayda yaklaşık €7.50) veya aylık €17.99.",
+      "q3": "Kurucu Üye nedir?",
+      "a3": "Lansman öncesi teklif: %50 indirimle 12 ay Premium, lansman günü kapıdan ilk giriş, tüm meydan okuma seviyeleri açık ve lansmana kadar tamamen iade edilebilir.",
+      "q4": "Libo çıktı mı?",
+      "a4": "Evet. Libo iPhone için App Store'da ve Android için Google Play'de, indirmesi ücretsiz.",
+      "q5": "Nakit ödüllü meydan okumalar nasıl çalışır?",
+      "a5": "30 gün boyunca her gün tekrar; uygulamada kaydedilir ve doğrulanır, bitirince gerçek nakit olarak ödenir: seviyeye göre €5, €15 veya €50. Çekiliş yok, şans yok.",
+      "titleLine1": "Katılmadan",
+      "titleLine2": "önce.",
+      "title": "Sorun mu var?"
+    },
+    "seo": {
+      "title": "Kurucu Üye ol | Libo Training Club",
+      "description": "Libo'ya €39.50'ye Kurucu Üye olarak katıl: ilk yıl %50 indirimli, lansmana kadar tamamen iade edilebilir. Yılın uygulamanın yayına girdiği gün başlar.",
+      "titleClosed": "Üyelik | Libo Training Club",
+      "descriptionClosed": "Premium tüm kütüphaneyi, €15 ve €50 nakit ödüllü meydan okumaları ve 2× puanı açar. Kart gerektirmeyen ücretsiz bir plan da var."
+    },
+    "contextBar": "Kurucu teklifi · ilk yıl %50 indirim · 13 Ekim'e kadar",
+    "contextBarShort": "İlk yıl %50 indirim · 13 Ekim'e kadar",
+    "hero": {
+      "eyebrow": "Antrenman Kulübü",
+      "titleLine1": "Kulübe",
+      "titleLine2": "katıl.",
+      "body": "Günün antrenmanı önünde hazır, asla sıfırlanmayan bir seri ve ortada gerçek para olan nakit ödüllü meydan okumalar.",
+      "footnote": "İlk yıl %50 indirim · lansmana kadar tamamen iade edilebilir",
+      "photoAlt": "Antrenmanın ortasında bir Libo üyesi",
+      "photoCaption": "Kulübün içi",
+      "h1a": "Kulübe",
+      "h1b": "katıl.",
+      "caption": "Kulübün içi",
+      "footnoteClosed": "Tam bir yıl Premium · şimdi uygulamada",
+      "videoPlayLabel": "Oynat: Kurucu Üye ol, 2 dakika 44 saniye",
+      "videoCaption": "Kulübün içi (2:44)",
+      "rulesLink": "Tüm koşulları oku",
+      "videoSchemaDescription": "Libo'nun kurucusu Noah; Kurucu Üye teklifinin ne olduğunu, Premium'un neleri açtığını ve neden sadece lansmandan önce var olduğunu anlatıyor."
+    },
+    "pocket": {
+      "titleLine1": "Tüm kulübün",
+      "titleLine2": "cebinde.",
+      "body": "Planlar, rehberli antrenmanlar, seriler, nakit ödüllü meydan okumalar ve ödüller. Tek uygulama, iOS'ta, lansman gününden itibaren.",
+      "photoAlt": "Paylaşmaya hazır, tamamlanmış bir Libo antrenman özeti",
+      "h2a": "Tüm kulübün,",
+      "h2b": "cebinde.",
+      "lede": "Her şey tek uygulamada: antrenmanın, serin, meydan okumaların, ilerlemen. Her gün bir dokunuş uzağında.",
+      "alt": "Aktif planı ve günün antrenmanını gösteren Libo ana ekranı",
+      "pill1": "Günün antrenmanı",
+      "pill2": "Seri ve korumalar",
+      "pill3": "İlerleme takibi"
+    },
+    "close": {
+      "titleLine1": "Bugün başla.",
+      "titleLine2": "Bir gün değil.",
+      "body": "İlk yıl %50 indirimli, lansmana kadar iade edilebilir. Beklersen kaybedeceğin tek şey indirim.",
+      "waitlistLink": "Hazır değil misin? Ücretsiz bekleme listesine katıl →",
+      "h2a": "Bugün başla.",
+      "h2b": "Bir gün değil.",
+      "fine": "İlk yıl %50 indirim · yıl lansman günü başlar · lansmana kadar tamamen iade edilebilir",
+      "fineMobile": "İlk yıl %50 indirim · yıl lansman günü başlar · lansmana kadar iade edilebilir",
+      "fineClosed": "Ücretsiz plan, kart gerekmez. Premium'u istediğin zaman iptal et.",
+      "fineMobileClosed": "Ücretsiz plan, kart gerekmez. Premium'u istediğin zaman iptal et."
+    },
+    "cta": {
+      "sticky": "Kurucu Üye ol →",
+      "primary": "Kurucu Üye ol: {{price}} →",
+      "unpriced": "Kurucu Üye ol →"
+    },
+    "proof": {
+      "m1Name": "Thao",
+      "m1Meta": "@redtao_ · yoga + vücut ağırlığı",
+      "m2Name": "Somin",
+      "m2Meta": "@somin · €15 kazandı, seriyi korudu",
+      "m3Name": "Guilherme",
+      "m3Meta": "@guilherme · 30 dk + dambıl",
+      "m4Name": "Tony",
+      "m4Meta": "@tony · 47, mobilite planları",
+      "label": "Betadan gerçek üyeler"
+    },
+    "holds": {
+      "c1Title": "Karar senden alındı",
+      "c1Body": "Uygulamayı aç. Günün antrenmanı hedefine, zamanına ve ekipmanına göre zaten seçilmiş. Planlama stresi yok, hiçbir zaman.",
+      "c2Title": "İlerleme birikir",
+      "c2Body": "Seri asla sıfırlanmaz. Kaçırılan bir gün bir gün düşer, korumalar da gerçek hayatı kapatır.",
+      "c3Title": "Gerçek para, gerçek kurallar",
+      "c3Body": "Nakit ödüllü meydan okumalar doğrulanmış 30 gün için gerçek para öder. Çekiliş yok, şans yok. İşi bitir, paranı al.",
+      "h2a": "Kulüp neden",
+      "h2b": "tutar."
+    },
+    "stores": {
+      "ios": "App Store'da",
+      "android": "Google Play'de"
+    },
+    "capture": {
+      "confirm": "Listedesin ✓",
+      "aria": "E-posta adresi",
+      "placeholder": "E-postan",
+      "btn": "Bekleme listesine katıl"
+    }
+  },
+  "membershipV2": {
+    "plans": {
+      "free": {
+        "name": "Free",
+        "price": "€0",
+        "per": "süresiz",
+        "blurb": "Bugün antrenmana başlamak için ihtiyacın olan her şey. Kart yok, deneme süresi yok.",
+        "perk1": "820+ egzersizlik tüm kütüphane",
+        "perk2": "140 rehberli antrenmandan 80'i",
+        "perk3": "Plan oluşturucu: tek plan, en fazla 4 hafta",
+        "perk4": "Kaydettiğin her şey, artı 7 günlük trendler",
+        "perk5": "€5 nakit ödüllü meydan okuma, katılım ücretsiz",
+        "cta": "Ücretsiz başla",
+        "perk6": "Her çekilişte {{count}} katılım hakkı, antrenman yaptığın her ay için +{{loyalty}}"
+      },
+      "founding": {
+        "name": "Kurucu Üye",
+        "badge": "Ön satış · %50 indirim",
+        "price": "€39.50",
+        "per": "12 ay · 13 Ekim'e kadar kurucu fiyatı",
+        "strike": "€89.99",
+        "strikeNote": "lansmana kadar iade edilebilir",
+        "blurb": "Lansmandan önce tam bir yıllık Premium'u garantile. Yılın bugün değil, lansman günü başlar.",
+        "perk1": "Premium'daki her şey, %50 indirimli",
+        "perk2": "Yıl lansman günü başlar",
+        "perk3": "Lansmana kadar tamamen iade edilebilir",
+        "perk4": "Kurucu Üye rozeti",
+        "perk5": "Lansmanda kapıdan ilk giren",
+        "cta": "Kurucu Üye ol →"
+      },
+      "premium": {
+        "name": "Premium",
+        "price": "€89.99",
+        "per": "/yıl · €7.50/ay",
+        "monthly": "veya aylık €17.99, istediğin zaman iptal et",
+        "blurb": "Aynı uygulama, sınırlar kalkmış hali. Erişim değil, derinlik.",
+        "perk1": "140 rehberli antrenmanın tamamı",
+        "perk2": "İstediğin kadar plan, istediğin uzunlukta",
+        "perk3": "30 ve 90 günlük trendler, artı kas ısı haritası",
+        "perk4": "€15 ve €50 nakit ödüllü meydan okumalar",
+        "perk5": "Meydan okuma başına 1 koruma, +1 kazanabilirsin ve 2× puan",
+        "cta": "Libo'yu App Store'dan indir →",
+        "perk6": "Her çekilişte {{count}} katılım hakkı, antrenman yaptığın her ay için +{{loyalty}}"
+      }
+    },
+    "guarantee": {
+      "g1": {
+        "title": "Başlamak için kart yok",
+        "body": "Ücretsiz plan gerçekten ücretsiz, deneme değil."
+      },
+      "g2": {
+        "title": "Hazır olduğunda yükselt",
+        "body": "Seni karar vermeye zorlayan geri sayım yok. İstediğin kadar ücretsiz antrenman yap."
+      },
+      "g3": {
+        "title": "İade edilebilir ön satış",
+        "body": "Kurucu Üye lansman gününe kadar tamamen iade edilebilir."
+      }
+    },
+    "faq": {
+      "free": {
+        "q": "Libo ücretsiz mi?",
+        "a": "Evet. Her üye bir kez, kart gerekmeden 14 gün Premium alır; bu süre ilk 5 tekrarınla başlar. Sonrasında Free plan ücretsiz kalır: haftada 1 antrenman, her antrenmanda Libo Points, €5 nakit ödüllü meydan okuma ve €5 hediye ya da nakit kartları. Free planda uygulama içinde çekiliş katılım hakkı yok, ama uygun olan herkes posta ile ücretsiz katılabilir (çekiliş kurallarına bak)."
+      },
+      "challenges": {
+        "q": "Nakit ödüllü meydan okumalar nasıl çalışır?",
+        "a": "Bir meydan okuma seç ve 30 gün boyunca günlük tekrar hedefini tuttur. Her antrenmanı uygulamada kaydedersin, böylece tur doğrulanır. Hile yapmanın yolu yok. 30 günün katıldığın an başlar ve bitirince gerçek nakit kazanırsın. Ücretli Premium, €15 meydan okumasını (günde 50 tekrar) ve €50 meydan okumasını (günde 100 tekrar) açar; yerler sınırlı ve ilk gelen alır."
+      },
+      "monthlyPrice": {
+        "q": "€7.50/ay ne demek?",
+        "a": "Premium aylık €17.99 veya yıllık €89.99, bu da ayda €7.50 ediyor. Ödeme aylık ya da yıllık; aboneliği App Store veya Google Play'den başlatıp iptal edersin."
+      },
+      "subhead": "Ana sayfadakiyle aynı cevaplar. Tek doğru kaynak."
+    },
+    "seo": {
+      "title": "Üyelik | Libo Training Club",
+      "description": "Premium aylık €17.99 veya yıllık €89.99 (ayda yaklaşık €7.50). İlk 14 günün tüm Premium özellikleriyle gelir ve kart gerekmez. Sonrasında Free ile haftada 1 antrenman devam eder."
+    },
+    "billing": {
+      "label": "Ödeme dönemi",
+      "monthly": "Aylık",
+      "yearly": "Yıllık",
+      "perMonth": "/ay",
+      "perYear": "/yıl · {{pm}}/ay",
+      "noteMonthly": "Aylık. İstediğin zaman iptal et.",
+      "noteYearly": "Aylığa göre %{{pct}} tasarruf."
+    },
+    "hero": {
+      "eyebrow": "Üyelik",
+      "h1Pre": "Antrenman yap, ",
+      "h1Accent": "kazan",
+      "h1Post": ". Seviyen senin.",
+      "sub": "İlk 14 günün tüm Premium özellikleriyle gelir, kart gerekmez. Sonra Premium'da aylık ya da yıllık devam et. Aboneliği App Store veya Google Play'den başlatıp iptal edersin."
+    },
+    "choose": {
+      "h2": "Üyeliğini seç",
+      "save": "%{{pct}} tasarruf",
+      "perMonth": "/ay",
+      "perYear": "/yıl",
+      "yearlyNote": "{{pm}}/ay, yıllık ödenir",
+      "monthlyNote": "Aylık ödenir. İstediğin zaman iptal et.",
+      "freePer": "ücretsiz plan",
+      "freeNote": "Kart gerekmez.",
+      "mostPopular": "En popüler",
+      "seeAll": "Tüm içeriği gör",
+      "buyNote": "Aboneliği uygulamada, App Store veya Google Play üzerinden başlatırsın.",
+      "cashNote": "Nakit ödüllü meydan okumalar yalnızca 30 günün tamamında günlük tekrarları tutturur ve uygulamada kaydedersen ödeme yapar.",
+      "rulesLink": "Nakit ödüllü meydan okuma kuralları",
+      "comingSoon": "Yakında",
+      "saveUpTo": "%{{pct}}'ye kadar tasarruf"
+    },
+    "tiers": {
+      "free": {
+        "name": "Free",
+        "tagline": "Bugün antrenmana başla. Kart yok, deneme süresi yok.",
+        "cta": "Uygulamada ücretsiz başla",
+        "h1": "820+ egzersiz ve 140 rehberli antrenmandan 80'i",
+        "h2": "AI koç: günde 1 mesaj",
+        "h3": "30 gün üst üste günde 30 tekrara €5 nakit",
+        "h4": "Her antrenmanda puan",
+        "h5": "Tur başına {{count}} çekiliş katılım hakkı, antrenman yaptığın her ay +{{loyalty}}",
+        "i1": "820+ egzersizlik tüm kütüphane",
+        "i2": "140 rehberli antrenmandan 80'i",
+        "i3": "Plan oluşturucu: tek plan, en fazla 4 hafta",
+        "i4": "Kaydettiğin her şey, artı 7 günlük trendler",
+        "i5": "AI koç: günde 1 yazılı mesaj",
+        "i6": "€5 nakit ödüllü meydan okuma: 30 gün boyunca günde 30 tekrar, katılım ücretsiz",
+        "i7": "Her antrenmanda puan, €5 ve €10 hediye kartları için",
+        "i8": "Tur başına {{count}} çekiliş katılım hakkı, antrenman yaptığın her ay için +{{loyalty}}"
+      },
+      "training": {
+        "name": "Training",
+        "tagline": "Ekstra ödüller olmadan tüm antrenman uygulaması.",
+        "cta": "Training'i uygulamada al",
+        "h1": "140 rehberli antrenmanın tamamı, sınırsız plan",
+        "h2": "30 ve 90 günlük trendler, artı kas ısı haritası",
+        "h3": "AI koç: günde 1 mesaj",
+        "h4": "Puan, çekiliş ve nakit ödüllü meydan okumalar Free'deki gibi",
+        "i1": "Free'deki her şey",
+        "i2": "140 rehberli antrenmanın tamamı",
+        "i3": "İstediğin kadar plan, istediğin uzunlukta",
+        "i4": "30 ve 90 günlük trendler, artı kas ısı haritası",
+        "i5": "AI koç: Free'deki gibi günde 1 yazılı mesaj",
+        "i6": "Puan, çekiliş katılım hakkı ve nakit ödüllü meydan okumalar Free seviyesinde kalır"
+      },
+      "premium": {
+        "name": "Premium",
+        "tagline": "Tüm uygulama, sınırlar kalkmış hali.",
+        "cta": "Premium'u uygulamada al",
+        "h1": "140 rehberli antrenmanın tamamı, sınırsız plan",
+        "h2": "AI koç: günde 10 mesaj + sesli notlar",
+        "h3": "€15 ve €50 nakit ödüllü meydan okumalar: günde 50 veya 100 tekrar, 30 gün",
+        "h4": "2× puan ve topluluk etkinlikleri",
+        "h5": "Tur başına {{count}} çekiliş katılım hakkı, antrenman yaptığın her ay +{{loyalty}}",
+        "i1": "Free'deki her şey",
+        "i2": "140 rehberli antrenmanın tamamı",
+        "i3": "İstediğin kadar plan, istediğin uzunlukta",
+        "i4": "30 ve 90 günlük trendler, artı kas ısı haritası",
+        "i5": "AI koç: günde 10 mesaj, artı sesli notlar",
+        "i6": "€15 ve €50 nakit ödüllü meydan okumalar: 30 gün boyunca günde 50 veya 100 tekrar",
+        "i7": "Meydan okuma başına 1 koruma, +1 kazanabilirsin",
+        "i8": "Her antrenmanda 2× puan, artı €20 hediye kartı",
+        "i9": "Topluluk etkinlikleri",
+        "i10": "Tur başına {{count}} çekiliş katılım hakkı, antrenman yaptığın her ay için +{{loyalty}}",
+        "h6": "Her değerde fiziksel ödüller",
+        "i11": "Her değerde fiziksel ödüller",
+        "i12": "Yeni özelliklere erken erişim"
+      },
+      "elite": {
+        "name": "Elite",
+        "tagline": "Daha fazla koçluk, Elite'e özel meydan okumalar ve VIP etkinlikler.",
+        "cta": "Elite'i uygulamada al",
+        "h0": "Premium'daki her şey",
+        "h1": "AI koç: günde 10 mesaj + sesli notlar",
+        "h2": "€50 nakit ödüllü meydan okuma (günde 100 tekrar) + Elite'e özel creator meydan okumaları",
+        "h3": "VIP etkinlikler ve yeni özelliklere erken erişim",
+        "h4": "Her antrenmanda 3× puan",
+        "h5": "Tur başına {{count}} çekiliş katılım hakkı, antrenman yaptığın her ay +{{loyalty}}",
+        "i1": "Premium'daki her şey",
+        "i2": "AI koç: günde 10 mesaj, artı sesli notlar",
+        "i3": "Elite'e özel meydan okumalar: €50 nakit ödüllü meydan okuma (30 gün boyunca günde 100 tekrar) ve creator meydan okumaları",
+        "i4": "VIP etkinlikler",
+        "i5": "Yeni özelliklere erken erişim",
+        "i6": "Her antrenmanda 3× puan",
+        "i7": "Tur başına {{count}} çekiliş katılım hakkı, antrenman yaptığın her ay için +{{loyalty}}",
+        "h6": "Her değerde fiziksel ödüller",
+        "i8": "Her değerde fiziksel ödüller"
+      }
+    },
+    "inclusions": {
+      "eyebrow": "Tüm içerik",
+      "h2": "{{tier}} içindeki her şey",
+      "label": "Plan"
+    },
+    "loyalty": {
+      "eyebrow": "Sadakat",
+      "h2": "Daha uzun antrenman. Daha çok katılım hakkı.",
+      "sub": "Çekiliş katılım hakları üyeliğinin üstüne bir bonus. Üst üste antrenman yaptığın her ay planının katılım haklarını yeniden alırsın.",
+      "month": "{{n}}. ay",
+      "unit": "tur başına katılım hakkı",
+      "aria": "{{tier}} planında aylara göre tur başına çekiliş katılım hakkı",
+      "foot": "Bir ay, en az {{min}}+ dakikalık bir antrenman tamamladığında sayılır. En fazla {{max}} aya kadar sayılır; ara verdiğin bir ay sayımı yeniden başlatır. Her katılım hakkının şansı aynıdır."
+    },
+    "more": {
+      "h2": "Bir üyelikten fazlası",
+      "t1": "İstediğin zaman iptal et",
+      "b1": "App Store veya Google Play ayarlarından yönet ya da iptal et. E-posta yok, telefon yok.",
+      "t2": "Cebinde gerçek bir koç",
+      "b2": "AI koça antrenmanını, formunu veya planını sor. Her planda yazılı mesaj, Premium'da sesli notlar.",
+      "t3": "Harcayabileceğin ödüller",
+      "b3": "Her antrenman puan kazandırır. Onları ödül mağazasında hediye kartlarına, Premium ile de fiziksel ödüllere harca.",
+      "t4": "Üyelere özel meydan okumalar ve etkinlikler",
+      "b4": "Premium'da topluluk etkinlikleri."
+    },
+    "final": {
+      "h2": "Bugün başla.",
+      "sub": "Libo'yu indir ve ilk 5 tekrarını yap. 14 günün orada başlar, kart gerekmez."
+    },
+    "ladder": {
+      "starter": {
+        "name": "{{days}} gün ücretsiz",
+        "tagline": "İlk {{days}} günün boyunca tüm Premium özellikleri.",
+        "per": "{{days}} gün boyunca",
+        "note": "Kart gerekmez. Uygulamadaki ilk 5 tekrarınla başlar.",
+        "fine": "€15 ve €50 nakit ödüllü meydan okumalar için ücretli Premium gerekir.",
+        "cta": "Uygulamayı indir"
+      },
+      "monthly": {
+        "name": "Premium aylık",
+        "tagline": "Aydan aya. İstediğin zaman iptal et."
+      },
+      "yearly": {
+        "name": "Premium yıllık",
+        "tagline": "Daha az ödeyerek koca bir yıl Premium."
+      },
+      "bestValue": "En avantajlı",
+      "perksH": "Her Premium plana dahil",
+      "perks": {
+        "p1": "AI koç: günde 10 mesaj, artı sesli notlar",
+        "p2": "Her antrenmanda 2× puan",
+        "p3": "€15 ve €50 nakit ödüllü meydan okumalar: 30 gün boyunca günde 50 veya 100 tekrar",
+        "p4": "Her çekilişte {{count}} katılım hakkı, antrenman yaptığın her ay için +{{loyalty}}",
+        "p5": "Her değerde fiziksel ödüller, en büyük ödülümüze kadar",
+        "p6": "140 rehberli antrenmanın hepsi, sınırsız antrenman ve plan",
+        "p7": "Meydan okuma başına 1 seri koruması, +1 de kazanabilirsin",
+        "p8": "Yeni özelliklere erken erişim"
+      },
+      "afterFree": "{{days}} günden sonra Premium olmadan: haftada {{n}} antrenman, ücretsiz."
+    }
+  },
+  "founderV2": {
+    "pillars": {
+      "03": {
+        "body": "İrade söner; standartlar kalır. Libo antrenmanı ortada gerçek bir şey olan bir taahhüde dönüştürür: asla sıfırlanmayan bir seri ve bitirmenin gerçek paraya değdiği nakit ödüllü meydan okumalar.",
+        "title": "Standart motivasyonu yener"
+      },
+      "04": {
+        "body": "Kurs satan koçlar ya da influencer'lar yok. Üyeler her şeyi üyelikle alır. Ürün, her gün gelmeye devam eden insanlar. Uygulama sadece skoru tutar ve hesabı öder."
+      },
+      "01": {
+        "body": "Libo'nun DNA'sı rekabet ve kendini geliştirmek: antrenmanda ve her yerde kendinin en iyi versiyonu olmak. Seni oraya taşıyan şey istikrar ve ortada gerçek bir şey olduğunda dayanır. Libo bu riski her günkü antrenmanın içine koyar."
+      },
+      "02": {
+        "title": "Bitirmek için yapıldı",
+        "body": "Saha dışında Noah iki başarılı şirket kurdu: moda markası Mieuxnoir ve moda üretim şirketi Manufactnow. Her girişim sporun istediği şeyi istedi: her gün gelmek, standardı korumak, başladığını bitirmek. Libo'nun ödüllendirdiği şey de bu: katlanarak büyüyen istikrar."
+      }
+    },
+    "seo": {
+      "title": "Libo hakkında | Libo World · Training Club"
+    },
+    "vision": {
+      "desc": "Noah'nın vizyonu bir kulüp: gelmeye devam etmenin katlanarak büyüdüğü bir ekosistem; antrenman, meydan okumalar, topluluk ve ödüller birbirini besler. Bir sonrakini duyurmak yerine yayınlamayı tercih ederiz.",
+      "cardPre": "Uygulama ilk bölüm. Sonrası kulübün içinde kalır: ",
+      "cardAccent": "hiç değişmeyen şey, gelmenin sayılması."
+    },
+    "joinCta": {
+      "body": "Nakit ödüllü meydan okumalar lansman günü açılır. 30 günün katıldığın an başlar. Kurucu Üyeler kapıdan ilk girer.",
+      "ctaPrimary": "Kurucu Üye ol →",
+      "ctaSecondary": "Üyeliği gör"
+    }
+  },
+  "pressKit": {
+    "facts": {
+      "whatLabel": "Ne",
+      "whatValue": "Nakit ödeyen antrenman kulübü",
+      "platformLabel": "Platform",
+      "platformValue": "iOS ve Android",
+      "stageLabel": "Aşama",
+      "stageValue": "App Store ve Google Play'de yayında",
+      "pricingLabel": "Fiyat",
+      "pricingValue": "Free plan + €89.99/yıl",
+      "exercisesLabel": "Egzersiz",
+      "exercisesValue": "820+",
+      "workoutsLabel": "Antrenman",
+      "workoutsValue": "140",
+      "payoutLabel": "Meydan okuma ödemeleri",
+      "payoutValue": "€5-€50 / tur",
+      "cohortLabel": "Meydan okuma grupları",
+      "cohortValue": "Sınırlı yer / 30 gün"
+    },
+    "shots": {
+      "streak": "Seri başladı",
+      "goal": "Seri hedefleri",
+      "calendar": "Seri takvimi",
+      "rewards": "Nakit ödüllü meydan okumalar",
+      "summary": "Antrenman özeti",
+      "share": "Hikayede paylaş",
+      "h2": "Ürün görselleri.",
+      "note": "Uygulamadan gerçek ekran görüntüleri · PNG · maket yok",
+      "home": "Ana Sayfa · günün antrenmanı",
+      "run": "Meydan okuma 2. gün"
+    },
+    "seo": {
+      "title": "Basın | Libo"
+    },
+    "hero": {
+      "badge": "Basın kiti",
+      "h1Line1": "Libo'yu anlatmak",
+      "h1Line2": "için gereken",
+      "h1Line3": "her şey.",
+      "subPre": "Logolar, ekran görüntüleri, kurucu biyografisi ve bilgiler, kullanıma hazır. Röportaj, beta erişimi veya başka her şey için: "
+    },
+    "boilerplate": {
+      "title": "Libo hakkında",
+      "titleTag": "· kurumsal metin"
+    },
+    "founder": {
+      "title": "Noah F.",
+      "titleTag": "· kurucu",
+      "imgAlt": "Libo'nun kurucusu Noah F.",
+      "bio": "Noah Alman yüksek performans sporundan geliyor: yıllarca Regionalliga futbolu, DFB Stützpunkt ve Bonner SC ile Westfalenauswahl seçmeleri. Aynı zamanda moda markası Mieuxnoir'ın tasarımcısı ve bir moda üretim ve danışmanlık şirketi olan Manufactnow'un kurucusu. Libo ile iddiası şu: gerçek risk motivasyonu yener, bu yüzden kulüp üyelerin istikrarına gerçek para koyar.",
+      "link": "Kurucunun tüm hikayesi →"
+    }
+  },
+  "affiliate": {
+    "ctaBtn": "Programa başvur →",
+    "trustCommission": "Ömür boyu komisyon",
+    "trustFollowers": "Min. takipçi sayısı",
+    "trustCookie": "Çerez süresi",
+    "seoTitle": "Creator Programı: ömür boyu %25 kazan | Libo",
+    "seoDescription": "Kitleni Libo'ya yönlendir, üye kaldıkları sürece yaptıkları her abonelik ödemesinden %25 komisyon kazan.",
+    "contextBar": "Her ödemede ömür boyu %25 komisyon, sadece ilkinde değil",
+    "contextBarShort": "Her ödemede ömür boyu %25 komisyon",
+    "headlineLine1": "Kitlen antrenman yapar.",
+    "headlineLine2": "Sen ömür boyu %25 kazanırsın.",
+    "subhead": "Kitleni gerçekten kullandığın antrenman uygulamasına yönlendir. Onlar üye kaldıkça ve sen de üye kaldıkça, yaptıkları her abonelik ödemesinden %25 komisyon.",
+    "calcHeading": "Ne kadar eder?",
+    "calcSub": "Bağlılığını hem emeğini hem etkini ödüllendiren bir gelir kaynağına dönüştür.",
+    "calcUsersLabel": "Getirdiğin ücretli üyeler",
+    "calcEarningsLabel": "Tahmini yıllık kazanç",
+    "calcTooltip": "€89.99'luk yıllık abonelikten %25 komisyon olarak tahmin edilmiştir. Gerçek kazanç plana ve üyelerin ne kadar kaldığına bağlıdır.",
+    "howHeading": "Link → üyeler → ödeme.",
+    "step1Title": "Kaydol",
+    "step1Body": "Antrenman mı yapıyorsun, koçluk mu, spor salonu mu işletiyorsun ya da fitness hakkında mı paylaşıyorsun? 2 dakikadan kısa sürede başvur. Minimum takipçi yok.",
+    "step2Title": "Linkini paylaş",
+    "step2Body": "Sana özel davet linkin, her yerde: bio, açıklamalar, video açıklamaları, bülten.",
+    "step3Title": "Her ay kazan",
+    "step3Body": "Her yeni abonelikte ve her yenilemede %25. Her ay ödenir.",
+    "faqHeading": "Sorun mu var?",
+    "ctaHeadline": "İlk günden kazanmaya hazır mısın?",
+    "ctaSub": "Şimdi başvur, linkin lansmandan önce aktif olsun. Getirdiğin her Kurucu Üye ilk ödemesinden itibaren sayılır.",
+    "trustFollowersMobile": "Min. takipçi",
+    "trustPayoutValue": "Aylık",
+    "trustPayout": "Ödemeler",
+    "calcCaption": "Üye başına €89.99/yıl'ın %25'i, yenilediği her yıl."
+  },
+  "affiliateApply": {
+    "errFirstName": "Ad gerekli.",
+    "errLastName": "Soyad gerekli.",
+    "errEmail": "E-posta gerekli.",
+    "errEmailFormat": "Geçerli bir e-posta gir.",
+    "errEmailMatch": "E-posta adresleri eşleşmiyor.",
+    "errMainChannel": "Ana kanalının linkini ekle.",
+    "errAudience": "Kitlenin büyüklüğünü yaz.",
+    "errSubmit": "Başvurunu gönderemedik. Tekrar dene ya da doğrudan affiliates@liboworld.com adresine yaz.",
+    "seoTitle": "Libo Creator Programına başvur",
+    "seoDescription": "Libo Creator Programına başvur, kitlenin yaptığı her abonelik ödemesinden %25 komisyon kazan.",
+    "contextBar": "Her ödemede ömür boyu %25 komisyon, sadece ilkinde değil",
+    "contextBarShort": "Ömür boyu %25 komisyon",
+    "back": "Programa dön",
+    "headlineLine1": "Libo Creator",
+    "headlineLine2": "Programına başvur.",
+    "sub": "Bize kitleni anlat. Uygunsan 5 iş günü içinde sana döneriz.",
+    "sentTitle": "Başvuru alındı ✓",
+    "sentBody": "Her başvuruyu okuyoruz. Uygunsan 5 iş günü içinde verdiğin adresten sana döneriz.",
+    "hint": "Yıldızlı (*) alanlar zorunludur.",
+    "generalTitle": "Genel",
+    "firstName": "Ad",
+    "lastName": "Soyad",
+    "email": "E-posta",
+    "emailConfirm": "E-postayı onayla",
+    "companyTitle": "Şirket",
+    "companyName": "Şirket / Kişi / Web sitesi adı",
+    "audienceTitle": "Kitle",
+    "mainChannel": "Tanıtım yapacağın ana web sitesi / sosyal medya (link)",
+    "audienceSize": "Kitle büyüklüğü (isteğe bağlı)",
+    "audienceSizePlaceholder": "Her büyüklük olur. İstersen boş bırak",
+    "otherChannels": "Diğer web siteleri / sosyal medya (hepsini ekle)",
+    "termsBoxAria": "Creator Programı koşulları",
+    "submitting": "Gönderiliyor…",
+    "submit": "Başvur"
+  },
+  "consent": {
+    "aria": "Çerez tercihleri",
+    "title": "Çerezlerde karar senin",
+    "intro": "Sen izin verene kadar seni takip eden hiçbir şey çalışmaz. Nelere tamam dediğini seç. İstediğin zaman değiştirebilirsin.",
+    "necessaryLabel": "Gerekli",
+    "necessaryAlways": "Her zaman açık",
+    "necessaryBody": "Sitenin çalışmasını sağlar ve bu tercihi hatırlar. Takip yok, paylaşım yok.",
+    "analyticsLabel": "Analiz",
+    "analyticsBody": "Google Analytics 4 (Google). Hangi sayfaların, yaklaşık nereden ve ne tür cihazlardan ziyaret edildiğini sayar ve bunun için çerez kullanır.",
+    "marketingLabel": "Pazarlama",
+    "marketingBody": "Meta Pixel (Meta). Hangi reklamların gerçekten kayda dönüştüğünü bize söyler, çerez kullanır ve ziyaretini Meta ile paylaşır.",
+    "reject": "Tümünü reddet",
+    "accept": "Tümünü kabul et",
+    "manage": "Tercihleri yönet",
+    "save": "Seçimlerimi kaydet",
+    "privacyLink": "Verilerini nasıl işliyoruz",
+    "note": "Senin yerine hiçbir şey işaretlenmedi. Fikrini istediğin zaman alt bilgideki “Çerez ayarları” ile değiştir."
+  },
+  "earnPages": {
+    "common": {
+      "free": "Free",
+      "premium": "Premium",
+      "elite": "Elite",
+      "points": "puan",
+      "ctaTitle": "Antrenman yap, kazan.",
+      "ctaSub": "iPhone ve Android'de ücretsiz."
+    },
+    "nav": {
+      "earn": "Kazan",
+      "howItWorks": "Nasıl çalışır",
+      "challenges": "Nakit ödüllü meydan okumalar",
+      "giveaway": "Çekiliş",
+      "rewards": "Ödüller",
+      "features": "Özellikler",
+      "exercises": "Egzersizler",
+      "membership": "Üyelik",
+      "faq": "SSS",
+      "earnMenu": "Kazan menüsü",
+      "allFeatures": "Tüm özellikler",
+      "blueprint": "12 Aylık Yol Haritası",
+      "creatorProgram": "Creator Programı"
+    },
+    "premiumStrip": {
+      "title": "Premium 2× puan kazanır",
+      "text": "Üstelik puanlar 30 yerine 90 gün geçerli."
+    },
+    "next": {
+      "heading": "Kazanmanın diğer yolları",
+      "cta": "Daha fazlası",
+      "earn": {
+        "title": "Libo Points",
+        "text": "Her antrenmanın kazandırdıkları."
+      },
+      "challenges": {
+        "title": "Nakit ödüllü meydan okumalar",
+        "text": "30 gün boyunca her gün tekrar, bitirince gerçek nakit."
+      },
+      "giveaway": {
+        "title": "Çekiliş",
+        "text": "Ayda bir büyük ödül. Premium üyeler otomatik katılır."
+      },
+      "rewards": {
+        "title": "Ödül mağazası",
+        "text": "Puanlarını hediye kartı ya da nakitle değiştir."
+      }
+    },
+    "earn": {
+      "seo": {
+        "title": "Libo Points: antrenman yap, kazan, harca | Libo",
+        "description": "Her antrenman Libo Points kazandırır. Onları ödül mağazasında hediye kartlarına ve nakde harca. Premium 2× kazanır."
+      },
+      "eyebrow": "Libo Points",
+      "title1": "Antrenman yap. Kazan.",
+      "title2": "Harca.",
+      "sub": "Her antrenman puan kazandırır. Onları hediye kartlarına ve nakde harca.",
+      "ctaRewards": "Ödülleri gör",
+      "steps": {
+        "heading": "Nasıl çalışır",
+        "s1": {
+          "title": "Antrenman yap",
+          "text": "Uygulamada bir antrenmanı bitir."
+        },
+        "s2": {
+          "title": "Kazan",
+          "text": "Puanlar hemen bakiyene geçer."
+        },
+        "s3": {
+          "title": "Harca",
+          "text": "Onları hediye kartı ya da nakitle değiştir."
+        }
+      },
+      "table": {
+        "heading": "Ne kazanırsın",
+        "toggleLabel": "Puanları göster:",
+        "fine": "Temel değerler. Çok kısa ya da çok kolay antrenmanlar daha az kazandırır.",
+        "screenAlt": "Uygulamada Libo Points geçmişi"
+      },
+      "actions": {
+        "workout": "Bir antrenmanı bitir",
+        "challengeDay": "Nakit ödüllü meydan okuma günü",
+        "achievement": "Bir başarının kilidini aç",
+        "friend": "Davet ettiğin bir arkadaş antrenman yapar",
+        "streak": "Seri dönüm noktaları"
+      },
+      "streakDays_other": "{{count}} gün",
+      "expiry": "Puanlar ancak {{months}} ay antrenman yapmazsan sona erer",
+      "rules": "Ödül kuralları"
+    },
+    "rewards": {
+      "seo": {
+        "title": "Ödül mağazası: antrenmanların için hediye kartı ve nakit | Libo",
+        "description": "Libo Points'i €5, €10 veya €20 hediye kartlarıyla ya da nakitle değiştir. Çekiliş yok, şans yok: puan cinsinden sabit fiyat."
+      },
+      "eyebrow": "Ödül mağazası",
+      "title1": "Senin puanların.",
+      "title2": "Gerçek ödüller.",
+      "sub": "Libo Points'i hediye kartı ya da nakitle değiştir. Sabit fiyat, çekiliş yok.",
+      "ctaEarn": "Nasıl puan kazanılır",
+      "challengeLink": "30 günlük nakit ödüllü meydan okuma için mi geldin?",
+      "gift": {
+        "heading": "Hediye kartları",
+        "lead": "Markayı kullanırken seçersin.",
+        "alt": "€{{value}} hediye kartı"
+      },
+      "cash": {
+        "heading": "Nakit",
+        "lead": "PayPal, Revolut, Wise veya banka hesabına ödenir.",
+        "alt": "€{{value}} nakit"
+      },
+      "items": {
+        "heading": "Büyük ödüller",
+        "cash": "Ya da yerine €{{cash}} nakit",
+        "trademark": "iPhone, Apple Inc.'in ticari markasıdır. Libo'nun Apple ile bağlantısı yoktur."
+      },
+      "steps": {
+        "heading": "Nasıl kullanılır",
+        "s1": {
+          "title": "Kazan",
+          "text": "Antrenman yap ve Libo Points topla."
+        },
+        "s2": {
+          "title": "Seç",
+          "text": "Uygulamanın Ödüller sekmesinden bir kart seç."
+        },
+        "s3": {
+          "title": "Al",
+          "text": "Kodun ya da nakdin {{days}} gün içinde gelir."
+        }
+      },
+      "premiumText": "Premium 2× puan kazanır ve €20 kartın kilidini açar.",
+      "rules": "Ödül kuralları"
+    },
+    "giveaway": {
+      "seo": {
+        "title": "Bir {{prize}} kazan: Libo çekilişi | Libo",
+        "description": "Premium üyeler otomatik olarak katılır. Katılım haklarını aktif etmek için tur boyunca bir kez antrenman yap. Bir {{prize}} kazan."
+      },
+      "eyebrow": "Çekiliş · {{n}}. tur",
+      "eyebrowNone": "Çekiliş",
+      "title1": "Kazan:",
+      "titleNone": "Sıradaki çekiliş yakında.",
+      "sub": "Premium üyeler otomatik olarak katılır. Katılım haklarını aktif etmek için tur boyunca bir kez antrenman yap.",
+      "status": {
+        "open": "Şimdi açık · {{closes}}, 23:59 Berlin saatinde kapanır",
+        "upcoming": "{{opens}} açılır · {{closes}} kapanır",
+        "closed": "{{closes}} tarihinde kapandı"
+      },
+      "cash": "Nakit mi tercih edersin? {{prize}} yerine €{{cash}} al.",
+      "steps": {
+        "heading": "Nasıl katılırsın",
+        "s1": {
+          "title": "Bir kez antrenman yap",
+          "text": "Tur boyunca tek bir antrenman katılım haklarını aktif eder."
+        },
+        "s2": {
+          "title": "Katıldın",
+          "text": "Form yok. Premium'da katılım hakların senin için eklenir."
+        },
+        "s3": {
+          "title": "Çekiliş",
+          "text": "Kazanan tur kapandığında çekilir."
+        }
+      },
+      "entries": {
+        "heading": "Katılım hakların",
+        "lead": "Üst üste antrenman yaptığın her ay aynısını bir daha ekler.",
+        "caption": "Plana ve üst üste antrenman yapılan aya göre tur başına katılım hakkı",
+        "months": "Üst üste ay",
+        "firstRound": "İlk tur",
+        "monthsInRow_other": "{{count}} ay"
+      },
+      "screenAlt": "Uygulamada çekiliş",
+      "premiumText": "Premium her turda 3 katılım hakkı alır, üst üste antrenman yaptığın her ay için de 3 tane daha.",
+      "rules": "Resmi çekiliş kuralları",
+      "countdown": {
+        "opensIn": "Açılmasına",
+        "closesIn": "Kapanmasına"
+      },
+      "chip": {
+        "open": "Şimdi açık",
+        "upcoming": "{{date}} açılır",
+        "closed": "Kapandı"
+      },
+      "timeline": {
+        "draw": "Kapanışta çekilir",
+        "announced": "Kazanan {{date}} açıklanır"
+      },
+      "trust": {
+        "label": "Çekiliş nasıl yürütülür",
+        "random": "Bilgisayarla rastgele çekilir",
+        "promoter": "Düzenleyen: Noah Fofana, Libo World ticari adıyla, Andernach",
+        "post": "Posta ile ücretsiz katılım",
+        "noCancel": "Düşük katılım nedeniyle asla iptal edilmez",
+        "link": "Kuralları oku"
+      },
+      "prize": {
+        "eyebrow": "Ödül",
+        "cash": "Ya da kazanan isterse yerine €{{cash}} nakit.",
+        "rules": "Kurallar"
+      },
+      "next": {
+        "eyebrow": "Sırada",
+        "meta": "{{opens}} açılır"
+      }
+    },
+    "features": {
+      "seo": {
+        "title": "Özellikler: antrenmanlar, planlar, koç ve 820+ egzersiz | Libo",
+        "description": "Senin için seçilen günün antrenmanı, 820+ egzersiz, salon ve ev antrenmanları, kardiyo, esneme ve toparlanma, düzenleyebileceğin planlar ve antrenmanını bilen bir koç."
+      },
+      "eyebrow": "Uygulama",
+      "title1": "Antrenman için",
+      "title2": "ihtiyacın olan her şey.",
+      "sub": "Senin için seçilen antrenmanlar, 820+ egzersiz ve antrenmanını bilen bir koç. Salon, ev, kardiyo, esneme ve toparlanma.",
+      "items": {
+        "today": {
+          "title": "Günün antrenmanı, seçilmiş",
+          "text": "Uygulamayı aç, günün antrenmanı hazır.",
+          "alt": "Günün antrenmanını gösteren ana ekran"
+        },
+        "library": {
+          "title": "820+ egzersiz",
+          "text": "Neredeyse her hareket videolu; kasa, stile ve yere göre. Salon, ev ya da dışarısı.",
+          "alt": "Kas gruplarını gösteren Keşfet ekranı",
+          "link": "Kütüphaneye göz at"
+        },
+        "player": {
+          "title": "Takip et, her seti kaydet",
+          "text": "Video, set, tekrar ve ağırlık tek yerde; son ve en iyi sonucun hemen yanında.",
+          "alt": "Setleri kaydeden antrenman oynatıcısı"
+        },
+        "coach": {
+          "title": "Koçuna sor",
+          "text": "Antrenmanınla ilgili soruların kendi verinle cevaplanır. Yaz ya da konuş.",
+          "alt": "Bir soruyu cevaplayan koç sohbeti"
+        },
+        "generator": {
+          "title": "Sana göre yapıldı",
+          "text": "Hedefini, süreni ve ekipmanını seç. Saniyeler içinde bir antrenman ya da tam bir plan al.",
+          "alt": "Antrenman oluşturucu",
+          "link": "Antrenmanları gör"
+        },
+        "editor": {
+          "title": "Kendine göre ayarla",
+          "text": "Sırasını değiştir, değiştir, ekle ya da çıkar. Set, tekrar ve dinlenmeyi ayarla. Isınma ve soğuma dahil.",
+          "alt": "Plan düzenleyici"
+        },
+        "earn": {
+          "title": "Antrenman yap, kazan",
+          "text": "Antrenmanlar puan kazandırır, puanlar ödül alır, nakit ödüllü meydan okuma da para öder.",
+          "alt": "Ödüller sekmesi",
+          "link": "Puanlar nasıl çalışır"
+        },
+        "plan": {
+          "title": "Bir planı takip et",
+          "text": "Kas, yağ yakımı ya da mobilite için çok haftalık planlar. Her antrenman hafta hafta hazır.",
+          "alt": "Uygulamada aktif bir plan",
+          "link": "Planını bul"
+        },
+        "phases": {
+          "title": "Isınma ve soğuma, karar senin",
+          "text": "Her antrenman ısınma ve soğumayla gelir. Onları tut, başlamadan birini kapat ya da ısınmaları varsayılan olarak atla.",
+          "alt": "Isınması açık bir plan antrenmanı"
+        }
+      },
+      "extras": {
+        "heading": "Uygulamada ayrıca",
+        "offline": {
+          "title": "Çevrimdışı",
+          "text": "Bir planı kaydet, çekmeyen yerde de antrenman yap."
+        },
+        "languages": {
+          "title": "15 dil",
+          "text": "İngilizce ve İspanyolcadan Çince ve Hintçeye kadar 15 dilde sesli yönlendirmeler."
+        },
+        "notes": {
+          "title": "Kurulum notları",
+          "text": "Her egzersize nasıl hazırlanacağın."
+        },
+        "equipment": {
+          "title": "Her ekipman",
+          "text": "Vücut ağırlığı, dambıl ya da tam bir salon."
+        },
+        "streak": {
+          "title": "Seri korumaları",
+          "text": "Kaçırılan bir gün kapatılır. Serin asla sıfırlanmaz."
+        },
+        "settings": {
+          "title": "Kalıcı ayarlar",
+          "text": "Isınmaları varsayılan olarak atla, birimler, sesli yönlendirmeler ve daha fazlası."
+        }
+      },
+      "premiumText": "Premium tüm kütüphaneyi açar ve 2× puan kazandırır.",
+      "ctaSub": "İndirmesi ücretsiz. Kart gerekmez.",
+      "formats": {
+        "heading": "Kendi tarzında antrenman yap",
+        "sub": "Salon ya da ev, zor ya da kolay. Formatı seç, gerisini Libo halleder.",
+        "link": "Antrenmanları gör",
+        "app": "Uygulamada",
+        "gym": {
+          "title": "Salon",
+          "text": "Makineler, kablolar ve serbest ağırlıklar."
+        },
+        "home": {
+          "title": "Ev",
+          "text": "Vücut ağırlığı ya da bir çift dambıl."
+        },
+        "cardio": {
+          "title": "Kardiyo ve HIIT",
+          "text": "Bisiklet, kürek makinesi ya da hiç ekipman olmadan."
+        },
+        "stretching": {
+          "title": "Esneme ve toparlanma",
+          "text": "Mobilite, soğumalar ve hafif günler."
+        },
+        "routines": {
+          "title": "Sabah ve akşam",
+          "text": "Uyanmak ya da gevşemek için kısa rutinler."
+        },
+        "programs": {
+          "title": "30 günlük programlar",
+          "text": "Tüm vücut, core, ilk barfiksin. Gün gün."
+        }
+      },
+      "moreHeading": "Libo'dan daha fazlası"
+    },
+    "faq": {
+      "seo": {
+        "title": "SSS: puanlar, nakit ödüllü meydan okumalar, çekiliş ve üyelik | Libo",
+        "description": "Libo Points, nakit ödüllü meydan okumalar, aylık çekiliş, üyelik ve uygulama hakkında cevaplar."
+      },
+      "eyebrow": "SSS",
+      "title": "Sorular, cevaplar.",
+      "tabsLabel": "Soru konuları",
+      "tabs": {
+        "points": "Puanlar",
+        "challenges": "Meydan okumalar",
+        "giveaway": "Çekiliş",
+        "membership": "Üyelik",
+        "app": "Uygulama"
+      },
+      "rulesLinks": {
+        "rewardsRules": "Ödül kuralları",
+        "challengeRules": "Nakit ödüllü meydan okuma kuralları",
+        "giveawayRules": "Resmi çekiliş kuralları"
+      },
+      "contact": "Hâlâ takıldın mı? Bize yaz:",
+      "qPointsWhat": "Libo Points nedir?",
+      "aPointsWhat": "Uygulamada antrenman yaparak kazandığın puanlar. Onları ödül mağazasında hediye kartlarına ya da nakde harcarsın.",
+      "qPointsEarn": "Nasıl puan kazanırım?",
+      "aPointsEarn": "Bir antrenmanı bitir, bir seri dönüm noktasına ulaş, bir nakit ödüllü meydan okuma gününü tamamla, bir başarının kilidini aç ya da antrenman yapan bir arkadaşını davet et. Premium 2× kazanır.",
+      "qPointsExpire": "Puanların süresi dolar mı?",
+      "aPointsExpire": "Sadece antrenmanı bırakırsan. Puanların her planda ancak 6 ay antrenman yapmazsan sona erer. Tek bir antrenman 6 ayı yeniden başlatır ve tüm puanların sende kalır. E-postalarımızı alıyorsan seni 2 hafta önceden uyarırız, uygulama da son 2 haftada tarihi gösterir.",
+      "qPointsSpend": "Onları neye harcayabilirim?",
+      "aPointsSpend": "€5'ten (5,000 puan) başlayan hediye kartları ve nakit. €20 kart ve fiziksel ödüller Premium üyeler için.",
+      "qPointsBuy": "Puan satın alabilir miyim?",
+      "aPointsBuy": "Hayır. Puanlar sadece antrenmandan gelir.",
+      "qChallengeMiss": "Bir günü kaçırırsam ne olur?",
+      "aChallengeMiss": "Bir koruma kaçırılan bir günü kapatır. Premium meydan okuma başına bir tane alır, son 90 günün 60'ında antrenman yapan herkes de bir tane daha kazanır. Koruman yokken bir günü kaçırırsan tur biter.",
+      "qChallengePaid": "Paramı nasıl alırım?",
+      "aChallengePaid": "Bitirdiğinde nakdini uygulamada talep eder ve PayPal, Revolut, Wise ya da banka havalesini seçersin.",
+      "qGiveawayEnter": "Çekilişe nasıl katılırım?",
+      "aGiveawayEnter": "Premium'daysan hiçbir şey yapmana gerek yok: otomatik olarak katılırsın ve tur boyunca tek bir antrenman katılım haklarını aktif eder. Uygun olan herkes posta ile de ücretsiz katılabilir.",
+      "qGiveawayPay": "Katılmak için ödeme yapmam gerekiyor mu?",
+      "aGiveawayPay": "Satın alma gerekmez: uygun olan herkes posta ile ücretsiz katılabilir. Uygulamada Premium üyeler 3 katılım hakkı alır, üstüne üst üste antrenman yaptıkları her ay için aynısı bir daha.",
+      "qGiveawayWho": "Kimler katılabilir?",
+      "aGiveawayWho": "16 yaş ve üstü üyeler. 16 veya 17 yaşındaki kazananlara ödeme ebeveyn ya da vasi üzerinden yapılır. Bazı ülkeler hariçtir: kurallara bak.",
+      "qGiveawayCash": "Ödül yerine nakit alabilir miyim?",
+      "aGiveawayCash": "Evet. Her ödülün, fiyatının %80'i değerinde bir nakit alternatifi var.",
+      "qCancel": "Premium'u iptal edebilir miyim?",
+      "aCancel": "Evet, istediğin zaman, App Store veya Google Play abonelik ayarlarından. Premium ödediğin dönemin sonuna kadar devam eder.",
+      "qChallengeHow": "Nakit ödüllü meydan okumalar nasıl çalışır?",
+      "aChallengeHow": "30 günlük bir meydan okumaya katıl, uygulama doğrulayabilsin diye her gün tekrarlarını çek ve bitirince nakit olarak paranı al. €5'e katılım ücretsiz; €15 ve €50 meydan okumaları Premium üyeler için."
+    },
+    "footer": {
+      "trainTitle": "Antrenman"
+    },
+    "big": {
+      "earn": "her antrenman için puan",
+      "rewards": "puan = hediye kartı ya da nakit olarak €{{value}}",
+      "giveaway": "tur başına katılım hakkı, 12. ayda Premium",
+      "features": "kütüphanedeki egzersiz"
+    },
+    "navDesc": {
+      "features": "Uygulamadaki her şey, ekran ekran.",
+      "blueprint": "Noah'nın ücretsiz planı: 69 → 77 kg, uygulamada.",
+      "creator": "Libo videoları çek, ömür boyu %25 kazan."
+    }
+  },
+  "homeEarn": {
+    "eyebrow": "Antrenman yap, kazan",
+    "h2a": "Antrenmanın",
+    "h2b": "sana geri öder.",
+    "sub": "Libo bir antrenman uygulamasından fazlası. Her antrenman hediye kartı ve nakit için puan kazandırır, Premium seni aylık çekilişe sokar, nakit ödüllü meydan okumalar da gerçek para öder.",
+    "points": {
+      "title": "Puanlar",
+      "text": "Bitirdiğin her antrenman için +{{n}} puan. Premium 2× kazanır.",
+      "link": "Puanlar nasıl çalışır"
+    },
+    "rewards": {
+      "title": "Ödül mağazası",
+      "text": "Puanlarını {{pts}} puandan başlayarak hediye kartı ve nakitle değiştir.",
+      "link": "Mağazayı gör"
+    },
+    "giveaway": {
+      "title": "Çekiliş",
+      "text": "Bu tur: {{prize}}. Premium'da bir kez antrenman yap, katıldın.",
+      "textNone": "Her ay büyük bir çekiliş. Premium'da bir kez antrenman yap, katıldın.",
+      "link": "Çekilişi gör"
+    },
+    "challenges": {
+      "title": "Nakit ödüllü meydan okumalar",
+      "text": "30 günü aralıksız bitir, €{{max}}'a kadar para al.",
+      "link": "Bir meydan okuma seç"
+    },
+    "stats": {
+      "exercises": "{{n}} egzersiz",
+      "l1": "Kütüphanedeki egzersiz",
+      "l2": "Rehberli antrenman",
+      "l3": "En yüksek ödeme, 30 gün aralıksız",
+      "l4": "Antrenman başına puan"
+    }
+  },
+  "findPlan": {
+    "seo": {
+      "title": "Planını bul | Libo",
+      "description": "Altı kısa soru. Libo uygulamasının senin için oluşturduğu antrenman planını gör, salon ya da ev, bir de bugün başlayabileceğin ücretsiz antrenmanlar."
+    },
+    "intro": {
+      "eyebrow": "Planını bul",
+      "title1": "Sana göre",
+      "title2": "bir plan bul.",
+      "sub": "Altı kısa soru. Libo uygulamasının senin için oluşturduğu planı gör, artı ona uyan ücretsiz antrenmanlar.",
+      "start": "Planını bul",
+      "note": "Yaklaşık bir dakika. Hiçbir şey kaydedilmez."
+    },
+    "progress": "Soru {{n}} / {{total}}",
+    "back": "Geri",
+    "result": {
+      "eyebrow": "Planın",
+      "days": "Haftada {{count}} gün",
+      "weeks": "{{count}} hafta",
+      "split": {
+        "full_body": "Tüm vücut",
+        "upper_lower": "Üst / alt",
+        "push_pull_legs": "İtiş / çekiş / bacak"
+      },
+      "level": {
+        "beginner": "Başlangıç seviyesi",
+        "intermediate": "Orta seviye",
+        "advanced": "İleri seviye"
+      },
+      "ramped": "Son zamanlardaki antrenmanına uyması için haftada {{count}} günle başlar.",
+      "phases": "Her seansta ısınma ve soğuma. İstediğinde birini kapat.",
+      "appTitle": "Tüm planı uygulamada al",
+      "appText": "Libo uygulaması aynı soruları sorar ve planının her seansını hafta hafta önüne koyar. İndirmesi ücretsiz.",
+      "restart": "Baştan başla",
+      "qrCaption": "Uygulamayı almak için telefon kameranla tara.",
+      "qrAlt": "Libo uygulamasını indirmek için QR kod"
+    },
+    "questions": {
+      "goal": {
+        "section": "En önemlisi",
+        "title": "Ana hedefin",
+        "options": {
+          "lose_weight": {
+            "label": "Kilo Ver",
+            "sub": "Yağ yak ve daha fit ol"
+          },
+          "build_muscle": {
+            "label": "Kas Yap",
+            "sub": "Daha güçlü ve iri ol"
+          },
+          "improve_mobility": {
+            "label": "Mobiliteyi Geliştir",
+            "sub": "Daha iyi hareket et, daha iyi hisset"
+          },
+          "stay_active": {
+            "label": "Aktif Kal",
+            "sub": "Sağlıklı bir yaşamı sürdür"
+          },
+          "reduce_stress": {
+            "label": "Stresi Azalt",
+            "sub": "Zihinsel ve fiziksel denge"
+          }
+        }
+      },
+      "equipment": {
+        "section": "Her hareket sana uysun diye",
+        "title": "Neyle antrenman yapıyorsun",
+        "subtitle": "Kullanabildiğin en fazlasını seç. Planına hangi egzersizlerin gireceğini bu belirler.",
+        "options": {
+          "bodyweight": {
+            "label": "Sadece vücut ağırlığı",
+            "sub": "Ekipman gerekmez"
+          },
+          "resistance_bands": {
+            "label": "Direnç bantları",
+            "sub": "Evde ya da yolda bantlar"
+          },
+          "dumbbells": {
+            "label": "Dambıl",
+            "sub": "Dambıl, halter ya da barfiks barı"
+          },
+          "full_gym": {
+            "label": "Tam donanımlı salon",
+            "sub": "Makineler, kablolar ve serbest ağırlıklar"
+          }
+        }
+      },
+      "experience": {
+        "section": "Seviyeni ayarlamak için",
+        "title": "Deneyimin",
+        "options": {
+          "beginner": {
+            "label": "Başlangıç",
+            "sub": "Antrenmana yeni başlıyorum"
+          },
+          "intermediate": {
+            "label": "Orta",
+            "sub": "1-2 yıllık antrenman"
+          },
+          "advanced": {
+            "label": "İleri",
+            "sub": "3+ yıl düzenli antrenman"
+          }
+        }
+      },
+      "recentTraining": {
+        "section": "Nereden geliyorsun",
+        "title": "Son zamanlarda antrenman?",
+        "subtitle": "Son 3 ay, dürüstçe. Ne kadar hızlı artıracağımızı bu belirler.",
+        "options": {
+          "regular": {
+            "label": "Düzenli antrenman",
+            "sub": "Çoğu hafta 3+ seans"
+          },
+          "onAndOff": {
+            "label": "Arada bir",
+            "sub": "Bazı haftalar var, bazı haftalar hiç yok"
+          },
+          "comingBack": {
+            "label": "Geri dönüyorum",
+            "sub": "Ara verdim (aylarca veya daha uzun)"
+          },
+          "startingFresh": {
+            "label": "Sıfırdan başlıyorum",
+            "sub": "İlk gerçek antrenman dönemim"
+          }
+        }
+      },
+      "days": {
+        "section": "Taahhüdün",
+        "title": "Haftada gün",
+        "options": {
+          "2": {
+            "label": "2 gün",
+            "sub": "Hafif ve sürdürülebilir"
+          },
+          "3": {
+            "label": "3 gün",
+            "sub": "Çoğu hedef için ideal"
+          },
+          "4": {
+            "label": "4 gün",
+            "sub": "Sağlam bir taahhüt"
+          },
+          "5": {
+            "label": "5 gün",
+            "sub": "Yüksek bağlılık"
+          },
+          "6": {
+            "label": "6+ gün",
+            "sub": "Atlet modu"
+          }
+        }
+      },
+      "minutes": {
+        "section": "Taahhüdün",
+        "title": "Seans süresi",
+        "options": {
+          "20": {
+            "label": "15-20 dk",
+            "sub": "Hızlı ve verimli"
+          },
+          "45": {
+            "label": "30-45 dk",
+            "sub": "Dengeli seanslar"
+          },
+          "60": {
+            "label": "45-60 dk",
+            "sub": "Tam antrenmanlar"
+          },
+          "75": {
+            "label": "60+ dk",
+            "sub": "Derin antrenman seansları"
+          }
+        }
+      }
+    },
+    "theme": {
+      "lose_weight": {
+        "name": "YAĞ YAKIMI",
+        "blurb": "Yağ giderken kası korumak için kuvvet ve kondisyon."
+      },
+      "build_muscle": {
+        "name": "KÜTLE YAPICI",
+        "blurb": "Kütle ve saf güç kazanmak için progresif yüklenme."
+      },
+      "improve_mobility": {
+        "name": "SERBEST HAREKET",
+        "blurb": "Her gün daha iyi hareket etmen için mobilite ve kontrol."
+      },
+      "stay_active": {
+        "name": "GÜÇLÜ KAL",
+        "blurb": "Seni istikrarlı ve enerjik tutan dengeli seanslar."
+      },
+      "reduce_stress": {
+        "name": "SAKİN VE GÜÇLÜ",
+        "blurb": "Gerginliği atmak ve kafanı sıfırlamak için bilinçli hareket."
+      }
+    }
+  },
+  "giveawayBar": {
+    "open": {
+      "full": "{{prize}} çekilişi başladı: Premium üyeler otomatik olarak katılır, {{date}} biter",
+      "short": "{{prize}} çekilişi başladı →"
+    },
+    "upcoming": {
+      "full": "Sıradaki çekiliş: {{prize}}, {{date}} açılır. Premium üyeler otomatik olarak katılır",
+      "short": "Sıradaki çekiliş: {{prize}} →"
+    }
+  },
+  "homeAd": {
+    "label": "Libo: Antrenman yap, kazan, reklam filmi",
+    "soundOn": "Ses açık",
+    "soundOff": "Ses kapalı"
+  },
+  "halfPrice": {
+    "eyebrow": "Gitmeden önce",
+    "title1": "Antrenman yap, kazan:",
+    "titleHot": "yarı fiyatına",
+    "badgeTop": "%50 indirim",
+    "badgeBottom": "3 ay",
+    "body": "Antrenmanının karşılığını al. Premium ile şunlar senin:",
+    "label": "E-posta adresi",
+    "placeholder": "sen@email.com",
+    "cta": "Teklifimi al",
+    "sending": "Gönderiliyor",
+    "price": "3 ay boyunca ayda €8.99, sonra ayda €17.99. İstediğin zaman iptal et. Yeni Premium üyeler için.",
+    "privacy": "Gizlilik politikası",
+    "close": "Kapat",
+    "photoAlt": "Libo'dan Noah, Porto'da bir sokakta her kolundan bir kişi asılıyken kas yapıyor",
+    "sentTitle": "E-postanı kontrol et",
+    "sentBody": "{{email}} adresine bir link gönderdik. %50 indirimini almak için içindeki düğmeye dokun.",
+    "sentHint": "Bir şey yok mu? Spam klasörüne bak.",
+    "errEmail": "Bu e-posta doğru görünmüyor. Kontrol edip tekrar dene.",
+    "errLimited": "Sana zaten bir e-posta gönderdik. Gelen kutuna bak ya da birkaç dakika sonra tekrar dene.",
+    "errServer": "Olmadı. Lütfen tekrar dene.",
+    "page": {
+      "loading": "E-postan onaylanıyor",
+      "okEyebrow": "E-posta onaylandı",
+      "okTitle": "%50 indirimin hazır",
+      "step1": "Libo'yu indir",
+      "step2": "Aynı e-postayla hesabını oluştur",
+      "step3": "Libo sekmesinde \"3 ay %50 indirim\"e dokun",
+      "badTitle": "Bu link çalışmıyor",
+      "badBody": "Eksik ya da eski olabilir. Yenisini iste ve en son e-postayı kullan.",
+      "errTitle": "Bir şeyler ters gitti",
+      "errBody": "E-postanı şu an onaylayamadık.",
+      "retry": "Tekrar dene",
+      "again": "Yeni link al",
+      "qr": "Telefon kameranla tara"
+    },
+    "perk1": "Her antrenmanda 2× puan; hediye kartı, nakit veya Libo giyim için",
+    "perk2": "30 günlük Premium meydan okumasını bitirince €15 nakit",
+    "perk3": "Her çekilişte 3 katılım hakkı",
+    "rules": "Kuralları gör"
+  },
+  "blueprintApp": {
+    "eyebrow": "Libo uygulamasında ücretsiz",
+    "title": "Ücretsiz 12 Aylık Yol Haritanı al",
+    "body": "Noah'nın bir yıl boyunca nasıl antrenman yaptığı ve beslendiği, 69 → 77 kg, yazıya dökülmüş hali. Uygulamada ücretsiz: Libo'yu indir ve Ana Sayfa'dan aç.",
+    "qrAlt": "Libo uygulamasını indirmek için QR kod",
+    "qrCaption": "Telefon kameranla tara",
+    "close": "Kapat",
+    "before": "2023 · 69 kg",
+    "after": "Mayıs 2024 · 7. ay",
+    "beforeAlt": "Noah 2023'te, 69 kg",
+    "afterAlt": "Noah Mayıs 2024'te, yedinci ayında"
+  },
+  "blueprintVideos": {
+    "h2": "Hikayeyi izle",
+    "sub": "Noah YouTube'da o yılı anlatıyor.",
+    "long": "Tüm hikaye",
+    "longMeta": "12 dk · YouTube'da izle →",
+    "shortMeta": "YouTube'da izle →",
+    "short1": "69 kg'da yedi yıl",
+    "short2": "Hep hareket halinde ol",
+    "short3": "Her gün yediğim yulaf lapası",
+    "short4": "Ağır setler hakkında yanıldığım şey",
+    "soon": "3 Aralık'ta YouTube'da"
+  },
+  "shop": {
+    "seo": {
+      "title": "Libo Essentials | Mağaza",
+      "description": "Libo'dan her gün için antrenman giyimi. Kartla, Libo Points'inle ya da ikisiyle birden öde."
+    },
+    "eyebrow": "Libo Essentials",
+    "title1": "İçinde antrenman yap.",
+    "title2": "Puanla öde.",
+    "sub": "Her gün için antrenman giyiminde ilk koleksiyonumuz. Kartla, Libo Points'inle ya da ikisiyle birden öde.",
+    "rate": "{{points}} Libo Points = {{eur}}",
+    "comingSoon": {
+      "title": "İlk koleksiyon geliyor",
+      "sub": "Fotoğrafları şu an çekiyoruz. Antrenmana devam et: puanların hazır olacak."
+    },
+    "loadError": "Mağaza yüklenemedi. Birazdan tekrar dene.",
+    "orPoints": "veya {{points}} puan",
+    "soldOut": "Tükendi",
+    "bag": "Sepet",
+    "bagCount": "Sepet ({{count}})",
+    "product": {
+      "colour": "Renk",
+      "size": "Beden",
+      "pickSize": "Beden seç",
+      "add": "Sepete ekle",
+      "added": "Sepetine eklendi",
+      "viewBag": "Sepete git",
+      "memberPrice": "Üye fiyatı",
+      "memberPriceNote": "Libo Points'inle öde: {{points}} puan = {{eur}}. Hepsini puanla öde ya da kartla böl.",
+      "notFound": "Bu ürün mevcut değil.",
+      "back": "Tüm ürünler"
+    },
+    "checkout": {
+      "title": "Sepetin",
+      "empty": "Sepetin boş.",
+      "continue": "Alışverişe devam et",
+      "remove": "Kaldır",
+      "less": "Bir eksik",
+      "more": "Bir fazla",
+      "signinTitle": "Libo hesabınla giriş yap",
+      "signinSub": "Libo Points'in hesabında. Sana 6 haneli bir kod e-postalayacağız.",
+      "email": "E-posta",
+      "sendCode": "Kod gönder",
+      "code": "6 haneli kod",
+      "verify": "Giriş yap",
+      "noAccount": "Kod gönderemedik. E-postayı kontrol et ya da önce Libo uygulamasında kaydol.",
+      "badCode": "Bu kod çalışmadı. Kontrol et ya da yenisini gönder.",
+      "signedInAs": "{{email}} olarak giriş yapıldı",
+      "signOut": "Çıkış yap",
+      "changeEmail": "Başka bir e-posta kullan",
+      "addressTitle": "Teslimat adresi",
+      "name": "Ad soyad",
+      "line1": "Sokak ve numara",
+      "line2": "Daire, kat (isteğe bağlı)",
+      "postcode": "Posta kodu",
+      "city": "Şehir",
+      "country": "Ülke",
+      "pointsTitle": "Libo Points'ini kullan",
+      "balance": "{{points}} puanın var",
+      "noPoints": "Henüz kullanacak puanın yok. Kazanmak için uygulamada antrenman yap.",
+      "pointsWorth": "{{points}} puan = {{eur}}",
+      "usePoints": "Kullanılacak puan",
+      "subtotal": "Ara toplam",
+      "shipping": "Kargo",
+      "free": "Ücretsiz",
+      "pointsLine": "Libo Points ({{points}})",
+      "toPay": "Kartla ödenecek",
+      "total": "Toplam",
+      "placeOrder": "Sipariş ver ve öde",
+      "payTitle": "Ödeme",
+      "pay": "{{eur}} öde",
+      "changeOrder": "Siparişi değiştir",
+      "cardClosed": "Kartla ödeme yakında açılıyor. Şu an puanların siparişin tamamını karşıladığında sipariş verebilirsin.",
+      "gbCard": "Birleşik Krallık'a ancak puanların siparişin tamamını karşıladığında gönderim yapabiliyoruz.",
+      "paymentFailed": "Ödeme geçmedi. Tekrar dene ya da başka bir kart kullan.",
+      "errors": {
+        "out_of_stock": "Sepetindeki bir ürün az önce tükendi.",
+        "insufficient_points": "O kadar puanın yok.",
+        "invalid_address": "Teslimat adresini kontrol et.",
+        "ship_country": "Bu siparişi o ülkeye gönderemiyoruz.",
+        "card_amount_too_small": "Kartla ödenecek kısım en az 0.50 euro olmalı. Birkaç puan daha az ya da daha fazla kullan.",
+        "card_checkout_closed": "Kartla ödeme yakında açılıyor. Şu an puanların siparişin tamamını karşıladığında sipariş verebilirsin.",
+        "not_authenticated": "Oturumun sona erdi. Tekrar giriş yap.",
+        "not_available": "Sepetindeki bir ürün şu an sipariş edilemiyor. Sepetini güncellemek için sayfayı yenile.",
+        "generic": "Bir şeyler ters gitti ve hiçbir ücret alınmadı. Tekrar dene."
+      },
+      "successTitle": "Sipariş verildi",
+      "successSub": "Şimdi sana bir onay e-postası gönderiyoruz, kargoya verilince de takip numarasını.",
+      "successCta": "Mağazaya dön"
+    },
+    "preview": {
+      "soon": "Yakında"
+    },
+    "orders": {
+      "link": "Siparişlerim",
+      "title": "Siparişlerim",
+      "loadError": "Siparişlerin yüklenemedi. Birazdan tekrar dene.",
+      "empty": "Henüz bir şey sipariş etmedin.",
+      "ordered": "Sipariş verildi",
+      "shipped": "Kargoya verildi",
+      "delivered": "Teslim edildi",
+      "paidPoints": "{{points}} puan",
+      "paidCard": "Kartla {{eur}}",
+      "number": "Sipariş {{id}}",
+      "oneSize": "Tek beden",
+      "refunded": "İade edildi. Puanların hesabına geri döndü; kartla ödenen kısım birkaç gün içinde kartına geri yatar.",
+      "pendingPayment": "Ödemen bekleniyor.",
+      "track": "Kargoyu takip et"
+    }
+  },
+  "whatsappPage": {
+    "eyebrow": "WhatsApp Kanalı",
+    "headline": "Libo kanalına katıl",
+    "reason1": "Yeni nakit ödüllü meydan okumalar, herkesten önce",
+    "reason2": "Çekilişler ve ödül duyuruları",
+    "reason3": "Kısa güncellemeler, spam yok, istediğin zaman çık",
+    "cta": "WhatsApp'ta katıl",
+    "hint": "Düğme açılmıyor mu? Üstteki ⋯ simgesine dokun ve \"Tarayıcıda aç\"ı seç.",
+    "soon": "Kanal yakında açılıyor.",
+    "appTitle": "Ya da şimdi antrenman yapıp kazanmaya başla"
+  }
+}
