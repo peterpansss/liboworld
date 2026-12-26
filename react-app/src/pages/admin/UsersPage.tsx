@@ -1469,7 +1469,10 @@ function UserDetailModal({
                   <tbody>
                     {recentWorkouts.map((w) => (
                       <tr key={w.id} style={{ borderTop: `1px solid ${colors.border}` }}>
-                        <td style={{ padding: '6px 4px', color: colors.muted }}>{formatDate(w.date)}</td>
+                        <td style={{ padding: '6px 4px', color: colors.muted, whiteSpace: 'nowrap' }}>
+                          {/* created_at = when the app saved the finished workout (your local time) */}
+                          {w.created_at ? formatDateTime(w.created_at) : formatDate(w.date)}
+                        </td>
                         <td style={{ padding: '6px 4px', color: colors.text }}>
                           {w.emoji ? `${w.emoji} ` : ''}
                           {w.workout_name}
