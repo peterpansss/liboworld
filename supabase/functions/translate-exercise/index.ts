@@ -55,6 +55,9 @@ function jsonResponse(body: unknown, status = 200): Response {
 
 // ── Env ───────────────────────────────────────────────────────────────────
 const ANTHROPIC_API_KEY = Deno.env.get('ANTHROPIC_API_KEY');
+// Production's key is not scoped to a workspace, so Anthropic requires this
+// header there (same as ai_coach and admin_translate). Empty on staging.
+const ANTHROPIC_WORKSPACE_ID = Deno.env.get('ANTHROPIC_WORKSPACE_ID') ?? '';
 const SUPABASE_URL = Deno.env.get('SUPABASE_URL');
 const SUPABASE_SERVICE_ROLE_KEY = Deno.env.get('SUPABASE_SERVICE_ROLE_KEY');
 
@@ -193,6 +196,7 @@ async function callClaude(
     headers: {
       'x-api-key': ANTHROPIC_API_KEY!,
       'anthropic-version': '2023-06-01',
+      ...(ANTHROPIC_WORKSPACE_ID ? { 'anthropic-workspace-id': ANTHROPIC_WORKSPACE_ID } : {}),
       'content-type': 'application/json',
     },
     body: JSON.stringify({
