@@ -39,11 +39,18 @@ import './Legal.css';
  *    rewardsCatalog.ts, never typed in here.
  */
 
-/** Who can redeem a gift or cash card of this tier. */
+/**
+ * Who can redeem a gift or cash card. Since 27 Dec 2026 (Noah) every card, and the cash instead of an item, needs
+ * a PAID Premium (or Elite) membership on the day of redeeming: redeem_reward's _cashout_needs_premium gate,
+ * supabase-migration-cashout-premium.sql. Free members redeem shipped items and reward boxes only.
+ */
 function cardEligibility(tier: RewardTier): string {
-  if (tier === 'elite') return 'Elite members only';
-  return tier === 'premium' ? 'Premium and Elite members only' : 'All members';
+  if (tier === 'elite') return 'Paid Elite members only';
+  return 'Paid Premium and Elite members only';
 }
+
+/** The day gift cards and cash became paid-Premium only (_cashout_premium_from on production). */
+const CASHOUT_PAID_PREMIUM_FROM = '27 December 2026';
 
 /** "6 paid months in a row", "1 paid month in a row". */
 function paidMonths(n: number): string {
@@ -70,8 +77,6 @@ export default function RewardsRules() {
     return () => { document.title = 'Libo'; };
   }, []);
 
-  const openToAll = REWARDS_CATALOG.filter((r) => r.minTier === 'free');
-  const premiumOnly = REWARDS_CATALOG.filter((r) => r.minTier === 'premium');
   const priceList = (list: typeof REWARDS_CATALOG) =>
     list.map((r) => `€${r.valueEur} for ${formatPoints(r.points)} Libo Points`).join(' or ');
 
@@ -92,18 +97,18 @@ export default function RewardsRules() {
             <div className="legal-label">Rules</div>
             <h1 className="font-display">Rewards Rules</h1>
             <p className="legal-meta">
-              Last updated: <span>26 December 2026</span> &middot; Applies to: <span>rewards redeemed with Libo Points in the app</span>
+              Last updated: <span>27 December 2026</span> &middot; Applies to: <span>rewards redeemed with Libo Points in the app</span>
             </p>
           </div>
 
           <div className="legal-highlight">
             <p>
               <strong>The short version.</strong> You earn Libo Points by training in the Libo app.
-              You can swap them for a reward of a fixed value: {priceList(openToAll)} for every
-              member, or {priceList(premiumOnly)} for Premium and Elite members only. Each value comes as a
-              gift card or as cash (PayPal, Revolut, Wise or bank transfer), while this
-              month&rsquo;s stock lasts. You can also swap them for physical items, shipped or as cash instead: which items you can
-              redeem depends on your plan and how many months in a row you have paid for it. No chance is
+              Members with a paid Premium membership can swap them for a reward of a fixed value: {priceList(REWARDS_CATALOG)}.
+              Each value comes as a gift card or as cash (PayPal, Revolut, Wise or bank transfer), while this
+              month&rsquo;s stock lasts. Every member can swap them for physical items: Free members get the item shipped,
+              paid Premium members can also take cash instead. Which items you can redeem depends on your plan and how
+              many months in a row you have paid for it. No chance is
               involved: this is not a prize draw. Libo Points have no cash value and can&rsquo;t be
               bought, sold or transferred.
             </p>
@@ -188,7 +193,7 @@ export default function RewardsRules() {
             </ul>
             <p><strong>Items</strong> are physical rewards. Who can redeem them is set out in <a href="#items">Physical Items</a> below. You choose: we ship the item free to an address in {ITEM_SHIP_AREA} (you pick the option, such as the colour, where there is one), or you take the cash instead: <strong>80% of the item&rsquo;s listed value</strong>, paid the same way as a cash reward. Outside {ITEM_SHIP_AREA}, items are cash only. Items are limited and may not come back once claimed.</p>
             <p><strong>Each code is subject to its issuer&rsquo;s terms.</strong> The brand that issues a gift code sets how and where it can be used, and for how long. We are not responsible for the issuer&rsquo;s terms or service.</p>
-            <p>A &ldquo;Premium member&rdquo; is a member with an active, paid Premium membership on the day they redeem, or a member who has been given Premium by Libo directly (for example through a company partnership). An &ldquo;Elite member&rdquo; is the same with an active, paid Elite membership; every reward open to Premium members is also open to Elite members. Elite is no longer sold since 26 December 2026: members who hold it keep it until their subscription ends. Free trial periods and free weeks from offer codes do not count. A member on the Training membership, a training-only plan, is treated as a Free member everywhere in these rules. Physical items also need a number of paid months in a row, which a membership given by Libo does not count towards (see <a href="#items">Physical Items</a>).</p>
+            <p><strong>Gift cards, cash and the cash instead of an item need a paid membership.</strong> Since {CASHOUT_PAID_PREMIUM_FROM}, a &ldquo;Premium member&rdquo; in these rules is a member with an active Premium membership that they paid for, on the day they redeem. These do not count: free trial periods, free periods from offer codes, and memberships given by Libo (for example through a company partnership or as a gift). An &ldquo;Elite member&rdquo; is the same with an active, paid Elite membership; every reward open to Premium members is also open to Elite members. Elite is no longer sold since 26 December 2026: members who hold it keep it until their subscription ends. Libo Points earned before {CASHOUT_PAID_PREMIUM_FROM} follow the same rule. A member on the Training membership, a training-only plan, is treated as a Free member everywhere in these rules. Physical items also need a number of paid months in a row, which a membership given by Libo does not count towards (see <a href="#items">Physical Items</a>).</p>
           </section>
 
           <section className="legal-section" id="items">
@@ -196,7 +201,7 @@ export default function RewardsRules() {
             <h2>Physical Items</h2>
             <p>Each item belongs to a plan. Which items you can redeem depends on your plan and on how many months in a row you have paid for it:</p>
             <ul>
-              <li><strong>Free items</strong> are {itemValueLimit('free')}. All members can redeem them{ITEM_TIER_MIN_PAID_MONTHS.free > 0 ? ` after ${paidMonths(ITEM_TIER_MIN_PAID_MONTHS.free)}` : ''}.</li>
+              <li><strong>Free items</strong> are {itemValueLimit('free')}. All members can redeem them{ITEM_TIER_MIN_PAID_MONTHS.free > 0 ? ` after ${paidMonths(ITEM_TIER_MIN_PAID_MONTHS.free)}` : ''}. Free members get the item shipped; the cash instead needs a paid Premium membership.</li>
               <li><strong>Premium items</strong> can be {itemValueLimit('premium')}. Premium and Elite members can redeem them once they have {paidMonths(ITEM_TIER_MIN_PAID_MONTHS.premium)} on Premium or Elite, or more where the catalogue says so.</li>
               <li><strong>A higher plan can redeem a lower plan&rsquo;s items</strong>, on that plan&rsquo;s conditions. For example, a Premium member can redeem a Free item.</li>
               <li><strong>There are no Elite items.</strong> Elite is no longer sold. Members who still hold Elite can redeem every Premium item on the same conditions, and their paid months on Elite count.</li>
@@ -225,6 +230,7 @@ export default function RewardsRules() {
             <h2>Who Can Redeem</h2>
             <ul>
               <li><strong>You need a Libo account.</strong></li>
+              <li><strong>Gift cards, cash and the cash instead of an item need a paid Premium (or Elite) membership</strong> on the day you redeem (see <a href="#catalogue">The Catalogue</a>). Free members can redeem shipped items.</li>
               <li><strong>Cash goes only to an account in your own name</strong> (PayPal, Revolut, Wise or bank). These providers set their own rules for who can hold an account, including a minimum age.</li>
               <li><strong>Your account must be at least {REWARDS_MIN_ACCOUNT_DAYS} days old</strong>, and you must have completed at least <strong>{REWARDS_MIN_WORKOUTS} workouts</strong> in the app.</li>
               <li><strong>One account per person.</strong></li>
@@ -251,7 +257,7 @@ export default function RewardsRules() {
             <ul>
               <li><strong>In the app:</strong> pick a reward, choose a brand (gift card), how you want to be paid (cash), or shipping or cash (item), and confirm. The Libo Points are taken from your balance when you confirm.</li>
               <li><strong>One reward per member per {REWARDS_COOLDOWN_DAYS} days</strong>, and no more than one physical item per {ONE_ITEM_PER_DAYS} days (see <a href="#items">Physical Items</a>).</li>
-              <li><strong>Gift and cash cards are limited per plan:</strong> up to &euro;{CARD_EUR_PER_90_DAYS.free} (Free), &euro;{CARD_EUR_PER_90_DAYS.premium} (Premium) or &euro;{CARD_EUR_PER_90_DAYS.elite} (Elite) of cards per member in any 90 days, counted from the day each card is redeemed. Rejected requests don&rsquo;t count. Physical items are not part of this limit.</li>
+              <li><strong>Gift and cash cards are limited per plan:</strong> up to &euro;{CARD_EUR_PER_90_DAYS.premium} (Premium) or &euro;{CARD_EUR_PER_90_DAYS.elite} (Elite) of cards per member in any 90 days, counted from the day each card is redeemed. Rejected requests don&rsquo;t count. Physical items are not part of this limit.</li>
               <li><strong>Delivery within {REWARDS_DELIVERY_DAYS} days by email.</strong> A person checks every request before it is sent. We email the gift code, or send the cash to the account details you gave us and email you when it&rsquo;s sent. A shipped item is sent within the same time, and we email you the tracking number.</li>
               <li><strong>If we reject a request, your Libo Points are returned.</strong> We tell you the reason. For example, we reject a request if you don&rsquo;t meet the conditions in these rules.</li>
               <li><strong>Check your payment details.</strong> If you give us a wrong email, phone number, tag, IBAN or address, we can&rsquo;t always get the payment or item back.</li>
