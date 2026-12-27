@@ -27,7 +27,16 @@ const FAQ_TS = path.join(REPO_ROOT, 'react-app', 'src', 'data', 'faq.ts');
 const LOCALES_DIR = path.join(REPO_ROOT, 'react-app', 'src', 'i18n', 'locales');
 const OUT = path.join(REPO_ROOT, 'react-app', 'public', 'faq.json');
 
-const LANGS = ['en', 'es', 'pt', 'de', 'fr'];
+// English first, then every other locale file that exists. The app resolves
+// a language it can't find to `en`, so adding a locale just adds a column.
+const LANGS = [
+  'en',
+  ...fs
+    .readdirSync(LOCALES_DIR)
+    .filter((f) => /^[a-z]{2}\.json$/.test(f) && f !== 'en.json')
+    .map((f) => f.slice(0, 2))
+    .sort(),
+];
 
 /** Resolve a dotted i18n key ("relaunchHome.faq.q1") against a locale object. */
 function lookup(obj, dotted) {

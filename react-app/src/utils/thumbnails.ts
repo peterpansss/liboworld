@@ -16,7 +16,15 @@ export function isMediaHidden(cat?: string, equipment?: string): boolean {
 }
 
 export type VoicePreference = 'male' | 'female';
-export type SupportedLang = 'en' | 'de' | 'es' | 'fr' | 'pt';
+/**
+ * Languages the media pipeline renders voiced clip variants for (the app's
+ * list minus Arabic, which the site doesn't offer). A variant that hasn't been
+ * rendered yet 404s and the player falls back to the English clip.
+ */
+export const VOICED_LANGS = [
+  'en', 'de', 'es', 'fr', 'pt', 'zh', 'ru', 'it', 'nl', 'pl', 'tr', 'id', 'ja', 'ko', 'hi',
+] as const;
+export type SupportedLang = (typeof VOICED_LANGS)[number];
 
 const VOICE_SLUG: Record<VoicePreference, 'onyx' | 'nova'> = { male: 'onyx', female: 'nova' };
 

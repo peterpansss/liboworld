@@ -1,0 +1,3284 @@
+{
+  "nav": {
+    "features": "功能",
+    "rewards": "奖励",
+    "workouts": "训练",
+    "goals": "目标",
+    "cta": "抢先体验",
+    "downloadCta": "下载",
+    "home": "首页",
+    "exercises": "动作",
+    "blog": "博客",
+    "careers": "加入我们",
+    "cashChallenges": "现金挑战",
+    "giveaways": "抽奖",
+    "getStarted": "开始",
+    "openMenu": "打开菜单",
+    "closeMenu": "关闭菜单",
+    "skipToMain": "跳到主要内容",
+    "mainNavigation": "主导航",
+    "navigationMenu": "导航菜单",
+    "changeLanguage": "切换语言",
+    "moneyChallenges": "现金挑战",
+    "library": "动作库",
+    "founder": "创始人",
+    "press": "媒体",
+    "joinClub": "加入俱乐部 →",
+    "foundingMember": "创始会员"
+  },
+  "common": {
+    "clearAll": "全部清除",
+    "clearFilters": "清除筛选"
+  },
+  "hero": {
+    "headline1": "训练",
+    "headline2": "不限地点。",
+    "headline3": "不限时间。",
+    "iosOnly": "iPhone 和 Android",
+    "seePlans": "查看方案 →",
+    "scrollIndicator": "向下滑动探索"
+  },
+  "marquee": {
+    "bodyweight": "自重",
+    "gymTraining": "健身房训练",
+    "mobility": "灵活性",
+    "breathing": "呼吸",
+    "morningRoutines": "晨间训练",
+    "programs": "课程",
+    "progressTracking": "进度追踪",
+    "customWorkouts": "自定义训练",
+    "moneyChallenges": "现金挑战",
+    "noEquipment": "无需器械",
+    "homeGym": "居家和健身房",
+    "guidedBreathing": "呼吸引导",
+    "goalPrograms": "目标课程",
+    "eveningRoutines": "晚间训练",
+    "flexibility": "柔韧性",
+    "strengthTraining": "力量训练"
+  },
+  "statement": {
+    "line1": "一个俱乐部。",
+    "line2": "所有形式。",
+    "line3": "所有场地。",
+    "line4": "所有目标。",
+    "description": "Libo 是为真实生活打造的训练俱乐部：在家、健身房、办公室，或任何地方。没有借口，只有结果。"
+  },
+  "features": {
+    "eyebrow": "包含内容",
+    "headline": "你需要的，\n全都有。",
+    "description": "820+ 个动作 · 140 个训练 · 4 个挑战课程。涵盖所有训练形式，从杠铃力量到呼吸和晨间训练。",
+    "exerciseLibrary": "动作库",
+    "exerciseLibraryDesc": "820+ 个动作：432 个健身房动作，396 个居家动作。每个都有器械说明、目标肌群和动作要点。",
+    "workoutLibrary": "训练库",
+    "workoutLibraryDesc": "140 个现成训练：健身房、居家、有氧、拉伸、晨间训练和挑战课程。5 到 60 分钟。",
+    "programs": "课程",
+    "programsDesc": "多周的系统训练计划，帮你取得真实、可衡量的成果。跟着计划练，相信过程。",
+    "progressTracking": "进度追踪",
+    "progressTrackingDesc": "记录每一组、每一次和每个重量。Libo 记住你的历史，清楚展示你进步了多少。",
+    "customBuilder": "训练编辑器",
+    "customBuilderDesc": "用完整动作库搭建你自己的训练。设定顺序、组数和休息时间。保存后随时复用。",
+    "moneyChallenges": "现金挑战",
+    "moneyChallengesDesc": "参加 30 天挑战，完成每日次数，分享到快拍，赢取真实现金。每天 100 次，坚持 30 天？€50 就进你口袋。"
+  },
+  "photoBreak1": {
+    "eyebrow": "820+ 个动作",
+    "headline": "每个动作。\n每块肌肉。\n一个 App。"
+  },
+  "rewards": {
+    "eyebrow": "现金挑战",
+    "headline": "你的每一次\n都换真金白银。",
+    "description": "30 天。每日次数。发布证明。提现。没有积分，没有礼品卡，只有进你口袋的钱。",
+    "chip1": "真实现金奖金",
+    "chip2": "连续打卡 30 天",
+    "chip3": "名额有限",
+    "badge": "30 天挑战",
+    "challengeName": "100 次 x 30 天",
+    "challengeSubtitle": "完成每日次数，录下自己，分享到快拍",
+    "flowStep1": "完成次数",
+    "flowStep2": "录制",
+    "flowStep3": "分享",
+    "flowStep4": "提现",
+    "spots": "名额有限"
+  },
+  "categories": {
+    "eyebrow": "训练形式",
+    "headline": "为每个时刻\n而打造。",
+    "description": "所有形式，所有场地，一天中的任何时间。全都覆盖。",
+    "homeWorkouts": "居家训练",
+    "homeWorkoutsDesc": "自重 · 无需器械",
+    "gymTraining": "健身房训练",
+    "gymTrainingDesc": "器械 · 自由重量 · 完整训练",
+    "mobilityStretch": "灵活性与拉伸",
+    "mobilityStretchDesc": "柔韧性 · 关节健康 · 恢复",
+    "functional": "功能性训练",
+    "functionalDesc": "贴近真实生活的动作模式",
+    "morningRoutines": "晨间训练",
+    "morningRoutinesDesc": "唤醒 · 激活 · 集中注意力",
+    "eveningWindDown": "晚间放松",
+    "eveningWindDownDesc": "放松 · 恢复 · 睡得更好",
+    "breathing": "呼吸",
+    "breathingDesc": "平静 · 专注 · 重置神经系统",
+    "goalPrograms": "目标课程",
+    "goalProgramsDesc": "4 至 12 周的系统蜕变计划"
+  },
+  "goals": {
+    "eyebrow": "为你量身定制",
+    "headline": "一个 App。\n所有\n目标。",
+    "description": "告诉 Libo 你想要什么。我们根据你的目标、体能水平和可用器械制定计划。你的旅程，你做主。",
+    "loseWeight": "减重",
+    "loseWeightDesc": "燃烧热量，保持规律，看到效果",
+    "buildMuscle": "增肌",
+    "buildMuscleDesc": "渐进超负荷，系统训练量",
+    "improveMobility": "提升灵活性",
+    "improveMobilityDesc": "动得更好，感觉更好，预防受伤",
+    "stayActive": "保持活跃",
+    "stayActiveDesc": "养成真正坚持得住的健康习惯",
+    "reduceStress": "减压",
+    "reduceStressDesc": "呼吸、运动、正念练习"
+  },
+  "photoBreak2": {
+    "tagline": "没有借口，只有结果。"
+  },
+  "proof": {
+    "eyebrow": "早期反馈",
+    "headline": "大家都爱\n用 Libo 训练。",
+    "card1Quote": "“我参加了 100 次挑战，真的拿到了钱。每天录像让你没法偷懒，根本作不了弊。这是我有过最好的动力。”",
+    "card1Author": "Marco T.",
+    "card1Meta": "已完成挑战 · 柏林",
+    "card2Quote": "“晨间训练彻底改变了我。上班前练 15 分钟，一整天感觉完全不一样。”",
+    "card2Author": "Sophie K.",
+    "card2Meta": "晨间训练 · 伦敦",
+    "card3Quote": "“8 周课程正是我需要的。看着记录的重量每周往上涨，比什么都更能让我坚持下去。”",
+    "card3Author": "Lucas R.",
+    "card3Meta": "正在跟练课程 · 圣保罗"
+  },
+  "qrCloser": {
+    "eyebrow": "准备好开始了吗？",
+    "headline": "练得更好。",
+    "subline": "永久免费。想要时再用 Premium。",
+    "qrAlt": "链接到 App Store 上 Libo 的二维码",
+    "scanCaption": "扫码下载",
+    "platformNote": "iPhone 和 Android"
+  },
+  "store": {
+    "appStore": "App Store",
+    "googlePlay": "Google Play",
+    "downloadAppStore": "在 App Store 下载",
+    "appStoreShort": "App Store",
+    "downloadGooglePlay": "在 Google Play 获取",
+    "googlePlayShort": "Google Play",
+    "iosFirstNote": "支持 iPhone 和 Android。"
+  },
+  "countdown": {
+    "closed": "已结束",
+    "closedLabel": "已结束",
+    "lessThanMinute": "剩余不到 1 分钟",
+    "lessThanHour": "剩余不到 1 小时",
+    "remaining": "剩余",
+    "founderLabel": "创始价 10 月 13 日结束",
+    "unitDays": "天",
+    "unitHours": "时",
+    "unitMinutes": "分",
+    "unitSeconds": "秒",
+    "foundingClosed": "创始价已结束。Premium 为 €89.99/年"
+  },
+  "community": {
+    "eyebrow": "LIBO 社区",
+    "headline": "加入一个和你一起练的社区。",
+    "body": "真实的人一起训练。记录次数，保持连续打卡，一起瓜分现金挑战。没有卖课的教练，没有健身网红。只有每天都来训练的会员。"
+  },
+  "betaReviews": {
+    "eyebrow": "测试计划",
+    "headline": "早期评价。",
+    "subhead": "来自首批测试用户的真实反馈。"
+  },
+  "waitlist": {
+    "upsellHeading": "免排队",
+    "upsellBody": "创始会员无需排队，首年锁定 5 折：€39.50，原价 €79.99。仅限上线前。",
+    "upsellCta": "锁定 5 折 →",
+    "buttonLabel": "加入候补名单",
+    "modalHeading": "加入候补名单",
+    "modalSubhead": "Libo 上线时抢先体验。准备好后我们会发邮件通知你。",
+    "emailPlaceholder": "你的邮箱",
+    "submitLabel": "抢先体验",
+    "disclosure": "我们不会发垃圾邮件。可随时退订。",
+    "successHeading": "你已加入。",
+    "successBody": "Libo 上线时我们会发邮件通知你。关注 @libo 抢先看。",
+    "duplicateMessage": "你已经在候补名单上了！",
+    "errorMessage": "出了点问题，请重试。",
+    "heroIosFirstLabel": "iOS 优先。永久免费版。",
+    "qrCloserEyebrow": "抢先体验",
+    "qrCloserHeading": "抢先一步。",
+    "qrCloserDisclosure": "App 上线时我们会发邮件通知你。不发垃圾邮件。"
+  },
+  "challengeWaitlist": {
+    "buttonLabel": "上线时通知我",
+    "modalHeading": "获取上线通知",
+    "modalSubhead": "名额有限。有人完成或退出时，名额就会空出来。所有等待的人会同时收到通知，先到先得。进入后你的 30 天立即开始，不用等下一轮。",
+    "emailPlaceholder": "你的邮箱",
+    "submitLabel": "上线时通知我",
+    "disclosure": "我们不会发垃圾邮件。可随时退订。",
+    "successHeading": "你已在名单上。",
+    "successBody": "你已在名单上。Libo 一上线我们就发邮件通知你。",
+    "duplicateMessage": "你已经在名单上了！",
+    "errorMessage": "出了点问题，请重试。",
+    "cardDisclosure": "发放现金的 30 天坚持挑战。iOS 优先。",
+    "bodyParagraph": "名额有限。有人完成或退出时，名额就会空出来。所有等待的人会同时收到通知，先到先得。",
+    "heroDiscoveryLink": "现金奖金？看看怎么玩 →"
+  },
+  "blogPreview": {
+    "eyebrow": "来自博客",
+    "headline": "指南与见解。",
+    "seeAll": "查看全部文章 →",
+    "minRead": "分钟阅读"
+  },
+  "mobileMenu": {
+    "exerciseLibrary": "动作库",
+    "workouts": "训练",
+    "blog": "博客",
+    "getEarlyAccess": "抢先体验"
+  },
+  "photoBreak2Full": {
+    "line1": "没有借口。",
+    "line2": "只有结果。"
+  },
+  "footer": {
+    "copyright": "© 2026 Libo World",
+    "privacy": "隐私政策",
+    "rules": "现金挑战规则",
+    "giveawayRules": "抽奖规则",
+    "rewardsRules": "奖励规则",
+    "deleteAccount": "删除账号",
+    "terms": "条款",
+    "contact": "联系",
+    "instagram": "Instagram",
+    "tiktok": "TikTok",
+    "siteFooterLabel": "网站页脚",
+    "footerNavigation": "页脚导航",
+    "productTitle": "产品",
+    "pricing": "价格",
+    "companyTitle": "公司",
+    "resourcesTitle": "资源",
+    "workoutsTitle": "训练",
+    "features": "功能",
+    "rewardsLink": "奖励",
+    "workoutsLink": "训练",
+    "cashChallenges": "现金挑战",
+    "getStarted": "开始",
+    "about": "关于",
+    "contactUs": "联系我们",
+    "blogLink": "博客",
+    "exerciseLibrary": "动作库",
+    "gymWorkouts": "健身房训练",
+    "homeWorkouts": "居家训练",
+    "stretching": "拉伸",
+    "cardio": "有氧",
+    "challenges": "挑战",
+    "allRightsReserved": "保留所有权利。",
+    "termsAndConditions": "条款与条件",
+    "founder": "创始人",
+    "moneyChallenges": "现金挑战",
+    "pressKit": "媒体资料包",
+    "copyrightTrainingClub": "© 2026 Libo World · 训练俱乐部",
+    "careers": "加入我们",
+    "affiliate": "联盟计划",
+    "cashChallengesLink": "现金挑战",
+    "creatorProgram": "创作者计划",
+    "press": "媒体",
+    "bestWorkoutsTitle": "精选训练",
+    "bestUpperBody": "上肢",
+    "bestLowerBody": "下肢",
+    "bestBodyweight": "自重",
+    "bestDumbbell": "哑铃",
+    "best30Minute": "30 分钟",
+    "bestHome": "居家训练",
+    "copyrightShort": "© 2026 Libo World",
+    "tagline": "坚持 30 天就给你发钱的训练俱乐部。",
+    "popularLabel": "热门：",
+    "cookieSettings": "Cookie 设置",
+    "discordTitle": "在 Discord 上和团队聊聊",
+    "discordSub": "有问必答，关注产品进展，和其他正在挑战 30 天的人一起练。",
+    "discordCta": "加入",
+    "whatsappTitle": "加入 Libo WhatsApp 频道",
+    "whatsappSub": "新的现金挑战、抽奖和上新，第一时间知道。",
+    "whatsappCta": "加入"
+  },
+  "onboarding": {
+    "topBar": {
+      "goBack": "返回",
+      "menu": "菜单",
+      "closeMenu": "关闭菜单"
+    },
+    "menu": {
+      "home": "首页",
+      "features": "功能",
+      "rewards": "奖励",
+      "workouts": "训练",
+      "goals": "目标",
+      "getEarlyAccess": "抢先体验"
+    },
+    "sections": {
+      "myProfile": "我的资料",
+      "activity": "活动",
+      "lifestyle": "生活方式",
+      "yourPlan": "你的计划"
+    },
+    "buttons": {
+      "continue": "继续",
+      "nextStep": "下一步",
+      "getPlan": "获取我的计划",
+      "sending": "发送中...",
+      "sent": "✓ 请查收邮箱"
+    },
+    "goalHeadings": {
+      "loseWeight": "快速减重！",
+      "buildMuscle": "快速增肌！",
+      "improveMobility": "每天动得更好！",
+      "stayActive": "保持活跃和强壮！",
+      "reduceStress": "更平静，更强大！"
+    },
+    "goalBody": {
+      "loseWeight": "Libo 将帮你<strong>通过自重训练燃脂、变得更精瘦</strong>。我们会<strong>根据你的身体和目标定制计划</strong>，确保你持续进步。",
+      "buildMuscle": "Libo 将帮你<strong>通过自重训练增长精实肌肉</strong>。我们会<strong>根据你的身体和目标定制计划</strong>，确保你持续进步。",
+      "improveMobility": "Libo 将帮你<strong>提升柔韧性和动作质量</strong>。我们会<strong>根据你的身体和目标定制计划</strong>，确保你持续进步。",
+      "stayActive": "Libo 将帮你<strong>保持积极健康的生活方式</strong>。我们会<strong>根据你的身体和目标定制计划</strong>，确保你持续进步。",
+      "reduceStress": "Libo 将帮你<strong>放松、恢复，状态最佳</strong>。我们会<strong>根据你的身体和目标定制计划</strong>，确保你持续进步。"
+    },
+    "goalLabels": {
+      "loseWeight": "减重",
+      "buildMuscle": "增肌",
+      "improveMobility": "提升灵活性",
+      "stayActive": "保持活跃",
+      "reduceStress": "减压"
+    },
+    "step1": {
+      "heading": "你的主要目标是什么？",
+      "options": {
+        "loseWeight": "减重",
+        "buildMuscle": "增肌",
+        "improveMobility": "提升灵活性",
+        "stayActive": "保持活跃",
+        "reduceStress": "减压"
+      }
+    },
+    "step3": {
+      "heading": "你还希望实现什么？",
+      "options": {
+        "loseFat": "减掉顽固脂肪",
+        "increaseStamina": "提升体能和耐力",
+        "improvePosture": "改善体态和柔韧性",
+        "buildConfidence": "建立自信",
+        "none": "以上都不是"
+      }
+    },
+    "step4": {
+      "heading": "你的体能水平如何？",
+      "options": {
+        "beginnerTitle": "初级",
+        "beginnerDesc": "刚刚起步",
+        "intermediateTitle": "中级",
+        "intermediateDesc": "偶尔锻炼",
+        "advancedTitle": "高级",
+        "advancedDesc": "规律训练"
+      }
+    },
+    "step5": {
+      "heading": "你人生中状态最好是多久以前？",
+      "options": {
+        "lessThanYear": "不到一年前",
+        "oneToTwoYears": "1 到 2 年前",
+        "moreThanThreeYears": "3 年多以前",
+        "never": "从来没有"
+      }
+    },
+    "step6": {
+      "heading": "你能连续做多少个俯卧撑？",
+      "options": {
+        "none": "我做不了俯卧撑",
+        "oneToTen": "1-10 个",
+        "elevenToTwenty": "11-20 个",
+        "twentyPlus": "20 个以上"
+      }
+    },
+    "step7": {
+      "heading": "你的柔韧性怎么样？",
+      "options": {
+        "very": "非常好",
+        "pretty": "还不错",
+        "notGood": "不太好",
+        "notSure": "我不确定"
+      }
+    },
+    "step8": {
+      "heading": "过去 3 个月你锻炼了多少次？",
+      "options": {
+        "daily": "几乎每天",
+        "weekly": "每周几次",
+        "monthly": "每月几次",
+        "none": "我不锻炼"
+      }
+    },
+    "step9": {
+      "heading": "和 Libo 一起取得更好的成果",
+      "body": "我们的训练简单、有趣，再忙也能安排进去。我们会考虑你的体能水平，帮你<strong>更快达成目标</strong>。"
+    },
+    "step10": {
+      "heading": "你的目标部位是哪里？",
+      "options": {
+        "chest": "胸部",
+        "arms": "手臂",
+        "core": "核心",
+        "legs": "腿部",
+        "back": "背部",
+        "fullBody": "全身"
+      }
+    },
+    "step11": {
+      "heading": "你希望每周训练几次？",
+      "options": {
+        "oneToTwo": "1-2 次",
+        "threeToFour": "3-4 次",
+        "fivePlus": "5 次以上"
+      }
+    },
+    "step12": {
+      "heading": "你希望每次训练多长时间？",
+      "options": {
+        "tenToFifteen": "10-15 分钟",
+        "fifteenToTwenty": "15-20 分钟",
+        "twentyToThirty": "20-30 分钟",
+        "thirtyPlus": "30 分钟以上",
+        "unsure": "我不知道"
+      }
+    },
+    "step13": {
+      "heading": "你的工作时间是怎样的？",
+      "options": {
+        "nineToFive": "朝九晚五",
+        "night": "夜班",
+        "flexible": "时间灵活",
+        "retired": "已退休 / 没有工作"
+      }
+    },
+    "step14": {
+      "heading": "你白天的精力如何？",
+      "options": {
+        "low": "偏低且不稳定",
+        "steady": "保持稳定",
+        "fluctuate": "一天中起伏不定",
+        "high": "全天充沛"
+      }
+    },
+    "step15": {
+      "heading": "你通常睡多久？",
+      "options": {
+        "lessThanFive": "不到 5 小时",
+        "fiveToSix": "5-6 小时",
+        "sevenToEight": "7-8 小时",
+        "moreThanEight": "超过 8 小时"
+      }
+    },
+    "step16": {
+      "heading": "Libo 会让你更有活力",
+      "body": "我们的训练能帮你提升体能和耐力。你会有<strong>更多精力和力量</strong>应对日常生活。"
+    },
+    "step17": {
+      "heading": "你能使用哪些器械？",
+      "options": {
+        "none": "没有（仅自重）",
+        "dumbbells": "哑铃",
+        "resistanceBands": "弹力带",
+        "pullUpBar": "引体向上杆",
+        "fullGym": "完整健身房",
+        "kettlebell": "壶铃"
+      }
+    },
+    "step18": {
+      "heading": "以前是什么阻碍了你达成目标？",
+      "options": {
+        "motivation": "缺乏动力",
+        "noPlan": "没有清晰的计划",
+        "time": "没有时间",
+        "injuries": "受伤或疼痛",
+        "none": "以上都不是"
+      }
+    },
+    "loading": {
+      "preparing": "正在准备你的计划...",
+      "ready": "你的专属 Libo 训练计划已准备好！",
+      "social": "10,000+ 人选择 Libo 来帮助自己{{goal}}",
+      "testimonialQuote": "“Libo 彻底改变了我的日常。训练快速有效，现在我真的很期待每次训练。”",
+      "testimonialAuthor": "Marco T.，认证用户"
+    },
+    "email": {
+      "headingPrefix": "获取你专属的",
+      "trainingPlan": "训练计划",
+      "headingMiddle": "，助你",
+      "headingSuffix": "！",
+      "placeholder": "输入你的邮箱地址",
+      "successMessage": "你的计划正在路上。Libo 在 App Store 免费下载。现在就下载，今天开始。",
+      "duplicateMessage": "你已经在名单上了，请查收邮箱。Libo 在 App Store 免费下载。",
+      "errorMessage": "出了点问题，请重试。",
+      "connectionError": "连接错误，请重试。"
+    }
+  },
+  "exerciseLibrary": {
+    "title": "动作库",
+    "breadcrumbLabel": "面包屑导航",
+    "breadcrumbHome": "首页",
+    "breadcrumbResources": "资源",
+    "exercisesWord": "动作",
+    "exerciseCount": "{{count}}个动作",
+    "heroSubtitle": "按肌群、器械筛选，或按名称搜索。",
+    "searchPlaceholder": "搜索动作...",
+    "searchAriaLabel": "搜索动作",
+    "muscleGroupLabel": "肌群",
+    "equipmentLabel": "器械",
+    "showingPrefix": "显示",
+    "showingOf": "个，共",
+    "showingSuffix": "个动作",
+    "loading": "正在加载动作...",
+    "emptyState": {
+      "title": "没有符合这个组合的动作",
+      "description": "试试调整搜索或清除筛选",
+      "descriptionCombo": "没有针对{{muscle}}的{{equipment}}动作。换一种器械或肌群试试。"
+    },
+    "previousPage": "上一页",
+    "nextPage": "下一页",
+    "exploreByMuscleGroup": "按肌群浏览",
+    "filtersToggle": "筛选",
+    "settingLabel": "场地",
+    "typeLabel": "类型",
+    "setting": {
+      "all": "全部",
+      "gym": "健身房",
+      "home": "居家"
+    },
+    "type": {
+      "all": "全部",
+      "strength": "力量",
+      "cardio": "有氧",
+      "hiit": "HIIT",
+      "power": "爆发力",
+      "mobility": "灵活性",
+      "stretching": "拉伸",
+      "core": "核心",
+      "pelvicFloor": "盆底肌",
+      "warmUp": "热身"
+    },
+    "showingResults": "显示第{{from}}–{{to}}个，共{{total}}个动作",
+    "showingResultsFiltered": "显示第{{from}}–{{to}}个，共{{total}}个{{context}}",
+    "filterContext": {
+      "muscle": "{{muscle}}动作",
+      "equipment": "{{equipment}}动作",
+      "muscleAndEquipment": "{{muscle}}{{equipment}}动作"
+    },
+    "muscles": {
+      "all": "全部",
+      "chest": "胸部",
+      "back": "背部",
+      "shoulders": "肩部",
+      "biceps": "肱二头肌",
+      "triceps": "肱三头肌",
+      "core": "核心",
+      "legs": "腿部",
+      "glutes": "臀部",
+      "cardio": "有氧",
+      "fullBody": "全身",
+      "forearms": "前臂",
+      "traps": "斜方肌",
+      "quads": "股四头肌",
+      "hamstrings": "腘绳肌",
+      "calves": "小腿",
+      "frontDelts": "三角肌前束",
+      "sideDelts": "三角肌中束",
+      "rearDelts": "三角肌后束",
+      "lats": "背阔肌",
+      "rhomboids": "菱形肌",
+      "abs": "腹肌",
+      "obliques": "腹斜肌",
+      "lowerBack": "下背部",
+      "hipFlexors": "髋屈肌"
+    },
+    "equipment": {
+      "all": "全部",
+      "bodyweight": "自重",
+      "barbell": "杠铃",
+      "dumbbell": "哑铃",
+      "cable": "绳索",
+      "machine": "器械",
+      "kettlebell": "壶铃",
+      "resistanceBands": "弹力带",
+      "bar": "横杆",
+      "swissBall": "瑞士球"
+    }
+  },
+  "exerciseDetail": {
+    "loading": "加载中...",
+    "howToPerformTitle": "动作要领",
+    "notFoundTitle": "未找到动作",
+    "notFoundDescription": "你要找的动作不存在或已被删除。",
+    "browseAll": "浏览全部动作",
+    "breadcrumbLabel": "面包屑导航",
+    "breadcrumbHome": "首页",
+    "breadcrumbExercises": "动作",
+    "muscleGroup": "肌群",
+    "equipment": "器械",
+    "difficulty": "难度",
+    "howToPerform": "动作要领",
+    "quickFacts": "速览",
+    "machineRequired": "需要器械",
+    "yes": "是",
+    "no": "否",
+    "category": "类别",
+    "variation": "变式",
+    "ctaTitle": "在 Libo App 中记录这个动作",
+    "ctaDescription": "记录组数、次数和重量。随时查看你的进步。",
+    "ctaButton": "加入候补名单",
+    "relatedTitle": "相关{{muscle}}动作",
+    "instructions": "步骤",
+    "tips": "提示",
+    "breathing": "呼吸",
+    "commonMistakes": "常见错误",
+    "alternativeExercisesTitle": "可替代{{name}}的动作",
+    "voiceMaleHint": "男声（点击切换女声）",
+    "voiceFemaleHint": "女声（点击切换男声）",
+    "anatomy": {
+      "targetMuscle": "目标肌肉",
+      "front": "正面",
+      "back": "背面",
+      "primary": "主要",
+      "secondary": "次要"
+    },
+    "heuristics": {
+      "instructions": {
+        "press": [
+          "收紧核心，整个动作保持可控的节奏。",
+          "有控制地放下重量，再爆发式推起。",
+          "顶端完全伸展，但不要锁死关节。"
+        ],
+        "pull": [
+          "先收紧肩胛骨，带动动作开始。",
+          "有控制地拉向身体，在顶峰收缩时用力挤压。",
+          "有控制地放下，直到完全伸展。"
+        ],
+        "squat": [
+          "整个动作保持挺胸，核心收紧。",
+          "有控制地下蹲，膝盖与脚尖方向一致。",
+          "脚跟发力，回到起始位置。"
+        ],
+        "curl": [
+          "整个动作中手肘贴紧身体两侧。",
+          "有控制地弯举，在顶端用力挤压。",
+          "慢慢有控制地放下，避免借力摆动。"
+        ],
+        "stretch": [
+          "慢慢进入拉伸，在轻微紧绷处保持。",
+          "深呼吸，放松进入姿势。不要强行拉伸。",
+          "保持规定的时间，然后轻轻放松。"
+        ],
+        "hold": [
+          "收紧核心，从头到脚跟保持一条直线。",
+          "平稳呼吸，不要憋气。",
+          "保持规定的时间，全程维持动作标准。"
+        ],
+        "hinge": [
+          "以髋部为轴屈髋，全程保持脊柱中立。",
+          "脚跟发力，在顶端夹紧臀部。",
+          "有控制地放下，保持目标肌肉的张力。"
+        ],
+        "default": [
+          "以可控的节奏完成动作。",
+          "专注于目标部位的肌肉感受。",
+          "先用标准动作完成所有次数，再增加重量。"
+        ]
+      },
+      "tips": {
+        "barbell": "先用较轻的重量练好动作，再加重。",
+        "advanced": "这是一个高级动作。请确保你能先完成基础版本。",
+        "unilateral": "先从较弱的一侧开始，确保两侧均衡发展。",
+        "sided": "两侧完成相同次数，均衡发展。",
+        "stretch": "拉伸时不要弹震。稳定保持，配合呼吸。"
+      },
+      "mistakes": {
+        "squat": [
+          "膝盖内扣：保持膝盖与脚尖方向一致。",
+          "底部下背部弯曲：保持挺胸，核心收紧。"
+        ],
+        "press": [
+          "手肘外展到 90°：保持在舒适的 45–60° 角。",
+          "让重量在胸口反弹：控制下放过程。"
+        ],
+        "pull": [
+          "借惯性甩动重量：保持躯干稳定。",
+          "没有完全收缩就停：完整拉到底。"
+        ],
+        "hinge": [
+          "下背部弯曲：全程保持脊柱中立。",
+          "顶端过度后仰：以夹紧臀部结束，而不是后仰。"
+        ],
+        "curl": [
+          "用背部甩动重量：固定手肘，孤立肱二头肌。",
+          "动作做不完整：底部完全伸展，做满幅度。"
+        ],
+        "hold": [
+          "髋部下沉：从头到脚跟保持一条直线。",
+          "憋气：全程平稳呼吸。"
+        ],
+        "stretch": [
+          "弹震式拉伸：稳定保持，绝不弹震。",
+          "强行加大幅度：放松到轻微紧绷即可，不要疼痛。"
+        ]
+      }
+    },
+    "difficultyLevels": {
+      "beginner": "初级",
+      "intermediate": "中级",
+      "advanced": "高级"
+    }
+  },
+  "blog": {
+    "title": "文章",
+    "subtitle": "训练指南、技巧和见解，助你提升健身水平。",
+    "breadcrumbAria": "面包屑导航",
+    "breadcrumbHome": "首页",
+    "breadcrumbBlog": "文章",
+    "filterAria": "按类别筛选",
+    "categories": {
+      "all": "全部",
+      "training": "训练",
+      "nutrition": "营养",
+      "lifestyle": "生活方式",
+      "guides": "指南"
+    },
+    "empty": "这个类别暂时还没有文章。",
+    "minRead": "{{count}}分钟阅读"
+  },
+  "blogPost": {
+    "breadcrumbAria": "面包屑导航",
+    "breadcrumbHome": "首页",
+    "breadcrumbBlog": "文章",
+    "notFoundTitle": "未找到文章",
+    "notFoundBody": "你要找的文章不存在。",
+    "backToBlog": "返回文章",
+    "minRead": "{{count}}分钟阅读",
+    "writtenBy": "作者：{{author}}",
+    "relatedTitle": "相关内容",
+    "relatedExerciseLabel": "动作",
+    "relatedProgramLabel": "课程",
+    "ctaTitle": "和 Libo 一起开始训练",
+    "ctaBody": "820+ 个动作。140 个跟练课程。系统课程。全部免费开始。",
+    "ctaButton": "开始",
+    "navAria": "文章导航",
+    "previous": "上一篇",
+    "next": "下一篇"
+  },
+  "programLibrary": {
+    "documentTitle": "训练",
+    "breadcrumbAria": "面包屑导航",
+    "breadcrumb": {
+      "home": "首页",
+      "resources": "资源",
+      "workouts": "训练"
+    },
+    "title": "训练",
+    "subtitle": "{{count}}个跟练课程。先预览部分内容，再到 App 中解锁完整训练库。",
+    "subtitleAll": "{{count}}个跟练课程。按目标、按时长挑选，或随便逛逛。",
+    "searchPlaceholder": "搜索训练...",
+    "searchAria": "搜索训练",
+    "viewAll": "查看全部",
+    "filters": {
+      "category": "类别",
+      "goal": "目标",
+      "duration": "时长"
+    },
+    "goals": {
+      "all": "全部",
+      "strength": "力量",
+      "cardio": "有氧",
+      "mobility": "灵活性",
+      "recovery": "恢复",
+      "morning": "晨间",
+      "evening": "晚间"
+    },
+    "durations": {
+      "any": "不限",
+      "short": "≤15 分钟",
+      "medium": "15–30 分钟",
+      "long": "30–45 分钟",
+      "xlong": "45 分钟以上"
+    },
+    "categories": {
+      "all": "全部",
+      "gym": "健身房",
+      "home": "居家",
+      "cardio": "有氧",
+      "stretching": "拉伸",
+      "morningRoutine": "晨间训练"
+    },
+    "resultsCountPrefix": "显示",
+    "resultsCountOf": "个，共",
+    "resultsCountSuffix": "个训练",
+    "loading": "正在加载训练...",
+    "empty": {
+      "title": "没有符合这些筛选条件的训练。",
+      "subtitle": "试试调整搜索或清除筛选",
+      "tryRemove": "试试去掉一个筛选 →"
+    },
+    "previewFallback": "预览中没有完全匹配的结果。完整训练库请到 App 中查看。",
+    "card": {
+      "minutes": "{{count}}分钟"
+    },
+    "difficulty": {
+      "beginner": "初级",
+      "intermediate": "中级",
+      "advanced": "高级"
+    },
+    "moreCta": {
+      "text": "App 中还有 +{{count}}个训练",
+      "button": "下载 App"
+    },
+    "loadError": "无法加载训练。请检查网络连接后重试。",
+    "retry": "重试"
+  },
+  "programDetail": {
+    "loading": "正在加载训练...",
+    "breadcrumbAria": "面包屑导航",
+    "breadcrumb": {
+      "home": "首页",
+      "workouts": "训练"
+    },
+    "notFound": {
+      "title": "未找到训练",
+      "description": "这个训练不存在或可能已被删除。",
+      "backLink": "← 返回全部训练"
+    },
+    "meta": {
+      "minutes": "{{count}}分钟",
+      "exercisesCount": "{{count}}个动作"
+    },
+    "phases": {
+      "warmup": "热身",
+      "main": "主训练",
+      "cooldown": "放松"
+    },
+    "difficulty": {
+      "beginner": "初级",
+      "intermediate": "中级",
+      "advanced": "高级"
+    },
+    "cta": {
+      "title": "在 Libo App 中试试这个训练",
+      "description": "跟着计时器、休息提示和动作示范一起练。记录进度，养成坚持的习惯。",
+      "button": "下载 App"
+    },
+    "related": {
+      "title": "更多{{category}}训练",
+      "cardMeta": "{{duration}}分钟 · {{difficulty}} · {{count}}个动作"
+    }
+  },
+  "earlyAccess": {
+    "announceText": "创始会员：10 月 13 日前享 5 折",
+    "announceTextShort": "创始会员：10 月 13 日前 5 折 →",
+    "announceDismiss": "关闭",
+    "eyebrow": "创始会员",
+    "headline": "上线前锁定 Libo",
+    "description": "你很早就发现了我们。成为创始会员，首个完整年度的 Premium（所有训练、所有功能）半价。你的 12 个月从上线当天开始计算，等待期间一天都不浪费。",
+    "bullet1": "12 个月 Premium：完整 App，没有限制",
+    "bullet2": "你的一年从上线当天开始，而不是今天",
+    "bullet3": "锁定创始价：€39.50，原价 €79.99",
+    "reassurance": "上线前改变主意？我们全额退款，不问原因。",
+    "badge": "5 折 · 首年",
+    "priceNote": "一次性付款 · 12 个月 Premium",
+    "cta": "成为创始会员",
+    "deadline": "创始优惠在上线当天结束",
+    "tierName": "创始会员",
+    "tierSummary": "12 个月 Premium",
+    "alreadyPurchased": "你已经是创始会员了。请在邮箱中查收登录链接。",
+    "offerEnded": "创始优惠已结束。App 现已上线。",
+    "genericError": "出了点问题，请重试。",
+    "modal": {
+      "step1Label": "信息",
+      "step1Subtitle": "如何联系你",
+      "step2Label": "付款",
+      "step2Subtitle": "安全结账",
+      "mandatoryNote": "* 表示必填项",
+      "fullNameLabel": "姓名 *",
+      "fullNamePlaceholder": "你的姓名",
+      "emailLabel": "邮箱 *",
+      "emailPlaceholder": "you@email.com",
+      "phoneLabel": "手机号 *",
+      "phonePlaceholder": "你的手机号",
+      "cardLabel": "银行卡信息 *",
+      "cardPlaceholder": "卡号",
+      "continueCta": "继续付款",
+      "submitCta": "支付 €39.50，锁定我的一年",
+      "secureCheckout": "100% 安全可靠的结账",
+      "orderItem": "{tier} | {summary}",
+      "orderSummaryItem": "创始会员：12 个月 Premium",
+      "orderTotal": "订单总额",
+      "backLabel": "返回",
+      "successTitle": "你已成为创始会员",
+      "successBody": "你的 12 个月 Premium 已按创始价锁定，从上线当天开始。请在邮件中查收登录链接。你的账号已解锁 Premium。",
+      "duplicateTitle": "你已经加入了",
+      "duplicateBody": "这个邮箱已经是创始会员。请在邮箱中查收登录链接。",
+      "errorMsg": "出了点问题，请重试。"
+    }
+  },
+  "relaunchHome": {
+    "seo": {
+      "title": "Libo：你的每一次都换真金白银。",
+      "descriptionV2": "Libo 是为坚持而打造的训练俱乐部。每天的训练直接安排给你，连续打卡永不清零，现金挑战连续 30 天完成可得 €5、€15 或 €50。",
+      "titleV2": "Libo：连续完成 30 天。我们付你最高 €50。"
+    },
+    "hero": {
+      "badgeFree": "免费版",
+      "h1Line1": "你的每一次",
+      "h1Accent": "都换真金白银。",
+      "sub": "820+ 个动作。智能生成计划。30 天现金挑战。唯一一个为你坚持训练付钱的俱乐部。",
+      "ctaPrimary": "成为创始会员 →",
+      "ctaSecondary": "看看怎么玩 ↓",
+      "captureConfirm": "你已加入。上线时我们发邮件通知你。",
+      "emailPlaceholder": "你的邮箱",
+      "captureButton": "抢先体验",
+      "captureNote": "不发垃圾邮件。上线时只发一封，仅此而已。",
+      "imgAltLeft": "Libo 发现页",
+      "imgAltCenter": "Libo 首页，显示连续打卡和今日训练",
+      "imgAltRight": "Libo 奖励页，显示 436 积分",
+      "pillLive": "现已上线",
+      "pillPlatforms": "iOS · Android",
+      "pillTier": "免费版",
+      "h1a": "连续完成",
+      "h1b": "30 天。",
+      "h1c": "我们付你",
+      "h1d": "最高 €50。",
+      "body": "选一个挑战。连续 30 天完成每日次数，在 App 内录像并验证。完成后，我们付你 €5、€15 或 €50 真实现金，由 Libo 出资。不抽奖，不靠运气。漏了一天，有保护卡帮你。免费参加。",
+      "altLeft": "Libo 奖励页：积分、连续打卡和可参加的现金挑战",
+      "altCenter": "Libo 首页：当前计划、问问教练和今日训练",
+      "altRight": "Libo 训练播放器：动作示范、组数、重量和次数"
+    },
+    "heroStory": {
+      "film": "录下你的动作",
+      "days": "30 天",
+      "paid": "拿到报酬",
+      "note": "€5 挑战免费参加。€15 和 €50 需要 Premium。",
+      "rules": "规则",
+      "alt": "手机在 Libo App 中录制俯卧撑，30 天日历一天天填满，金币飞出"
+    },
+    "proof": {
+      "exercisesValue": "820+",
+      "exercisesLabel": "动作",
+      "workoutsValue": "140",
+      "workoutsLabel": "训练",
+      "payoutValue": "€50",
+      "payoutLabel": "最高挑战奖金",
+      "spotsLabel": "同期名额"
+    },
+    "mechanism": {
+      "eyebrow": "Libo 有何不同",
+      "h2Line1": "大多数 App 承诺给你动力。",
+      "h2Accent": "Libo 直接付钱。",
+      "body": "参加 30 天挑战，完成每日次数，发布证明，提取真金白银。没有积分，没有礼品卡，只有进你口袋的钱。名额有限，保证公平。",
+      "quote": "你没有损失 €15。你用 €0 换来了一副好身材。",
+      "quoteAuthor": "Noah F.",
+      "quoteSource": "《30 天，一个习惯，真金白银》",
+      "steps": [
+        {
+          "num": "01",
+          "name": "完成次数",
+          "desc": "完成每日目标次数：根据挑战档位，30 到 100 次。"
+        },
+        {
+          "num": "02",
+          "name": "录制",
+          "desc": "录下自己完成这一组。镜头让每个人都诚实。"
+        },
+        {
+          "num": "03",
+          "name": "分享",
+          "desc": "把证明发到你的快拍。你的连续打卡是公开的，这正是关键。"
+        },
+        {
+          "num": "04",
+          "name": "提现",
+          "desc": "完成 30 天 = 真金白银进你口袋。每个挑战 €5 到 €50。"
+        }
+      ]
+    },
+    "founderStrip": {
+      "quote": "我后退过的次数数都数不清。唯一的规则是，回来时要进两步。Libo 正是为此付你钱。",
+      "name": "Noah F.，创始人",
+      "link": "阅读完整故事 →",
+      "imgAlt": "Libo 创始人 Noah F."
+    },
+    "library": {
+      "h2Line1": "你需要的，",
+      "h2Line2": "全都有。",
+      "desc": "820+ 个动作：432 个健身房动作，396 个居家动作。140 个训练。智能生成计划。从杠铃力量到晨间训练，所有形式都有。",
+      "features": [
+        {
+          "num": "01",
+          "name": "现金挑战",
+          "desc": "发放真实现金的 30 天挑战。每天 100 次，坚持 30 天？€50 就进你口袋。"
+        },
+        {
+          "num": "02",
+          "name": "动作库",
+          "desc": "820+ 个动作：432 个健身房动作，396 个居家动作。每个都有器械说明和动作要点。"
+        },
+        {
+          "num": "03",
+          "name": "训练库",
+          "desc": "140 个现成训练：健身房、居家、有氧、拉伸、晨间训练。5 到 60 分钟。"
+        },
+        {
+          "num": "04",
+          "name": "训练生成器",
+          "desc": "告诉 Libo 你的时间和器械。它会围绕你的目标和水平生成一套真正的训练。"
+        },
+        {
+          "num": "05",
+          "name": "进度追踪",
+          "desc": "记录每一组、每一次和每个重量。Libo 记住你的历史，展示你进步了多少。"
+        },
+        {
+          "num": "06",
+          "name": "训练编辑器",
+          "desc": "用完整动作库搭建你自己的训练。设定顺序、组数和休息。保存后随时复用。"
+        }
+      ],
+      "c1Name": "动作库",
+      "c1Desc": "820+ 个动作：432 个健身房动作，396 个居家动作。每个都有器械说明和动作要点。",
+      "c1DescMobile": "820+ 个动作，附器械说明和动作要点。",
+      "c2Name": "训练库",
+      "c2Desc": "140 个现成训练：健身房、居家、有氧、拉伸、晨间训练。5 到 60 分钟。",
+      "c2DescMobile": "140 个现成训练，5 到 60 分钟。",
+      "c3Name": "训练生成器",
+      "c3Desc": "告诉 Libo 你的时间和器械。它会围绕你的目标和水平生成一套真正的训练。",
+      "c3DescMobile": "告诉 Libo 你的时间和器械，它就帮你生成训练。",
+      "c4Name": "进度追踪",
+      "c4Desc": "记录每一组、每一次和每个重量。历史记录、个人纪录和连续打卡，图表一目了然。",
+      "c4DescMobile": "记录每一组、每一次和每个重量。个人纪录和连续打卡。",
+      "c5Name": "训练编辑器",
+      "c5Desc": "用完整动作库搭建你自己的训练。设定顺序、组数和休息。保存后随时复用。",
+      "c5DescMobile": "用完整动作库搭建你自己的训练。",
+      "c6Name": "现金挑战",
+      "c6Desc": "30 天每日次数，用真金白银证明你的坚持。详情见挑战页面。",
+      "c6DescMobile": "30 天每日次数，用真金白银作证明。",
+      "h2a": "在 Libo World",
+      "h2b": "你能得到的一切。",
+      "descMobile": "820+ 个动作：432 个健身房动作，396 个居家动作。140 个训练。智能生成计划。",
+      "phoneAlt": "Libo App 中的{{feature}}",
+      "dotsLabel": "App 功能"
+    },
+    "community": {
+      "eyebrow": "Libo 社区",
+      "h2Line1": "一个和你",
+      "h2Line2": "一起练的俱乐部。",
+      "desc": "真实的人，真实的面孔。记录次数，保持连续打卡，一起瓜分现金挑战。没有卖课的教练或网红。只有每天都来训练的会员。",
+      "members": [
+        {
+          "photo": "beta-tao.png",
+          "name": "Thao",
+          "meta": "@redtao_ · 25 岁，瑜伽 + 自重"
+        },
+        {
+          "photo": "beta-sarah.png",
+          "name": "Somin",
+          "meta": "@somin · 赚到 €15，保住了连续打卡"
+        },
+        {
+          "photo": "beta-danny.png",
+          "name": "Guilherme",
+          "meta": "@guilherme · 30 分钟 + 哑铃"
+        },
+        {
+          "photo": "beta-marco.png",
+          "name": "Gabriel",
+          "meta": "@gabriel · 被智能计划圈粉"
+        },
+        {
+          "photo": "beta-paul.png",
+          "name": "Tony",
+          "meta": "@tony · 63 岁，灵活性计划"
+        }
+      ],
+      "m1Name": "Thao",
+      "m1Meta": "@redtao_ · 25 岁，瑜伽 + 自重",
+      "m2Name": "Somin",
+      "m2Meta": "@somin · 保住了连续打卡",
+      "m3Name": "Guilherme",
+      "m3Meta": "@guilherme · 30 分钟 + 哑铃",
+      "m4Name": "Gabriel",
+      "m4Meta": "@gabriel · 被智能计划圈粉",
+      "m5Name": "Tony",
+      "m5Meta": "@tony · 47 岁，灵活性计划",
+      "eyebrowV2": "Libo 社区",
+      "h2a": "你的社区，",
+      "h2b": "已经在 Libo。",
+      "h2c": "与你同练。",
+      "descV2": "真实的人，真实的面孔。记录次数，保持连续打卡。没有卖课的教练或网红。只有每天都来训练的会员。",
+      "railLabel": "Libo 会员"
+    },
+    "offer": {
+      "eyebrow": "预售 · 上线时结束",
+      "h2Line1": "上线前",
+      "h2Line2": "锁定 Libo。",
+      "body": "创始会员以 €39.50 获得 12 个月 Premium，原价 €79.99，上线前随时可退款。你的 12 个月从上线当天开始，等待期间一天都不浪费。",
+      "cta": "成为创始会员 →",
+      "cardBadge": "创始会员",
+      "price": "€39.50",
+      "priceStrike": "€89.99",
+      "cardSub": "12 个月 Premium · 5 折 · 上线前可全额退款",
+      "perks": [
+        "完整内容库：820+ 个动作，140 个训练",
+        "现金挑战最高 €50",
+        "一年从上线当天开始，而不是今天"
+      ]
+    },
+    "reviews": {
+      "eyebrow": "测试计划",
+      "h2": "早期评价。",
+      "items": [
+        {
+          "photo": "beta-tao.png",
+          "handle": "@redtao_",
+          "quote": "我完全不是健身房那类人。冲着瑜伽和自重训练来的，结果因为连续打卡留下了。终于有个 App 不硬塞杠铃给我。我的灵活性从来没这么好过。"
+        },
+        {
+          "photo": "beta-sarah.png",
+          "handle": "@somin",
+          "quote": "测试 LIBO 6 周，我彻底上瘾了。深蹲动作标准多了。现金挑战赚了 €15，但真正抓住我的是连续打卡"
+        },
+        {
+          "photo": "beta-danny.png",
+          "handle": "@guilherme",
+          "quote": "我平时很不擅长用 App，但 Libo 的计划真的说得通。告诉它我有 30 分钟和哑铃，它就给我排了一套靠谱的训练。没有废话。"
+        },
+        {
+          "photo": "beta-marco.png",
+          "handle": "@gabriel",
+          "quote": "加入 Libo 测试时没抱多大期望。训练生成器比我以前的私教还好，差距明显"
+        },
+        {
+          "photo": "beta-paul.png",
+          "handle": "@tony",
+          "quote": "63 岁，对健身狂人类 App 一直很怀疑。测试时用了 Libo……灵活性计划太棒了。奖励系统傻乐傻乐的。已经用了 2 个月"
+        }
+      ],
+      "q1": "我完全不是健身房那类人。冲着瑜伽和自重训练来的，结果因为连续打卡留下了。终于有个 App 不硬塞杠铃给我。我的灵活性从来没这么好过。",
+      "q2": "测试 LIBO 6 周，我彻底上瘾了。深蹲动作标准多了。现金挑战赚了 €15，但真正抓住我的是连续打卡",
+      "q3": "我平时很不擅长用 App，但 Libo 的计划真的说得通。告诉它我有 30 分钟和哑铃，它就给我排了一套靠谱的训练。没有废话。",
+      "q4": "加入 Libo 测试时没抱多大期望。训练生成器比我以前的私教还好，差距明显",
+      "q5": "63 岁，对健身狂人类 App 一直很怀疑。测试时用了 Libo……灵活性计划太棒了。奖励系统傻乐傻乐的。已经用了 2 个月",
+      "eyebrowV2": "测试计划",
+      "h2V2": "早期评价。"
+    },
+    "videoReviews": {
+      "h2": "和你一样的人怎么说。",
+      "play": "播放：{{name}}的评价，{{duration}}",
+      "pause": "暂停：{{name}}的评价"
+    },
+    "faq": {
+      "headline": "常见问题。",
+      "q1": "Libo 和其他健身 App 有什么不同？",
+      "a1": "Libo 把海量动作库、系统课程、进度追踪和真实现金挑战集合在一个 App 里，配上不打扰你的高级深色界面。没有广告，没有杂乱。大多数 App 承诺给你动力，Libo 真的为你的坚持付现金。",
+      "q2": "现金挑战怎么玩？",
+      "a2": "参加一个 30 天挑战（例如每天 100 次），每天录下自己完成次数（在 App 内验证，无法作弊），完成后提取真金白银。名额有限，你的 30 天从加入那一刻开始。",
+      "q3": "Libo 免费吗？",
+      "a3": "是的。每位会员可获得一次 14 天 Premium，无需绑卡，从你的前 5 次开始计算。之后免费版继续免费：每周 1 个训练，每次训练都有 Libo 积分，€5 现金挑战，以及 €5 礼品卡或现金卡。免费版在 App 内没有抽奖机会，但任何符合条件的人都可以通过邮寄免费参加（见抽奖规则）。",
+      "q4": "我需要什么器械？",
+      "a4": "什么都不要，或者什么都行。Libo 有 396 个居家动作（大多无需器械）和 432 个健身房动作，其中包括 50 个灵活性动作。按你手头的器械筛选即可。",
+      "q5": "我可以自己搭建训练吗？",
+      "a5": "可以。训练编辑器让你从完整动作库中挑选动作，自行设定组数、次数和休息时间，保存后随时复用。",
+      "q6": "Libo 有 Android 版吗？",
+      "a6": "有。Libo 在 Google Play 上提供 Android 版，在 App Store 上提供 iPhone 版，免费下载。",
+      "q7": "我可以跟练系统课程吗？",
+      "a7": "可以。Libo 包含针对特定目标设计的多周课程：增肌、减脂、灵活性等。跟着计划练，记录进度，看到真实效果。",
+      "q8": "Libo 会追踪我的进度吗？",
+      "a8": "每一组、每一次和每个重量都会被记录。Libo 追踪你的训练历史、个人纪录和连续打卡，并用清晰的图表展示你的长期进步。"
+    },
+    "finalCapture": {
+      "h2Line1": "名额有限。",
+      "h2Accent": "加入当天就开始。",
+      "body": "名额有限。有人完成或退出时，名额就会空出来。所有等待的人会同时收到通知，先到先得。",
+      "confirm": "你已在名单上。",
+      "emailPlaceholder": "你的邮箱",
+      "button": "上线时通知我",
+      "note": "你的 30 天从加入那一刻开始，不用等下一轮。"
+    },
+    "blogTeaser": {
+      "h2": "指南与见解。",
+      "seeAll": "查看全部文章 →",
+      "posts": [
+        {
+          "cat": "创始人故事",
+          "title": "30 天，一个习惯，真金白银",
+          "meta": "Noah F. · 6 分钟阅读"
+        },
+        {
+          "cat": "训练",
+          "title": "如何减脂并保持精瘦",
+          "meta": "8 分钟阅读"
+        },
+        {
+          "cat": "营养",
+          "title": "15 分钟搞定简单高蛋白餐",
+          "meta": "5 分钟阅读"
+        }
+      ]
+    },
+    "affiliate": {
+      "eyebrow": "创作者与合作伙伴",
+      "h2Line1": "你的粉丝在训练。",
+      "h2Accent": "你终身赚 25%。",
+      "body": "推荐别人使用 Libo，我们按他们订阅金额的 25% 付你佣金，只要他们一直是会员，你也一直是会员。面向所有真正在训练的人：创作者、教练、健身房和私教，粉丝多少都可以。",
+      "cta": "成为合作伙伴 →",
+      "cards": [
+        {
+          "value": "25%",
+          "label": "我们支付的佣金",
+          "desc": "你带来的会员每次订阅付款都算，不只是第一次。"
+        },
+        {
+          "value": "∞",
+          "label": "持续收入",
+          "desc": "你带来的会员每订阅一个月，你就赚一个月。"
+        }
+      ]
+    },
+    "waitlist": {
+      "confirm": "你已在名单上 ✓",
+      "confirmNote": "请查收邮箱。之后直到上线当天都不会再打扰你。",
+      "fmFootnote": "想在上线前加入？成为创始会员 →",
+      "label": "邮箱地址",
+      "placeholder": "你的邮箱",
+      "buttonBusy": "发送中…",
+      "button": "加入候补名单",
+      "note": "上线时我们发邮件通知你。不发垃圾邮件。",
+      "noteMerged": "不发垃圾邮件。一封确认邮件，上线时再发一封。想抢先？",
+      "fmInline": "成为创始会员 →",
+      "challengeLink": "看看现金挑战怎么玩 →",
+      "stickyButton": "加入"
+    },
+    "different": {
+      "card1Name": "无需做决定",
+      "card1Desc": "今天的训练已为你选好。",
+      "card2Name": "连续打卡受保护",
+      "card2Desc": "漏一天只减一天，永不清零。",
+      "card3Name": "现金挑战",
+      "card3Desc": "30 天验证。真金白银。不抽奖，不靠运气。",
+      "card4Name": "想要压力时，就有真实赌注",
+      "card4Desc": "准备好迎接压力了吗？现金挑战连续 30 天完成可得 €5、€15 或 €50，由 Libo 出资，你加入那一刻就预留好。",
+      "eyebrow": "Libo 有何不同",
+      "h2a": "坚持，",
+      "h2b": "有据可查。",
+      "body": "一个循环：打开 App，完成训练，保持连续打卡。现金挑战自愿参加。钱是凭证，不是理由。",
+      "link": "现金挑战怎么玩 →",
+      "card3RewardsName": "奖励系统",
+      "card3RewardsDesc": "每次训练 +{{n}}积分。可兑换礼品卡和现金。"
+    },
+    "insideApp": {
+      "cap1Title": "动作验证",
+      "cap1Sub": "镜头前完成 · 无法作弊",
+      "cap2Title": "真实现金",
+      "cap2Sub": "没有积分，没有礼品卡",
+      "cap3Title": "连续 30 天",
+      "cap3Sub": "一个目标次数 · 每一天",
+      "cap4Title": "保护卡",
+      "cap4Sub": "抵消漏掉的一天 · 让连续不中断",
+      "eyebrow": "App 内部",
+      "h2a": "体验一个",
+      "h2b": "专为坚持",
+      "h2c": "打造的俱乐部。",
+      "phoneAlt": "App 中的 Libo 挑战日：30 次 × 30 天，第 1 天，共 30 天，可以开始录制训练",
+      "cap3SubMobile": "一个目标次数 · 每一天 · 漏一天有保护卡"
+    },
+    "creators": {
+      "c1Value": "25%",
+      "c1Label": "终身佣金",
+      "c1Desc": "你带来的会员每次订阅付款都算，不只是第一次。",
+      "c2Value": "∞",
+      "c2Label": "持续收入",
+      "c2Desc": "你带来的会员每订阅一个月，你就赚一个月。无上限，不过期。",
+      "c3Value": "60天",
+      "c3Label": "Cookie 有效期",
+      "c3Desc": "点击后两个月内成为会员，都算你的。",
+      "eyebrow": "创作者与合作伙伴",
+      "h2a": "你的粉丝在训练。",
+      "h2b": "你终身赚 25%。",
+      "body": "推荐别人使用 Libo，我们按他们订阅金额的 25% 付你佣金，只要他们一直是会员，你也一直是会员。面向所有真正在训练的人：创作者、教练、健身房和私教，粉丝多少都可以。",
+      "cta": "成为合作伙伴 →"
+    },
+    "guides": {
+      "p1Cat": "创始人故事",
+      "p1Title": "30 天，一个习惯，真金白银",
+      "p1Meta": "Noah F. · 6 分钟阅读",
+      "p2Cat": "训练",
+      "p2Title": "如何减脂并保持精瘦",
+      "p2Meta": "8 分钟阅读",
+      "p3Cat": "营养",
+      "p3Title": "15 分钟搞定简单高蛋白餐",
+      "p3Meta": "5 分钟阅读",
+      "h2": "指南与见解。",
+      "seeAll": "查看全部文章 →"
+    },
+    "loop": {
+      "eyebrow": "循环",
+      "h2a": "第一周",
+      "h2b": "干劲十足。",
+      "h2c": "第四周就没影了。",
+      "body": "这不是自律的问题。每次重新开始都要做上百个小决定：练什么、什么时候练、今天算不算。决定会消耗你。Libo 把它们拿走：每天的训练已选好，糟糕的一周只会让连续打卡后退（永不清零），而当你想要真实赌注时，现金挑战就在那里等你。"
+    },
+    "challenges": {
+      "eyebrow": "现金挑战",
+      "h2a": "选择你的",
+      "h2b": "挑战。",
+      "meta": "每天{{reps}}次 · {{days}}天",
+      "cardCta": "查看挑战 →",
+      "allCta": "全部挑战 →",
+      "allCtaShort": "全部 →"
+    },
+    "final": {
+      "h2a": "你的第一个挑战",
+      "h2b": "已经开放。",
+      "body": "在 iPhone 或 Android 上免费下载 Libo，选一个挑战，今天就开始。连续完成 30 天，我们付你 €5、€15 或 €50 真实现金，由 Libo 出资。"
+    },
+    "habit": {
+      "s1Name": "到场",
+      "s1Desc": "一次训练，直接给你。无需计划，无需决定。只管今天的训练。",
+      "s2Name": "保持连续打卡",
+      "s2Desc": "连续打卡一天天增长，有保护卡守护，永不清零。",
+      "s3Name": "成为一个训练的人",
+      "s3Desc": "30 天后，它就不再是挑战，而是你本来的样子。这才是我们的产品。",
+      "h2a": "从一次动作",
+      "h2b": "到一个习惯。"
+    },
+    "waitlistBar": {
+      "full": "现金挑战随 iOS App 一起开放。加入候补名单",
+      "short": "iOS 现金挑战 →"
+    },
+    "liveBar": {
+      "full": "Libo 已在 App Store 和 Google Play 上线。免费下载",
+      "short": "iOS 和 Android 下载 →"
+    }
+  },
+  "relaunchPricing": {
+    "seo": {
+      "title": "价格 | Libo Training Club",
+      "description": "免费版，或 €7.50/月畅享全部内容。开始无需绑卡，免费版是真正免费，不是试用。"
+    },
+    "aria": {
+      "plans": "方案",
+      "guarantees": "保障",
+      "faq": "常见问题"
+    },
+    "hero": {
+      "badge": "会员",
+      "h1Pre": "免费版。或 ",
+      "h1Accent": "€7.50/月",
+      "h1Post": " 畅享全部。",
+      "sub": "开始无需绑卡。想免费练多久都行，或从 €7.50/月起升级 Premium。"
+    },
+    "guarantee": [
+      {
+        "title": "开始无需绑卡",
+        "body": "免费版永久免费，不是试用。"
+      },
+      {
+        "title": "准备好了再升级",
+        "body": "没有倒计时催你做决定。想免费练多久都行。"
+      },
+      {
+        "title": "预售可退款",
+        "body": "创始会员在上线当天前可全额退款。"
+      }
+    ],
+    "faq": {
+      "headline": "常见问题。",
+      "subhead": "和首页的答案一致。唯一的信息来源。",
+      "qPrice": "€7.50/月是什么意思？",
+      "aPrice": "Premium 按年付费 €89.99，折合每月 €7.50。",
+      "qRefund": "创始会员优惠真的可以退款吗？",
+      "aRefund": "上线前随时可全额退款，不问原因。而且你的 12 个月从上线当天开始，等待期间一天都不浪费。"
+    }
+  },
+  "relaunchFounder": {
+    "seo": {
+      "title": "创始人 | Libo World · Training Club"
+    },
+    "hero": {
+      "badge": "关于 Libo",
+      "h1Line1": "建立在坚持到场之上。",
+      "h1Accent": "每一天。",
+      "sub": "Libo 不是某个创始人的健身 App。它是一个训练俱乐部，建立在一个简单的信念上：人们失败，不是因为缺少训练，而是因为放弃时没有任何代价。"
+    },
+    "why": {
+      "imgAlt": "Libo 创始人 Noah F. 双臂各扛着一位朋友",
+      "badgeName": "Noah F.",
+      "badgeRole": "创始人",
+      "h2": "我们为什么做这件事",
+      "pillars": [
+        {
+          "num": "01",
+          "title": "在竞技体育中锤炼",
+          "body": "Noah 出身于高水平竞技体育：多年在德国地区联赛踢足球，曾随 Bonner SC 入选 DFB 训练基地和威斯特法伦选拔队。自律之所以能坚持，是因为总有真实的东西押在上面：球队、入选、赛季。Libo 为每个人重建这种利害关系。"
+        },
+        {
+          "num": "02",
+          "title": "退一步，进两步",
+          "body": "球场之外，Noah 创办了两家成功的公司：时尚品牌 Mieuxnoir 和服装生产公司 Manufactnow。但生活不止一次让他后退一步：错误的决定，艰难的重新开始。每一次，他都进了两步。这正是 Libo 奖励的模式。不是完美，而是东山再起。"
+        },
+        {
+          "num": "03",
+          "title": "标准胜过动力",
+          "body": "意志力会消退，标准会坚守。Libo 把训练变成你在别人面前遵守的承诺：公开的连续打卡、小规模的队伍、一个会注意到你缺席的俱乐部。"
+        },
+        {
+          "num": "04",
+          "title": "是俱乐部，不是观众",
+          "body": "没有卖课的教练或网红。无论以后谁加入俱乐部，会员都通过 Premium 获得全部内容。队伍保持小规模，连续打卡公开，会员彼此督促。产品就是每天出现的人。App 只负责记分。"
+        }
+      ]
+    },
+    "pullQuote": {
+      "line1": "“动力带你撑到第三天。",
+      "line2Pre": "",
+      "line2Accent": "标准带你走到第三十天。”",
+      "name": "Noah F.",
+      "source": "摘自《30 天，一个习惯》",
+      "cta": "阅读全文 →"
+    },
+    "vision": {
+      "h2Line1": "我们",
+      "h2Line2": "将走向何方。",
+      "desc": "Noah 的愿景是一个俱乐部：一个让坚持不断叠加的生态，训练、挑战、社区和奖励相互促进。我们宁愿直接推出下一步，也不提前宣布。",
+      "cardPre": "App 是第一章。接下来的内容留在俱乐部里：",
+      "cardAccent": "永远不变的是，坚持就有回报。"
+    },
+    "joinCta": {
+      "h2Line1": "成为",
+      "h2Accent": "第一章的一员。",
+      "body": "现金挑战名额有限。创始会员价在上线时结束。就这么简单。",
+      "ctaPrimary": "获取上线通知 →",
+      "ctaSecondary": "查看价格"
+    }
+  },
+  "relaunchChallenges": {
+    "seo": {
+      "title": "现金挑战：训练 30 天，赚真金白银 | Libo",
+      "description": "30 天。每日次数。发布证明。提现。没有积分，没有礼品卡，只有真金白银。名额有限，保证公平。"
+    },
+    "hero": {
+      "badge1": "30 天挑战",
+      "badge2": "名额有限",
+      "h1Line1": "训练 30 天。",
+      "h1Accent": "赚真金白银。",
+      "sub": "30 天。每日次数。发布证明。提现。没有积分，没有礼品卡，只有进你口袋的钱。名额有限，保证公平。",
+      "cta": "获取上线通知 →",
+      "imgAlt": "Libo 奖励页：现金挑战，30 天 100 次，现金奖励"
+    },
+    "howItWorks": {
+      "h2": "怎么玩。",
+      "steps": [
+        {
+          "num": "01",
+          "name": "完成次数",
+          "desc": "完成每日目标次数：根据挑战档位，30 到 100 次。"
+        },
+        {
+          "num": "02",
+          "name": "录制",
+          "desc": "在 App 内录下自己完成这一组。镜头让每个人都诚实。"
+        },
+        {
+          "num": "03",
+          "name": "分享",
+          "desc": "把证明发到你的快拍。你的连续打卡是公开的，这正是关键。"
+        },
+        {
+          "num": "04",
+          "name": "提现",
+          "desc": "完成 30 天 = 真金白银进你口袋。在本轮结束时发放。"
+        }
+      ],
+      "quote": "每天录像让你没法偷懒，根本作不了弊。这是我有过最好的动力。",
+      "quoteAuthor": "Gabriel，在测试期间完成了 100 次挑战"
+    },
+    "tiers": {
+      "h2": "选择你的档位。",
+      "desc": "奖金随投入增加。完成全部 30 天，钱就是你的。漏了天数，奖池留在俱乐部。",
+      "dailyLabel": "每日任务",
+      "items": [
+        {
+          "plan": "免费版",
+          "payout": "€5",
+          "name": "入门",
+          "desc": "入门级挑战，向所有会员开放。先证明你的习惯，再加大赌注。",
+          "daily": "每天 30 次",
+          "spots": "名额有限"
+        },
+        {
+          "plan": "Premium",
+          "payout": "€15",
+          "name": "坚持",
+          "desc": "中间档位，适合已经保持连续打卡、想加点真实赌注的会员。",
+          "daily": "每天 50 次",
+          "spots": "名额有限"
+        },
+        {
+          "plan": "Premium",
+          "payout": "€50",
+          "name": "旗舰",
+          "desc": "每天 100 次，天天如此，坚持 30 天。整个俱乐部都在关注的挑战。",
+          "daily": "每天 100 次",
+          "spots": "名额有限"
+        }
+      ]
+    },
+    "rules": {
+      "h2Line1": "真实规则。",
+      "h2Line2": "真实紧迫。",
+      "h2Accent": "毫无虚假。",
+      "items": [
+        {
+          "title": "名额真的有限",
+          "body": "名额有限。这不是营销计数器：奖金池是真金白银，所以上限也是真的。"
+        },
+        {
+          "title": "证明真的必须提交",
+          "body": "每天录像，分享到快拍。漏一天，本轮挑战就结束。你可以参加下一轮。"
+        },
+        {
+          "title": "钱真的是钱",
+          "body": "每完成一个挑战发放 €5 至 €50 现金，取决于你的档位。没有积分，没有礼品卡，没有商城代金券。"
+        },
+        {
+          "title": "截止日期真的就是上线",
+          "body": "你的 30 天从加入那一刻开始。这个页面上唯一的倒计时，是我们没法造假的那一个。"
+        }
+      ]
+    },
+    "reserve": {
+      "h2Line1": "名额有限。",
+      "h2Accent": "加入当天就开始。",
+      "body": "名额有限。有人完成或退出时，名额就会空出来。所有等待的人会同时收到通知，先到先得。进入后你的 30 天立即开始，不用等下一轮。",
+      "confirm": "你已在名单上。",
+      "emailPlaceholder": "你的邮箱",
+      "button": "上线时通知我",
+      "note": "我们不会发垃圾邮件。可随时退订。"
+    }
+  },
+  "relaunchPress": {
+    "seo": {
+      "title": "媒体资料包 | Libo"
+    },
+    "aria": {
+      "factSheet": "概况",
+      "download": "下载{{label}}"
+    },
+    "hero": {
+      "badge": "媒体资料包",
+      "h1Line1": "报道 Libo",
+      "h1Line2": "所需的一切。",
+      "subPre": "Logo、截图、创始人简介和关键信息，即拿即用。采访、测试资格或其他需求，请联系：",
+      "email": "press@liboworld.com"
+    },
+    "facts": [
+      {
+        "label": "是什么",
+        "value": "发现金的训练俱乐部"
+      },
+      {
+        "label": "平台",
+        "value": "iOS"
+      },
+      {
+        "label": "阶段",
+        "value": "上线前 · 候补名单开放中"
+      },
+      {
+        "label": "价格",
+        "value": "免费版 + €89.99/年"
+      },
+      {
+        "label": "动作",
+        "value": "820+"
+      },
+      {
+        "label": "训练",
+        "value": "140"
+      },
+      {
+        "label": "挑战奖金",
+        "value": "每轮 €5 至 €50"
+      },
+      {
+        "label": "挑战队伍",
+        "value": "名额有限 / 30 天"
+      }
+    ],
+    "boilerplate": {
+      "title": "关于 Libo",
+      "titleTag": "· 标准介绍",
+      "body": "Libo 是一个为会员的坚持支付真实现金的训练俱乐部。除了 820+ 个动作、140 个训练和智能生成的训练计划，Libo 还推出 30 天现金挑战：会员完成每日目标次数，录制证明，在本轮结束时提取 €5 至 €50。录像保存在你的设备上，分享始终是自愿的，绝不是获得报酬的条件。Libo 在 iOS 上线，提供免费版和 €89.99/年的 Premium 订阅。",
+      "founderTitle": "Noah F.",
+      "founderTag": "· 创始人",
+      "founderBio": "Noah 出身于德国高水平竞技体育：多年在地区联赛踢足球，曾随 Bonner SC 入选 DFB 训练基地和威斯特法伦选拔队。他也是时尚品牌 Mieuxnoir 背后的设计师，以及服装生产与咨询公司 Manufactnow 的创始人。他对 Libo 的判断是：真实的赌注胜过动力，所以俱乐部为会员的坚持押上真金白银。他在 Libo 博客上撰写背后的心理学（《30 天，一个习惯，真金白银》）。",
+      "founderLink": "完整创始人故事 →",
+      "founderImgAlt": "Libo 创始人 Noah F."
+    },
+    "logos": {
+      "h2": "Logo。",
+      "note": "SVG · 请勿拉伸、改色或添加特效",
+      "downloadLabel": "下载 SVG ↓",
+      "items": [
+        {
+          "label": "深色底青柠色（主版本）",
+          "file": "brand/libo-dark.svg"
+        },
+        {
+          "label": "浅色底黑色",
+          "file": "brand/libo-light.svg"
+        },
+        {
+          "label": "仅图标",
+          "file": "brand/libo-mark.svg"
+        }
+      ]
+    },
+    "shots": {
+      "h2": "产品截图。",
+      "note": "iPhone 15 Pro 外框 · 3x PNG",
+      "items": [
+        {
+          "img": "hero-center.png",
+          "label": "首页与连续打卡"
+        },
+        {
+          "img": "hero-left.png",
+          "label": "发现与生成"
+        },
+        {
+          "img": "hero-right.png",
+          "label": "奖励"
+        },
+        {
+          "img": "app-workout.png",
+          "label": "训练详情"
+        },
+        {
+          "img": "app-rewards.png",
+          "label": "现金挑战"
+        }
+      ]
+    },
+    "contact": {
+      "h2": "要报道我们？",
+      "body": "我们回复快，给真实数据，Noah 接受采访。可为记者提供测试资格。",
+      "cta": "press@liboworld.com",
+      "email": "press@liboworld.com"
+    }
+  },
+  "cashChallenges": {
+    "seo": {
+      "title": "现金挑战：训练 30 天，赚真金白银 | Libo",
+      "description": "三个档位，一条规则：30 天每日次数，镜头前证明，完成后拿真实现金。你的 30 天从加入那一刻开始。"
+    },
+    "eyebrow": "现金挑战",
+    "hero": {
+      "line1": "选择你的",
+      "line2": "挑战。",
+      "sub": "三个档位，一条规则：30 天每日次数，镜头前证明，完成后拿真实现金。没有轮次，无需等待。你的 30 天从加入那一刻开始。"
+    },
+    "gridLabel": "挑战档位",
+    "rulesLink": "阅读完整规则 →",
+    "card": {
+      "meta": "每天{{reps}}次 · {{days}}天",
+      "cta": "查看挑战 →"
+    }
+  },
+  "challengeFunnel": {
+    "cta": {
+      "free": "免费加入 →",
+      "enter": "点击参加 →",
+      "checkout": "点击参加：{{price}}/年 →",
+      "freeApp": "在 App 中免费加入 →",
+      "getApp": "下载 App →"
+    },
+    "bar": {
+      "full": "⚡ 名额有限。你的 30 天从加入那一刻开始 ⚡",
+      "short": "⚡ 名额有限。加入即开始 30 天 ⚡"
+    },
+    "back": "返回挑战",
+    "hero": {
+      "line1": "训练 30 天。",
+      "line2": "赚 €{{payout}}现金。",
+      "sub": "每天{{reps}}次。镜头前证明。完成后拿真金白银。没有积分，没有礼品卡。",
+      "tierLabel": "{{name}}挑战"
+    },
+    "stats": {
+      "payout": "现金奖励",
+      "reps": "每天次数",
+      "days": "连续天数",
+      "spots": "同期名额",
+      "spotsValue": "有限"
+    },
+    "pain": {
+      "title": "你从来不缺计划。你缺的是坚持到底的理由。",
+      "body": "第一周总是很顺利。问题出在第 19 天，那时没人在乎你来没来。在挑战里，有人在乎：挑战里的其他人，还有你自己的钱。",
+      "line1": "你不需要再多一个计划。",
+      "line2": "你需要一个坚持到底的理由。"
+    },
+    "steps": {
+      "title": "动作 → 证明 → 奖金。",
+      "note": "每个挑战不另收费：参加资格包含在你的会员中。你的 30 天从加入那一刻开始；如果挑战已满，申请加入，一有名额空出就会通知你。在 App 中，挑战位于奖励页。",
+      "s1": {
+        "title": "完成次数",
+        "body": "每天{{reps}}次，坚持 30 天。"
+      },
+      "s2": {
+        "title": "录制",
+        "body": "在 App 内录下这一组。镜头保证公平。"
+      },
+      "s3": {
+        "title": "证明",
+        "body": "你的每日录像就是证明：在 App 内验证，无法作弊。"
+      },
+      "s4": {
+        "title": "提现",
+        "body": "完成 30 天 = €{{payout}}进你口袋。"
+      }
+    },
+    "inside": {
+      "eyebrow": "挑战内部",
+      "line1": "你的 30 天，",
+      "line2": "尽在屏幕上。",
+      "pill1": "实时计数",
+      "pill2": "镜头验证",
+      "pill3": "真实现金奖金",
+      "bridge": "在 App 中，挑战位于奖励页。",
+      "altSummary": "Libo App 中的训练后总结"
+    },
+    "winners": {
+      "title": "他们完成了。他们拿到了钱。",
+      "earned": "赚到 €{{amount}} · 30 天"
+    },
+    "offer": {
+      "freeTitle": "入门挑战免费。",
+      "freeBody": "€5 档位包含在免费版中。上线时加入，进入当天就开始你的 30 天。",
+      "upsell": "想参加 €15 和 €50 档位？升级 Premium →",
+      "title": "上线前锁定一整年。",
+      "per": "/ 年",
+      "body": "付费 Premium 解锁这个档位，但不预留名额。名额有限，先到先得。如果挑战已满，申请加入，一有名额空出就会通知你。",
+      "note": "上线前可全额退款。",
+      "eyebrowFree": "可选升级 · 上线前 5 折",
+      "eyebrow": "Premium · 上线前 5 折",
+      "sub": "首年 Premium · 5 折 · 上线前可全额退款",
+      "tick1": "完整内容库：820+ 个动作，140 个训练",
+      "tick2": "解锁这个挑战，先到先得",
+      "tick3": "一年从上线当天开始，而不是今天",
+      "titleFree": "解锁 €15 挑战。",
+      "ledeFree": "€5 入门挑战对所有会员免费。付费 Premium 开放 €15 挑战（每天 50 次），现在首年半价。",
+      "ledeFreeClosed": "€5 入门挑战对所有会员免费。付费 Premium 开放 €15 挑战（每天 50 次）和 €50 挑战（每天 100 次）。",
+      "tickUnlock": "解锁 €15 现金挑战：每天 50 次，坚持 30 天",
+      "tickFreeze": "每个挑战 1 张保护卡，还可再赚 1 张",
+      "ctaFree": "升级 Premium：{{price}}/年 →",
+      "eyebrowClosed": "Premium · 现已在 App 中提供",
+      "titleClosed": "在 App 中升级 Premium。",
+      "perYear": "/ 年",
+      "perMonth": "/ 月",
+      "subApp": "或{{year}}/年 · 在 App 中升级 Premium",
+      "tick3App": "可随时在 App Store 或 Google Play 取消",
+      "eyebrowClosedElite": "Elite · 现已在 App 中提供",
+      "titleClosedElite": "在 App 中升级 Elite。",
+      "subAppElite": "或{{year}}/年 · 在 App 中升级 Elite"
+    },
+    "faq": {
+      "title": "有问题吗？",
+      "scam": {
+        "q": "这是骗局吗？为什么一个 App 会付我钱？",
+        "a": "你加入那一刻，你的奖金就以现金形式预留好了，由 Libo 出资，绝不依赖其他会员失败。不抽奖，不靠运气：完成任务，拿到报酬。"
+      },
+      "pay": {
+        "q": "参加需要付费吗？",
+        "aFree": "不需要。这个挑战包含在免费版中。每个挑战不另收费，也无需绑卡。",
+        "aPremium": "每个挑战不另收费。付费 Premium 解锁这个挑战，参加资格包含在你的会员中。",
+        "aElite": "每个挑战不另收费。付费 Elite 解锁这个挑战，参加资格包含在你的会员中。"
+      },
+      "tooGood": {
+        "q": "“白给的钱”：好得不像真的？",
+        "a": "大多数人坚持不了连续 30 天。这正是关键：钱让最后十天熬得下去，而且无论如何都由 Libo 出资。"
+      },
+      "miss": {
+        "q": "漏了一天怎么办？",
+        "a": "保护卡会帮你抵消。Premium 每个挑战包含 1 张，所有人，无论免费还是付费，只要在过去 90 天里训练 60 天，就能再赚 1 张。保护卡用完后，漏一天就会结束这一轮。正因如此，完成才值钱。有名额空出时你可以再次加入。"
+      },
+      "equipment": {
+        "q": "需要器械吗？",
+        "a": "不需要。所有挑战动作都是自重训练：俯卧撑、深蹲、登山跑、波比跳等。每天做哪个由你选。"
+      },
+      "when": {
+        "q": "什么时候拿到钱？",
+        "a": "第 30 天通过验证后。以真实现金支付。没有积分，没有礼品卡，没有商城代金券。"
+      }
+    },
+    "close": {
+      "line1": "名额有限。",
+      "line2": "加入当天就开始。",
+      "sub": "付费 Premium 解锁这个档位。先到先得，名额有限。如果已满，一有名额空出就会通知你。上线前首年 5 折，可全额退款。",
+      "waitlist": "改为加入免费候补名单",
+      "subFree": "€5 入门挑战对所有会员免费。留下邮箱，我们为你保留名额。先到先得。",
+      "upsell": "想参加 €15 和 €50 档位？升级 Premium →",
+      "upsellClosed": "想参加 €15 和 €50 档位？升级 Premium →",
+      "subClosed": "付费 Premium 解锁这个档位。先到先得，名额有限。如果已满，一有名额空出就会通知你。",
+      "subFreeApp": "€5 入门挑战对所有会员免费。下载 Libo，打开奖励页加入：先到先得。",
+      "subClosedElite": "付费 Elite 解锁这个档位。先到先得，名额有限。如果已满，一有名额空出就会通知你。"
+    },
+    "footerNote": "适用挑战条款",
+    "seo": {
+      "title": "训练 30 天。赚 €{{payout}}现金。 | Libo",
+      "description": "每天{{reps}}次，坚持 30 天。镜头前证明。完成后拿真金白银。没有积分，没有礼品卡。"
+    },
+    "video": {
+      "title": "看看怎么玩。",
+      "playLabel": "播放：现金挑战，2 分 24 秒",
+      "caption": "现金挑战（2:24）",
+      "rulesLink": "阅读完整规则",
+      "schemaDescription": "Libo 现金挑战怎么玩：选一个挑战，连续 30 天在 App 中记录你的次数，提交证明，完成后拿到报酬。"
+    },
+    "social": {
+      "title": "真正拿到钱的人。",
+      "titleV2": "真正坚持下来的人。"
+    },
+    "capture": {
+      "confirm": "你已在名单上 ✓",
+      "label": "你的邮箱",
+      "placeholder": "你的邮箱",
+      "btn": "免费加入 →"
+    }
+  },
+  "joinFunnel": {
+    "screens": {
+      "home": {
+        "alt": "Libo 首页，显示当前计划和今日训练",
+        "caption": "今日训练"
+      },
+      "run": {
+        "alt": "现金挑战日页面，带 30 天进度追踪",
+        "caption": "挑战日"
+      },
+      "rewards": {
+        "alt": "奖励页，显示积分、连续打卡和开放的挑战",
+        "caption": "连续打卡与奖励"
+      },
+      "titleLine1": "这就是",
+      "titleLine2": "我们的 App。",
+      "lede": "来自真实版本的界面。没有一张是效果图。"
+    },
+    "pills": {
+      "session": "每天的训练，为你选好",
+      "streak": "糟糕的一周也断不了的连续打卡",
+      "cash": "押上真金白银的现金挑战"
+    },
+    "stats": {
+      "exercises": {
+        "value": "820+",
+        "label": "动作"
+      },
+      "workouts": {
+        "value": "140",
+        "label": "跟练课程"
+      },
+      "platforms": {
+        "value": "iOS",
+        "label": "上线时两大商店同步"
+      },
+      "freeTier": {
+        "value": "免费版",
+        "label": "开始无需绑卡"
+      },
+      "s1": "动作",
+      "s2": "训练",
+      "s3": "现金挑战档位",
+      "s3Mobile": "挑战档位",
+      "s4": "免费版",
+      "label": "数说 Libo"
+    },
+    "offer": {
+      "benefit1": "12 个月 Premium",
+      "benefit2": "上线时第一批进场",
+      "benefit3": "解锁所有现金挑战档位",
+      "benefit4": "每个挑战 1 张保护卡，还可再赚 1 张",
+      "benefit5": "上线前可全额退款",
+      "titleLine1": "一个优惠。",
+      "titleLine2": "一个价格。",
+      "badge": "仅限上线前",
+      "per": "首年",
+      "note": "你的一年从上线开始计算，而不是付款当天。",
+      "unavailable": "创始会员结账即将开放。请稍后再来看看。",
+      "fine": "结账只能从这张卡片进入，价格始终先显示。只想了解上线消息？候补名单请前往",
+      "tick1": "免费版的全部内容，外加完整内容库",
+      "tick2": "可参加所有挑战档位，先到先得",
+      "tick3": "每个挑战 1 张保护卡，还可再赚 1 张",
+      "tick4": "创始会员徽章 · 上线时第一批进场",
+      "tick5": "一年从上线当天开始 · 上线前可全额退款",
+      "eyebrow": "预售 · 上线时结束",
+      "h2a": "上线前",
+      "h2b": "锁定一整年。",
+      "badgeMobile": "上线前",
+      "title": "创始会员",
+      "fineLink": "首页",
+      "eyebrowClosed": "会员",
+      "h2aClosed": "整个俱乐部，",
+      "h2bClosed": "一个会员。",
+      "fineClosed": "Premium 在 App 内购买。这张卡片只显示价格，不能结账。"
+    },
+    "faq": {
+      "q1": "Libo 是什么？",
+      "a1": "一个训练俱乐部：820+ 个动作，140 个训练，智能生成计划，永不清零的连续打卡，以及为坚持支付真金白银的 30 天现金挑战。",
+      "q2": "会员多少钱？",
+      "a2": "有免费版，无需绑卡。Premium 为 €89.99/年（约 €7.50/月），或按月付 €17.99。",
+      "q3": "什么是创始会员？",
+      "a3": "上线前的优惠：12 个月 Premium 5 折，上线当天第一批进场，解锁所有挑战档位，上线前可全额退款。",
+      "q4": "Libo 上线了吗？",
+      "a4": "上线了。Libo 在 App Store 上提供 iPhone 版，在 Google Play 上提供 Android 版，免费下载。",
+      "q5": "现金挑战怎么玩？",
+      "a5": "30 天每日次数，在 App 内录制并验证，完成后以真实现金发放：根据档位为 €5、€15 或 €50。不抽奖，不靠运气。",
+      "titleLine1": "加入",
+      "titleLine2": "之前。",
+      "title": "有问题吗？"
+    },
+    "seo": {
+      "title": "成为创始会员 | Libo Training Club",
+      "description": "以 €39.50 成为 Libo 创始会员：首年 5 折，上线前可全额退款。你的一年从 App 上线当天开始。",
+      "titleClosed": "会员 | Libo Training Club",
+      "descriptionClosed": "Premium 解锁完整内容库、€15 和 €50 现金挑战以及 2 倍积分。也有免费版，无需绑卡。"
+    },
+    "contextBar": "创始优惠 · 首年 5 折 · 截至 10 月 13 日",
+    "contextBarShort": "首年 5 折 · 截至 10 月 13 日",
+    "hero": {
+      "eyebrow": "训练俱乐部",
+      "titleLine1": "加入",
+      "titleLine2": "俱乐部。",
+      "body": "每天的训练直接安排给你，连续打卡永不清零，还有押上真金白银的现金挑战。",
+      "footnote": "首年 5 折 · 上线前可全额退款",
+      "photoAlt": "一位正在训练的 Libo 会员",
+      "photoCaption": "俱乐部内部",
+      "h1a": "加入",
+      "h1b": "俱乐部。",
+      "caption": "俱乐部内部",
+      "footnoteClosed": "一整年 Premium · 现已在 App 中提供",
+      "videoPlayLabel": "播放：成为创始会员，2 分 44 秒",
+      "videoCaption": "俱乐部内部（2:44）",
+      "rulesLink": "阅读完整条款",
+      "videoSchemaDescription": "Libo 创始人 Noah 讲解创始会员优惠是什么、Premium 解锁哪些内容，以及为什么它只在上线前提供。"
+    },
+    "pocket": {
+      "titleLine1": "整个俱乐部",
+      "titleLine2": "装进口袋。",
+      "body": "计划、跟练课程、连续打卡、现金挑战和奖励。一个 App，iOS 版，从上线当天开始。",
+      "photoAlt": "一份完成的 Libo 训练总结，可以分享",
+      "h2a": "整个俱乐部，",
+      "h2b": "装进口袋。",
+      "lede": "一切都在一个 App 里：你的训练、你的连续打卡、你的挑战、你的进度。每天轻点即达。",
+      "alt": "Libo 首页，显示当前计划和今日训练",
+      "pill1": "今日训练",
+      "pill2": "连续打卡与保护卡",
+      "pill3": "进度追踪"
+    },
+    "close": {
+      "titleLine1": "今天开始。",
+      "titleLine2": "不是某一天。",
+      "body": "首年 5 折，上线前可退款。等待唯一会让你失去的，就是这个折扣。",
+      "waitlistLink": "还没准备好？加入免费候补名单 →",
+      "h2a": "今天开始。",
+      "h2b": "不是某一天。",
+      "fine": "首年 5 折 · 一年从上线当天开始 · 上线前可全额退款",
+      "fineMobile": "首年 5 折 · 一年从上线当天开始 · 上线前可退款",
+      "fineClosed": "有免费版，无需绑卡。Premium 可随时取消。",
+      "fineMobileClosed": "有免费版，无需绑卡。Premium 可随时取消。"
+    },
+    "cta": {
+      "sticky": "成为创始会员 →",
+      "primary": "成为创始会员：{{price}} →",
+      "unpriced": "成为创始会员 →"
+    },
+    "proof": {
+      "m1Name": "Thao",
+      "m1Meta": "@redtao_ · 瑜伽 + 自重",
+      "m2Name": "Somin",
+      "m2Meta": "@somin · 赚到 €15，保住了连续打卡",
+      "m3Name": "Guilherme",
+      "m3Meta": "@guilherme · 30 分钟 + 哑铃",
+      "m4Name": "Tony",
+      "m4Meta": "@tony · 47 岁，灵活性计划",
+      "label": "来自测试期的真实会员"
+    },
+    "holds": {
+      "c1Title": "无需做决定",
+      "c1Body": "打开 App，今天的训练已根据你的目标、时间和器械选好。再也没有计划的压力。",
+      "c2Title": "进步不断累积",
+      "c2Body": "连续打卡永不清零。漏一天只减一天，保护卡帮你应对生活中的意外。",
+      "c3Title": "真金白银，真实规则",
+      "c3Body": "现金挑战为 30 天验证训练支付真金白银。不抽奖，不靠运气。完成任务，拿到报酬。",
+      "h2a": "俱乐部为什么",
+      "h2b": "让你坚持得住。"
+    },
+    "stores": {
+      "ios": "App Store 上架",
+      "android": "Google Play 上架"
+    },
+    "capture": {
+      "confirm": "你已在名单上 ✓",
+      "aria": "邮箱地址",
+      "placeholder": "你的邮箱",
+      "btn": "加入候补名单"
+    }
+  },
+  "membershipV2": {
+    "plans": {
+      "free": {
+        "name": "免费版",
+        "price": "€0",
+        "per": "永久",
+        "blurb": "今天开始训练所需的一切。无需绑卡，没有试用倒计时。",
+        "perk1": "完整的 820+ 动作库",
+        "perk2": "140 个跟练课程中的 80 个",
+        "perk3": "计划生成器：保留一个计划，最长 4 周",
+        "perk4": "你记录的一切，外加 7 天趋势",
+        "perk5": "€5 现金挑战，免费参加",
+        "cta": "免费开始",
+        "perk6": "每次抽奖{{count}}次机会，每坚持训练一个月 +{{loyalty}}"
+      },
+      "founding": {
+        "name": "创始会员",
+        "badge": "预售 · 5 折",
+        "price": "€39.50",
+        "per": "12 个月 · 创始价截至 10 月 13 日",
+        "strike": "€89.99",
+        "strikeNote": "上线前可退款",
+        "blurb": "上线前锁定一整年 Premium。你的一年从上线当天开始，而不是今天。",
+        "perk1": "Premium 全部内容，5 折",
+        "perk2": "一年从上线当天开始",
+        "perk3": "上线前可全额退款",
+        "perk4": "创始会员徽章",
+        "perk5": "上线时第一批进场",
+        "cta": "成为创始会员 →"
+      },
+      "premium": {
+        "name": "Premium",
+        "price": "€89.99",
+        "per": "/年 · €7.50/月",
+        "monthly": "或按月付 €17.99/月，可随时取消",
+        "blurb": "同一个 App，去掉所有上限。更有深度，而不只是能用。",
+        "perk1": "全部 140 个跟练课程",
+        "perk2": "想保留多少计划都行，时长不限",
+        "perk3": "30 天和 90 天趋势，外加肌肉热力图",
+        "perk4": "€15 和 €50 现金挑战",
+        "perk5": "每个挑战 1 张保护卡，还可再赚 1 张，外加 2 倍积分",
+        "cta": "在 App Store 下载 Libo →",
+        "perk6": "每次抽奖{{count}}次机会，每坚持训练一个月 +{{loyalty}}"
+      }
+    },
+    "guarantee": {
+      "g1": {
+        "title": "开始无需绑卡",
+        "body": "免费版是真正免费，不是试用。"
+      },
+      "g2": {
+        "title": "准备好了再升级",
+        "body": "没有倒计时催你做决定。想免费练多久都行。"
+      },
+      "g3": {
+        "title": "预售可退款",
+        "body": "创始会员在上线当天前可全额退款。"
+      }
+    },
+    "faq": {
+      "free": {
+        "q": "Libo 免费吗？",
+        "a": "是的。每位会员可获得一次 14 天 Premium，无需绑卡，从你的前 5 次开始计算。之后免费版继续免费：每周 1 个训练，每次训练都有 Libo 积分，€5 现金挑战，以及 €5 礼品卡或现金卡。免费版在 App 内没有抽奖机会，但任何符合条件的人都可以通过邮寄免费参加（见抽奖规则）。"
+      },
+      "challenges": {
+        "q": "现金挑战怎么玩？",
+        "a": "选一个挑战，连续 30 天完成每日目标次数。你在 App 内录下每次训练，整个过程都经过验证，无法造假。你的 30 天从加入那一刻开始，完成后以真实现金发放。付费 Premium 解锁 €15 挑战（每天 50 次）和 €50 挑战（每天 100 次）；名额有限，先到先得。"
+      },
+      "monthlyPrice": {
+        "q": "€7.50/月是什么意思？",
+        "a": "Premium 为 €17.99/月，或 €89.99/年，折合每月 €7.50。按月或按年付费，在 App Store 或 Google Play 订阅和取消。"
+      },
+      "subhead": "和首页的答案一致。唯一的信息来源。"
+    },
+    "seo": {
+      "title": "会员 | Libo Training Club",
+      "description": "Premium 为 €17.99/月或 €89.99/年（约 €7.50/月）。前 14 天享有全部 Premium 功能，无需绑卡。之后免费版保留每周 1 个训练。"
+    },
+    "billing": {
+      "label": "付费周期",
+      "monthly": "月付",
+      "yearly": "年付",
+      "perMonth": "/月",
+      "perYear": "/年 · {{pm}}/月",
+      "noteMonthly": "按月付费，可随时取消。",
+      "noteYearly": "比月付省{{pct}}%。"
+    },
+    "hero": {
+      "eyebrow": "会员",
+      "h1Pre": "边练",
+      "h1Accent": "边赚",
+      "h1Post": "。你的等级。",
+      "sub": "前 14 天享有全部 Premium 功能，无需绑卡。之后按月或按年继续使用 Premium。在 App Store 或 Google Play 订阅和取消。"
+    },
+    "choose": {
+      "h2": "选择你的会员",
+      "save": "省{{pct}}%",
+      "perMonth": "/月",
+      "perYear": "/年",
+      "yearlyNote": "{{pm}}/月，按年付费",
+      "monthlyNote": "按月付费，可随时取消。",
+      "freePer": "免费版",
+      "freeNote": "无需绑卡。",
+      "mostPopular": "最受欢迎",
+      "seeAll": "查看全部权益",
+      "buyNote": "在 App 内通过 App Store 或 Google Play 订阅。",
+      "cashNote": "只有连续 30 天每天完成目标次数并在 App 内录制，现金挑战才会发放奖金。",
+      "rulesLink": "现金挑战规则",
+      "comingSoon": "即将推出",
+      "saveUpTo": "最多省{{pct}}%"
+    },
+    "tiers": {
+      "free": {
+        "name": "免费版",
+        "tagline": "今天开始训练。无需绑卡，没有试用倒计时。",
+        "cta": "在 App 中免费开始",
+        "h1": "820+ 个动作，140 个跟练课程中的 80 个",
+        "h2": "AI 教练：每天 1 条消息",
+        "h3": "每天 30 次，连续 30 天，赢 €5 现金",
+        "h4": "每次训练都有积分",
+        "h5": "每轮抽奖{{count}}次机会，每坚持训练一个月 +{{loyalty}}",
+        "i1": "完整的 820+ 动作库",
+        "i2": "140 个跟练课程中的 80 个",
+        "i3": "计划生成器：保留一个计划，最长 4 周",
+        "i4": "你记录的一切，外加 7 天趋势",
+        "i5": "AI 教练：每天 1 条文字消息",
+        "i6": "€5 现金挑战：每天 30 次，坚持 30 天，免费参加",
+        "i7": "每次训练都有积分，可兑换 €5 和 €10 礼品卡",
+        "i8": "每轮抽奖{{count}}次机会，每坚持训练一个月 +{{loyalty}}"
+      },
+      "training": {
+        "name": "Training",
+        "tagline": "完整的训练 App，不含额外奖励。",
+        "cta": "在 App 中获取 Training",
+        "h1": "全部 140 个跟练课程，计划不限",
+        "h2": "30 天和 90 天趋势，外加肌肉热力图",
+        "h3": "AI 教练：每天 1 条消息",
+        "h4": "积分、抽奖和现金挑战与免费版相同",
+        "i1": "免费版的全部内容",
+        "i2": "全部 140 个跟练课程",
+        "i3": "想保留多少计划都行，时长不限",
+        "i4": "30 天和 90 天趋势，外加肌肉热力图",
+        "i5": "AI 教练：每天 1 条文字消息，与免费版相同",
+        "i6": "积分、抽奖机会和现金挑战保持免费版水平"
+      },
+      "premium": {
+        "name": "Premium",
+        "tagline": "完整 App，去掉所有上限。",
+        "cta": "在 App 中升级 Premium",
+        "h1": "全部 140 个跟练课程，计划不限",
+        "h2": "AI 教练：每天 10 条消息 + 语音消息",
+        "h3": "€15 和 €50 现金挑战：每天 50 或 100 次，30 天",
+        "h4": "2 倍积分和社区活动",
+        "h5": "每轮抽奖{{count}}次机会，每坚持训练一个月 +{{loyalty}}",
+        "i1": "免费版的全部内容",
+        "i2": "全部 140 个跟练课程",
+        "i3": "想保留多少计划都行，时长不限",
+        "i4": "30 天和 90 天趋势，外加肌肉热力图",
+        "i5": "AI 教练：每天 10 条消息，外加语音消息",
+        "i6": "€15 和 €50 现金挑战：每天 50 或 100 次，坚持 30 天",
+        "i7": "每个挑战 1 张保护卡，还可再赚 1 张",
+        "i8": "每次训练 2 倍积分，外加 €20 礼品卡",
+        "i9": "社区活动",
+        "i10": "每轮抽奖{{count}}次机会，每坚持训练一个月 +{{loyalty}}",
+        "h6": "任意价值的实物奖励",
+        "i11": "任意价值的实物奖励",
+        "i12": "抢先体验新功能"
+      },
+      "elite": {
+        "name": "Elite",
+        "tagline": "更多指导、Elite 专属挑战和 VIP 活动。",
+        "cta": "在 App 中升级 Elite",
+        "h0": "Premium 的全部内容",
+        "h1": "AI 教练：每天 10 条消息 + 语音消息",
+        "h2": "€50 现金挑战（每天 100 次）+ Elite 专属创作者挑战",
+        "h3": "VIP 活动，抢先体验新功能",
+        "h4": "每次训练 3 倍积分",
+        "h5": "每轮抽奖{{count}}次机会，每坚持训练一个月 +{{loyalty}}",
+        "i1": "Premium 的全部内容",
+        "i2": "AI 教练：每天 10 条消息，外加语音消息",
+        "i3": "Elite 专属挑战：€50 现金挑战（每天 100 次，坚持 30 天）和创作者挑战",
+        "i4": "VIP 活动",
+        "i5": "抢先体验新功能",
+        "i6": "每次训练 3 倍积分",
+        "i7": "每轮抽奖{{count}}次机会，每坚持训练一个月 +{{loyalty}}",
+        "h6": "任意价值的实物奖励",
+        "i8": "任意价值的实物奖励"
+      }
+    },
+    "inclusions": {
+      "eyebrow": "全部权益",
+      "h2": "{{tier}}的全部内容",
+      "label": "方案"
+    },
+    "loyalty": {
+      "eyebrow": "忠诚奖励",
+      "h2": "练得越久，机会越多。",
+      "sub": "抽奖机会是会员之外的额外福利。每连续训练一个月，你就再获得一次你方案的抽奖机会。",
+      "month": "第{{n}}个月",
+      "unit": "每轮抽奖机会",
+      "aria": "{{tier}}每轮抽奖机会，按月份",
+      "foot": "一个月内至少完成一次{{min}}分钟以上的训练，该月才算数。最多累计{{max}}个月；中断一个月会重新计算。每次抽奖机会的中奖概率相同。"
+    },
+    "more": {
+      "h2": "不只是会员",
+      "t1": "可随时取消",
+      "b1": "在 App Store 或 Google Play 设置中管理或取消。不用发邮件，不用打电话。",
+      "t2": "口袋里的真教练",
+      "b2": "向 AI 教练咨询你的训练、动作或计划。所有方案都支持文字，Premium 支持语音消息。",
+      "t3": "可以花的奖励",
+      "b3": "每次训练都能赚积分。在奖励商城兑换礼品卡，Premium 还可兑换实物奖励。",
+      "t4": "会员专属挑战和活动",
+      "b4": "Premium 专享社区活动。"
+    },
+    "final": {
+      "h2": "今天开始。",
+      "sub": "下载 Libo，完成你的前 5 次。你的 14 天从这里开始，无需绑卡。"
+    },
+    "ladder": {
+      "starter": {
+        "name": "免费{{days}}天",
+        "tagline": "前{{days}}天享有全部 Premium 功能。",
+        "per": "共{{days}}天",
+        "note": "无需绑卡。从你在 App 内的前 5 次开始计算。",
+        "fine": "€15 和 €50 现金挑战需要付费 Premium。",
+        "cta": "下载 App"
+      },
+      "monthly": {
+        "name": "Premium 月付",
+        "tagline": "按月付费，可随时取消。"
+      },
+      "yearly": {
+        "name": "Premium 年付",
+        "tagline": "更低的价格，享受一整年 Premium。"
+      },
+      "bestValue": "最划算",
+      "perksH": "每个 Premium 方案都包含",
+      "perks": {
+        "p1": "AI 教练：每天 10 条消息，外加语音消息",
+        "p2": "每次训练 2 倍积分",
+        "p3": "€15 和 €50 现金挑战：每天 50 或 100 次，坚持 30 天",
+        "p4": "每次抽奖{{count}}次机会，每坚持训练一个月 +{{loyalty}}",
+        "p5": "任意价值的实物奖励，直到我们最大的奖品",
+        "p6": "全部 140 个跟练课程，训练和计划不限",
+        "p7": "每个挑战 1 张保护卡，还可再赚 1 张",
+        "p8": "抢先体验新功能"
+      },
+      "afterFree": "{{days}}天后不升级 Premium：每周免费{{n}}个训练。"
+    }
+  },
+  "founderV2": {
+    "pillars": {
+      "03": {
+        "body": "意志力会消退，标准会坚守。Libo 把训练变成有真实赌注的承诺：永不清零的连续打卡，以及完成就值真金白银的现金挑战。",
+        "title": "标准胜过动力"
+      },
+      "04": {
+        "body": "没有卖课的教练或网红。会员通过会员资格获得全部内容。产品就是日复一日出现的人。App 只负责记分和兑现。"
+      },
+      "01": {
+        "body": "Libo 的基因是竞争和自我提升：在训练和生活的方方面面，成为最好的自己。带你走到那里的是坚持，而当有真实的东西押在上面时，坚持才守得住。Libo 把这种赌注融入日常训练。"
+      },
+      "02": {
+        "title": "为完成而生",
+        "body": "球场之外，Noah 创办了两家成功的公司：时尚品牌 Mieuxnoir 和服装生产公司 Manufactnow。每一次创业都和体育要求的一样：每天到场，坚守标准，做完开始的事。这正是 Libo 奖励的模式：不断叠加的坚持。"
+      }
+    },
+    "seo": {
+      "title": "关于 Libo | Libo World · Training Club"
+    },
+    "vision": {
+      "desc": "Noah 的愿景是一个俱乐部：一个让坚持不断叠加的生态，训练、挑战、社区和奖励相互促进。我们宁愿直接推出下一步，也不提前宣布。",
+      "cardPre": "App 是第一章。接下来的内容留在俱乐部里：",
+      "cardAccent": "永远不变的是，到场就算数。"
+    },
+    "joinCta": {
+      "body": "现金挑战在上线当天开放。你的 30 天从加入那一刻开始。创始会员第一批进场。",
+      "ctaPrimary": "成为创始会员 →",
+      "ctaSecondary": "查看会员"
+    }
+  },
+  "pressKit": {
+    "facts": {
+      "whatLabel": "是什么",
+      "whatValue": "发现金的训练俱乐部",
+      "platformLabel": "平台",
+      "platformValue": "iOS 和 Android",
+      "stageLabel": "阶段",
+      "stageValue": "已在 App Store 和 Google Play 上线",
+      "pricingLabel": "价格",
+      "pricingValue": "免费版 + €89.99/年",
+      "exercisesLabel": "动作",
+      "exercisesValue": "820+",
+      "workoutsLabel": "训练",
+      "workoutsValue": "140",
+      "payoutLabel": "挑战奖金",
+      "payoutValue": "每轮 €5 至 €50",
+      "cohortLabel": "挑战队伍",
+      "cohortValue": "名额有限 / 30 天"
+    },
+    "shots": {
+      "streak": "开始连续打卡",
+      "goal": "连续打卡目标",
+      "calendar": "打卡日历",
+      "rewards": "现金挑战",
+      "summary": "训练总结",
+      "share": "分享到快拍",
+      "h2": "产品截图。",
+      "note": "App 内真实截图 · PNG · 无效果图",
+      "home": "首页 · 今日训练",
+      "run": "挑战第 2 天"
+    },
+    "seo": {
+      "title": "媒体 | Libo"
+    },
+    "hero": {
+      "badge": "媒体资料包",
+      "h1Line1": "报道 Libo",
+      "h1Line2": "所需的",
+      "h1Line3": "一切。",
+      "subPre": "Logo、截图、创始人简介和关键信息，即拿即用。采访、测试资格或其他需求，请联系："
+    },
+    "boilerplate": {
+      "title": "关于 Libo",
+      "titleTag": "· 标准介绍"
+    },
+    "founder": {
+      "title": "Noah F.",
+      "titleTag": "· 创始人",
+      "imgAlt": "Libo 创始人 Noah F.",
+      "bio": "Noah 出身于德国高水平竞技体育：多年在地区联赛踢足球，曾随 Bonner SC 入选 DFB 训练基地和威斯特法伦选拔队。他也是时尚品牌 Mieuxnoir 背后的设计师，以及服装生产与咨询公司 Manufactnow 的创始人。他对 Libo 的判断是：真实的赌注胜过动力，所以俱乐部为会员的坚持押上真金白银。",
+      "link": "完整创始人故事 →"
+    }
+  },
+  "affiliate": {
+    "ctaBtn": "申请加入计划 →",
+    "trustCommission": "终身佣金",
+    "trustFollowers": "最低粉丝数",
+    "trustCookie": "Cookie 有效期",
+    "seoTitle": "创作者计划：终身赚 25% | Libo",
+    "seoDescription": "把你的粉丝推荐给 Libo，他们每次订阅付款你都能赚 25% 佣金，只要他们一直是会员。",
+    "contextBar": "每次付款 25% 终身佣金，不只是第一次",
+    "contextBarShort": "每次付款 25% 终身佣金",
+    "headlineLine1": "你的粉丝在训练。",
+    "headlineLine2": "你终身赚 25%。",
+    "subhead": "把你的粉丝推荐给你自己真正在用的训练 App。他们每次订阅付款你都能赚 25% 佣金，只要他们一直是会员，你也一直是会员。",
+    "calcHeading": "能赚多少？",
+    "calcSub": "把你的投入变成一份收入，同时回报你的努力和影响力。",
+    "calcUsersLabel": "你带来的付费会员",
+    "calcEarningsLabel": "预计年收入",
+    "calcTooltip": "按 €89.99 年度订阅的 25% 佣金估算。实际收入取决于方案和会员留存时长。",
+    "howHeading": "链接 → 会员 → 收入。",
+    "step1Title": "注册",
+    "step1Body": "你在训练、当教练、经营健身房，或者发健身内容？2 分钟内就能申请。没有粉丝数门槛。",
+    "step2Title": "分享你的链接",
+    "step2Body": "你的专属推荐链接，放在任何地方：简介、配文、视频描述、邮件通讯。",
+    "step3Title": "每月赚钱",
+    "step3Body": "每个新订阅和每次续订都有 25%。按月发放。",
+    "faqHeading": "有问题吗？",
+    "ctaHeadline": "准备好从第一天就开始赚了吗？",
+    "ctaSub": "现在申请，你的链接在上线前就能生效。你带来的每位创始会员从首次付款起就算数。",
+    "trustFollowersMobile": "最低粉丝数",
+    "trustPayoutValue": "每月",
+    "trustPayout": "发放",
+    "calcCaption": "每位会员 €89.99/年的 25%，每续订一年算一次。"
+  },
+  "affiliateApply": {
+    "errFirstName": "请填写名字。",
+    "errLastName": "请填写姓氏。",
+    "errEmail": "请填写邮箱。",
+    "errEmailFormat": "请输入有效的邮箱。",
+    "errEmailMatch": "两次输入的邮箱不一致。",
+    "errMainChannel": "请添加你主要频道的链接。",
+    "errAudience": "请告诉我们你的粉丝规模。",
+    "errSubmit": "无法提交你的申请。请重试，或直接发邮件到 affiliates@liboworld.com。",
+    "seoTitle": "申请加入 Libo 创作者计划",
+    "seoDescription": "申请加入 Libo 创作者计划，你的粉丝每次订阅付款你都能赚 25% 佣金。",
+    "contextBar": "每次付款 25% 终身佣金，不只是第一次",
+    "contextBarShort": "25% 终身佣金",
+    "back": "返回计划",
+    "headlineLine1": "申请加入 Libo",
+    "headlineLine2": "创作者计划。",
+    "sub": "介绍一下你的粉丝。如果合适，我们会在 5 个工作日内联系你。",
+    "sentTitle": "已收到申请 ✓",
+    "sentBody": "每份申请我们都会认真看。如果合适，我们会在 5 个工作日内通过你提供的邮箱联系你。",
+    "hint": "带星号（*）的为必填项。",
+    "generalTitle": "基本信息",
+    "firstName": "名字",
+    "lastName": "姓氏",
+    "email": "邮箱",
+    "emailConfirm": "确认邮箱",
+    "companyTitle": "公司",
+    "companyName": "公司 / 个人 / 网站名称",
+    "audienceTitle": "粉丝",
+    "mainChannel": "你将用于推广的主要网站 / 社交媒体（链接）",
+    "audienceSize": "粉丝规模（选填）",
+    "audienceSizePlaceholder": "多少都可以。不想填可以留空",
+    "otherChannels": "其他网站 / 社交媒体（全部填写）",
+    "termsBoxAria": "创作者计划条款",
+    "submitting": "提交中…",
+    "submit": "申请"
+  },
+  "consent": {
+    "aria": "Cookie 选项",
+    "title": "Cookie 由你决定",
+    "intro": "在你同意之前，任何追踪你的东西都不会运行。选择你接受的内容，随时可以更改。",
+    "necessaryLabel": "必要",
+    "necessaryAlways": "始终开启",
+    "necessaryBody": "保证网站正常运行并记住这个选择。不追踪，不共享。",
+    "analyticsLabel": "分析",
+    "analyticsBody": "Google Analytics 4（Google）。统计哪些页面被访问、大致来自哪里、使用什么设备，并为此设置 Cookie。",
+    "marketingLabel": "营销",
+    "marketingBody": "Meta Pixel（Meta）。告诉我们哪些广告真正带来了注册，会设置 Cookie，并与 Meta 共享你的访问信息。",
+    "reject": "全部拒绝",
+    "accept": "全部接受",
+    "manage": "管理偏好",
+    "save": "保存我的选择",
+    "privacyLink": "我们如何处理你的数据",
+    "note": "默认不勾选任何项。随时可以通过页脚的“Cookie 设置”更改。"
+  },
+  "earnPages": {
+    "common": {
+      "free": "免费版",
+      "premium": "Premium",
+      "elite": "Elite",
+      "points": "积分",
+      "ctaTitle": "边练边赚。",
+      "ctaSub": "iPhone 和 Android 免费下载。"
+    },
+    "nav": {
+      "earn": "赚取",
+      "howItWorks": "怎么玩",
+      "challenges": "现金挑战",
+      "giveaway": "抽奖",
+      "rewards": "奖励",
+      "features": "功能",
+      "exercises": "动作",
+      "membership": "会员",
+      "faq": "常见问题",
+      "earnMenu": "赚取菜单",
+      "allFeatures": "全部功能",
+      "blueprint": "12 个月蓝图",
+      "creatorProgram": "创作者计划"
+    },
+    "premiumStrip": {
+      "title": "Premium 赚 2 倍积分",
+      "text": "而且有效期 90 天，而不是 30 天。"
+    },
+    "next": {
+      "heading": "更多赚取方式",
+      "cta": "查看更多",
+      "earn": {
+        "title": "Libo 积分",
+        "text": "每次训练能赚多少。"
+      },
+      "challenges": {
+        "title": "现金挑战",
+        "text": "30 天每日次数，完成后拿真实现金。"
+      },
+      "giveaway": {
+        "title": "抽奖",
+        "text": "每月一个大奖。Premium 会员自动参加。"
+      },
+      "rewards": {
+        "title": "奖励商城",
+        "text": "用积分兑换礼品卡或现金。"
+      }
+    },
+    "earn": {
+      "seo": {
+        "title": "Libo 积分：训练、赚取、兑换 | Libo",
+        "description": "每次训练都能赚 Libo 积分。在奖励商城兑换礼品卡和现金。Premium 赚 2 倍。"
+      },
+      "eyebrow": "Libo 积分",
+      "title1": "训练。赚取。",
+      "title2": "兑换。",
+      "sub": "每次训练都能赚积分。兑换礼品卡和现金。",
+      "ctaRewards": "查看奖励",
+      "steps": {
+        "heading": "怎么玩",
+        "s1": {
+          "title": "训练",
+          "text": "在 App 中完成一次训练。"
+        },
+        "s2": {
+          "title": "赚取",
+          "text": "积分立即到账。"
+        },
+        "s3": {
+          "title": "兑换",
+          "text": "兑换礼品卡或现金。"
+        }
+      },
+      "table": {
+        "heading": "你能赚多少",
+        "toggleLabel": "显示积分：",
+        "fine": "基础数值。非常短或非常轻松的训练积分更少。",
+        "screenAlt": "App 中的 Libo 积分记录"
+      },
+      "actions": {
+        "workout": "完成一次训练",
+        "challengeDay": "现金挑战日",
+        "achievement": "解锁一个成就",
+        "friend": "你邀请的好友去训练",
+        "streak": "连续打卡里程碑"
+      },
+      "streakDays_other": "{{count}}天",
+      "expiry": "只有连续{{months}}个月没有训练，积分才会过期",
+      "rules": "奖励规则"
+    },
+    "rewards": {
+      "seo": {
+        "title": "奖励商城：训练换礼品卡和现金 | Libo",
+        "description": "用 Libo 积分兑换 €5、€10 或 €20 礼品卡或现金。不抽奖，不靠运气：固定积分价格。"
+      },
+      "eyebrow": "奖励商城",
+      "title1": "你的积分。",
+      "title2": "真实奖励。",
+      "sub": "用 Libo 积分兑换礼品卡或现金。固定价格，不用抽奖。",
+      "ctaEarn": "如何赚积分",
+      "challengeLink": "是来参加 30 天现金挑战的吗？",
+      "gift": {
+        "heading": "礼品卡",
+        "lead": "兑换时选择品牌。",
+        "alt": "€{{value}}礼品卡"
+      },
+      "cash": {
+        "heading": "现金",
+        "lead": "支付到 PayPal、Revolut、Wise 或你的银行账户。",
+        "alt": "€{{value}}现金"
+      },
+      "items": {
+        "heading": "大奖励",
+        "cash": "或改领 €{{cash}}现金",
+        "trademark": "iPhone 是 Apple Inc. 的商标。Libo 与 Apple 无关联。"
+      },
+      "steps": {
+        "heading": "如何兑换",
+        "s1": {
+          "title": "赚取",
+          "text": "训练并收集 Libo 积分。"
+        },
+        "s2": {
+          "title": "挑选",
+          "text": "在 App 的奖励页选择一张卡。"
+        },
+        "s3": {
+          "title": "领取",
+          "text": "你的兑换码或现金会在{{days}}天内到账。"
+        }
+      },
+      "premiumText": "Premium 赚 2 倍积分，并解锁 €20 卡。",
+      "rules": "奖励规则"
+    },
+    "giveaway": {
+      "seo": {
+        "title": "赢取{{prize}}：Libo 抽奖 | Libo",
+        "description": "Premium 会员自动参加。在本轮期间训练一次即可激活你的抽奖机会。赢取{{prize}}。"
+      },
+      "eyebrow": "抽奖 · 第{{n}}轮",
+      "eyebrowNone": "抽奖",
+      "title1": "赢取",
+      "titleNone": "下一轮抽奖即将开始。",
+      "sub": "Premium 会员自动参加。在本轮期间训练一次即可激活你的抽奖机会。",
+      "status": {
+        "open": "进行中 · {{closes}} 23:59（柏林时间）截止",
+        "upcoming": "{{opens}}开始 · {{closes}}截止",
+        "closed": "已于{{closes}}截止"
+      },
+      "cash": "更想要现金？可改领 €{{cash}}，代替{{prize}}。",
+      "steps": {
+        "heading": "如何参加",
+        "s1": {
+          "title": "训练一次",
+          "text": "本轮期间完成一次训练即可激活你的抽奖机会。"
+        },
+        "s2": {
+          "title": "你已参加",
+          "text": "无需填表。Premium 会员的抽奖机会会自动添加。"
+        },
+        "s3": {
+          "title": "开奖",
+          "text": "本轮截止时抽出获奖者。"
+        }
+      },
+      "entries": {
+        "heading": "你的抽奖机会",
+        "lead": "每连续训练一个月，就再增加同样多的机会。",
+        "caption": "按方案和连续训练月数计算的每轮抽奖机会",
+        "months": "连续月数",
+        "firstRound": "第一轮",
+        "monthsInRow_other": "{{count}}个月"
+      },
+      "screenAlt": "App 中的抽奖",
+      "premiumText": "Premium 每轮有 3 次抽奖机会，每连续训练一个月再加 3 次。",
+      "rules": "官方抽奖规则",
+      "countdown": {
+        "opensIn": "距开始",
+        "closesIn": "距截止"
+      },
+      "chip": {
+        "open": "进行中",
+        "upcoming": "{{date}}开始",
+        "closed": "已截止"
+      },
+      "timeline": {
+        "draw": "截止时开奖",
+        "announced": "{{date}}公布获奖者"
+      },
+      "trust": {
+        "label": "抽奖如何进行",
+        "random": "由电脑随机抽取",
+        "promoter": "由 Noah Fofana（以 Libo World 名义经营，Andernach）主办",
+        "post": "可通过邮寄免费参加",
+        "noCancel": "绝不因参与人数少而取消",
+        "link": "阅读规则"
+      },
+      "prize": {
+        "eyebrow": "奖品",
+        "cash": "获奖者也可选择改领 €{{cash}}现金。",
+        "rules": "规则"
+      },
+      "next": {
+        "eyebrow": "下一轮",
+        "meta": "{{opens}}开始"
+      }
+    },
+    "features": {
+      "seo": {
+        "title": "功能：训练、计划、教练和 820+ 个动作 | Libo",
+        "description": "为你选好的今日训练，820+ 个动作，健身房和居家训练、有氧、拉伸和恢复，可编辑的计划，以及了解你训练情况的教练。"
+      },
+      "eyebrow": "App",
+      "title1": "训练所需的",
+      "title2": "一切。",
+      "sub": "为你选好的训练、820+ 个动作，以及了解你训练情况的教练。健身房、居家、有氧、拉伸和恢复。",
+      "items": {
+        "today": {
+          "title": "今日训练，已选好",
+          "text": "打开 App，今天的训练已经准备好了。",
+          "alt": "显示今日训练的首页"
+        },
+        "library": {
+          "title": "820+ 个动作",
+          "text": "几乎每个动作都有视频，可按肌群、风格和场地查找。健身房、居家或户外。",
+          "alt": "显示肌群的发现页",
+          "link": "浏览动作库"
+        },
+        "player": {
+          "title": "跟着练，记录每一组",
+          "text": "视频、组数、次数和重量集中在一处，上次和最佳成绩一目了然。",
+          "alt": "正在记录组数的训练播放器"
+        },
+        "coach": {
+          "title": "问问你的教练",
+          "text": "关于训练的问题，根据你自己的数据来回答。打字或说话都行。",
+          "alt": "教练对话正在回答问题"
+        },
+        "generator": {
+          "title": "为你打造",
+          "text": "选择你的目标、时间和器械。几秒钟就能得到一个训练或完整计划。",
+          "alt": "训练生成器",
+          "link": "查看训练"
+        },
+        "editor": {
+          "title": "按你的方式来",
+          "text": "调整顺序、替换、添加或删除。修改组数、次数和休息。包含热身和放松。",
+          "alt": "计划编辑器"
+        },
+        "earn": {
+          "title": "边练边赚",
+          "text": "训练赚积分，积分换奖励，现金挑战直接付钱。",
+          "alt": "奖励页",
+          "link": "积分怎么用"
+        },
+        "plan": {
+          "title": "跟着计划练",
+          "text": "针对增肌、减脂或灵活性的多周计划。每次训练都按周安排好。",
+          "alt": "App 中正在进行的计划",
+          "link": "找到你的计划"
+        },
+        "phases": {
+          "title": "热身和放松，由你决定",
+          "text": "每个训练都包含热身和放松。保留它们，开始前关闭任意一个，或默认跳过热身。",
+          "alt": "开启了热身的计划训练"
+        }
+      },
+      "extras": {
+        "heading": "App 里还有",
+        "offline": {
+          "title": "离线",
+          "text": "保存计划，没信号也能练。"
+        },
+        "languages": {
+          "title": "15 种语言",
+          "text": "语音提示支持 15 种语言，从英语、西班牙语到中文和印地语。"
+        },
+        "notes": {
+          "title": "准备说明",
+          "text": "每个动作的准备方法。"
+        },
+        "equipment": {
+          "title": "任何器械",
+          "text": "自重、哑铃或完整健身房。"
+        },
+        "streak": {
+          "title": "打卡保护卡",
+          "text": "漏掉的一天有保护。你的连续打卡永不清零。"
+        },
+        "settings": {
+          "title": "记得住的设置",
+          "text": "默认跳过热身、单位、语音提示等。"
+        }
+      },
+      "premiumText": "Premium 解锁完整内容库，并赚 2 倍积分。",
+      "ctaSub": "免费下载。无需绑卡。",
+      "formats": {
+        "heading": "按你的方式训练",
+        "sub": "健身房或居家，高强度或轻松。选好形式，剩下的交给 Libo。",
+        "link": "查看训练",
+        "app": "在 App 中",
+        "gym": {
+          "title": "健身房",
+          "text": "器械、绳索和自由重量。"
+        },
+        "home": {
+          "title": "居家",
+          "text": "自重或一对哑铃。"
+        },
+        "cardio": {
+          "title": "有氧和 HIIT",
+          "text": "单车、划船机或完全不用器械。"
+        },
+        "stretching": {
+          "title": "拉伸和恢复",
+          "text": "灵活性、放松和轻松日。"
+        },
+        "routines": {
+          "title": "早晨和晚上",
+          "text": "唤醒身体或放松入睡的简短训练。"
+        },
+        "programs": {
+          "title": "30 天课程",
+          "text": "全身、核心、你的第一个引体向上。一天一天来。"
+        }
+      },
+      "moreHeading": "更多 Libo 内容"
+    },
+    "faq": {
+      "seo": {
+        "title": "常见问题：积分、现金挑战、抽奖和会员 | Libo",
+        "description": "关于 Libo 积分、现金挑战、每月抽奖、会员和 App 的解答。"
+      },
+      "eyebrow": "常见问题",
+      "title": "你的问题，这里有答案。",
+      "tabsLabel": "问题主题",
+      "tabs": {
+        "points": "积分",
+        "challenges": "挑战",
+        "giveaway": "抽奖",
+        "membership": "会员",
+        "app": "App"
+      },
+      "rulesLinks": {
+        "rewardsRules": "奖励规则",
+        "challengeRules": "现金挑战规则",
+        "giveawayRules": "官方抽奖规则"
+      },
+      "contact": "还有疑问？写信给我们：",
+      "qPointsWhat": "Libo 积分是什么？",
+      "aPointsWhat": "你在 App 中训练赚到的积分。可以在奖励商城兑换礼品卡或现金。",
+      "qPointsEarn": "怎么赚积分？",
+      "aPointsEarn": "完成一次训练、达成连续打卡里程碑、完成一天现金挑战、解锁成就，或邀请一位会去训练的好友。Premium 赚 2 倍。",
+      "qPointsExpire": "积分会过期吗？",
+      "aPointsExpire": "只有你停止训练才会。所有方案下，只有连续 6 个月没有训练，积分才会过期。只要训练一次，6 个月就重新计算，你的积分全部保留。如果你订阅了我们的邮件，我们会提前 2 周提醒你，最后 2 周 App 中也会显示日期。",
+      "qPointsSpend": "积分可以兑换什么？",
+      "aPointsSpend": "€5 起（5,000 积分）的礼品卡和现金。€20 卡和实物奖励仅限 Premium 会员。",
+      "qPointsBuy": "可以购买积分吗？",
+      "aPointsBuy": "不可以。积分只能通过训练获得。",
+      "qChallengeMiss": "漏了一天怎么办？",
+      "aChallengeMiss": "一张保护卡可以抵消漏掉的一天。Premium 每个挑战有一张，任何在过去 90 天里训练了 60 天的人都能再赚一张。没有保护卡时漏一天，这一轮就结束。",
+      "qChallengePaid": "怎么拿到钱？",
+      "aChallengePaid": "完成后，在 App 中领取你的现金，选择 PayPal、Revolut、Wise 或银行转账。",
+      "qGiveawayEnter": "怎么参加抽奖？",
+      "aGiveawayEnter": "Premium 会员什么都不用做：你会自动参加，本轮期间训练一次就能激活你的抽奖机会。任何符合条件的人也可以通过邮寄免费参加。",
+      "qGiveawayPay": "参加需要付费吗？",
+      "aGiveawayPay": "无需购买：任何符合条件的人都可以通过邮寄免费参加。在 App 中，Premium 会员有 3 次抽奖机会，每连续训练一个月再加同样多的机会。",
+      "qGiveawayWho": "谁可以参加？",
+      "aGiveawayWho": "年满 16 岁的会员。16 或 17 岁的获奖者通过父母或监护人领奖。部分国家除外：详见规则。",
+      "qGiveawayCash": "可以用现金代替奖品吗？",
+      "aGiveawayCash": "可以。每个奖品都有相当于其价格 80% 的现金替代选项。",
+      "qCancel": "可以取消 Premium 吗？",
+      "aCancel": "可以，随时在 App Store 或 Google Play 的订阅设置中取消。Premium 会持续到你已付费周期结束。",
+      "qChallengeHow": "现金挑战怎么玩？",
+      "aChallengeHow": "参加一个 30 天挑战，每天录下你的动作以便 App 验证，完成后拿到现金。€5 挑战免费参加；€15 和 €50 挑战仅限 Premium 会员。"
+    },
+    "footer": {
+      "trainTitle": "训练"
+    },
+    "big": {
+      "earn": "积分 / 每次训练",
+      "rewards": "积分 = €{{value}}礼品卡或现金",
+      "giveaway": "次抽奖机会 / 每轮，Premium 坚持 12 个月",
+      "features": "个动作，尽在动作库"
+    },
+    "navDesc": {
+      "features": "App 里的一切，一屏一屏看。",
+      "blueprint": "Noah 的免费计划：69 → 77 kg，在 App 中。",
+      "creator": "制作 Libo 视频，终身赚 25%。"
+    }
+  },
+  "homeEarn": {
+    "eyebrow": "边练边赚",
+    "h2a": "你的训练",
+    "h2b": "会回报你。",
+    "sub": "Libo 不只是训练 App。每次训练都能赚积分换礼品卡和现金，Premium 让你参加每月抽奖，现金挑战发放真金白银。",
+    "points": {
+      "title": "积分",
+      "text": "每完成一次训练 +{{n}}积分。Premium 赚 2 倍。",
+      "link": "积分怎么用"
+    },
+    "rewards": {
+      "title": "奖励商城",
+      "text": "用积分兑换礼品卡和现金，{{pts}}积分起。",
+      "link": "查看商城"
+    },
+    "giveaway": {
+      "title": "抽奖",
+      "text": "本轮奖品：{{prize}}。Premium 会员训练一次即可参加。",
+      "textNone": "每月一次大抽奖。Premium 会员训练一次即可参加。",
+      "link": "查看抽奖"
+    },
+    "challenges": {
+      "title": "现金挑战",
+      "text": "连续完成 30 天，最高可得 €{{max}}。",
+      "link": "选一个挑战"
+    },
+    "stats": {
+      "exercises": "{{n}}个动作",
+      "l1": "动作库中的动作",
+      "l2": "跟练课程",
+      "l3": "连续 30 天最高奖金",
+      "l4": "每次训练积分"
+    }
+  },
+  "findPlan": {
+    "seo": {
+      "title": "找到你的计划 | Libo",
+      "description": "六个简单问题。看看 Libo App 为你打造的训练计划，健身房或居家，还有今天就能开始的免费训练。"
+    },
+    "intro": {
+      "eyebrow": "找到你的计划",
+      "title1": "找到一个",
+      "title2": "为你打造的计划。",
+      "sub": "六个简单问题。看看 Libo App 为你打造的计划，外加匹配的免费训练。",
+      "start": "找到你的计划",
+      "note": "大约一分钟。不会保存任何信息。"
+    },
+    "progress": "第{{n}}题，共{{total}}题",
+    "back": "返回",
+    "result": {
+      "eyebrow": "你的计划",
+      "days": "每周{{count}}天",
+      "weeks": "{{count}}周",
+      "split": {
+        "full_body": "全身",
+        "upper_lower": "上肢 / 下肢",
+        "push_pull_legs": "推 / 拉 / 腿"
+      },
+      "level": {
+        "beginner": "初级水平",
+        "intermediate": "中级水平",
+        "advanced": "高级水平"
+      },
+      "ramped": "根据你最近的训练情况，从每周{{count}}天开始。",
+      "phases": "每次训练都有热身和放松。想关时随时关闭任意一个。",
+      "appTitle": "在 App 中获取完整计划",
+      "appText": "Libo App 会问同样的问题，并按周列出你计划中的每次训练。免费下载。",
+      "restart": "重新开始",
+      "qrCaption": "用手机相机扫码下载 App。",
+      "qrAlt": "下载 Libo App 的二维码"
+    },
+    "questions": {
+      "goal": {
+        "section": "最重要的是什么",
+        "title": "你的主要目标",
+        "options": {
+          "lose_weight": {
+            "label": "减重",
+            "sub": "燃脂，变得更精瘦"
+          },
+          "build_muscle": {
+            "label": "增肌",
+            "sub": "更强壮，更有块头"
+          },
+          "improve_mobility": {
+            "label": "提升灵活性",
+            "sub": "动得更好，感觉更好"
+          },
+          "stay_active": {
+            "label": "保持活跃",
+            "sub": "保持健康的生活方式"
+          },
+          "reduce_stress": {
+            "label": "减压",
+            "sub": "身心平衡"
+          }
+        }
+      },
+      "equipment": {
+        "section": "让每个动作都合适",
+        "title": "你用什么训练",
+        "subtitle": "选择你能用的最多器械。它决定哪些动作进入你的计划。",
+        "options": {
+          "bodyweight": {
+            "label": "仅自重",
+            "sub": "无需器械"
+          },
+          "resistance_bands": {
+            "label": "弹力带",
+            "sub": "在家或在外都能用"
+          },
+          "dumbbells": {
+            "label": "哑铃",
+            "sub": "哑铃、杠铃或引体向上杆"
+          },
+          "full_gym": {
+            "label": "完整健身房",
+            "sub": "器械、绳索和自由重量"
+          }
+        }
+      },
+      "experience": {
+        "section": "以便设定难度",
+        "title": "你的经验",
+        "options": {
+          "beginner": {
+            "label": "初级",
+            "sub": "刚接触健身"
+          },
+          "intermediate": {
+            "label": "中级",
+            "sub": "训练 1 至 2 年"
+          },
+          "advanced": {
+            "label": "高级",
+            "sub": "坚持训练 3 年以上"
+          }
+        }
+      },
+      "recentTraining": {
+        "section": "你的起点",
+        "title": "最近在训练吗？",
+        "subtitle": "最近 3 个月，说实话。它决定我们加量的速度。",
+        "options": {
+          "regular": {
+            "label": "规律训练",
+            "sub": "大多数周 3 次以上"
+          },
+          "onAndOff": {
+            "label": "断断续续",
+            "sub": "有几周练，有几周完全没练"
+          },
+          "comingBack": {
+            "label": "重新回归",
+            "sub": "休息了一段时间（几个月或更久）"
+          },
+          "startingFresh": {
+            "label": "从零开始",
+            "sub": "第一次正式训练"
+          }
+        }
+      },
+      "days": {
+        "section": "你的投入",
+        "title": "每周天数",
+        "options": {
+          "2": {
+            "label": "2 天",
+            "sub": "轻松，容易坚持"
+          },
+          "3": {
+            "label": "3 天",
+            "sub": "适合大多数目标"
+          },
+          "4": {
+            "label": "4 天",
+            "sub": "扎实投入"
+          },
+          "5": {
+            "label": "5 天",
+            "sub": "高度投入"
+          },
+          "6": {
+            "label": "6 天以上",
+            "sub": "运动员模式"
+          }
+        }
+      },
+      "minutes": {
+        "section": "你的投入",
+        "title": "每次时长",
+        "options": {
+          "20": {
+            "label": "15–20 分钟",
+            "sub": "快速高效"
+          },
+          "45": {
+            "label": "30–45 分钟",
+            "sub": "均衡训练"
+          },
+          "60": {
+            "label": "45–60 分钟",
+            "sub": "完整训练"
+          },
+          "75": {
+            "label": "60 分钟以上",
+            "sub": "深度训练"
+          }
+        }
+      }
+    },
+    "theme": {
+      "lose_weight": {
+        "name": "精瘦燃脂",
+        "blurb": "力量加体能训练，在减脂的同时保住肌肉。"
+      },
+      "build_muscle": {
+        "name": "增肌塑形",
+        "blurb": "渐进超负荷，增加围度和绝对力量。"
+      },
+      "improve_mobility": {
+        "name": "自由活动",
+        "blurb": "灵活性和控制力训练，让你每天动得更好。"
+      },
+      "stay_active": {
+        "name": "保持强壮",
+        "blurb": "均衡的训练，让你保持规律、精力充沛。"
+      },
+      "reduce_stress": {
+        "name": "平静而强大",
+        "blurb": "正念运动，释放压力，重新出发。"
+      }
+    }
+  },
+  "giveawayBar": {
+    "open": {
+      "full": "{{prize}}抽奖进行中：Premium 会员自动参加，{{date}}截止",
+      "short": "{{prize}}抽奖进行中 →"
+    },
+    "upcoming": {
+      "full": "下一轮抽奖：{{prize}}，{{date}}开始。Premium 会员自动参加",
+      "short": "下一轮抽奖：{{prize}} →"
+    }
+  },
+  "homeAd": {
+    "label": "Libo：边练边赚，广告片",
+    "soundOn": "打开声音",
+    "soundOff": "关闭声音"
+  },
+  "halfPrice": {
+    "eyebrow": "离开之前",
+    "title1": "边练边赚，只要",
+    "titleHot": "半价",
+    "badgeTop": "5 折",
+    "badgeBottom": "3 个月",
+    "body": "训练就有回报。升级 Premium，你将获得：",
+    "label": "邮箱地址",
+    "placeholder": "you@email.com",
+    "cta": "领取我的优惠",
+    "sending": "发送中",
+    "price": "前 3 个月每月 €8.99，之后每月 €17.99。可随时取消。仅限 Premium 新会员。",
+    "privacy": "隐私政策",
+    "close": "关闭",
+    "photoAlt": "Libo 的 Noah 在波尔图街头秀肌肉，两只手臂上各挂着一个人",
+    "sentTitle": "请查收邮件",
+    "sentBody": "我们已向{{email}}发送了一个链接。点击邮件中的按钮即可领取 5 折优惠。",
+    "sentHint": "没收到？看看垃圾邮件文件夹。",
+    "errEmail": "这个邮箱看起来不对。请检查后重试。",
+    "errLimited": "我们已经给你发过邮件了。请查收邮箱，或几分钟后再试。",
+    "errServer": "没有成功，请重试。",
+    "page": {
+      "loading": "正在确认你的邮箱",
+      "okEyebrow": "邮箱已确认",
+      "okTitle": "你的 5 折优惠已准备好",
+      "step1": "下载 Libo",
+      "step2": "用同一个邮箱创建账号",
+      "step3": "在 Libo 页点击“3 个月 5 折”",
+      "badTitle": "这个链接无效",
+      "badBody": "它可能不完整或已过期。请重新获取一个，并使用最新的那封邮件。",
+      "errTitle": "出了点问题",
+      "errBody": "我们暂时无法确认你的邮箱。",
+      "retry": "重试",
+      "again": "获取新链接",
+      "qr": "用手机相机扫码"
+    },
+    "perk1": "每次训练 2 倍积分，可兑换礼品卡、现金或 Libo 服饰",
+    "perk2": "完成 30 天 Premium 挑战得 €15 现金",
+    "perk3": "每次抽奖 3 次机会",
+    "rules": "查看规则"
+  },
+  "blueprintApp": {
+    "eyebrow": "在 Libo App 中免费获取",
+    "title": "领取你的免费 12 个月蓝图",
+    "body": "Noah 一年来怎么练、怎么吃，从 69 → 77 kg，全部写下来了。在 App 内免费：下载 Libo，在首页打开。",
+    "qrAlt": "下载 Libo App 的二维码",
+    "qrCaption": "用手机相机扫码",
+    "close": "关闭",
+    "before": "2023 · 69 kg",
+    "after": "2024 年 5 月 · 第 7 个月",
+    "beforeAlt": "2023 年 69 kg 的 Noah",
+    "afterAlt": "2024 年 5 月的 Noah，已坚持七个月"
+  },
+  "blueprintVideos": {
+    "h2": "看看这个故事",
+    "sub": "Noah 在 YouTube 上讲述这一年。",
+    "long": "完整故事",
+    "longMeta": "12 分钟 · 在 YouTube 观看 →",
+    "shortMeta": "在 YouTube 观看 →",
+    "short1": "七年都是 69 kg",
+    "short2": "永远保持运动",
+    "short3": "我每天吃的燕麦粥",
+    "short4": "关于大重量组，我错在哪里",
+    "soon": "12 月 3 日登陆 YouTube"
+  },
+  "shop": {
+    "seo": {
+      "title": "Libo Essentials | 商城",
+      "description": "Libo 的日常训练装备。可用银行卡、Libo 积分或两者组合付款。"
+    },
+    "eyebrow": "Libo Essentials",
+    "title1": "穿着它训练。",
+    "title2": "用积分付款。",
+    "sub": "我们首批日常训练装备。可用银行卡、Libo 积分或两者组合付款。",
+    "rate": "{{points}} Libo 积分 = {{eur}}",
+    "comingSoon": {
+      "title": "首批上新即将到来",
+      "sub": "我们正在拍摄产品照片。继续训练：你的积分会为它准备好。"
+    },
+    "loadError": "商城加载失败。请稍后重试。",
+    "orPoints": "或{{points}}积分",
+    "soldOut": "已售罄",
+    "bag": "购物袋",
+    "bagCount": "购物袋（{{count}}）",
+    "product": {
+      "colour": "颜色",
+      "size": "尺码",
+      "pickSize": "选择尺码",
+      "add": "加入购物袋",
+      "added": "已加入购物袋",
+      "viewBag": "前往购物袋",
+      "memberPrice": "会员价",
+      "memberPriceNote": "用 Libo 积分付款：{{points}}积分 = {{eur}}。可全部用积分支付，也可与银行卡组合支付。",
+      "notFound": "这件商品暂不可购买。",
+      "back": "全部 Essentials"
+    },
+    "checkout": {
+      "title": "你的购物袋",
+      "empty": "你的购物袋是空的。",
+      "continue": "继续购物",
+      "remove": "移除",
+      "less": "减少一件",
+      "more": "增加一件",
+      "signinTitle": "登录你的 Libo 账号",
+      "signinSub": "你的 Libo 积分保存在账号中。我们会通过邮件发送 6 位验证码。",
+      "email": "邮箱",
+      "sendCode": "发送验证码",
+      "code": "6 位验证码",
+      "verify": "登录",
+      "noAccount": "无法发送验证码。请检查邮箱，或先在 Libo App 中注册。",
+      "badCode": "验证码无效。请检查或重新发送。",
+      "signedInAs": "已登录：{{email}}",
+      "signOut": "退出登录",
+      "changeEmail": "使用其他邮箱",
+      "addressTitle": "收货地址",
+      "name": "姓名",
+      "line1": "街道和门牌号",
+      "line2": "公寓、楼层（选填）",
+      "postcode": "邮编",
+      "city": "城市",
+      "country": "国家",
+      "pointsTitle": "使用你的 Libo 积分",
+      "balance": "你有{{points}}积分",
+      "noPoints": "你还没有可用的积分。在 App 中训练即可赚取。",
+      "pointsWorth": "{{points}}积分 = {{eur}}",
+      "usePoints": "使用积分",
+      "subtotal": "小计",
+      "shipping": "运费",
+      "free": "免费",
+      "pointsLine": "Libo 积分（{{points}}）",
+      "toPay": "银行卡支付",
+      "total": "合计",
+      "placeOrder": "下单并付款",
+      "payTitle": "付款",
+      "pay": "支付{{eur}}",
+      "changeOrder": "修改订单",
+      "cardClosed": "银行卡支付即将开放。目前只有积分足以支付整笔订单时才能下单。",
+      "gbCard": "只有积分足以支付整笔订单时，我们才能发货到英国。",
+      "paymentFailed": "付款未成功。请重试或换一张卡。",
+      "errors": {
+        "out_of_stock": "你购物袋中的某件商品刚刚售罄。",
+        "insufficient_points": "你没有那么多积分。",
+        "invalid_address": "请检查收货地址。",
+        "ship_country": "我们无法将此订单发往该国家。",
+        "card_amount_too_small": "银行卡支付部分至少需要 0.50 欧元。请少用或多用一些积分。",
+        "card_checkout_closed": "银行卡支付即将开放。目前只有积分足以支付整笔订单时才能下单。",
+        "not_authenticated": "登录已过期。请重新登录。",
+        "not_available": "你购物袋中的某件商品暂时无法下单。请刷新页面以更新购物袋。",
+        "generic": "出了点问题，未产生任何扣款。请重试。"
+      },
+      "successTitle": "下单成功",
+      "successSub": "我们正在给你发送确认邮件，发货后会再发送物流单号。",
+      "successCta": "返回商城"
+    },
+    "preview": {
+      "soon": "即将推出"
+    },
+    "orders": {
+      "link": "我的订单",
+      "title": "我的订单",
+      "loadError": "订单加载失败。请稍后重试。",
+      "empty": "你还没有下过订单。",
+      "ordered": "已下单",
+      "shipped": "已发货",
+      "delivered": "已送达",
+      "paidPoints": "{{points}}积分",
+      "paidCard": "银行卡支付{{eur}}",
+      "number": "订单{{id}}",
+      "oneSize": "均码",
+      "refunded": "已退款。你的积分已返还到账号；银行卡支付部分会在几天内退回你的卡。",
+      "pendingPayment": "等待你付款。",
+      "track": "追踪包裹"
+    }
+  },
+  "whatsappPage": {
+    "eyebrow": "WhatsApp 频道",
+    "headline": "加入 Libo 频道",
+    "reason1": "新的现金挑战，比别人先知道",
+    "reason2": "抽奖和奖励上新",
+    "reason3": "简短更新，不发垃圾消息，随时可退出",
+    "cta": "在 WhatsApp 上加入",
+    "hint": "按钮打不开？点击顶部的 ⋯，选择“在浏览器中打开”。",
+    "soon": "频道即将开放。",
+    "appTitle": "或者现在就开始边练边赚"
+  }
+}

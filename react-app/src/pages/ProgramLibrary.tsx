@@ -3,6 +3,7 @@ import { Link, useSearchParams } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { getWorkouts, getExercises, type Exercise, type Workout } from '../data/exercises';
 import { localizedWorkoutName } from '../utils/workoutLocale';
+import { NAME_TRANSLATION_LANGS } from '../utils/exerciseLocale';
 import { buildPlayableExerciseNames, filterPlayableWorkouts } from '../lib/playableWorkouts';
 import { buildNameToSlug, workoutThumbCandidates, type ThumbnailSet } from '../utils/thumbnails';
 import { ThumbPicture } from '../components/ThumbPicture';
@@ -172,7 +173,7 @@ export default function ProgramLibrary() {
       const q = search.toLowerCase();
       result = result.filter(
         (w) =>
-          [w.name, w.name_de, w.name_es, w.name_fr, w.name_pt].some(
+          [w.name, ...NAME_TRANSLATION_LANGS.map((l) => w[`name_${l}`])].some(
             (n) => typeof n === 'string' && n.toLowerCase().includes(q)
           ) ||
           (w.subcat && w.subcat.toLowerCase().includes(q)) ||

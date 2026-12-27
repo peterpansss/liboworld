@@ -8,7 +8,7 @@
  * deleted with the /giveaway page.) The route hard-redirects to `/` while
  * `isPrelaunch()` is true, yet when the copy
  * lived in `locales/*.json` every one of those strings was statically imported
- * by `src/i18n/index.ts` and therefore inlined — in five languages — into the
+ * by `src/i18n/index.ts` and therefore inlined, in every language, into the
  * main JS chunk served to every visitor. Anyone reading source could read the
  * unreleased roadmap ("Live Giveaway", "giveaway tickets", "Elite Pool", the
  * AMOE disclaimer, …). See canon REWARDS-ECONOMY-RULES.md §8 / §3.
@@ -42,18 +42,18 @@ import i18n from 'i18next';
 type Phase2Bundle = Record<string, unknown>;
 
 /**
- * One entry per supported language. Each value is a distinct `import()` call
- * so Vite can statically analyse it and emit a separate chunk — a computed
- * specifier (`import('./phase2/' + lng + '.json')`) would defeat that and pull
- * every locale into one blob.
+ * One entry per language that has a `./phase2/<lng>.json` file. A literal glob
+ * lets Vite statically analyse it and emit a separate chunk per file (a
+ * computed specifier like `import('./phase2/' + lng + '.json')` would defeat
+ * that and pull every locale into one blob). A language whose Phase-2 file
+ * doesn't exist yet is simply absent and falls back to English.
  */
-const LOADERS: Record<string, () => Promise<{ default: Phase2Bundle }>> = {
-  en: () => import('./phase2/en.json'),
-  de: () => import('./phase2/de.json'),
-  fr: () => import('./phase2/fr.json'),
-  es: () => import('./phase2/es.json'),
-  pt: () => import('./phase2/pt.json'),
-};
+const LOADERS: Record<string, () => Promise<{ default: Phase2Bundle }>> = {};
+for (const [path, load] of Object.entries(
+  import.meta.glob<{ default: Phase2Bundle }>('./phase2/*.json'),
+)) {
+  LOADERS[path.slice('./phase2/'.length, -'.json'.length)] = load;
+}
 
 /** Languages whose Phase-2 bundle is already merged into i18next. */
 const loaded = new Set<string>();

@@ -8,6 +8,7 @@ import {
   publicVideoUrlAlt,
   publicVideoUrlAltBase,
   type VoicePreference,
+  VOICED_LANGS,
   type SupportedLang,
 } from '../utils/thumbnails';
 import { Target, Dumbbell, Zap, Volume2, VolumeX, Maximize2, Minimize2, ICON_STROKE } from '../utils/icons';
@@ -254,9 +255,8 @@ export default function ExerciseDetail() {
   // Resolve the active language (truncated to its primary subtag, e.g.
   // 'en-US' → 'en'). Falls back to English for any locale without a voiced
   // variant in the pipeline.
-  const supportedLangs: ReadonlyArray<SupportedLang> = ['en', 'de', 'es', 'fr', 'pt'];
   const langCode = (i18n.language || 'en').split('-')[0];
-  const lang: SupportedLang = (supportedLangs as readonly string[]).includes(langCode)
+  const lang: SupportedLang = (VOICED_LANGS as readonly string[]).includes(langCode)
     ? (langCode as SupportedLang)
     : 'en';
 
@@ -380,8 +380,8 @@ export default function ExerciseDetail() {
       // Localized name + localized "How to Perform"; in English this is byte
       // for byte the title the prerendered stub (scripts/prerender-meta.mjs)
       // already writes, so the crawler baseline is unchanged. The JSON-LD graph
-      // deliberately keeps the canonical English name — one URL serves all five
-      // languages, so the structured data has to match the prerendered stub and
+      // deliberately keeps the canonical English name — one URL serves every
+      // language, so the structured data has to match the prerendered stub and
       // the sitemap rather than the visitor's language choice.
       title: `${displayName}: ${t('exerciseDetail.howToPerformTitle')} | Libo`,
       description,

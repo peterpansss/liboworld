@@ -31,6 +31,8 @@ vi.mock('../../src/App', () => ({
 // Stub the i18n side-effect import so it doesn't run init twice across tests.
 vi.mock('../../src/i18n', () => ({
   default: { language: 'en' },
+  // main.tsx mounts once the saved language's bundle is ready.
+  i18nReady: Promise.resolve(),
 }));
 
 // Stub the CSS import (vitest does not handle .css imports natively).
@@ -50,6 +52,7 @@ afterEach(() => {
 describe('main.tsx entry', () => {
   it('mounts the app into #root', async () => {
     await import('../../src/main');
+    await Promise.resolve(); // let the i18nReady.then(mount) callback run
     expect(createRootSpy).toHaveBeenCalledOnce();
     const rootArg = createRootSpy.mock.calls[0][0];
     expect(rootArg).toBe(document.getElementById('root'));
@@ -58,6 +61,7 @@ describe('main.tsx entry', () => {
 
   it('passes a React tree to render() (StrictMode -> HelmetProvider -> App)', async () => {
     await import('../../src/main');
+    await Promise.resolve(); // let the i18nReady.then(mount) callback run
     const tree = renderSpy.mock.calls[0][0] as React.ReactElement;
     // The outer element is React.StrictMode.
     expect(tree.type).toBe(React.StrictMode);

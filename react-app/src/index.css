@@ -72,6 +72,31 @@ body {
   letter-spacing: -1px;
 }
 
+/*
+ * Non-Latin site languages (zh, ja, ko, hi; ru for the display face).
+ * Barlow Condensed has no Cyrillic, CJK or Devanagari glyphs and Inter has no
+ * CJK or Devanagari, so those characters fall back glyph by glyph to the
+ * system font through the generic `sans-serif` at the end of every stack, the
+ * same as the app. <html lang> (set in src/i18n/index.ts, "zh-Hans" for
+ * Chinese) is what makes the browser pick the right CJK face.
+ *
+ * The display type is tuned for condensed Latin capitals: tight negative
+ * tracking and ~0.9 line height. On CJK that crushes the characters together
+ * and on Devanagari it clips the vowel signs above and below the line, so
+ * loosen both for headings in those languages only.
+ */
+html:is(:lang(zh), :lang(ja), :lang(ko)) :is(h1, h2, h3, h4, .font-display) {
+  letter-spacing: 0 !important;
+  line-height: 1.2 !important;
+}
+html:lang(hi) :is(h1, h2, h3, h4, .font-display) {
+  letter-spacing: 0 !important;
+  line-height: 1.35 !important;
+}
+html:lang(ko) {
+  word-break: keep-all;
+}
+
 :focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 2px;

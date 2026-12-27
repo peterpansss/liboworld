@@ -1,0 +1,3286 @@
+{
+  "nav": {
+    "features": "Funzioni",
+    "rewards": "Premi",
+    "workouts": "Allenamenti",
+    "goals": "Obiettivi",
+    "cta": "Accesso anticipato",
+    "downloadCta": "Scarica",
+    "home": "Home",
+    "exercises": "Esercizi",
+    "blog": "Blog",
+    "careers": "Lavora con noi",
+    "cashChallenges": "Sfide a premi",
+    "giveaways": "Giveaway",
+    "getStarted": "Inizia",
+    "openMenu": "Apri menu",
+    "closeMenu": "Chiudi menu",
+    "skipToMain": "Vai al contenuto principale",
+    "mainNavigation": "Navigazione principale",
+    "navigationMenu": "Menu di navigazione",
+    "changeLanguage": "Cambia lingua",
+    "moneyChallenges": "Sfide a premi",
+    "library": "Libreria esercizi",
+    "founder": "Fondatore",
+    "press": "Stampa",
+    "joinClub": "Entra nel club →",
+    "foundingMember": "Membro fondatore"
+  },
+  "common": {
+    "clearAll": "Cancella tutto",
+    "clearFilters": "Cancella filtri"
+  },
+  "hero": {
+    "headline1": "Allenati",
+    "headline2": "Ovunque.",
+    "headline3": "Sempre.",
+    "iosOnly": "iPhone e Android",
+    "seePlans": "Vedi i piani →",
+    "scrollIndicator": "Scorri per esplorare"
+  },
+  "marquee": {
+    "bodyweight": "Corpo libero",
+    "gymTraining": "Palestra",
+    "mobility": "Mobilità",
+    "breathing": "Respirazione",
+    "morningRoutines": "Routine mattutine",
+    "programs": "Programmi",
+    "progressTracking": "Monitoraggio progressi",
+    "customWorkouts": "Allenamenti personalizzati",
+    "moneyChallenges": "Sfide a premi",
+    "noEquipment": "Senza attrezzi",
+    "homeGym": "Casa e palestra",
+    "guidedBreathing": "Respirazione guidata",
+    "goalPrograms": "Programmi per obiettivo",
+    "eveningRoutines": "Routine serali",
+    "flexibility": "Flessibilità",
+    "strengthTraining": "Forza"
+  },
+  "statement": {
+    "line1": "Un club.",
+    "line2": "Ogni formato.",
+    "line3": "Ogni luogo.",
+    "line4": "Ogni obiettivo.",
+    "description": "Libo è il training club pensato per la vita reale: casa, palestra, ufficio o ovunque tu sia. Niente scuse. Solo risultati."
+  },
+  "features": {
+    "eyebrow": "Cosa c'è dentro",
+    "headline": "Tutto ciò\nche ti serve.",
+    "description": "820+ esercizi · 140 allenamenti · 4 programmi sfida. Ogni formato di allenamento, dalla forza col bilanciere alla respirazione e alle routine mattutine.",
+    "exerciseLibrary": "Libreria esercizi",
+    "exerciseLibraryDesc": "820+ esercizi: 432 in palestra, 396 a casa. Ognuno con note sugli attrezzi, muscoli coinvolti e indicazioni sulla tecnica.",
+    "workoutLibrary": "Libreria allenamenti",
+    "workoutLibraryDesc": "140 sessioni pronte: palestra, casa, cardio, stretching, routine mattutine e programmi sfida. Da 5 a 60 minuti.",
+    "programs": "Programmi",
+    "programsDesc": "Piani strutturati di più settimane pensati per darti risultati reali e misurabili. Segui il piano, fidati del processo.",
+    "progressTracking": "Monitoraggio progressi",
+    "progressTrackingDesc": "Registra ogni serie, ripetizione e peso. Libo ricorda il tuo storico e ti mostra esattamente quanto sei migliorato.",
+    "customBuilder": "Crea il tuo allenamento",
+    "customBuilderDesc": "Crea il tuo allenamento dall'intera libreria di esercizi. Scegli sequenza, serie e recupero. Salva e riusa.",
+    "moneyChallenges": "Sfide a premi",
+    "moneyChallengesDesc": "Partecipa alle sfide di 30 giorni, completa le ripetizioni ogni giorno, condividi nelle storie e vinci soldi veri. 100 ripetizioni al giorno per 30 giorni? Sono €50 in tasca."
+  },
+  "photoBreak1": {
+    "eyebrow": "820+ esercizi",
+    "headline": "Ogni movimento.\nOgni muscolo.\nUn'app."
+  },
+  "rewards": {
+    "eyebrow": "Sfide a premi",
+    "headline": "Le tue ripetizioni\npagano in contanti.",
+    "description": "30 giorni. Ripetizioni ogni giorno. Pubblica la prova. Incassa. Niente punti, niente gift card: solo soldi in tasca.",
+    "chip1": "Pagamenti in denaro",
+    "chip2": "Serie di 30 giorni",
+    "chip3": "Posti limitati",
+    "badge": "Sfida di 30 giorni",
+    "challengeName": "100 rip. x 30 giorni",
+    "challengeSubtitle": "Completa le ripetizioni ogni giorno, filmati, condividi nelle storie",
+    "flowStep1": "Fai le rip.",
+    "flowStep2": "Filma",
+    "flowStep3": "Condividi",
+    "flowStep4": "Incassa",
+    "spots": "Posti limitati"
+  },
+  "categories": {
+    "eyebrow": "Formati di allenamento",
+    "headline": "Pensato per\nogni momento.",
+    "description": "Ogni formato, ogni luogo, ogni ora del giorno. Coperto.",
+    "homeWorkouts": "Allenamenti a casa",
+    "homeWorkoutsDesc": "Corpo libero · Nessun attrezzo",
+    "gymTraining": "Palestra",
+    "gymTrainingDesc": "Macchine · Pesi liberi · Sessioni complete",
+    "mobilityStretch": "Mobilità e stretching",
+    "mobilityStretchDesc": "Flessibilità · Salute articolare · Recupero",
+    "functional": "Allenamento funzionale",
+    "functionalDesc": "Movimenti della vita reale",
+    "morningRoutines": "Routine mattutine",
+    "morningRoutinesDesc": "Energia · Attivazione · Concentrazione",
+    "eveningWindDown": "Relax serale",
+    "eveningWindDownDesc": "Rilassati · Recupera · Dormi meglio",
+    "breathing": "Respirazione",
+    "breathingDesc": "Calma · Focus · Reset del sistema nervoso",
+    "goalPrograms": "Programmi per obiettivo",
+    "goalProgramsDesc": "Piani di trasformazione strutturati da 4-12 settimane"
+  },
+  "goals": {
+    "eyebrow": "Su misura per te",
+    "headline": "Un'app.\nOgni\nobiettivo.",
+    "description": "Di' a Libo cosa vuoi. Costruiamo un piano attorno al tuo obiettivo, al tuo livello e agli attrezzi che hai. Il tuo percorso, le tue regole.",
+    "loseWeight": "Perdere peso",
+    "loseWeightDesc": "Brucia calorie, sii costante, vedi i risultati",
+    "buildMuscle": "Mettere massa",
+    "buildMuscleDesc": "Sovraccarico progressivo, volume strutturato",
+    "improveMobility": "Più mobilità",
+    "improveMobilityDesc": "Muoviti meglio, stai meglio, previeni gli infortuni",
+    "stayActive": "Restare attivo",
+    "stayActiveDesc": "Crea abitudini sane che durano davvero",
+    "reduceStress": "Meno stress",
+    "reduceStressDesc": "Respirazione, movimento, routine consapevoli"
+  },
+  "photoBreak2": {
+    "tagline": "Niente scuse. Solo risultati."
+  },
+  "proof": {
+    "eyebrow": "Primi feedback",
+    "headline": "Allenarsi con Libo\npiace davvero.",
+    "card1Quote": "\"Ho fatto la sfida da 100 ripetizioni e sono stato pagato davvero. Filmarti ogni giorno ti tiene onesto. Impossibile barare. La miglior motivazione che abbia mai avuto.\"",
+    "card1Author": "Marco T.",
+    "card1Meta": "Sfida completata · Berlino",
+    "card2Quote": "\"Le routine mattutine cambiano tutto. 15 minuti prima del lavoro e mi sento diverso per tutta la giornata.\"",
+    "card2Author": "Sophie K.",
+    "card2Meta": "Routine mattutine · Londra",
+    "card3Quote": "\"Il programma di 8 settimane è proprio quello che mi serviva. Vedere i pesi registrati salire ogni settimana mi motiva come nient'altro.\"",
+    "card3Author": "Lucas R.",
+    "card3Meta": "Segue un programma · San Paolo"
+  },
+  "qrCloser": {
+    "eyebrow": "Pronto a iniziare?",
+    "headline": "Allenati meglio.",
+    "subline": "Gratis per sempre. Premium quando vuoi.",
+    "qrAlt": "Codice QR che porta a Libo sull'App Store",
+    "scanCaption": "Scansiona per scaricare",
+    "platformNote": "iPhone e Android"
+  },
+  "store": {
+    "appStore": "App Store",
+    "googlePlay": "Google Play",
+    "downloadAppStore": "Scarica su App Store",
+    "appStoreShort": "App Store",
+    "downloadGooglePlay": "Disponibile su Google Play",
+    "googlePlayShort": "Google Play",
+    "iosFirstNote": "Su iPhone e Android."
+  },
+  "countdown": {
+    "closed": "chiuso",
+    "closedLabel": "CHIUSO",
+    "lessThanMinute": "Manca meno di 1 minuto",
+    "lessThanHour": "Manca meno di 1 ora",
+    "remaining": "rimanenti",
+    "founderLabel": "Il prezzo fondatori termina il 13 ottobre",
+    "unitDays": "GG",
+    "unitHours": "ORE",
+    "unitMinutes": "MIN",
+    "unitSeconds": "SEC",
+    "foundingClosed": "Fase fondatori chiusa. Premium costa €89.99/anno"
+  },
+  "community": {
+    "eyebrow": "LA COMMUNITY LIBO",
+    "headline": "UNISCITI A UNA COMMUNITY CHE SI ALLENA CON TE.",
+    "body": "Persone vere che si allenano insieme. Registrano ripetizioni, allungano la serie, si dividono le sfide a premi. Nessun coach che vende corsi. Nessun fitness influencer. Solo membri che si presentano ogni giorno."
+  },
+  "betaReviews": {
+    "eyebrow": "PROGRAMMA BETA",
+    "headline": "PRIME RECENSIONI.",
+    "subhead": "Feedback sinceri dai nostri primi beta tester."
+  },
+  "waitlist": {
+    "upsellHeading": "Salta la fila",
+    "upsellBody": "I membri fondatori saltano la lista d'attesa e bloccano il 50% di sconto sul primo anno: €39.50 invece di €79.99. Solo fino al lancio.",
+    "upsellCta": "Blocca il 50% di sconto →",
+    "buttonLabel": "ENTRA IN LISTA D'ATTESA",
+    "modalHeading": "ENTRA IN LISTA D'ATTESA",
+    "modalSubhead": "Ottieni l'accesso anticipato al lancio di Libo. Ti scriviamo quando è pronto.",
+    "emailPlaceholder": "La tua email",
+    "submitLabel": "ACCESSO ANTICIPATO",
+    "disclosure": "Niente spam. Puoi disiscriverti quando vuoi.",
+    "successHeading": "SEI DENTRO.",
+    "successBody": "Ti scriviamo al lancio di Libo. Segui @libo per le anteprime.",
+    "duplicateMessage": "Sei già in lista d'attesa!",
+    "errorMessage": "Qualcosa è andato storto. Riprova.",
+    "heroIosFirstLabel": "Prima su iOS. Piano gratuito per sempre.",
+    "qrCloserEyebrow": "ACCESSO ANTICIPATO",
+    "qrCloserHeading": "SII IL PRIMO.",
+    "qrCloserDisclosure": "Ti scriviamo al lancio dell'app. Niente spam."
+  },
+  "challengeWaitlist": {
+    "buttonLabel": "AVVISAMI AL LANCIO",
+    "modalHeading": "RICEVI L'AVVISO DI LANCIO",
+    "modalSubhead": "I posti sono limitati. Quando qualcuno finisce o si ritira, il suo posto si libera. Chi è in attesa viene avvisato nello stesso momento ed entra il primo che lo prende. I tuoi 30 giorni iniziano appena entri. Nessuna attesa per un nuovo ciclo.",
+    "emailPlaceholder": "La tua email",
+    "submitLabel": "AVVISAMI AL LANCIO",
+    "disclosure": "Niente spam. Puoi disiscriverti quando vuoi.",
+    "successHeading": "SEI IN LISTA.",
+    "successBody": "Sei in lista. Ti scriviamo appena Libo viene lanciata.",
+    "duplicateMessage": "Sei già in lista!",
+    "errorMessage": "Qualcosa è andato storto. Riprova.",
+    "cardDisclosure": "Sfida di costanza di 30 giorni che paga in denaro. Prima su iOS.",
+    "bodyParagraph": "I posti sono limitati. Quando qualcuno finisce o si ritira, il suo posto si libera. Chi è in attesa viene avvisato nello stesso momento ed entra il primo che lo prende.",
+    "heroDiscoveryLink": "Premi in denaro? Ecco come funziona →"
+  },
+  "blogPreview": {
+    "eyebrow": "Dal blog",
+    "headline": "Guide e approfondimenti.",
+    "seeAll": "Vedi tutti gli articoli →",
+    "minRead": "min di lettura"
+  },
+  "mobileMenu": {
+    "exerciseLibrary": "Libreria esercizi",
+    "workouts": "Allenamenti",
+    "blog": "Blog",
+    "getEarlyAccess": "Accesso anticipato"
+  },
+  "photoBreak2Full": {
+    "line1": "Niente scuse.",
+    "line2": "Solo risultati."
+  },
+  "footer": {
+    "copyright": "© 2026 Libo World",
+    "privacy": "Informativa privacy",
+    "rules": "Regolamento sfide a premi",
+    "giveawayRules": "Regolamento giveaway",
+    "rewardsRules": "Regolamento premi",
+    "deleteAccount": "Elimina account",
+    "terms": "Termini",
+    "contact": "Contatti",
+    "instagram": "Instagram",
+    "tiktok": "TikTok",
+    "siteFooterLabel": "Piè di pagina del sito",
+    "footerNavigation": "Navigazione piè di pagina",
+    "productTitle": "Prodotto",
+    "pricing": "Prezzi",
+    "companyTitle": "Azienda",
+    "resourcesTitle": "Risorse",
+    "workoutsTitle": "Allenamenti",
+    "features": "Funzioni",
+    "rewardsLink": "Premi",
+    "workoutsLink": "Allenamenti",
+    "cashChallenges": "Sfide a premi",
+    "getStarted": "Inizia",
+    "about": "Chi siamo",
+    "contactUs": "Contattaci",
+    "blogLink": "Blog",
+    "exerciseLibrary": "Libreria esercizi",
+    "gymWorkouts": "Allenamenti in palestra",
+    "homeWorkouts": "Allenamenti a casa",
+    "stretching": "Stretching",
+    "cardio": "Cardio",
+    "challenges": "Sfide",
+    "allRightsReserved": "Tutti i diritti riservati.",
+    "termsAndConditions": "Termini e condizioni",
+    "founder": "Fondatore",
+    "moneyChallenges": "Sfide a premi",
+    "pressKit": "Press kit",
+    "copyrightTrainingClub": "© 2026 Libo World · Training Club",
+    "careers": "Lavora con noi",
+    "affiliate": "Programma affiliati",
+    "cashChallengesLink": "Sfide a premi",
+    "creatorProgram": "Programma creator",
+    "press": "Stampa",
+    "bestWorkoutsTitle": "Migliori allenamenti",
+    "bestUpperBody": "Parte superiore",
+    "bestLowerBody": "Parte inferiore",
+    "bestBodyweight": "Corpo libero",
+    "bestDumbbell": "Manubri",
+    "best30Minute": "30 minuti",
+    "bestHome": "Allenamenti a casa",
+    "copyrightShort": "© 2026 Libo World",
+    "tagline": "Il training club che ti paga per completare 30 giorni.",
+    "popularLabel": "Popolari:",
+    "cookieSettings": "Impostazioni cookie",
+    "discordTitle": "Parla con il team su Discord",
+    "discordSub": "Chiedi qualsiasi cosa, segui lo sviluppo, allenati con chi sta facendo i 30 giorni.",
+    "discordCta": "Entra",
+    "whatsappTitle": "Unisciti al canale WhatsApp di Libo",
+    "whatsappSub": "Nuove sfide a premi, giveaway e novità, in anteprima.",
+    "whatsappCta": "Entra"
+  },
+  "onboarding": {
+    "topBar": {
+      "goBack": "Indietro",
+      "menu": "Menu",
+      "closeMenu": "Chiudi menu"
+    },
+    "menu": {
+      "home": "Home",
+      "features": "Funzioni",
+      "rewards": "Premi",
+      "workouts": "Allenamenti",
+      "goals": "Obiettivi",
+      "getEarlyAccess": "Accesso anticipato"
+    },
+    "sections": {
+      "myProfile": "Il mio profilo",
+      "activity": "Attività",
+      "lifestyle": "Stile di vita",
+      "yourPlan": "Il tuo piano"
+    },
+    "buttons": {
+      "continue": "CONTINUA",
+      "nextStep": "AVANTI",
+      "getPlan": "OTTIENI IL MIO PIANO",
+      "sending": "INVIO...",
+      "sent": "✓ CONTROLLA LA POSTA"
+    },
+    "goalHeadings": {
+      "loseWeight": "Perdi peso in fretta!",
+      "buildMuscle": "Metti massa in fretta!",
+      "improveMobility": "Muoviti meglio ogni giorno!",
+      "stayActive": "Resta attivo e forte!",
+      "reduceStress": "Più calmo e più forte!"
+    },
+    "goalBody": {
+      "loseWeight": "Libo ti aiuterà a <strong>bruciare grasso e asciugarti con l'allenamento a corpo libero</strong>. <strong>Adatteremo il piano al tuo corpo e al tuo obiettivo</strong> per garantirti progressi costanti.",
+      "buildMuscle": "Libo ti aiuterà a <strong>costruire muscoli magri con l'allenamento a corpo libero</strong>. <strong>Adatteremo il piano al tuo corpo e al tuo obiettivo</strong> per garantirti progressi costanti.",
+      "improveMobility": "Libo ti aiuterà a <strong>migliorare flessibilità e qualità del movimento</strong>. <strong>Adatteremo il piano al tuo corpo e al tuo obiettivo</strong> per garantirti progressi costanti.",
+      "stayActive": "Libo ti aiuterà a <strong>mantenere uno stile di vita attivo e sano</strong>. <strong>Adatteremo il piano al tuo corpo e al tuo obiettivo</strong> per garantirti progressi costanti.",
+      "reduceStress": "Libo ti aiuterà a <strong>rilassarti, recuperare e sentirti al meglio</strong>. <strong>Adatteremo il piano al tuo corpo e al tuo obiettivo</strong> per garantirti progressi costanti."
+    },
+    "goalLabels": {
+      "loseWeight": "perdere peso",
+      "buildMuscle": "mettere massa",
+      "improveMobility": "migliorare la mobilità",
+      "stayActive": "restare attivi",
+      "reduceStress": "ridurre lo stress"
+    },
+    "step1": {
+      "heading": "Qual è il tuo obiettivo principale?",
+      "options": {
+        "loseWeight": "Perdere peso",
+        "buildMuscle": "Mettere massa",
+        "improveMobility": "Migliorare la mobilità",
+        "stayActive": "Restare attivo",
+        "reduceStress": "Ridurre lo stress"
+      }
+    },
+    "step3": {
+      "heading": "Cos'altro vorresti ottenere?",
+      "options": {
+        "loseFat": "Perdere il grasso ostinato",
+        "increaseStamina": "Aumentare forza e resistenza",
+        "improvePosture": "Migliorare postura e flessibilità",
+        "buildConfidence": "Avere più fiducia in me",
+        "none": "Nessuna di queste"
+      }
+    },
+    "step4": {
+      "heading": "Come descriveresti il tuo livello di forma?",
+      "options": {
+        "beginnerTitle": "Principiante",
+        "beginnerDesc": "Sto appena iniziando",
+        "intermediateTitle": "Intermedio",
+        "intermediateDesc": "Mi alleno ogni tanto",
+        "advancedTitle": "Avanzato",
+        "advancedDesc": "Mi alleno regolarmente"
+      }
+    },
+    "step5": {
+      "heading": "Quanto tempo fa eri nella forma migliore della tua vita?",
+      "options": {
+        "lessThanYear": "Meno di un anno fa",
+        "oneToTwoYears": "Da 1 a 2 anni fa",
+        "moreThanThreeYears": "Più di 3 anni fa",
+        "never": "Mai"
+      }
+    },
+    "step6": {
+      "heading": "Quanti piegamenti riesci a fare di fila?",
+      "options": {
+        "none": "Non riesco a fare piegamenti",
+        "oneToTen": "1-10 piegamenti",
+        "elevenToTwenty": "11-20 piegamenti",
+        "twentyPlus": "20+ piegamenti"
+      }
+    },
+    "step7": {
+      "heading": "Quanto sei flessibile?",
+      "options": {
+        "very": "Molto flessibile",
+        "pretty": "Abbastanza flessibile",
+        "notGood": "Non molto",
+        "notSure": "Non lo so"
+      }
+    },
+    "step8": {
+      "heading": "Quante volte ti sei allenato negli ultimi 3 mesi?",
+      "options": {
+        "daily": "Quasi ogni giorno",
+        "weekly": "Più volte a settimana",
+        "monthly": "Più volte al mese",
+        "none": "Non mi alleno"
+      }
+    },
+    "step9": {
+      "heading": "Ottieni risultati migliori con Libo",
+      "body": "I nostri allenamenti sono semplici, divertenti e si adattano anche alle agende più piene. Teniamo conto del tuo livello per aiutarti a <strong>raggiungere il tuo obiettivo più in fretta</strong>."
+    },
+    "step10": {
+      "heading": "Quali sono le tue zone target?",
+      "options": {
+        "chest": "Petto",
+        "arms": "Braccia",
+        "core": "Core",
+        "legs": "Gambe",
+        "back": "Schiena",
+        "fullBody": "Total body"
+      }
+    },
+    "step11": {
+      "heading": "Quante volte a settimana vorresti allenarti?",
+      "options": {
+        "oneToTwo": "1-2 volte",
+        "threeToFour": "3-4 volte",
+        "fivePlus": "5+ volte"
+      }
+    },
+    "step12": {
+      "heading": "Quanto vuoi che durino i tuoi allenamenti?",
+      "options": {
+        "tenToFifteen": "10-15 min",
+        "fifteenToTwenty": "15-20 min",
+        "twentyToThirty": "20-30 min",
+        "thirtyPlus": "30+ min",
+        "unsure": "Non lo so"
+      }
+    },
+    "step13": {
+      "heading": "Com'è il tuo orario di lavoro?",
+      "options": {
+        "nineToFive": "Dalle 9 alle 17",
+        "night": "Turni di notte",
+        "flexible": "Orari flessibili",
+        "retired": "Sono in pensione / non lavoro"
+      }
+    },
+    "step14": {
+      "heading": "Com'è la tua energia durante il giorno?",
+      "options": {
+        "low": "Bassa e incostante",
+        "steady": "Resta stabile",
+        "fluctuate": "Va e viene durante il giorno",
+        "high": "Alta tutto il giorno"
+      }
+    },
+    "step15": {
+      "heading": "Quanto dormi di solito?",
+      "options": {
+        "lessThanFive": "Meno di 5 ore",
+        "fiveToSix": "5-6 ore",
+        "sevenToEight": "7-8 ore",
+        "moreThanEight": "Più di 8 ore"
+      }
+    },
+    "step16": {
+      "heading": "Libo ti aiuterà a sentirti più carico",
+      "body": "I nostri allenamenti ti aiuteranno a migliorare forza e resistenza. Avrai <strong>più energia e più forza</strong> per affrontare la giornata."
+    },
+    "step17": {
+      "heading": "Quali attrezzi hai a disposizione?",
+      "options": {
+        "none": "Nessuno (solo corpo libero)",
+        "dumbbells": "Manubri",
+        "resistanceBands": "Elastici",
+        "pullUpBar": "Sbarra",
+        "fullGym": "Palestra completa",
+        "kettlebell": "Kettlebell"
+      }
+    },
+    "step18": {
+      "heading": "Cosa ti ha impedito di raggiungere i tuoi obiettivi finora?",
+      "options": {
+        "motivation": "Mancanza di motivazione",
+        "noPlan": "Non avevo un piano chiaro",
+        "time": "Mancanza di tempo",
+        "injuries": "Infortuni o dolori",
+        "none": "Nessuna di queste"
+      }
+    },
+    "loading": {
+      "preparing": "Stiamo preparando il tuo piano...",
+      "ready": "Il tuo piano di allenamento Libo personalizzato è pronto!",
+      "social": "Oltre 10.000 persone hanno scelto Libo per {{goal}}",
+      "testimonialQuote": "\"Libo ha cambiato completamente la mia routine. Gli allenamenti sono veloci, efficaci e ora non vedo l'ora di farli.\"",
+      "testimonialAuthor": "- Marco T., utente verificato"
+    },
+    "email": {
+      "headingPrefix": "Ricevi il tuo",
+      "trainingPlan": "piano di allenamento",
+      "headingMiddle": "personalizzato per",
+      "headingSuffix": "!",
+      "placeholder": "Inserisci la tua email",
+      "successMessage": "Il tuo piano è in arrivo. Libo è gratis sull'App Store. Scaricala e inizia oggi.",
+      "duplicateMessage": "Sei già in lista. Controlla la posta. Libo è gratis sull'App Store.",
+      "errorMessage": "Qualcosa è andato storto. Riprova.",
+      "connectionError": "Errore di connessione. Riprova."
+    }
+  },
+  "exerciseLibrary": {
+    "title": "Libreria esercizi",
+    "breadcrumbLabel": "Percorso",
+    "breadcrumbHome": "Home",
+    "breadcrumbResources": "Risorse",
+    "exercisesWord": "Esercizi",
+    "exerciseCount": "{{count}} esercizi",
+    "heroSubtitle": "Filtra per gruppo muscolare, attrezzo o cerca per nome.",
+    "searchPlaceholder": "Cerca esercizi...",
+    "searchAriaLabel": "Cerca esercizi",
+    "muscleGroupLabel": "Gruppo muscolare",
+    "equipmentLabel": "Attrezzi",
+    "showingPrefix": "Mostrati",
+    "showingOf": "di",
+    "showingSuffix": "esercizi",
+    "loading": "Caricamento esercizi...",
+    "emptyState": {
+      "title": "Nessun esercizio per questa combinazione",
+      "description": "Prova a modificare la ricerca o a cancellare i filtri",
+      "descriptionCombo": "Nessun esercizio con {{equipment}} per {{muscle}}. Prova un altro attrezzo o gruppo muscolare."
+    },
+    "previousPage": "Pagina precedente",
+    "nextPage": "Pagina successiva",
+    "exploreByMuscleGroup": "Esplora per gruppo muscolare",
+    "filtersToggle": "Filtri",
+    "settingLabel": "Luogo",
+    "typeLabel": "Tipo",
+    "setting": {
+      "all": "Tutti",
+      "gym": "Palestra",
+      "home": "Casa"
+    },
+    "type": {
+      "all": "Tutti",
+      "strength": "Forza",
+      "cardio": "Cardio",
+      "hiit": "HIIT",
+      "power": "Potenza",
+      "mobility": "Mobilità",
+      "stretching": "Stretching",
+      "core": "Core",
+      "pelvicFloor": "Pavimento pelvico",
+      "warmUp": "Riscaldamento"
+    },
+    "showingResults": "Mostrati {{from}}-{{to}} di {{total}} esercizi",
+    "showingResultsFiltered": "Mostrati {{from}}-{{to}} di {{total}}{{context}}",
+    "filterContext": {
+      "muscle": " esercizi per {{muscle}}",
+      "equipment": " esercizi con {{equipment}}",
+      "muscleAndEquipment": " esercizi per {{muscle}} con {{equipment}}"
+    },
+    "muscles": {
+      "all": "Tutti",
+      "chest": "Petto",
+      "back": "Schiena",
+      "shoulders": "Spalle",
+      "biceps": "Bicipiti",
+      "triceps": "Tricipiti",
+      "core": "Core",
+      "legs": "Gambe",
+      "glutes": "Glutei",
+      "cardio": "Cardio",
+      "fullBody": "Total body",
+      "forearms": "Avambracci",
+      "traps": "Trapezi",
+      "quads": "Quadricipiti",
+      "hamstrings": "Femorali",
+      "calves": "Polpacci",
+      "frontDelts": "Deltoidi anteriori",
+      "sideDelts": "Deltoidi laterali",
+      "rearDelts": "Deltoidi posteriori",
+      "lats": "Dorsali",
+      "rhomboids": "Romboidi",
+      "abs": "Addominali",
+      "obliques": "Obliqui",
+      "lowerBack": "Lombari",
+      "hipFlexors": "Flessori dell'anca"
+    },
+    "equipment": {
+      "all": "Tutti",
+      "bodyweight": "Corpo libero",
+      "barbell": "Bilanciere",
+      "dumbbell": "Manubrio",
+      "cable": "Cavo",
+      "machine": "Macchina",
+      "kettlebell": "Kettlebell",
+      "resistanceBands": "Elastici",
+      "bar": "Sbarra",
+      "swissBall": "Fitball"
+    }
+  },
+  "exerciseDetail": {
+    "loading": "Caricamento...",
+    "howToPerformTitle": "Come si esegue",
+    "notFoundTitle": "Esercizio non trovato",
+    "notFoundDescription": "L'esercizio che cerchi non esiste o è stato rimosso.",
+    "browseAll": "Sfoglia tutti gli esercizi",
+    "breadcrumbLabel": "Percorso",
+    "breadcrumbHome": "Home",
+    "breadcrumbExercises": "Esercizi",
+    "muscleGroup": "Gruppo muscolare",
+    "equipment": "Attrezzi",
+    "difficulty": "Difficoltà",
+    "howToPerform": "Come si esegue",
+    "quickFacts": "In breve",
+    "machineRequired": "Serve una macchina",
+    "yes": "Sì",
+    "no": "No",
+    "category": "Categoria",
+    "variation": "Variante",
+    "ctaTitle": "Monitora questo esercizio nell'app Libo",
+    "ctaDescription": "Registra serie, ripetizioni e peso. Guarda i tuoi progressi nel tempo.",
+    "ctaButton": "Entra in lista d'attesa",
+    "relatedTitle": "Altri esercizi per {{muscle}}",
+    "instructions": "Istruzioni",
+    "tips": "Consigli",
+    "breathing": "Respirazione",
+    "commonMistakes": "Errori comuni",
+    "alternativeExercisesTitle": "Esercizi alternativi per sostituire {{name}}",
+    "voiceMaleHint": "Voce maschile (tocca per quella femminile)",
+    "voiceFemaleHint": "Voce femminile (tocca per quella maschile)",
+    "anatomy": {
+      "targetMuscle": "Muscolo target",
+      "front": "Fronte",
+      "back": "Retro",
+      "primary": "Primario",
+      "secondary": "Secondario"
+    },
+    "heuristics": {
+      "instructions": {
+        "press": [
+          "Contrai il core e mantieni un ritmo controllato per tutto il movimento.",
+          "Abbassa il peso con controllo, poi spingi in modo esplosivo.",
+          "Estendi completamente in alto senza bloccare le articolazioni."
+        ],
+        "pull": [
+          "Avvia il movimento retraendo le scapole.",
+          "Tira verso il corpo con controllo, stringendo al picco della contrazione.",
+          "Torna giù con controllo fino all'estensione completa."
+        ],
+        "squat": [
+          "Tieni il petto alto e il core contratto per tutto il movimento.",
+          "Scendi con controllo, con le ginocchia in linea con le punte dei piedi.",
+          "Spingi sui talloni per tornare alla posizione iniziale."
+        ],
+        "curl": [
+          "Tieni i gomiti incollati ai fianchi per tutto il movimento.",
+          "Porta su il peso con controllo, stringendo in alto.",
+          "Scendi lentamente con controllo ed evita di dondolare."
+        ],
+        "stretch": [
+          "Entra nell'allungamento lentamente e fermati a una tensione leggera.",
+          "Respira profondamente e rilassati nella posizione. Non forzare.",
+          "Mantieni per il tempo indicato, poi rilascia con dolcezza."
+        ],
+        "hold": [
+          "Attiva il core e mantieni una linea dritta dalla testa ai talloni.",
+          "Respira in modo regolare. Non trattenere il respiro.",
+          "Mantieni per il tempo indicato, conservando la tecnica fino alla fine."
+        ],
+        "hinge": [
+          "Piegati dalle anche, mantenendo la schiena neutra per tutto il movimento.",
+          "Spingi sui talloni e stringi i glutei in alto.",
+          "Scendi con controllo, mantenendo la tensione nei muscoli target."
+        ],
+        "default": [
+          "Esegui il movimento con un ritmo controllato.",
+          "Concentrati sulla connessione mente-muscolo con la zona target.",
+          "Completa tutte le ripetizioni con una buona tecnica prima di aumentare il peso."
+        ]
+      },
+      "tips": {
+        "barbell": "Inizia con un peso più leggero per perfezionare la tecnica prima di caricare.",
+        "advanced": "È un movimento avanzato. Assicurati di saper eseguire prima la versione base.",
+        "unilateral": "Inizia dal lato più debole per uno sviluppo equilibrato.",
+        "sided": "Fai lo stesso numero di ripetizioni per lato per uno sviluppo equilibrato.",
+        "stretch": "Non molleggiare mai durante l'allungamento. Resta fermo e respira."
+      },
+      "mistakes": {
+        "squat": [
+          "Ginocchia che cedono verso l'interno: tienile in linea con le punte dei piedi.",
+          "Schiena bassa che si incurva in fondo: petto alto e core contratto."
+        ],
+        "press": [
+          "Gomiti aperti a 90°: tienili a un comodo angolo di 45-60°.",
+          "Far rimbalzare il peso sul petto: controlla la discesa."
+        ],
+        "pull": [
+          "Usare lo slancio per far oscillare il peso: tieni il busto fermo.",
+          "Fermarsi prima della contrazione completa: tira fino in fondo."
+        ],
+        "hinge": [
+          "Schiena bassa incurvata: mantieni la colonna neutra per tutto il movimento.",
+          "Iperestensione in alto: chiudi stringendo i glutei, non inclinandoti indietro."
+        ],
+        "curl": [
+          "Far oscillare il peso con la schiena: blocca i gomiti e isola il bicipite.",
+          "Ripetizioni accorciate: estendi completamente in basso per tutta l'ampiezza."
+        ],
+        "hold": [
+          "Fianchi che cedono: mantieni una linea dritta dalla testa ai talloni.",
+          "Trattenere il respiro: respira in modo regolare per tutto il tempo."
+        ],
+        "stretch": [
+          "Molleggiare nell'allungamento: resta fermo, non molleggiare mai.",
+          "Forzare l'ampiezza: rilassati in una tensione leggera, non nel dolore."
+        ]
+      }
+    },
+    "difficultyLevels": {
+      "beginner": "Principiante",
+      "intermediate": "Intermedio",
+      "advanced": "Avanzato"
+    }
+  },
+  "blog": {
+    "title": "Articoli",
+    "subtitle": "Guide di allenamento, consigli e approfondimenti per salire di livello.",
+    "breadcrumbAria": "Percorso",
+    "breadcrumbHome": "Home",
+    "breadcrumbBlog": "Articoli",
+    "filterAria": "Filtra per categoria",
+    "categories": {
+      "all": "Tutti",
+      "training": "Allenamento",
+      "nutrition": "Alimentazione",
+      "lifestyle": "Stile di vita",
+      "guides": "Guide"
+    },
+    "empty": "Ancora nessun articolo in questa categoria.",
+    "minRead": "{{count}} min di lettura"
+  },
+  "blogPost": {
+    "breadcrumbAria": "Percorso",
+    "breadcrumbHome": "Home",
+    "breadcrumbBlog": "Articoli",
+    "notFoundTitle": "Articolo non trovato",
+    "notFoundBody": "L'articolo che cerchi non esiste.",
+    "backToBlog": "Torna agli articoli",
+    "minRead": "{{count}} min di lettura",
+    "writtenBy": "Scritto da {{author}}",
+    "relatedTitle": "Scopri anche",
+    "relatedExerciseLabel": "Esercizio",
+    "relatedProgramLabel": "Programma",
+    "ctaTitle": "Inizia ad allenarti con Libo",
+    "ctaBody": "820+ esercizi. 140 allenamenti guidati. Programmi strutturati. Tutto gratis per iniziare.",
+    "ctaButton": "Inizia",
+    "navAria": "Navigazione articoli",
+    "previous": "Precedente",
+    "next": "Successivo"
+  },
+  "programLibrary": {
+    "documentTitle": "Allenamenti",
+    "breadcrumbAria": "Percorso",
+    "breadcrumb": {
+      "home": "Home",
+      "resources": "Risorse",
+      "workouts": "Allenamenti"
+    },
+    "title": "Allenamenti",
+    "subtitle": "{{count}} allenamenti guidati. Guardane una selezione, poi sblocca l'intera libreria nell'app.",
+    "subtitleAll": "{{count}} allenamenti guidati. Scegli per obiettivo, per durata o sfoglia.",
+    "searchPlaceholder": "Cerca allenamenti...",
+    "searchAria": "Cerca allenamenti",
+    "viewAll": "Vedi tutti",
+    "filters": {
+      "category": "Categoria",
+      "goal": "Obiettivo",
+      "duration": "Durata"
+    },
+    "goals": {
+      "all": "Tutti",
+      "strength": "Forza",
+      "cardio": "Cardio",
+      "mobility": "Mobilità",
+      "recovery": "Recupero",
+      "morning": "Mattina",
+      "evening": "Sera"
+    },
+    "durations": {
+      "any": "Qualsiasi",
+      "short": "≤15 min",
+      "medium": "15-30 min",
+      "long": "30-45 min",
+      "xlong": "45+ min"
+    },
+    "categories": {
+      "all": "Tutti",
+      "gym": "Palestra",
+      "home": "Casa",
+      "cardio": "Cardio",
+      "stretching": "Stretching",
+      "morningRoutine": "Routine mattutina"
+    },
+    "resultsCountPrefix": "Mostrati",
+    "resultsCountOf": "di",
+    "resultsCountSuffix": "allenamenti",
+    "loading": "Caricamento allenamenti...",
+    "empty": {
+      "title": "Nessun allenamento corrisponde a questi filtri.",
+      "subtitle": "Prova a modificare la ricerca o a cancellare i filtri",
+      "tryRemove": "Prova a rimuovere un filtro →"
+    },
+    "previewFallback": "Nessuna corrispondenza esatta nell'anteprima. La libreria completa è nell'app.",
+    "card": {
+      "minutes": "{{count}} min"
+    },
+    "difficulty": {
+      "beginner": "Principiante",
+      "intermediate": "Intermedio",
+      "advanced": "Avanzato"
+    },
+    "moreCta": {
+      "text": "+{{count}} allenamenti in più disponibili nell'app",
+      "button": "Scarica l'app"
+    },
+    "loadError": "Impossibile caricare gli allenamenti. Controlla la connessione e riprova.",
+    "retry": "Riprova"
+  },
+  "programDetail": {
+    "loading": "Caricamento allenamento...",
+    "breadcrumbAria": "Percorso",
+    "breadcrumb": {
+      "home": "Home",
+      "workouts": "Allenamenti"
+    },
+    "notFound": {
+      "title": "Allenamento non trovato",
+      "description": "Questo allenamento non esiste o potrebbe essere stato rimosso.",
+      "backLink": "← Torna a tutti gli allenamenti"
+    },
+    "meta": {
+      "minutes": "{{count}} min",
+      "exercisesCount": "{{count}} esercizi"
+    },
+    "phases": {
+      "warmup": "Riscaldamento",
+      "main": "Allenamento principale",
+      "cooldown": "Defaticamento"
+    },
+    "difficulty": {
+      "beginner": "Principiante",
+      "intermediate": "Intermedio",
+      "advanced": "Avanzato"
+    },
+    "cta": {
+      "title": "Prova questo allenamento nell'app Libo",
+      "description": "Segui timer guidati, tempi di recupero e dimostrazioni degli esercizi. Monitora i progressi e diventa costante.",
+      "button": "Scarica l'app"
+    },
+    "related": {
+      "title": "Altri allenamenti {{category}}",
+      "cardMeta": "{{duration}} min · {{difficulty}} · {{count}} es."
+    }
+  },
+  "earlyAccess": {
+    "announceText": "Membri fondatori: 50% di sconto fino al 13 ottobre",
+    "announceTextShort": "Membri fondatori: -50% fino al 13 ott →",
+    "announceDismiss": "Chiudi",
+    "eyebrow": "MEMBRO FONDATORE",
+    "headline": "Blocca Libo prima del lancio",
+    "description": "Ci hai trovato presto. Diventa membro fondatore e ottieni il tuo primo anno completo di Premium (ogni allenamento, ogni funzione) a metà prezzo. I tuoi 12 mesi iniziano il giorno del lancio, così non perdi neanche un giorno di attesa.",
+    "bullet1": "12 mesi di Premium: l'app completa, senza limiti",
+    "bullet2": "Il tuo anno inizia il giorno del lancio, non oggi",
+    "bullet3": "Prezzo fondatori bloccato: €39.50 invece di €79.99",
+    "reassurance": "Cambi idea prima del lancio? Ti rimborsiamo per intero, senza domande.",
+    "badge": "-50% · PRIMO ANNO",
+    "priceNote": "Pagamento unico · 12 mesi di Premium",
+    "cta": "Diventa membro fondatore",
+    "deadline": "L'offerta fondatori termina il giorno del lancio",
+    "tierName": "MEMBRO FONDATORE",
+    "tierSummary": "12 mesi di Premium",
+    "alreadyPurchased": "Sei già un membro fondatore. Controlla la posta per il link di accesso.",
+    "offerEnded": "L'offerta fondatori è chiusa. L'app è già disponibile.",
+    "genericError": "Qualcosa è andato storto. Riprova.",
+    "modal": {
+      "step1Label": "Dati",
+      "step1Subtitle": "Dove contattarti",
+      "step2Label": "Pagamento",
+      "step2Subtitle": "Pagamento sicuro",
+      "mandatoryNote": "* Campi obbligatori",
+      "fullNameLabel": "Nome e cognome *",
+      "fullNamePlaceholder": "Il tuo nome",
+      "emailLabel": "Email *",
+      "emailPlaceholder": "tu@email.com",
+      "phoneLabel": "Numero di telefono *",
+      "phonePlaceholder": "Il tuo numero di telefono",
+      "cardLabel": "Dati della carta *",
+      "cardPlaceholder": "Numero della carta",
+      "continueCta": "Procedi al pagamento",
+      "submitCta": "Paga €39.50 e blocca il mio anno",
+      "secureCheckout": "Pagamento sicuro e protetto al 100%",
+      "orderItem": "{tier} | {summary}",
+      "orderSummaryItem": "Membro fondatore: 12 mesi di Premium",
+      "orderTotal": "Totale ordine",
+      "backLabel": "Indietro",
+      "successTitle": "Sei un membro fondatore",
+      "successBody": "I tuoi 12 mesi di Premium sono bloccati al prezzo fondatori e partono il giorno del lancio. Controlla l'email per il link di accesso. Premium è già sbloccato sul tuo account.",
+      "duplicateTitle": "Sei già dentro",
+      "duplicateBody": "Questa email è già di un membro fondatore. Controlla la posta per il link di accesso.",
+      "errorMsg": "Qualcosa è andato storto. Riprova."
+    }
+  },
+  "relaunchHome": {
+    "seo": {
+      "title": "Libo: le tue ripetizioni pagano in contanti.",
+      "descriptionV2": "Libo è un training club pensato per la costanza. La sessione del giorno è già pronta, la tua serie non torna mai a zero e una sfida a premi paga €5, €15 o €50 per 30 giorni di fila.",
+      "titleV2": "Libo: completa 30 giorni di fila. Ti paghiamo fino a €50."
+    },
+    "hero": {
+      "badgeFree": "Piano gratuito",
+      "h1Line1": "Le tue ripetizioni",
+      "h1Accent": "pagano davvero.",
+      "sub": "820+ esercizi. Piani generati. Sfide a premi di 30 giorni. L'unico training club che ti paga per presentarti.",
+      "ctaPrimary": "Diventa membro fondatore →",
+      "ctaSecondary": "Scopri come funziona ↓",
+      "captureConfirm": "Sei dentro. Ti scriviamo al lancio.",
+      "emailPlaceholder": "La tua email",
+      "captureButton": "Accesso anticipato",
+      "captureNote": "Niente spam. Una sola email al lancio, tutto qui.",
+      "imgAltLeft": "Scheda Esplora di Libo",
+      "imgAltCenter": "Scheda Home di Libo con serie e allenamento di oggi",
+      "imgAltRight": "Scheda Premi di Libo con 436 punti",
+      "pillLive": "Disponibile",
+      "pillPlatforms": "iOS · Android",
+      "pillTier": "Piano gratuito",
+      "h1a": "Completa 30 giorni",
+      "h1b": "di fila.",
+      "h1c": "Ti paghiamo",
+      "h1d": "fino a €50.",
+      "body": "Scegli una sfida. Completa le ripetizioni ogni giorno per 30 giorni, filmate e verificate nell'app. Finisci e ti paghiamo €5, €15 o €50 in denaro vero, finanziati da Libo. Nessuna estrazione, nessuna fortuna. Salti un giorno? Ti copre un salva sfida. La partecipazione è gratuita.",
+      "altLeft": "Scheda Premi di Libo: punti, serie e le sfide a premi a cui puoi partecipare",
+      "altCenter": "Schermata home di Libo: piano attivo, chiedi al coach e allenamento di oggi",
+      "altRight": "Player di allenamento Libo: demo dell'esercizio, serie, peso e ripetizioni"
+    },
+    "heroStory": {
+      "film": "Filma le rip.",
+      "days": "30 giorni",
+      "paid": "Vieni pagato",
+      "note": "Alla sfida da €5 partecipi gratis. €15 e €50 con Premium.",
+      "rules": "Regolamento",
+      "alt": "Un telefono filma dei piegamenti nell'app Libo, il calendario di 30 giorni si riempie giorno dopo giorno e volano fuori delle monete"
+    },
+    "proof": {
+      "exercisesValue": "820+",
+      "exercisesLabel": "Esercizi",
+      "workoutsValue": "140",
+      "workoutsLabel": "Allenamenti",
+      "payoutValue": "€50",
+      "payoutLabel": "Premio massimo di una sfida",
+      "spotsLabel": "Posti alla volta"
+    },
+    "mechanism": {
+      "eyebrow": "Cosa rende Libo diversa",
+      "h2Line1": "Molte app promettono motivazione.",
+      "h2Accent": "Libo la paga.",
+      "body": "Partecipa a una sfida di 30 giorni, completa le ripetizioni ogni giorno, pubblica la prova e incassa soldi veri. Niente punti, niente gift card. Solo soldi in tasca. I posti limitati la rendono onesta.",
+      "quote": "Non hai perso €15. Ti sei comprato un fisico per €0.",
+      "quoteAuthor": "Noah F.",
+      "quoteSource": "30 giorni, un'abitudine, soldi veri",
+      "steps": [
+        {
+          "num": "01",
+          "name": "Fai le rip.",
+          "desc": "Raggiungi il tuo obiettivo giornaliero: da 30 a 100 ripetizioni in base al livello della sfida."
+        },
+        {
+          "num": "02",
+          "name": "Filma",
+          "desc": "Filmati mentre completi la serie. La fotocamera tiene tutti onesti."
+        },
+        {
+          "num": "03",
+          "name": "Condividi",
+          "desc": "Pubblica la prova nelle tue storie. La tua serie è pubblica. È proprio questo il punto."
+        },
+        {
+          "num": "04",
+          "name": "Incassa",
+          "desc": "30 giorni completati = soldi veri in tasca. Da €5 a €50 per sfida."
+        }
+      ]
+    },
+    "founderStrip": {
+      "quote": "Ho fatto un passo indietro più volte di quante possa contarne. L'unica regola è tornare due passi avanti. Libo ti paga esattamente per questo.",
+      "name": "Noah F., fondatore",
+      "link": "Leggi la storia completa →",
+      "imgAlt": "Noah F., fondatore di Libo"
+    },
+    "library": {
+      "h2Line1": "Tutto ciò",
+      "h2Line2": "che ti serve.",
+      "desc": "820+ esercizi: 432 in palestra, 396 a casa. 140 allenamenti. Piani generati. Ogni formato, dalla forza col bilanciere alle routine mattutine.",
+      "features": [
+        {
+          "num": "01",
+          "name": "Sfide a premi",
+          "desc": "Sfide di 30 giorni che pagano in denaro. 100 ripetizioni al giorno per 30 giorni? Sono €50 in tasca."
+        },
+        {
+          "num": "02",
+          "name": "Libreria esercizi",
+          "desc": "820+ esercizi: 432 in palestra, 396 a casa. Ognuno con note sugli attrezzi e indicazioni sulla tecnica."
+        },
+        {
+          "num": "03",
+          "name": "Libreria allenamenti",
+          "desc": "140 sessioni pronte: palestra, casa, cardio, stretching, routine mattutine. Da 5 a 60 minuti."
+        },
+        {
+          "num": "04",
+          "name": "Generatore di allenamenti",
+          "desc": "Di' a Libo quanto tempo e quali attrezzi hai. Costruisce una sessione vera attorno al tuo obiettivo e al tuo livello."
+        },
+        {
+          "num": "05",
+          "name": "Monitoraggio progressi",
+          "desc": "Registra ogni serie, ripetizione e peso. Libo ricorda il tuo storico e ti mostra quanto sei migliorato."
+        },
+        {
+          "num": "06",
+          "name": "Crea il tuo allenamento",
+          "desc": "Crea il tuo allenamento dall'intera libreria. Scegli sequenza, serie, recupero. Salva e riusa."
+        }
+      ],
+      "c1Name": "Libreria esercizi",
+      "c1Desc": "820+ esercizi: 432 in palestra, 396 a casa. Ognuno con note sugli attrezzi e indicazioni sulla tecnica.",
+      "c1DescMobile": "820+ esercizi con note sugli attrezzi e indicazioni sulla tecnica.",
+      "c2Name": "Libreria allenamenti",
+      "c2Desc": "140 sessioni pronte: palestra, casa, cardio, stretching, routine mattutine. Da 5 a 60 minuti.",
+      "c2DescMobile": "140 sessioni pronte, da 5 a 60 minuti.",
+      "c3Name": "Generatore di allenamenti",
+      "c3Desc": "Di' a Libo quanto tempo e quali attrezzi hai. Costruisce una sessione vera attorno al tuo obiettivo e al tuo livello.",
+      "c3DescMobile": "Di' a Libo tempo e attrezzi, e lei costruisce la sessione.",
+      "c4Name": "Monitoraggio progressi",
+      "c4Desc": "Ogni serie, ripetizione e peso registrati. Storico, record personali e serie in grafici chiari.",
+      "c4DescMobile": "Ogni serie, ripetizione e peso registrati. Record e serie.",
+      "c5Name": "Crea il tuo allenamento",
+      "c5Desc": "Crea il tuo allenamento dall'intera libreria. Scegli sequenza, serie, recupero. Salva e riusa.",
+      "c5DescMobile": "Crea il tuo allenamento dall'intera libreria.",
+      "c6Name": "Sfide a premi",
+      "c6Desc": "30 giorni di ripetizioni quotidiane, con soldi veri come prova della costanza. Dettagli nella pagina della sfida.",
+      "c6DescMobile": "30 giorni di ripetizioni quotidiane, con soldi veri come prova.",
+      "h2a": "Tutto quello che hai",
+      "h2b": "con Libo World.",
+      "descMobile": "820+ esercizi: 432 in palestra, 396 a casa. 140 allenamenti. Piani generati.",
+      "phoneAlt": "{{feature}} nell'app Libo",
+      "dotsLabel": "Funzioni dell'app"
+    },
+    "community": {
+      "eyebrow": "La community Libo",
+      "h2Line1": "Un club che si allena",
+      "h2Line2": "con te.",
+      "desc": "Persone vere, volti veri. Registrano ripetizioni, allungano la serie, si dividono le sfide a premi. Nessun coach o influencer che vende corsi. Solo membri che si presentano ogni giorno.",
+      "members": [
+        {
+          "photo": "beta-tao.png",
+          "name": "Thao",
+          "meta": "@redtao_ · 25 anni, yoga + corpo libero"
+        },
+        {
+          "photo": "beta-sarah.png",
+          "name": "Somin",
+          "meta": "@somin · ha guadagnato €15, ha tenuto la serie"
+        },
+        {
+          "photo": "beta-danny.png",
+          "name": "Guilherme",
+          "meta": "@guilherme · 30 min + manubri"
+        },
+        {
+          "photo": "beta-marco.png",
+          "name": "Gabriel",
+          "meta": "@gabriel · convinto dai piani generati"
+        },
+        {
+          "photo": "beta-paul.png",
+          "name": "Tony",
+          "meta": "@tony · 63 anni, piani di mobilità"
+        }
+      ],
+      "m1Name": "Thao",
+      "m1Meta": "@redtao_ · 25 anni, yoga + corpo libero",
+      "m2Name": "Somin",
+      "m2Meta": "@somin · ha tenuto la serie",
+      "m3Name": "Guilherme",
+      "m3Meta": "@guilherme · 30 min + manubri",
+      "m4Name": "Gabriel",
+      "m4Meta": "@gabriel · convinto dai piani generati",
+      "m5Name": "Tony",
+      "m5Meta": "@tony · 47 anni, piani di mobilità",
+      "eyebrowV2": "La community Libo",
+      "h2a": "La tua community,",
+      "h2b": "già su Libo.",
+      "h2c": "con te.",
+      "descV2": "Persone vere, volti veri. Registrano ripetizioni, tengono la serie. Nessun coach o influencer che vende corsi. Solo membri che si presentano ogni giorno.",
+      "railLabel": "Membri Libo"
+    },
+    "offer": {
+      "eyebrow": "Prevendita · Termina al lancio",
+      "h2Line1": "Blocca Libo",
+      "h2Line2": "prima del lancio.",
+      "body": "I membri fondatori ottengono 12 mesi di Premium a €39.50 invece di €79.99, rimborsabili in qualsiasi momento prima del lancio. I tuoi 12 mesi iniziano il giorno del lancio, così non perdi neanche un giorno di attesa.",
+      "cta": "Diventa membro fondatore →",
+      "cardBadge": "Membro fondatore",
+      "price": "€39.50",
+      "priceStrike": "€89.99",
+      "cardSub": "12 mesi di Premium · -50% · interamente rimborsabile fino al lancio",
+      "perks": [
+        "Libreria completa: 820+ esercizi, 140 allenamenti",
+        "Sfide a premi fino a €50",
+        "L'anno inizia il giorno del lancio, non oggi"
+      ]
+    },
+    "reviews": {
+      "eyebrow": "Programma beta",
+      "h2": "Prime recensioni.",
+      "items": [
+        {
+          "photo": "beta-tao.png",
+          "handle": "@redtao_",
+          "quote": "non sono per niente tipo da palestra. sono venuta per i flow di yoga + corpo libero e sono rimasta per le serie. finalmente un'app che non mi sbatte in faccia bilancieri. la mia mobilità non è mai stata così buona."
+        },
+        {
+          "photo": "beta-sarah.png",
+          "handle": "@somin",
+          "quote": "TESTO LIBO IN BETA DA 6 SETTIMANE E SONO DIPENDENTE. la mia tecnica nello squat è migliorata tantissimo. ho guadagnato €15 con la sfida a premi ma è la serie che mi ha preso"
+        },
+        {
+          "photo": "beta-danny.png",
+          "handle": "@guilherme",
+          "quote": "di solito sono un disastro con le app ma i piani di libo hanno davvero senso. gli ho detto che ho 30 min e dei manubri e mi ha creato qualcosa di serio. zero fuffa."
+        },
+        {
+          "photo": "beta-marco.png",
+          "handle": "@gabriel",
+          "quote": "sono entrato nella beta di libo senza grandi aspettative. il generatore di allenamenti è meglio del mio vecchio PT, non c'è proprio paragone"
+        },
+        {
+          "photo": "beta-paul.png",
+          "handle": "@tony",
+          "quote": "63 anni e scettico sulle app da palestrati. ho provato libo in beta e... i piani di mobilità sono pazzeschi. la storia dei premi è un divertimento stupido. al secondo mese"
+        }
+      ],
+      "q1": "non sono per niente tipo da palestra. sono venuta per i flow di yoga + corpo libero e sono rimasta per le serie. finalmente un'app che non mi sbatte in faccia bilancieri. la mia mobilità non è mai stata così buona.",
+      "q2": "TESTO LIBO IN BETA DA 6 SETTIMANE E SONO DIPENDENTE. la mia tecnica nello squat è migliorata tantissimo. ho guadagnato €15 con la sfida a premi ma è la serie che mi ha preso",
+      "q3": "di solito sono un disastro con le app ma i piani di libo hanno davvero senso. gli ho detto che ho 30 min e dei manubri e mi ha creato qualcosa di serio. zero fuffa.",
+      "q4": "sono entrato nella beta di libo senza grandi aspettative. il generatore di allenamenti è meglio del mio vecchio PT, non c'è proprio paragone",
+      "q5": "63 anni e scettico sulle app da palestrati. ho provato libo in beta e... i piani di mobilità sono pazzeschi. la storia dei premi è un divertimento stupido. al secondo mese",
+      "eyebrowV2": "Programma beta",
+      "h2V2": "Prime recensioni."
+    },
+    "videoReviews": {
+      "h2": "Cosa dicono persone come te.",
+      "play": "Riproduci: recensione di {{name}}, {{duration}}",
+      "pause": "Pausa: recensione di {{name}}"
+    },
+    "faq": {
+      "headline": "Domande frequenti.",
+      "q1": "In cosa Libo è diversa dalle altre app di fitness?",
+      "a1": "Libo unisce un'enorme libreria di esercizi, programmi strutturati, monitoraggio dei progressi e vere sfide a premi in denaro in un'unica app, con un'interfaccia scura premium che non ti intralcia. Niente pubblicità, niente confusione. Molte app promettono motivazione, Libo paga letteralmente in contanti la costanza.",
+      "q2": "Come funzionano le sfide a premi?",
+      "a2": "Partecipa a una sfida di 30 giorni (ad es. 100 ripetizioni al giorno), filmati ogni giorno mentre completi le ripetizioni (verificate nell'app, impossibile barare) e incassa soldi veri quando finisci. I posti sono limitati e i tuoi 30 giorni iniziano nel momento in cui entri.",
+      "q3": "Libo è gratis?",
+      "a3": "Sì. Ogni membro riceve una volta 14 giorni di Premium, senza carta, a partire dalle tue prime 5 ripetizioni. Dopo, il piano Free resta gratuito: 1 allenamento a settimana, Libo Points a ogni allenamento, la sfida a premi da €5 e gift card o carte cash da €5. Il piano Free non include partecipazioni ai giveaway nell'app, ma chiunque ne abbia i requisiti può partecipare gratis per posta (vedi il regolamento del giveaway).",
+      "q4": "Di quali attrezzi ho bisogno?",
+      "a4": "Nessuno, o tutti. Libo ha 396 esercizi a casa (la maggior parte senza attrezzi) e 432 esercizi in palestra, inclusi 50 movimenti di mobilità. Filtra in base a ciò che hai.",
+      "q5": "Posso creare i miei allenamenti?",
+      "a5": "Sì. Con lo strumento di creazione scegli dall'intera libreria di esercizi, imposti serie, ripetizioni e recupero, poi salvi e riusi i tuoi allenamenti quando vuoi.",
+      "q6": "Libo è disponibile su Android?",
+      "a6": "Sì. Libo è su Google Play per Android e sull'App Store per iPhone, con download gratuito.",
+      "q7": "Posso seguire programmi strutturati?",
+      "a7": "Sì. Libo include programmi di più settimane pensati per obiettivi specifici: massa muscolare, perdita di grasso, mobilità e altro. Segui il piano, registra i progressi e vedi risultati reali.",
+      "q8": "Libo monitora i miei progressi?",
+      "a8": "Ogni serie, ripetizione e peso viene registrato. Libo tiene traccia dello storico degli allenamenti, dei record personali e delle serie, e mostra i tuoi progressi nel tempo con grafici chiari."
+    },
+    "finalCapture": {
+      "h2Line1": "Posti limitati.",
+      "h2Accent": "Inizi il giorno in cui entri.",
+      "body": "I posti sono limitati. Quando qualcuno finisce o si ritira, il suo posto si libera. Chi è in attesa viene avvisato nello stesso momento ed entra il primo che lo prende.",
+      "confirm": "Sei in lista.",
+      "emailPlaceholder": "La tua email",
+      "button": "Avvisami al lancio",
+      "note": "I tuoi 30 giorni iniziano nel momento in cui entri. Nessuna attesa per un nuovo ciclo."
+    },
+    "blogTeaser": {
+      "h2": "Guide e approfondimenti.",
+      "seeAll": "Vedi tutti gli articoli →",
+      "posts": [
+        {
+          "cat": "Storia del fondatore",
+          "title": "30 giorni, un'abitudine, soldi veri",
+          "meta": "Noah F. · 6 min di lettura"
+        },
+        {
+          "cat": "Allenamento",
+          "title": "Come perdere grasso e restare asciutti",
+          "meta": "8 min di lettura"
+        },
+        {
+          "cat": "Alimentazione",
+          "title": "Pasti proteici semplici in 15 minuti",
+          "meta": "5 min di lettura"
+        }
+      ]
+    },
+    "affiliate": {
+      "eyebrow": "CREATOR E PARTNER",
+      "h2Line1": "Il tuo pubblico si allena.",
+      "h2Accent": "Tu guadagni il 25% per sempre.",
+      "body": "Porta persone su Libo e ti paghiamo una commissione del 25% sul loro abbonamento, finché restano membri e finché lo resti anche tu. Aperto a chiunque si alleni davvero: creator, coach, palestre e PT, qualunque sia il numero di follower.",
+      "cta": "Diventa partner →",
+      "cards": [
+        {
+          "value": "25%",
+          "label": "Commissione che paghiamo",
+          "desc": "Su ogni pagamento dell'abbonamento dei tuoi membri, non solo sul primo."
+        },
+        {
+          "value": "∞",
+          "label": "Ricorrente",
+          "desc": "Guadagni ogni mese in cui il tuo membro resta abbonato."
+        }
+      ]
+    },
+    "waitlist": {
+      "confirm": "Sei in lista ✓",
+      "confirmNote": "Controlla la posta. Poi più niente fino al giorno del lancio.",
+      "fmFootnote": "Vuoi entrare prima del lancio? Diventa membro fondatore →",
+      "label": "Indirizzo email",
+      "placeholder": "La tua email",
+      "buttonBusy": "Invio…",
+      "button": "Entra in lista d'attesa",
+      "note": "Ti scriviamo al lancio. Niente spam.",
+      "noteMerged": "Niente spam. Un'email di conferma, poi una al lancio. Vuoi entrare per primo? ",
+      "fmInline": "Diventa membro fondatore →",
+      "challengeLink": "Scopri come funziona la sfida a premi →",
+      "stickyButton": "Entra"
+    },
+    "different": {
+      "card1Name": "Zero decisioni",
+      "card1Desc": "La sessione di oggi la scegliamo noi per te.",
+      "card2Name": "Serie protetta",
+      "card2Desc": "Un giorno saltato toglie un giorno, mai si torna a zero.",
+      "card3Name": "Sfida a premi",
+      "card3Desc": "30 giorni verificati. Soldi veri. Nessuna estrazione, nessuna fortuna.",
+      "card4Name": "Posta in gioco vera, quando la vuoi",
+      "card4Desc": "Pronto per un po' di pressione? Una sfida a premi paga €5, €15 o €50 per 30 giorni di fila, finanziati da Libo e accantonati nel momento in cui entri.",
+      "eyebrow": "Cosa rende Libo diversa",
+      "h2a": "Costanza,",
+      "h2b": "con le prove.",
+      "body": "Un solo ciclo: apri l'app, fai la sessione, tieni la serie. La sfida a premi è facoltativa. I soldi sono la ricevuta, non il motivo.",
+      "link": "Come funziona la sfida a premi →",
+      "card3RewardsName": "Sistema premi",
+      "card3RewardsDesc": "+{{n}} punti a ogni allenamento. Spendili in gift card e denaro."
+    },
+    "insideApp": {
+      "cap1Title": "Verifica delle rip.",
+      "cap1Sub": "in video · impossibile barare",
+      "cap2Title": "Denaro vero",
+      "cap2Sub": "niente punti, niente gift card",
+      "cap3Title": "30 giorni di fila",
+      "cap3Sub": "un obiettivo di rip. · ogni giorno",
+      "cap4Title": "Salva sfida",
+      "cap4Sub": "coprono un giorno saltato · la corsa continua",
+      "eyebrow": "Dentro l'app",
+      "h2a": "Vivi un club",
+      "h2b": "pensato",
+      "h2c": "per la costanza.",
+      "phoneAlt": "Un giorno di sfida Libo nell'app: 30 rip. × 30 giorni, giorno 1 di 30, con Registra sessione pronto a partire",
+      "cap3SubMobile": "un obiettivo di rip. · ogni giorno · i salva sfida coprono un giorno saltato"
+    },
+    "creators": {
+      "c1Value": "25%",
+      "c1Label": "Commissione a vita",
+      "c1Desc": "Su ogni pagamento dell'abbonamento dei tuoi membri, non solo sul primo.",
+      "c2Value": "∞",
+      "c2Label": "Ricorrente",
+      "c2Desc": "Guadagni ogni mese in cui il tuo membro resta abbonato. Nessun tetto, nessuna scadenza.",
+      "c3Value": "60 gg",
+      "c3Label": "Durata cookie",
+      "c3Desc": "Due mesi perché un clic diventi un membro. Ti viene comunque attribuito.",
+      "eyebrow": "Creator e partner",
+      "h2a": "Il tuo pubblico si allena.",
+      "h2b": "Tu guadagni il 25% per sempre.",
+      "body": "Porta persone su Libo e ti paghiamo una commissione del 25% sul loro abbonamento, finché restano membri e finché lo resti anche tu. Aperto a chiunque si alleni davvero: creator, coach, palestre e PT, qualunque sia il numero di follower.",
+      "cta": "Diventa partner →"
+    },
+    "guides": {
+      "p1Cat": "Storia del fondatore",
+      "p1Title": "30 giorni, un'abitudine, soldi veri",
+      "p1Meta": "Noah F. · 6 min di lettura",
+      "p2Cat": "Allenamento",
+      "p2Title": "Come perdere grasso e restare asciutti",
+      "p2Meta": "8 min di lettura",
+      "p3Cat": "Alimentazione",
+      "p3Title": "Pasti proteici semplici in 15 minuti",
+      "p3Meta": "5 min di lettura",
+      "h2": "Guide e approfondimenti.",
+      "seeAll": "Vedi tutti gli articoli →"
+    },
+    "loop": {
+      "eyebrow": "Il ciclo",
+      "h2a": "Motivato nella prima",
+      "h2b": "settimana.",
+      "h2c": "Sparito alla quarta.",
+      "body": "Non è un problema di disciplina. Ogni ripartenza ti costringe a cento piccole decisioni: cosa allenare, quando, se oggi conta. Le decisioni sfiniscono. Libo le elimina: la sessione del giorno è già scelta, una settimana storta fa arretrare la tua serie (mai a zero) e, quando vuoi una posta in gioco vera, la sfida a premi ti aspetta."
+    },
+    "challenges": {
+      "eyebrow": "Sfide a premi",
+      "h2a": "Scegli la tua",
+      "h2b": "sfida.",
+      "meta": "{{reps}} rip. / giorno · {{days}} giorni",
+      "cardCta": "Vedi la sfida →",
+      "allCta": "Tutte le sfide →",
+      "allCtaShort": "Tutte →"
+    },
+    "final": {
+      "h2a": "La tua prima sfida",
+      "h2b": "è già aperta.",
+      "body": "Scarica Libo gratis su iPhone o Android, scegli una sfida e inizia oggi. Completa 30 giorni di fila e ti paghiamo €5, €15 o €50 in denaro vero, finanziati da Libo."
+    },
+    "habit": {
+      "s1Name": "Presentati",
+      "s1Desc": "Una sessione, già pronta. Niente pianificazione, niente decisioni. Solo il lavoro di oggi.",
+      "s2Name": "Tieni la serie",
+      "s2Desc": "Giorno dopo giorno la serie cresce, protetta dai salva serie, e non torna mai a zero.",
+      "s3Name": "Diventa uno che si allena",
+      "s3Desc": "Dopo 30 giorni non è più una sfida. È ciò che sei. Questo è il prodotto.",
+      "h2a": "Da una ripetizione a",
+      "h2b": "un'abitudine."
+    },
+    "waitlistBar": {
+      "full": "Le sfide a premi aprono con l'app iOS. Entra in lista d'attesa",
+      "short": "Sfide a premi su iOS →"
+    },
+    "liveBar": {
+      "full": "Libo è disponibile su App Store e Google Play. Scaricala gratis",
+      "short": "Scaricala su iOS e Android →"
+    }
+  },
+  "relaunchPricing": {
+    "seo": {
+      "title": "Prezzi | Libo Training Club",
+      "description": "Un piano gratuito, oppure €7.50/mese per tutto. Nessuna carta per iniziare, e il piano gratuito è davvero gratuito, non una prova."
+    },
+    "aria": {
+      "plans": "Piani",
+      "guarantees": "Garanzie",
+      "faq": "Domande frequenti"
+    },
+    "hero": {
+      "badge": "Abbonamento",
+      "h1Pre": "Piano gratuito. Oppure ",
+      "h1Accent": "€7.50/mese",
+      "h1Post": " per tutto.",
+      "sub": "Nessuna carta per iniziare. Allenati gratis quanto vuoi, oppure passa a Premium da €7.50/mese."
+    },
+    "guarantee": [
+      {
+        "title": "Nessuna carta per iniziare",
+        "body": "Il piano gratuito è gratis per sempre, non una prova."
+      },
+      {
+        "title": "Passa a Premium quando vuoi",
+        "body": "Nessun conto alla rovescia che ti mette fretta. Allenati gratis quanto vuoi."
+      },
+      {
+        "title": "Prevendita rimborsabile",
+        "body": "Il membro fondatore è interamente rimborsabile fino al giorno del lancio."
+      }
+    ],
+    "faq": {
+      "headline": "Domande frequenti.",
+      "subhead": "Le stesse risposte della home. Un'unica fonte.",
+      "qPrice": "Cosa significa €7.50/mese?",
+      "aPrice": "Premium si paga annualmente a €89.99, che corrisponde a €7.50 al mese.",
+      "qRefund": "L'offerta membro fondatore è davvero rimborsabile?",
+      "aRefund": "Interamente rimborsabile in qualsiasi momento prima del lancio, senza domande. E i tuoi 12 mesi iniziano il giorno del lancio, così non perdi neanche un giorno di attesa."
+    }
+  },
+  "relaunchFounder": {
+    "seo": {
+      "title": "Fondatore | Libo World · Training Club"
+    },
+    "hero": {
+      "badge": "Chi è Libo",
+      "h1Line1": "Costruito sul presentarsi.",
+      "h1Accent": "Ogni singolo giorno.",
+      "sub": "Libo non è l'app di fitness di un fondatore. È un training club nato da un'idea semplice: le persone non mollano perché mancano gli allenamenti. Mollano perché, quando smettono, non hanno niente in gioco."
+    },
+    "why": {
+      "imgAlt": "Noah F., fondatore di Libo, che porta due amici sulle braccia",
+      "badgeName": "Noah F.",
+      "badgeRole": "Fondatore",
+      "h2": "Perché lo stiamo costruendo",
+      "pillars": [
+        {
+          "num": "01",
+          "title": "Forgiato nello sport agonistico",
+          "body": "Noah viene dallo sport ad alto livello: anni di calcio in Regionalliga in Germania, selezionato per il DFB Stützpunkt e la Westfalenauswahl con il Bonner SC. La disciplina reggeva perché c'era sempre qualcosa di vero in gioco: una squadra, una convocazione, una stagione. Libo ricrea quella posta in gioco per tutti gli altri."
+        },
+        {
+          "num": "02",
+          "title": "Un passo indietro, due avanti",
+          "body": "Fuori dal campo, Noah ha costruito due aziende di successo: il marchio di moda Mieuxnoir e l'azienda di produzione moda Manufactnow. Ma la vita lo ha fatto arretrare di un passo più di una volta: scelte sbagliate, ripartenze difficili. Ogni volta è tornato due passi avanti. È questo che Libo premia. Non la perfezione, la rimonta."
+        },
+        {
+          "num": "03",
+          "title": "Gli standard battono la motivazione",
+          "body": "La forza di volontà svanisce, gli standard restano. Libo trasforma l'allenamento in un impegno che mantieni davanti agli altri: serie pubbliche, gruppi piccoli, un club che nota quando non ti presenti."
+        },
+        {
+          "num": "04",
+          "title": "Un club, non un pubblico",
+          "body": "Nessun coach o influencer che vende corsi. Chiunque entri nel club in futuro, i membri hanno tutto con Premium. I gruppi restano piccoli, le serie sono pubbliche e i membri si tengono a vicenda sulla strada. Il prodotto sono le persone che si presentano. L'app tiene solo il punteggio."
+        }
+      ]
+    },
+    "pullQuote": {
+      "line1": "“La motivazione ti porta al terzo giorno.",
+      "line2Pre": "",
+      "line2Accent": "Gli standard ti portano al trentesimo.”",
+      "name": "Noah F.",
+      "source": "da “30 giorni, un'abitudine”",
+      "cta": "Leggi l'articolo completo →"
+    },
+    "vision": {
+      "h2Line1": "Dove stiamo",
+      "h2Line2": "andando.",
+      "desc": "La visione di Noah è un club: un ecosistema in cui presentarsi ogni giorno si moltiplica, con allenamento, sfide, community e premi che si alimentano a vicenda. Preferiamo lanciare ciò che viene dopo piuttosto che annunciarlo.",
+      "cardPre": "L'app è il primo capitolo. Ciò che viene dopo resta dentro il club: ",
+      "cardAccent": "quello che non cambia mai è che la costanza paga."
+    },
+    "joinCta": {
+      "h2Line1": "Fai parte del",
+      "h2Accent": "primo capitolo.",
+      "body": "Posti limitati nella sfida a premi in denaro. Un prezzo membro fondatore che termina al lancio. Tutto qui.",
+      "ctaPrimary": "Ricevi l'avviso di lancio →",
+      "ctaSecondary": "Vedi i prezzi"
+    }
+  },
+  "relaunchChallenges": {
+    "seo": {
+      "title": "Sfide a premi: allenati 30 giorni, guadagna soldi veri | Libo",
+      "description": "30 giorni. Ripetizioni ogni giorno. Pubblica la prova. Incassa. Niente punti, niente gift card. Solo soldi veri. I posti limitati la rendono onesta."
+    },
+    "hero": {
+      "badge1": "Sfida di 30 giorni",
+      "badge2": "Posti limitati",
+      "h1Line1": "Allenati 30 giorni.",
+      "h1Accent": "Guadagna soldi veri.",
+      "sub": "30 giorni. Ripetizioni ogni giorno. Pubblica la prova. Incassa. Niente punti, niente gift card. Solo soldi in tasca. I posti limitati la rendono onesta.",
+      "cta": "Ricevi l'avviso di lancio →",
+      "imgAlt": "Schermata premi di Libo: sfida a premi, 100 ripetizioni per 30 giorni, premio in denaro"
+    },
+    "howItWorks": {
+      "h2": "Come funziona.",
+      "steps": [
+        {
+          "num": "01",
+          "name": "Fai le rip.",
+          "desc": "Raggiungi il tuo obiettivo giornaliero: da 30 a 100 ripetizioni in base al livello della sfida."
+        },
+        {
+          "num": "02",
+          "name": "Filma",
+          "desc": "Filmati nell'app mentre completi la serie. La fotocamera tiene tutti onesti."
+        },
+        {
+          "num": "03",
+          "name": "Condividi",
+          "desc": "Pubblica la prova nelle tue storie. La tua serie è pubblica. È proprio questo il punto."
+        },
+        {
+          "num": "04",
+          "name": "Incassa",
+          "desc": "30 giorni completati = soldi veri in tasca. Pagati alla fine del ciclo."
+        }
+      ],
+      "quote": "Filmarti ogni giorno ti tiene onesto. Impossibile barare. La miglior motivazione che abbia mai avuto.",
+      "quoteAuthor": "Gabriel, che ha completato la sfida da 100 ripetizioni in beta"
+    },
+    "tiers": {
+      "h2": "Scegli il tuo livello.",
+      "desc": "Il premio cresce con l'impegno. Completa tutti i 30 giorni e i soldi sono tuoi. Salti dei giorni e il montepremi resta nel club.",
+      "dailyLabel": "Impegno giornaliero",
+      "items": [
+        {
+          "plan": "Piano gratuito",
+          "payout": "€5",
+          "name": "Starter",
+          "desc": "La sfida d'ingresso, aperta a tutti i membri. Dimostra l'abitudine prima di alzare la posta.",
+          "daily": "30 rip. / giorno",
+          "spots": "Posti limitati"
+        },
+        {
+          "plan": "Premium",
+          "payout": "€15",
+          "name": "Committed",
+          "desc": "Il livello intermedio per chi ha già una serie e vuole metterci sopra una posta vera.",
+          "daily": "50 rip. / giorno",
+          "spots": "Posti limitati"
+        },
+        {
+          "plan": "Premium",
+          "payout": "€50",
+          "name": "Flagship",
+          "desc": "100 ripetizioni al giorno, ogni giorno, per 30 giorni. La sfida che tutto il club guarda.",
+          "daily": "100 rip. / giorno",
+          "spots": "Posti limitati"
+        }
+      ]
+    },
+    "rules": {
+      "h2Line1": "Regole vere.",
+      "h2Line2": "Urgenza vera.",
+      "h2Accent": "Niente di finto.",
+      "items": [
+        {
+          "title": "I posti sono davvero limitati",
+          "body": "I posti sono limitati. Non è un contatore di marketing: il montepremi è fatto di soldi veri, quindi anche il limite è vero."
+        },
+        {
+          "title": "La prova è davvero obbligatoria",
+          "body": "Un video ogni giorno, condiviso nelle storie. Salti un giorno e la sfida finisce per questo ciclo. Puoi partecipare al prossimo."
+        },
+        {
+          "title": "I soldi sono davvero soldi",
+          "body": "Premi in denaro da €5 a €50 per ogni sfida completata, in base al tuo livello. Niente punti, niente gift card, niente credito nel negozio."
+        },
+        {
+          "title": "La scadenza è davvero il lancio",
+          "body": "I tuoi 30 giorni iniziano nel momento in cui entri. L'unico conto alla rovescia su questa pagina è quello che non possiamo falsificare."
+        }
+      ]
+    },
+    "reserve": {
+      "h2Line1": "Posti limitati.",
+      "h2Accent": "Inizi il giorno in cui entri.",
+      "body": "I posti sono limitati. Quando qualcuno finisce o si ritira, il suo posto si libera. Chi è in attesa viene avvisato nello stesso momento ed entra il primo che lo prende. I tuoi 30 giorni iniziano appena entri. Nessuna attesa per un nuovo ciclo.",
+      "confirm": "Sei in lista.",
+      "emailPlaceholder": "La tua email",
+      "button": "Avvisami al lancio",
+      "note": "Niente spam. Puoi disiscriverti quando vuoi."
+    }
+  },
+  "relaunchPress": {
+    "seo": {
+      "title": "Press kit | Libo"
+    },
+    "aria": {
+      "factSheet": "Scheda informativa",
+      "download": "Scarica {{label}}"
+    },
+    "hero": {
+      "badge": "Press kit",
+      "h1Line1": "Tutto ciò che ti serve",
+      "h1Line2": "per parlare di Libo.",
+      "subPre": "Loghi, screenshot, biografia del fondatore e i dati, pronti all'uso. Per interviste, accesso beta o altro: ",
+      "email": "press@liboworld.com"
+    },
+    "facts": [
+      {
+        "label": "Cosa",
+        "value": "Training club che paga in denaro"
+      },
+      {
+        "label": "Piattaforma",
+        "value": "iOS"
+      },
+      {
+        "label": "Fase",
+        "value": "Pre-lancio · lista d'attesa aperta"
+      },
+      {
+        "label": "Prezzi",
+        "value": "Piano gratuito + €89.99/anno"
+      },
+      {
+        "label": "Esercizi",
+        "value": "820+"
+      },
+      {
+        "label": "Allenamenti",
+        "value": "140"
+      },
+      {
+        "label": "Premi delle sfide",
+        "value": "€5-€50 / ciclo"
+      },
+      {
+        "label": "Gruppi delle sfide",
+        "value": "Posti limitati / 30 giorni"
+      }
+    ],
+    "boilerplate": {
+      "title": "Chi è Libo",
+      "titleTag": "· boilerplate",
+      "body": "Libo è un training club che paga ai membri denaro vero per la costanza. Oltre a una libreria di 820+ esercizi, 140 allenamenti e piani di allenamento generati, Libo organizza sfide a premi di 30 giorni: i membri raggiungono un obiettivo giornaliero di ripetizioni, registrano la prova e incassano da €5 a €50 alla fine del ciclo. Il video resta sul dispositivo e la condivisione è sempre facoltativa. Non è mai una condizione per essere pagati. Libo viene lanciata su iOS con un piano gratuito e un abbonamento Premium a €89.99/anno.",
+      "founderTitle": "Noah F.",
+      "founderTag": "· fondatore",
+      "founderBio": "Noah viene dallo sport agonistico tedesco: anni di calcio in Regionalliga, con convocazioni per il DFB Stützpunkt e la Westfalenauswahl con il Bonner SC. È anche il designer del marchio di moda Mieuxnoir e il fondatore di Manufactnow, un'azienda di produzione e consulenza moda. La sua scommessa con Libo: una posta in gioco vera batte la motivazione, quindi il club mette soldi veri sulla costanza dei membri. Scrive della psicologia che c'è dietro sul blog di Libo (\"30 giorni, un'abitudine, soldi veri\").",
+      "founderLink": "La storia completa del fondatore →",
+      "founderImgAlt": "Noah F., fondatore di Libo"
+    },
+    "logos": {
+      "h2": "Loghi.",
+      "note": "SVG · Non deformare, ricolorare o aggiungere effetti",
+      "downloadLabel": "Scarica SVG ↓",
+      "items": [
+        {
+          "label": "Lime su scuro (principale)",
+          "file": "brand/libo-dark.svg"
+        },
+        {
+          "label": "Nero su chiaro",
+          "file": "brand/libo-light.svg"
+        },
+        {
+          "label": "Solo simbolo",
+          "file": "brand/libo-mark.svg"
+        }
+      ]
+    },
+    "shots": {
+      "h2": "Immagini del prodotto.",
+      "note": "Cornici iPhone 15 Pro · PNG 3x",
+      "items": [
+        {
+          "img": "hero-center.png",
+          "label": "Home e serie"
+        },
+        {
+          "img": "hero-left.png",
+          "label": "Esplora e genera"
+        },
+        {
+          "img": "hero-right.png",
+          "label": "Premi"
+        },
+        {
+          "img": "app-workout.png",
+          "label": "Dettaglio allenamento"
+        },
+        {
+          "img": "app-rewards.png",
+          "label": "Sfida a premi"
+        }
+      ]
+    },
+    "contact": {
+      "h2": "Scrivi di noi?",
+      "body": "Rispondiamo in fretta, diamo numeri veri e Noah fa interviste. Accesso beta disponibile per i giornalisti.",
+      "cta": "press@liboworld.com",
+      "email": "press@liboworld.com"
+    }
+  },
+  "cashChallenges": {
+    "seo": {
+      "title": "Sfide a premi: allenati 30 giorni, guadagna soldi veri | Libo",
+      "description": "Tre livelli, una regola: 30 giorni di ripetizioni quotidiane, prova in video, denaro vero quando finisci. I tuoi 30 giorni iniziano nel momento in cui entri."
+    },
+    "eyebrow": "Sfide a premi",
+    "hero": {
+      "line1": "Scegli la tua",
+      "line2": "sfida.",
+      "sub": "Tre livelli, una regola: 30 giorni di ripetizioni quotidiane, prova in video, denaro vero quando finisci. Niente cicli, nessuna attesa. I tuoi 30 giorni iniziano nel momento in cui entri."
+    },
+    "gridLabel": "Livelli delle sfide",
+    "rulesLink": "Leggi il regolamento completo →",
+    "card": {
+      "meta": "{{reps}} rip. / giorno · {{days}} giorni",
+      "cta": "Vedi la sfida →"
+    }
+  },
+  "challengeFunnel": {
+    "cta": {
+      "free": "Partecipa gratis →",
+      "enter": "Clicca per partecipare →",
+      "checkout": "Clicca per partecipare: {{price}}/anno →",
+      "freeApp": "Partecipa gratis nell'app →",
+      "getApp": "Scarica l'app →"
+    },
+    "bar": {
+      "full": "⚡ Posti limitati. I tuoi 30 giorni iniziano nel momento in cui entri ⚡",
+      "short": "⚡ Posti limitati. I tuoi 30 giorni iniziano appena entri ⚡"
+    },
+    "back": "Torna alle sfide",
+    "hero": {
+      "line1": "Allenati 30 giorni.",
+      "line2": "Guadagna €{{payout}} in denaro.",
+      "sub": "{{reps}} ripetizioni al giorno. Prova in video. Soldi veri quando finisci. Niente punti, niente gift card.",
+      "tierLabel": "Sfida {{name}}"
+    },
+    "stats": {
+      "payout": "Premio in denaro",
+      "reps": "Rip. al giorno",
+      "days": "Giorni di fila",
+      "spots": "Posti alla volta",
+      "spotsValue": "Limitati"
+    },
+    "pain": {
+      "title": "Non ti è mai servito un piano. Ti serviva un motivo per portarlo a termine.",
+      "body": "La prima settimana funziona sempre. Il problema è il giorno 19, quando nessuno nota se ti presenti. Nella sfida qualcuno lo nota: tutti gli altri partecipanti, e i tuoi soldi.",
+      "line1": "Non ti serve un altro piano.",
+      "line2": "Ti serve un motivo per finirlo."
+    },
+    "steps": {
+      "title": "Rip. → prova → premio.",
+      "note": "Nessuna quota per sfida: la partecipazione è inclusa nel tuo abbonamento. I tuoi 30 giorni iniziano nel momento in cui entri; se una sfida è piena, chiedi di partecipare e vieni avvisato appena si libera un posto. Nell'app, le sfide si trovano nella scheda Premi.",
+      "s1": {
+        "title": "Fai le rip.",
+        "body": "{{reps}} ripetizioni, ogni giorno, per 30 giorni."
+      },
+      "s2": {
+        "title": "Filma",
+        "body": "Filma la serie nell'app. La fotocamera garantisce l'onestà."
+      },
+      "s3": {
+        "title": "Dimostralo",
+        "body": "Il tuo video quotidiano è la prova: verificato nell'app, impossibile barare."
+      },
+      "s4": {
+        "title": "Incassa",
+        "body": "30 giorni completati = €{{payout}} in tasca."
+      }
+    },
+    "inside": {
+      "eyebrow": "Dentro la sfida",
+      "line1": "I tuoi 30 giorni,",
+      "line2": "sullo schermo.",
+      "pill1": "Contatore rip. in tempo reale",
+      "pill2": "Verifica con fotocamera",
+      "pill3": "Premio in denaro vero",
+      "bridge": "Nell'app, le sfide si trovano nella scheda Premi.",
+      "altSummary": "Riepilogo post allenamento nell'app Libo"
+    },
+    "winners": {
+      "title": "Hanno finito. Sono stati pagati.",
+      "earned": "ha guadagnato €{{amount}} · 30 giorni"
+    },
+    "offer": {
+      "freeTitle": "Starter è gratis.",
+      "freeBody": "Il livello da €5 è incluso nel piano gratuito. Partecipa al lancio e inizia i tuoi 30 giorni il giorno in cui entri.",
+      "upsell": "Vuoi i livelli da €15 e €50? Passa a Premium →",
+      "title": "Blocca l'anno prima del lancio.",
+      "per": "/ anno",
+      "body": "Premium a pagamento sblocca questo livello. Non riserva un posto. I posti sono limitati e vale l'ordine di arrivo. Se la sfida è piena, chiedi di partecipare e vieni avvisato appena si libera un posto.",
+      "note": "Interamente rimborsabile fino al lancio.",
+      "eyebrowFree": "Upgrade facoltativo · -50% fino al lancio",
+      "eyebrow": "Premium · -50% fino al lancio",
+      "sub": "Primo anno di Premium · -50% · interamente rimborsabile fino al lancio",
+      "tick1": "Libreria completa: 820+ esercizi, 140 allenamenti",
+      "tick2": "Sblocca questa sfida, in ordine di arrivo",
+      "tick3": "L'anno inizia il giorno del lancio, non oggi",
+      "titleFree": "Sblocca la sfida da €15.",
+      "ledeFree": "Lo Starter da €5 è gratis per tutti i membri. Premium a pagamento apre la sfida da €15 (50 ripetizioni al giorno), e ora il primo anno è a metà prezzo.",
+      "ledeFreeClosed": "Lo Starter da €5 è gratis per tutti i membri. Premium a pagamento apre la sfida da €15 (50 ripetizioni al giorno) e la sfida da €50 (100 ripetizioni al giorno).",
+      "tickUnlock": "Sfida a premi da €15 sbloccata: 50 ripetizioni al giorno per 30 giorni",
+      "tickFreeze": "1 salva sfida per sfida, +1 che puoi guadagnare",
+      "ctaFree": "Passa a Premium: {{price}}/anno →",
+      "eyebrowClosed": "Premium · già nell'app",
+      "titleClosed": "Attiva Premium nell'app.",
+      "perYear": "/ anno",
+      "perMonth": "/ mese",
+      "subApp": "oppure {{year}} all'anno · Premium nell'app",
+      "tick3App": "Disdici quando vuoi su App Store o Google Play",
+      "eyebrowClosedElite": "Elite · già nell'app",
+      "titleClosedElite": "Attiva Elite nell'app.",
+      "subAppElite": "oppure {{year}} all'anno · Elite nell'app"
+    },
+    "faq": {
+      "title": "Domande?",
+      "scam": {
+        "q": "È una truffa? Perché un'app dovrebbe pagarmi?",
+        "a": "Il tuo premio viene accantonato in denaro nel momento in cui entri, finanziato da Libo, e non dipende mai dal fallimento di altri membri. Nessuna estrazione, nessuna fortuna: completa il lavoro, vieni pagato."
+      },
+      "pay": {
+        "q": "Devo pagare per partecipare?",
+        "aFree": "No. Questa sfida è inclusa nel piano gratuito. Nessuna quota per sfida e nessuna carta necessaria.",
+        "aPremium": "Nessuna quota per sfida. Premium a pagamento sblocca questa sfida e la partecipazione è inclusa nel tuo abbonamento.",
+        "aElite": "Nessuna quota per sfida. Elite a pagamento sblocca questa sfida e la partecipazione è inclusa nel tuo abbonamento."
+      },
+      "tooGood": {
+        "q": "\"Soldi gratis\": troppo bello per essere vero?",
+        "a": "La maggior parte delle persone non completa 30 giorni di fila. È proprio questo il punto: i soldi sono ciò che ti fa superare gli ultimi dieci giorni, e li finanzia comunque Libo."
+      },
+      "miss": {
+        "q": "Cosa succede se salto un giorno?",
+        "a": "Ti copre un salva sfida. Premium ne include 1 per sfida, e tutti, gratuiti o paganti, possono guadagnarne un secondo allenandosi 60 degli ultimi 90 giorni. Finiti i salva sfida, un giorno saltato chiude la corsa. È questo che fa valere soldi il traguardo. Puoi partecipare di nuovo quando si libera un posto."
+      },
+      "equipment": {
+        "q": "Servono attrezzi?",
+        "a": "No. Ogni movimento delle sfide è a corpo libero: piegamenti, squat, mountain climber, burpee e così via. Scegli tu quale fare ogni giorno."
+      },
+      "when": {
+        "q": "Quando ricevo i soldi?",
+        "a": "Dopo che il giorno 30 ha superato la verifica. Viene pagato in denaro vero. Niente punti, niente gift card, niente credito nel negozio."
+      }
+    },
+    "close": {
+      "line1": "Posti limitati.",
+      "line2": "Inizi il giorno in cui entri.",
+      "sub": "Premium a pagamento sblocca questo livello. Vale l'ordine di arrivo e i posti sono limitati. Se è pieno, vieni avvisato appena si libera un posto. Primo anno -50% fino al lancio, interamente rimborsabile.",
+      "waitlist": "Entra invece nella lista d'attesa gratuita",
+      "subFree": "La sfida Starter da €5 è gratis per tutti i membri. Lascia la tua email e ti teniamo il posto. Vale l'ordine di arrivo.",
+      "upsell": "Vuoi i livelli da €15 e €50? Passa a Premium →",
+      "upsellClosed": "Vuoi i livelli da €15 e €50? Passa a Premium →",
+      "subClosed": "Premium a pagamento sblocca questo livello. Vale l'ordine di arrivo e i posti sono limitati. Se è pieno, vieni avvisato appena si libera un posto.",
+      "subFreeApp": "La sfida Starter da €5 è gratis per tutti i membri. Scarica Libo, apri Premi e partecipa: vale l'ordine di arrivo.",
+      "subClosedElite": "Elite a pagamento sblocca questo livello. Vale l'ordine di arrivo e i posti sono limitati. Se è pieno, vieni avvisato appena si libera un posto."
+    },
+    "footerNote": "Si applica il regolamento della sfida",
+    "seo": {
+      "title": "Allenati 30 giorni. Guadagna €{{payout}} in denaro. | Libo",
+      "description": "{{reps}} ripetizioni al giorno per 30 giorni. Prova in video. Soldi veri quando finisci. Niente punti, niente gift card."
+    },
+    "video": {
+      "title": "Guarda come funziona.",
+      "playLabel": "Riproduci: la sfida a premi, 2 minuti e 24 secondi",
+      "caption": "La sfida a premi (2:24)",
+      "rulesLink": "Leggi il regolamento completo",
+      "schemaDescription": "Come funziona la sfida a premi di Libo: scegli una sfida, registra le ripetizioni nell'app per 30 giorni, invia la prova e vieni pagato quando finisci."
+    },
+    "social": {
+      "title": "Persone che sono state pagate davvero.",
+      "titleV2": "Persone che ce l'hanno fatta davvero."
+    },
+    "capture": {
+      "confirm": "Sei in lista ✓",
+      "label": "La tua email",
+      "placeholder": "La tua email",
+      "btn": "Partecipa gratis →"
+    }
+  },
+  "joinFunnel": {
+    "screens": {
+      "home": {
+        "alt": "Schermata home di Libo con il piano attivo e l'allenamento di oggi",
+        "caption": "Allenamento di oggi"
+      },
+      "run": {
+        "alt": "Schermata di un giorno di sfida a premi con il tracker di 30 giorni",
+        "caption": "Giorno di sfida"
+      },
+      "rewards": {
+        "alt": "La scheda Premi con punti, serie e sfide aperte",
+        "caption": "Serie e premi"
+      },
+      "titleLine1": "Questa è",
+      "titleLine2": "l'app.",
+      "lede": "Schermate vere dell'app. Niente qui è un mock-up."
+    },
+    "pills": {
+      "session": "La sessione del giorno, scelta per te",
+      "streak": "Una serie che sopravvive a una settimana storta",
+      "cash": "Sfide a premi con soldi veri in palio"
+    },
+    "stats": {
+      "exercises": {
+        "value": "820+",
+        "label": "Esercizi"
+      },
+      "workouts": {
+        "value": "140",
+        "label": "Allenamenti guidati"
+      },
+      "platforms": {
+        "value": "iOS",
+        "label": "Su entrambi gli store al lancio"
+      },
+      "freeTier": {
+        "value": "Gratis",
+        "label": "Nessuna carta per iniziare"
+      },
+      "s1": "Esercizi",
+      "s2": "Allenamenti",
+      "s3": "Livelli delle sfide a premi",
+      "s3Mobile": "Livelli sfide",
+      "s4": "Piano gratuito",
+      "label": "Libo in numeri"
+    },
+    "offer": {
+      "benefit1": "12 mesi di Premium",
+      "benefit2": "Tra i primi a entrare al lancio",
+      "benefit3": "Tutti i livelli delle sfide a premi sbloccati",
+      "benefit4": "1 salva sfida per sfida, +1 che puoi guadagnare",
+      "benefit5": "Interamente rimborsabile fino al lancio",
+      "titleLine1": "Un'offerta.",
+      "titleLine2": "Un prezzo.",
+      "badge": "Solo pre-lancio",
+      "per": "primo anno",
+      "note": "Il tuo anno inizia al lancio, non il giorno in cui paghi.",
+      "unavailable": "Il pagamento membro fondatore apre a breve. Ricontrolla tra un attimo.",
+      "fine": "Il pagamento si apre solo da questa scheda, con il prezzo sempre mostrato prima. Vuoi solo le novità sul lancio? La lista d'attesa si trova nella ",
+      "tick1": "Tutto quello che c'è in Free, più la libreria completa",
+      "tick2": "Accesso a tutti i livelli di sfida, in ordine di arrivo",
+      "tick3": "1 salva sfida per sfida, +1 che puoi guadagnare",
+      "tick4": "Badge membro fondatore · tra i primi a entrare al lancio",
+      "tick5": "L'anno inizia il giorno del lancio · interamente rimborsabile fino al lancio",
+      "eyebrow": "Prevendita · termina al lancio",
+      "h2a": "Blocca l'anno",
+      "h2b": "prima del lancio.",
+      "badgeMobile": "Pre-lancio",
+      "title": "Membro fondatore",
+      "fineLink": "homepage",
+      "eyebrowClosed": "Abbonamento",
+      "h2aClosed": "Tutto il club,",
+      "h2bClosed": "un solo abbonamento.",
+      "fineClosed": "Premium si acquista nell'app. Questa scheda mostra il prezzo, non un pagamento."
+    },
+    "faq": {
+      "q1": "Cos'è Libo?",
+      "a1": "Un training club: 820+ esercizi, 140 allenamenti, piani generati, una serie che non torna mai a zero e sfide a premi di 30 giorni che pagano soldi veri per la costanza.",
+      "q2": "Quanto costa l'abbonamento?",
+      "a2": "C'è un piano gratuito, senza carta. Premium costa €89.99 all'anno (circa €7.50/mese) o €17.99 mese per mese.",
+      "q3": "Cos'è un membro fondatore?",
+      "a3": "L'offerta pre-lancio: 12 mesi di Premium con il 50% di sconto, tra i primi a entrare il giorno del lancio, tutti i livelli di sfida sbloccati e interamente rimborsabile fino al lancio.",
+      "q4": "Libo è già uscita?",
+      "a4": "Sì. Libo è sull'App Store per iPhone e su Google Play per Android, con download gratuito.",
+      "q5": "Come funzionano le sfide a premi?",
+      "a5": "30 giorni di ripetizioni quotidiane, filmate e verificate nell'app, pagate in denaro vero quando finisci: €5, €15 o €50 in base al livello. Nessuna estrazione, nessuna fortuna.",
+      "titleLine1": "Prima di",
+      "titleLine2": "entrare.",
+      "title": "Domande?"
+    },
+    "seo": {
+      "title": "Diventa membro fondatore | Libo Training Club",
+      "description": "Entra in Libo come membro fondatore a €39.50: 50% di sconto sul primo anno, interamente rimborsabile fino al lancio. Il tuo anno inizia il giorno in cui l'app va online.",
+      "titleClosed": "Abbonamento | Libo Training Club",
+      "descriptionClosed": "Premium sblocca la libreria completa, le sfide a premi da €15 e €50 e punti 2×. C'è anche un piano gratuito, senza carta."
+    },
+    "contextBar": "Offerta fondatori · -50% sul primo anno · fino al 13 ottobre",
+    "contextBarShort": "-50% sul primo anno · fino al 13 ott",
+    "hero": {
+      "eyebrow": "Il Training Club",
+      "titleLine1": "Entra",
+      "titleLine2": "nel club.",
+      "body": "L'allenamento del giorno già pronto, una serie che non torna mai a zero e sfide a premi con soldi veri in palio.",
+      "footnote": "-50% sul primo anno · interamente rimborsabile fino al lancio",
+      "photoAlt": "Un membro Libo durante una sessione",
+      "photoCaption": "Dentro il club",
+      "h1a": "Entra",
+      "h1b": "nel club.",
+      "caption": "Dentro il club",
+      "footnoteClosed": "Un anno intero di Premium · già nell'app",
+      "videoPlayLabel": "Riproduci: diventa membro fondatore, 2 minuti e 44 secondi",
+      "videoCaption": "Dentro il club (2:44)",
+      "rulesLink": "Leggi i termini completi",
+      "videoSchemaDescription": "Noah, il fondatore di Libo, spiega cos'è l'offerta membro fondatore, cosa sblocca Premium e perché esiste solo prima del lancio."
+    },
+    "pocket": {
+      "titleLine1": "Tutto il tuo club",
+      "titleLine2": "in tasca.",
+      "body": "Piani, sessioni guidate, serie, sfide a premi e premi. Un'app, su iOS, dal giorno del lancio.",
+      "photoAlt": "Riepilogo di una sessione Libo completata, pronto da condividere",
+      "h2a": "Tutto il tuo club,",
+      "h2b": "in tasca.",
+      "lede": "Tutto in un'unica app: la tua sessione, la tua serie, le tue sfide, i tuoi progressi. A un tocco, ogni giorno.",
+      "alt": "Schermata home di Libo con il piano attivo e l'allenamento di oggi",
+      "pill1": "Allenamento di oggi",
+      "pill2": "Serie e salva serie",
+      "pill3": "Monitoraggio progressi"
+    },
+    "close": {
+      "titleLine1": "Inizia oggi.",
+      "titleLine2": "Non un giorno.",
+      "body": "-50% sul primo anno, rimborsabile fino al lancio. L'unica cosa che perdi aspettando è lo sconto.",
+      "waitlistLink": "Non sei pronto? Entra nella lista d'attesa gratuita →",
+      "h2a": "Inizia oggi.",
+      "h2b": "Non un giorno.",
+      "fine": "-50% sul primo anno · l'anno inizia il giorno del lancio · interamente rimborsabile fino al lancio",
+      "fineMobile": "-50% sul primo anno · l'anno inizia il giorno del lancio · rimborsabile fino al lancio",
+      "fineClosed": "Piano gratuito, senza carta. Disdici Premium quando vuoi.",
+      "fineMobileClosed": "Piano gratuito, senza carta. Disdici Premium quando vuoi."
+    },
+    "cta": {
+      "sticky": "Diventa membro fondatore →",
+      "primary": "Diventa membro fondatore: {{price}} →",
+      "unpriced": "Diventa membro fondatore →"
+    },
+    "proof": {
+      "m1Name": "Thao",
+      "m1Meta": "@redtao_ · yoga + corpo libero",
+      "m2Name": "Somin",
+      "m2Meta": "@somin · ha guadagnato €15, ha tenuto la serie",
+      "m3Name": "Guilherme",
+      "m3Meta": "@guilherme · 30 min + manubri",
+      "m4Name": "Tony",
+      "m4Meta": "@tony · 47 anni, piani di mobilità",
+      "label": "Membri veri della beta"
+    },
+    "holds": {
+      "c1Title": "Zero decisioni",
+      "c1Body": "Apri l'app. La sessione di oggi è già scelta in base a obiettivo, tempo e attrezzi. Mai più stress da pianificazione.",
+      "c2Title": "I progressi si accumulano",
+      "c2Body": "La serie non torna mai a zero. Un giorno saltato toglie un giorno, e i salva serie coprono gli imprevisti della vita.",
+      "c3Title": "Soldi veri, regole vere",
+      "c3Body": "Le sfide a premi pagano soldi veri per 30 giorni verificati. Nessuna estrazione, nessuna fortuna. Completa il lavoro, vieni pagato.",
+      "h2a": "Perché il club",
+      "h2b": "funziona."
+    },
+    "stores": {
+      "ios": "Su App Store",
+      "android": "Su Google Play"
+    },
+    "capture": {
+      "confirm": "Sei in lista ✓",
+      "aria": "Indirizzo email",
+      "placeholder": "La tua email",
+      "btn": "Entra in lista d'attesa"
+    }
+  },
+  "membershipV2": {
+    "plans": {
+      "free": {
+        "name": "Free",
+        "price": "€0",
+        "per": "per sempre",
+        "blurb": "Tutto ciò che ti serve per iniziare ad allenarti oggi. Nessuna carta, nessun conto alla rovescia di prova.",
+        "perk1": "L'intera libreria di 820+ esercizi",
+        "perk2": "80 dei 140 allenamenti guidati",
+        "perk3": "Generatore di piani: tieni un piano, fino a 4 settimane",
+        "perk4": "Tutto ciò che registri, più 7 giorni di andamento",
+        "perk5": "La sfida a premi da €5, con partecipazione gratuita",
+        "cta": "Inizia gratis",
+        "perk6": "{{count}} partecipazione a ogni giveaway, +{{loyalty}} per ogni mese in cui ti alleni"
+      },
+      "founding": {
+        "name": "Membro fondatore",
+        "badge": "Prevendita · -50%",
+        "price": "€39.50",
+        "per": "12 mesi · prezzo fondatori fino al 13 ottobre",
+        "strike": "€89.99",
+        "strikeNote": "rimborsabile fino al lancio",
+        "blurb": "Blocca un anno intero di Premium prima del lancio. Il tuo anno inizia il giorno del lancio, non oggi.",
+        "perk1": "Tutto di Premium, con il 50% di sconto",
+        "perk2": "L'anno inizia il giorno del lancio",
+        "perk3": "Interamente rimborsabile fino al lancio",
+        "perk4": "Badge membro fondatore",
+        "perk5": "Tra i primi a entrare al lancio",
+        "cta": "Diventa membro fondatore →"
+      },
+      "premium": {
+        "name": "Premium",
+        "price": "€89.99",
+        "per": "/anno · €7.50/mese",
+        "monthly": "oppure €17.99/mese mese per mese, disdici quando vuoi",
+        "blurb": "La stessa app, senza limiti. Più profondità, non più accesso.",
+        "perk1": "Tutti i 140 allenamenti guidati",
+        "perk2": "Tieni tutti i piani che vuoi, di qualsiasi durata",
+        "perk3": "Andamento a 30 e 90 giorni, più la mappa muscolare",
+        "perk4": "Le sfide a premi da €15 e €50",
+        "perk5": "1 salva sfida per sfida, +1 che puoi guadagnare, e punti 2×",
+        "cta": "Scarica Libo sull'App Store →",
+        "perk6": "{{count}} partecipazioni a ogni giveaway, +{{loyalty}} per ogni mese in cui ti alleni"
+      }
+    },
+    "guarantee": {
+      "g1": {
+        "title": "Nessuna carta per iniziare",
+        "body": "Il piano gratuito è davvero gratuito, non una prova."
+      },
+      "g2": {
+        "title": "Passa a Premium quando vuoi",
+        "body": "Nessun conto alla rovescia che ti mette fretta. Allenati gratis quanto vuoi."
+      },
+      "g3": {
+        "title": "Prevendita rimborsabile",
+        "body": "Il membro fondatore è interamente rimborsabile fino al giorno del lancio."
+      }
+    },
+    "faq": {
+      "free": {
+        "q": "Libo è gratis?",
+        "a": "Sì. Ogni membro riceve una volta 14 giorni di Premium, senza carta, a partire dalle tue prime 5 ripetizioni. Dopo, il piano Free resta gratuito: 1 allenamento a settimana, Libo Points a ogni allenamento, la sfida a premi da €5 e gift card o carte cash da €5. Il piano Free non include partecipazioni ai giveaway nell'app, ma chiunque ne abbia i requisiti può partecipare gratis per posta (vedi il regolamento del giveaway)."
+      },
+      "challenges": {
+        "q": "Come funzionano le sfide a premi?",
+        "a": "Scegli una sfida e raggiungi il suo obiettivo giornaliero di ripetizioni per 30 giorni. Filmi ogni sessione nell'app, così la corsa viene verificata. Impossibile falsificarla. I tuoi 30 giorni iniziano nel momento in cui entri, e se finisci vieni pagato in denaro vero. Premium a pagamento sblocca la sfida da €15 (50 ripetizioni al giorno) e quella da €50 (100 ripetizioni al giorno); i posti sono limitati e vale l'ordine di arrivo."
+      },
+      "monthlyPrice": {
+        "q": "Cosa significa €7.50/mese?",
+        "a": "Premium costa €17.99 al mese, oppure €89.99 all'anno, che corrisponde a €7.50 al mese. La fatturazione è mensile o annuale, e ti abboni e disdici su App Store o Google Play."
+      },
+      "subhead": "Le stesse risposte della home. Un'unica fonte."
+    },
+    "seo": {
+      "title": "Abbonamento | Libo Training Club",
+      "description": "Premium costa €17.99 al mese o €89.99 all'anno (circa €7.50 al mese). I tuoi primi 14 giorni includono ogni funzione Premium, senza carta. Dopo, Free mantiene 1 allenamento a settimana."
+    },
+    "billing": {
+      "label": "Periodo di fatturazione",
+      "monthly": "Mensile",
+      "yearly": "Annuale",
+      "perMonth": "/mese",
+      "perYear": "/anno · {{pm}}/mese",
+      "noteMonthly": "Mese per mese. Disdici quando vuoi.",
+      "noteYearly": "Risparmi il {{pct}}% rispetto al mensile."
+    },
+    "hero": {
+      "eyebrow": "Abbonamento",
+      "h1Pre": "Allenati e ",
+      "h1Accent": "guadagna",
+      "h1Post": ". Al tuo livello.",
+      "sub": "I tuoi primi 14 giorni includono ogni funzione Premium, senza carta. Poi resta su Premium mensile o annuale. Ti abboni e disdici su App Store o Google Play."
+    },
+    "choose": {
+      "h2": "Scegli il tuo abbonamento",
+      "save": "Risparmi il {{pct}}%",
+      "perMonth": "/mese",
+      "perYear": "/anno",
+      "yearlyNote": "{{pm}}/mese, fatturato annualmente",
+      "monthlyNote": "Fatturato mensilmente. Disdici quando vuoi.",
+      "freePer": "piano gratuito",
+      "freeNote": "Nessuna carta necessaria.",
+      "mostPopular": "Il più scelto",
+      "seeAll": "Vedi tutto ciò che è incluso",
+      "buyNote": "Ti abboni nell'app, tramite App Store o Google Play.",
+      "cashNote": "Le sfide a premi pagano solo se completi le ripetizioni giornaliere per tutti i 30 giorni, filmate nell'app.",
+      "rulesLink": "Regolamento sfide a premi",
+      "comingSoon": "Prossimamente",
+      "saveUpTo": "Risparmi fino al {{pct}}%"
+    },
+    "tiers": {
+      "free": {
+        "name": "Free",
+        "tagline": "Inizia ad allenarti oggi. Nessuna carta, nessun conto alla rovescia di prova.",
+        "cta": "Inizia gratis nell'app",
+        "h1": "820+ esercizi e 80 dei 140 allenamenti guidati",
+        "h2": "Coach AI: 1 messaggio al giorno",
+        "h3": "€5 in denaro per 30 ripetizioni al giorno, 30 giorni di fila",
+        "h4": "Punti a ogni allenamento",
+        "h5": "{{count}} partecipazione al giveaway per turno, +{{loyalty}} ogni mese in cui ti alleni",
+        "i1": "L'intera libreria di 820+ esercizi",
+        "i2": "80 dei 140 allenamenti guidati",
+        "i3": "Generatore di piani: tieni un piano, fino a 4 settimane",
+        "i4": "Tutto ciò che registri, più 7 giorni di andamento",
+        "i5": "Coach AI: 1 messaggio di testo al giorno",
+        "i6": "La sfida a premi da €5: 30 ripetizioni al giorno per 30 giorni, con partecipazione gratuita",
+        "i7": "Punti a ogni allenamento, per gift card da €5 e €10",
+        "i8": "{{count}} partecipazione al giveaway per turno, +{{loyalty}} per ogni mese in cui ti alleni"
+      },
+      "training": {
+        "name": "Training",
+        "tagline": "L'app di allenamento completa, senza i premi extra.",
+        "cta": "Attiva Training nell'app",
+        "h1": "Tutti i 140 allenamenti guidati, piani illimitati",
+        "h2": "Andamento a 30 e 90 giorni, più la mappa muscolare",
+        "h3": "Coach AI: 1 messaggio al giorno",
+        "h4": "Punti, giveaway e sfide a premi come nel piano Free",
+        "i1": "Tutto di Free",
+        "i2": "Tutti i 140 allenamenti guidati",
+        "i3": "Tieni tutti i piani che vuoi, di qualsiasi durata",
+        "i4": "Andamento a 30 e 90 giorni, più la mappa muscolare",
+        "i5": "Coach AI: 1 messaggio di testo al giorno, come nel piano Free",
+        "i6": "Punti, partecipazioni ai giveaway e sfide a premi restano al livello Free"
+      },
+      "premium": {
+        "name": "Premium",
+        "tagline": "L'app completa, senza limiti.",
+        "cta": "Attiva Premium nell'app",
+        "h1": "Tutti i 140 allenamenti guidati, piani illimitati",
+        "h2": "Coach AI: 10 messaggi al giorno + messaggi vocali",
+        "h3": "Sfide a premi da €15 e €50: 50 o 100 ripetizioni al giorno, 30 giorni",
+        "h4": "Punti 2× ed eventi della community",
+        "h5": "{{count}} partecipazioni al giveaway per turno, +{{loyalty}} ogni mese in cui ti alleni",
+        "i1": "Tutto di Free",
+        "i2": "Tutti i 140 allenamenti guidati",
+        "i3": "Tieni tutti i piani che vuoi, di qualsiasi durata",
+        "i4": "Andamento a 30 e 90 giorni, più la mappa muscolare",
+        "i5": "Coach AI: 10 messaggi al giorno, più messaggi vocali",
+        "i6": "Le sfide a premi da €15 e €50: 50 o 100 ripetizioni al giorno per 30 giorni",
+        "i7": "1 salva sfida per sfida, +1 che puoi guadagnare",
+        "i8": "Punti 2× a ogni allenamento, più la gift card da €20",
+        "i9": "Eventi della community",
+        "i10": "{{count}} partecipazioni al giveaway per turno, +{{loyalty}} per ogni mese in cui ti alleni",
+        "h6": "Premi fisici di qualsiasi valore",
+        "i11": "Premi fisici di qualsiasi valore",
+        "i12": "Accesso anticipato alle nuove funzioni"
+      },
+      "elite": {
+        "name": "Elite",
+        "tagline": "Più coaching, sfide solo Elite ed eventi VIP.",
+        "cta": "Attiva Elite nell'app",
+        "h0": "Tutto di Premium",
+        "h1": "Coach AI: 10 messaggi al giorno + messaggi vocali",
+        "h2": "Sfida a premi da €50 (100 ripetizioni al giorno) + sfide dei creator solo Elite",
+        "h3": "Eventi VIP e accesso anticipato alle nuove funzioni",
+        "h4": "Punti 3× a ogni allenamento",
+        "h5": "{{count}} partecipazioni al giveaway per turno, +{{loyalty}} ogni mese in cui ti alleni",
+        "i1": "Tutto di Premium",
+        "i2": "Coach AI: 10 messaggi al giorno, più messaggi vocali",
+        "i3": "Sfide solo Elite: la sfida a premi da €50 (100 ripetizioni al giorno per 30 giorni) e le sfide dei creator",
+        "i4": "Eventi VIP",
+        "i5": "Accesso anticipato alle nuove funzioni",
+        "i6": "Punti 3× a ogni allenamento",
+        "i7": "{{count}} partecipazioni al giveaway per turno, +{{loyalty}} per ogni mese in cui ti alleni",
+        "h6": "Premi fisici di qualsiasi valore",
+        "i8": "Premi fisici di qualsiasi valore"
+      }
+    },
+    "inclusions": {
+      "eyebrow": "Tutto ciò che è incluso",
+      "h2": "Tutto in {{tier}}",
+      "label": "Piano"
+    },
+    "loyalty": {
+      "eyebrow": "Fedeltà",
+      "h2": "Più ti alleni, più partecipazioni.",
+      "sub": "Le partecipazioni ai giveaway sono un bonus in più rispetto al tuo abbonamento. Ogni mese di fila in cui ti alleni, ricevi di nuovo le partecipazioni del tuo piano.",
+      "month": "Mese {{n}}",
+      "unit": "partecipazioni per turno",
+      "aria": "Partecipazioni al giveaway per turno con {{tier}}, per mese",
+      "foot": "Un mese conta quando completi almeno un allenamento di {{min}}+ minuti. Conta fino a {{max}} mesi; un mese di pausa fa ripartire il conteggio. Ogni partecipazione ha la stessa probabilità."
+    },
+    "more": {
+      "h2": "Più di un abbonamento",
+      "t1": "Disdici quando vuoi",
+      "b1": "Gestisci o disdici nelle impostazioni di App Store o Google Play. Niente email, niente telefonate.",
+      "t2": "Un vero coach in tasca",
+      "b2": "Chiedi al coach AI del tuo allenamento, della tua tecnica o del tuo piano. Testo in ogni piano, messaggi vocali con Premium.",
+      "t3": "Premi che puoi spendere",
+      "b3": "Ogni allenamento ti fa guadagnare punti. Spendili in gift card nel negozio premi, e in premi fisici con Premium.",
+      "t4": "Sfide ed eventi solo per membri",
+      "b4": "Eventi della community con Premium."
+    },
+    "final": {
+      "h2": "Inizia oggi.",
+      "sub": "Scarica Libo e fai le tue prime 5 ripetizioni. I tuoi 14 giorni partono da lì, senza carta."
+    },
+    "ladder": {
+      "starter": {
+        "name": "{{days}} giorni gratis",
+        "tagline": "Ogni funzione Premium per i tuoi primi {{days}} giorni.",
+        "per": "per {{days}} giorni",
+        "note": "Nessuna carta necessaria. Inizia con le tue prime 5 ripetizioni nell'app.",
+        "fine": "Le sfide a premi da €15 e €50 richiedono Premium a pagamento.",
+        "cta": "Scarica l'app"
+      },
+      "monthly": {
+        "name": "Premium mensile",
+        "tagline": "Mese per mese. Disdici quando vuoi."
+      },
+      "yearly": {
+        "name": "Premium annuale",
+        "tagline": "Un anno intero di Premium, spendendo meno."
+      },
+      "bestValue": "Più conveniente",
+      "perksH": "Ogni piano Premium include",
+      "perks": {
+        "p1": "Coach AI: 10 messaggi al giorno, più messaggi vocali",
+        "p2": "Punti 2× a ogni allenamento",
+        "p3": "Le sfide a premi da €15 e €50: 50 o 100 ripetizioni al giorno per 30 giorni",
+        "p4": "{{count}} partecipazioni a ogni giveaway, +{{loyalty}} per ogni mese in cui ti alleni",
+        "p5": "Premi fisici di qualsiasi valore, fino al nostro premio più grande",
+        "p6": "Tutti i 140 allenamenti guidati, allenamenti e piani illimitati",
+        "p7": "1 salva sfida per sfida, +1 che puoi guadagnare",
+        "p8": "Accesso anticipato alle nuove funzioni"
+      },
+      "afterFree": "Dopo {{days}} giorni senza Premium: {{n}} allenamento a settimana, gratis."
+    }
+  },
+  "founderV2": {
+    "pillars": {
+      "03": {
+        "body": "La forza di volontà svanisce, gli standard restano. Libo trasforma l'allenamento in un impegno con una posta in gioco vera: una serie che non torna mai a zero e sfide a premi in cui arrivare in fondo vale soldi veri.",
+        "title": "Gli standard battono la motivazione"
+      },
+      "04": {
+        "body": "Nessun coach o influencer che vende corsi. I membri hanno tutto con l'abbonamento. Il prodotto sono le persone che si presentano, giorno dopo giorno. L'app tiene solo il punteggio e paga le ricevute."
+      },
+      "01": {
+        "body": "Il DNA di Libo è competizione e crescita personale: diventare la versione migliore di te stesso, nell'allenamento e ovunque. È la costanza a portarti lì, e regge quando c'è qualcosa di vero in gioco. Libo mette quella posta in gioco nell'allenamento di tutti i giorni."
+      },
+      "02": {
+        "title": "Fatto per arrivare in fondo",
+        "body": "Fuori dal campo, Noah ha costruito due aziende di successo: il marchio di moda Mieuxnoir e l'azienda di produzione moda Manufactnow. Ogni progetto chiedeva la stessa cosa dello sport: presentarsi ogni giorno, mantenere lo standard, finire ciò che aveva iniziato. È questo che Libo premia: una costanza che si moltiplica."
+      }
+    },
+    "seo": {
+      "title": "Chi è Libo | Libo World · Training Club"
+    },
+    "vision": {
+      "desc": "La visione di Noah è un club: un ecosistema in cui presentarsi ogni giorno si moltiplica, con allenamento, sfide, community e premi che si alimentano a vicenda. Preferiamo lanciare ciò che viene dopo piuttosto che annunciarlo.",
+      "cardPre": "L'app è il primo capitolo. Ciò che viene dopo resta dentro il club: ",
+      "cardAccent": "quello che non cambia mai è che presentarsi conta."
+    },
+    "joinCta": {
+      "body": "Le sfide a premi aprono il giorno del lancio. I tuoi 30 giorni iniziano nel momento in cui entri. I membri fondatori sono i primi a entrare.",
+      "ctaPrimary": "Diventa membro fondatore →",
+      "ctaSecondary": "Vedi l'abbonamento"
+    }
+  },
+  "pressKit": {
+    "facts": {
+      "whatLabel": "Cosa",
+      "whatValue": "Training club che paga in denaro",
+      "platformLabel": "Piattaforma",
+      "platformValue": "iOS e Android",
+      "stageLabel": "Fase",
+      "stageValue": "Disponibile su App Store e Google Play",
+      "pricingLabel": "Prezzi",
+      "pricingValue": "Piano gratuito + €89.99/anno",
+      "exercisesLabel": "Esercizi",
+      "exercisesValue": "820+",
+      "workoutsLabel": "Allenamenti",
+      "workoutsValue": "140",
+      "payoutLabel": "Premi delle sfide",
+      "payoutValue": "€5-€50 / ciclo",
+      "cohortLabel": "Gruppi delle sfide",
+      "cohortValue": "Posti limitati / 30 giorni"
+    },
+    "shots": {
+      "streak": "Serie iniziata",
+      "goal": "Obiettivi di serie",
+      "calendar": "Calendario della serie",
+      "rewards": "Sfide a premi",
+      "summary": "Riepilogo allenamento",
+      "share": "Condividi nella storia",
+      "h2": "Immagini del prodotto.",
+      "note": "Catture reali dall'app · PNG · niente mock-up",
+      "home": "Home · allenamento di oggi",
+      "run": "Giorno 2 della sfida"
+    },
+    "seo": {
+      "title": "Stampa | Libo"
+    },
+    "hero": {
+      "badge": "Press kit",
+      "h1Line1": "Tutto ciò",
+      "h1Line2": "che ti serve",
+      "h1Line3": "per parlare di Libo.",
+      "subPre": "Loghi, screenshot, biografia del fondatore e i dati, pronti all'uso. Per interviste, accesso beta o altro: "
+    },
+    "boilerplate": {
+      "title": "Chi è Libo",
+      "titleTag": "· boilerplate"
+    },
+    "founder": {
+      "title": "Noah F.",
+      "titleTag": "· fondatore",
+      "imgAlt": "Noah F., fondatore di Libo",
+      "bio": "Noah viene dallo sport agonistico tedesco: anni di calcio in Regionalliga, con convocazioni per il DFB Stützpunkt e la Westfalenauswahl con il Bonner SC. È anche il designer del marchio di moda Mieuxnoir e il fondatore di Manufactnow, un'azienda di produzione e consulenza moda. La sua scommessa con Libo: una posta in gioco vera batte la motivazione, quindi il club mette soldi veri sulla costanza dei membri.",
+      "link": "La storia completa del fondatore →"
+    }
+  },
+  "affiliate": {
+    "ctaBtn": "Candidati al programma →",
+    "trustCommission": "Commissione a vita",
+    "trustFollowers": "Follower minimi",
+    "trustCookie": "Durata cookie",
+    "seoTitle": "Programma creator: guadagna il 25% per sempre | Libo",
+    "seoDescription": "Porta il tuo pubblico su Libo e guadagna una commissione del 25% su ogni pagamento dell'abbonamento, finché restano membri.",
+    "contextBar": "Commissione a vita del 25% su ogni pagamento, non solo sul primo",
+    "contextBarShort": "25% a vita su ogni pagamento",
+    "headlineLine1": "Il tuo pubblico si allena.",
+    "headlineLine2": "Tu guadagni il 25% per sempre.",
+    "subhead": "Porta il tuo pubblico sull'app di allenamento che usi davvero. Commissione del 25% su ogni pagamento dell'abbonamento, finché restano membri e finché lo resti anche tu.",
+    "calcHeading": "Quanto vale?",
+    "calcSub": "Trasforma la tua dedizione in una fonte di reddito che premia sia il tuo impegno sia la tua influenza.",
+    "calcUsersLabel": "Membri paganti che porti",
+    "calcEarningsLabel": "Guadagno annuale stimato",
+    "calcTooltip": "Stima basata su una commissione del 25% sull'abbonamento annuale da €89.99. I guadagni reali dipendono dal piano e da quanto restano i membri.",
+    "howHeading": "Link → membri → pagamento.",
+    "step1Title": "Iscriviti",
+    "step1Body": "Ti alleni, fai il coach, gestisci una palestra o parli di fitness? Candidati in meno di 2 minuti. Nessun minimo di follower.",
+    "step2Title": "Condividi il link",
+    "step2Body": "Il tuo link referral unico, ovunque: bio, didascalie, descrizioni, newsletter.",
+    "step3Title": "Guadagna ogni mese",
+    "step3Body": "25% su ogni nuovo abbonamento e ogni rinnovo. Pagato ogni mese.",
+    "faqHeading": "Domande?",
+    "ctaHeadline": "Pronto a guadagnare dal primo giorno?",
+    "ctaSub": "Candidati ora e il tuo link sarà attivo prima del lancio. Ogni membro fondatore che porti conta dal suo primo pagamento.",
+    "trustFollowersMobile": "Follower min.",
+    "trustPayoutValue": "Mensili",
+    "trustPayout": "Pagamenti",
+    "calcCaption": "25% di €89.99/anno per membro, ogni anno in cui rinnova."
+  },
+  "affiliateApply": {
+    "errFirstName": "Il nome è obbligatorio.",
+    "errLastName": "Il cognome è obbligatorio.",
+    "errEmail": "L'email è obbligatoria.",
+    "errEmailFormat": "Inserisci un'email valida.",
+    "errEmailMatch": "Gli indirizzi email non corrispondono.",
+    "errMainChannel": "Aggiungi un link al tuo canale principale.",
+    "errAudience": "Indicaci la dimensione del tuo pubblico.",
+    "errSubmit": "Non siamo riusciti a inviare la tua candidatura. Riprova, oppure scrivici direttamente a affiliates@liboworld.com.",
+    "seoTitle": "Candidati al programma creator di Libo",
+    "seoDescription": "Candidati al programma creator di Libo e guadagna una commissione del 25% su ogni pagamento dell'abbonamento del tuo pubblico.",
+    "contextBar": "Commissione a vita del 25% su ogni pagamento, non solo sul primo",
+    "contextBarShort": "Commissione a vita del 25%",
+    "back": "Torna al programma",
+    "headlineLine1": "Candidati al programma",
+    "headlineLine2": "creator di Libo.",
+    "sub": "Raccontaci del tuo pubblico. Se sei la persona giusta, ti contatteremo entro 5 giorni lavorativi.",
+    "sentTitle": "Candidatura ricevuta ✓",
+    "sentBody": "Leggiamo ogni candidatura. Se sei la persona giusta, ti contatteremo entro 5 giorni lavorativi all'indirizzo che ci hai dato.",
+    "hint": "I campi con l'asterisco (*) sono obbligatori.",
+    "generalTitle": "Dati generali",
+    "firstName": "Nome",
+    "lastName": "Cognome",
+    "email": "Email",
+    "emailConfirm": "Conferma email",
+    "companyTitle": "Azienda",
+    "companyName": "Nome azienda / persona / sito web",
+    "audienceTitle": "Pubblico",
+    "mainChannel": "Sito web / social principale su cui farai pubblicità (link)",
+    "audienceSize": "Dimensione del pubblico (facoltativo)",
+    "audienceSizePlaceholder": "Va bene qualsiasi numero. Lascia vuoto se preferisci",
+    "otherChannels": "Altri siti web / social (aggiungili tutti)",
+    "termsBoxAria": "Termini del programma creator",
+    "submitting": "Invio…",
+    "submit": "Candidati"
+  },
+  "consent": {
+    "aria": "Scelte sui cookie",
+    "title": "Sui cookie decidi tu",
+    "intro": "Niente che ti traccia viene attivato finché non lo dici tu. Scegli cosa ti va bene. Puoi cambiarlo quando vuoi.",
+    "necessaryLabel": "Necessari",
+    "necessaryAlways": "Sempre attivi",
+    "necessaryBody": "Fanno funzionare il sito e ricordano questa scelta. Nessun tracciamento, niente condiviso.",
+    "analyticsLabel": "Analisi",
+    "analyticsBody": "Google Analytics 4 (Google). Conta quali pagine vengono visitate, più o meno da dove e con che tipo di dispositivo, e per farlo imposta dei cookie.",
+    "marketingLabel": "Marketing",
+    "marketingBody": "Meta Pixel (Meta). Ci dice quali annunci portano davvero a delle iscrizioni, imposta dei cookie e condivide la tua visita con Meta.",
+    "reject": "Rifiuta tutti",
+    "accept": "Accetta tutti",
+    "manage": "Gestisci preferenze",
+    "save": "Salva le mie scelte",
+    "privacyLink": "Come trattiamo i tuoi dati",
+    "note": "Niente è selezionato per te. Cambia idea quando vuoi da “Impostazioni cookie” nel piè di pagina."
+  },
+  "earnPages": {
+    "common": {
+      "free": "Free",
+      "premium": "Premium",
+      "elite": "Elite",
+      "points": "punti",
+      "ctaTitle": "Allenati e guadagna.",
+      "ctaSub": "Gratis su iPhone e Android."
+    },
+    "nav": {
+      "earn": "Guadagna",
+      "howItWorks": "Come funziona",
+      "challenges": "Sfide a premi",
+      "giveaway": "Giveaway",
+      "rewards": "Premi",
+      "features": "Funzioni",
+      "exercises": "Esercizi",
+      "membership": "Abbonamento",
+      "faq": "FAQ",
+      "earnMenu": "Menu Guadagna",
+      "allFeatures": "Tutte le funzioni",
+      "blueprint": "Il piano di 12 mesi",
+      "creatorProgram": "Programma creator"
+    },
+    "premiumStrip": {
+      "title": "Con Premium guadagni punti 2×",
+      "text": "E durano 90 giorni invece di 30."
+    },
+    "next": {
+      "heading": "Altri modi per guadagnare",
+      "cta": "Scopri di più",
+      "earn": {
+        "title": "Libo Points",
+        "text": "Cosa ti fa guadagnare ogni allenamento."
+      },
+      "challenges": {
+        "title": "Sfide a premi",
+        "text": "30 giorni di ripetizioni quotidiane, denaro vero quando finisci."
+      },
+      "giveaway": {
+        "title": "Giveaway",
+        "text": "Un grande premio al mese. I membri Premium partecipano automaticamente."
+      },
+      "rewards": {
+        "title": "Negozio premi",
+        "text": "Scambia i punti con gift card o denaro."
+      }
+    },
+    "earn": {
+      "seo": {
+        "title": "Libo Points: allenati, guadagna, spendi | Libo",
+        "description": "Ogni allenamento ti fa guadagnare Libo Points. Spendili in gift card e denaro nel negozio premi. Con Premium guadagni 2×."
+      },
+      "eyebrow": "Libo Points",
+      "title1": "Allenati. Guadagna.",
+      "title2": "Spendi.",
+      "sub": "Ogni allenamento ti fa guadagnare punti. Spendili in gift card e denaro.",
+      "ctaRewards": "Vedi i premi",
+      "steps": {
+        "heading": "Come funziona",
+        "s1": {
+          "title": "Allenati",
+          "text": "Completa un allenamento nell'app."
+        },
+        "s2": {
+          "title": "Guadagna",
+          "text": "I punti arrivano subito nel tuo saldo."
+        },
+        "s3": {
+          "title": "Spendi",
+          "text": "Scambiali con gift card o denaro."
+        }
+      },
+      "table": {
+        "heading": "Cosa guadagni",
+        "toggleLabel": "Mostra i punti per",
+        "fine": "Valori base. Gli allenamenti molto brevi o molto facili fanno guadagnare meno.",
+        "screenAlt": "Storico dei Libo Points nell'app"
+      },
+      "actions": {
+        "workout": "Completa un allenamento",
+        "challengeDay": "Giorno di sfida a premi",
+        "achievement": "Sblocca un traguardo",
+        "friend": "Un amico che inviti si allena",
+        "streak": "Traguardi della serie"
+      },
+      "streakDays_one": "{{count}} giorno",
+      "streakDays_other": "{{count}} giorni",
+      "expiry": "I punti scadono solo dopo {{months}} mesi senza allenamenti",
+      "rules": "Regolamento premi"
+    },
+    "rewards": {
+      "seo": {
+        "title": "Negozio premi: gift card e denaro per i tuoi allenamenti | Libo",
+        "description": "Scambia i Libo Points con gift card o denaro da €5, €10 o €20. Nessuna estrazione, nessuna fortuna: un prezzo fisso in punti."
+      },
+      "eyebrow": "Negozio premi",
+      "title1": "I tuoi punti.",
+      "title2": "Premi veri.",
+      "sub": "Scambia i Libo Points con gift card o denaro. Un prezzo fisso, nessuna estrazione.",
+      "ctaEarn": "Come guadagnare punti",
+      "challengeLink": "Sei qui per la sfida a premi di 30 giorni?",
+      "gift": {
+        "heading": "Gift card",
+        "lead": "Scegli il marchio quando riscatti.",
+        "alt": "Gift card da €{{value}}"
+      },
+      "cash": {
+        "heading": "Denaro",
+        "lead": "Pagato su PayPal, Revolut, Wise o sul tuo conto in banca.",
+        "alt": "€{{value}} in denaro"
+      },
+      "items": {
+        "heading": "Grandi premi",
+        "cash": "Oppure €{{cash}} in denaro",
+        "trademark": "iPhone è un marchio di Apple Inc. Libo non è affiliata ad Apple."
+      },
+      "steps": {
+        "heading": "Come riscattare",
+        "s1": {
+          "title": "Guadagna",
+          "text": "Allenati e accumula Libo Points."
+        },
+        "s2": {
+          "title": "Scegli",
+          "text": "Scegli una carta nella scheda Premi dell'app."
+        },
+        "s3": {
+          "title": "Ricevi",
+          "text": "Il tuo codice o il denaro arrivano entro {{days}} giorni."
+        }
+      },
+      "premiumText": "Con Premium guadagni punti 2× e sblocchi la carta da €20.",
+      "rules": "Regolamento premi"
+    },
+    "giveaway": {
+      "seo": {
+        "title": "Vinci {{prize}}: il giveaway di Libo | Libo",
+        "description": "I membri Premium partecipano automaticamente. Allenati una volta durante il turno per attivare le tue partecipazioni. Vinci {{prize}}."
+      },
+      "eyebrow": "Giveaway · Turno {{n}}",
+      "eyebrowNone": "Giveaway",
+      "title1": "Vinci",
+      "titleNone": "Prossimo giveaway in arrivo.",
+      "sub": "I membri Premium partecipano automaticamente. Allenati una volta durante il turno per attivare le tue partecipazioni.",
+      "status": {
+        "open": "Aperto ora · chiude il {{closes}}, 23:59 ora di Berlino",
+        "upcoming": "Apre il {{opens}} · chiude il {{closes}}",
+        "closed": "Chiuso il {{closes}}"
+      },
+      "cash": "Preferisci il denaro? Prendi €{{cash}} invece di {{prize}}.",
+      "steps": {
+        "heading": "Come partecipare",
+        "s1": {
+          "title": "Allenati una volta",
+          "text": "Un allenamento durante il turno attiva le tue partecipazioni."
+        },
+        "s2": {
+          "title": "Sei dentro",
+          "text": "Nessun modulo. Con Premium, le partecipazioni vengono aggiunte per te."
+        },
+        "s3": {
+          "title": "Estrazione",
+          "text": "Il vincitore viene estratto alla chiusura del turno."
+        }
+      },
+      "entries": {
+        "heading": "Le tue partecipazioni",
+        "lead": "Ogni mese di fila in cui ti alleni ne aggiunge altrettante.",
+        "caption": "Partecipazioni per turno in base al piano e ai mesi di allenamento di fila",
+        "months": "Mesi di fila",
+        "firstRound": "Primo turno",
+        "monthsInRow_one": "{{count}} mese",
+        "monthsInRow_other": "{{count}} mesi"
+      },
+      "screenAlt": "Il giveaway nell'app",
+      "premiumText": "Premium riceve 3 partecipazioni a ogni turno, più 3 per ogni mese di fila in cui ti alleni.",
+      "rules": "Regolamento ufficiale del giveaway",
+      "countdown": {
+        "opensIn": "Apre tra",
+        "closesIn": "Chiude tra"
+      },
+      "chip": {
+        "open": "Aperto ora",
+        "upcoming": "Apre il {{date}}",
+        "closed": "Chiuso"
+      },
+      "timeline": {
+        "draw": "Estratto alla chiusura",
+        "announced": "Vincitore annunciato il {{date}}"
+      },
+      "trust": {
+        "label": "Come funziona il giveaway",
+        "random": "Estratto a caso dal computer",
+        "promoter": "Organizzato da Noah Fofana, che opera come Libo World, Andernach",
+        "post": "Partecipazione gratuita per posta",
+        "noCancel": "Mai annullato per scarsa partecipazione",
+        "link": "Leggi il regolamento"
+      },
+      "prize": {
+        "eyebrow": "Il premio",
+        "cash": "Oppure €{{cash}} in denaro, se il vincitore preferisce.",
+        "rules": "Regolamento"
+      },
+      "next": {
+        "eyebrow": "Il prossimo",
+        "meta": "Apre il {{opens}}"
+      }
+    },
+    "features": {
+      "seo": {
+        "title": "Funzioni: allenamenti, piani, coach e 820+ esercizi | Libo",
+        "description": "L'allenamento di oggi scelto per te, 820+ esercizi, allenamenti in palestra e a casa, cardio, stretching e recupero, piani modificabili e un coach che conosce il tuo allenamento."
+      },
+      "eyebrow": "L'app",
+      "title1": "Tutto ciò che ti serve",
+      "title2": "per allenarti.",
+      "sub": "Allenamenti scelti per te, 820+ esercizi e un coach che conosce il tuo allenamento. Palestra, casa, cardio, stretching e recupero.",
+      "items": {
+        "today": {
+          "title": "L'allenamento di oggi, già scelto",
+          "text": "Apri l'app e la sessione di oggi è pronta.",
+          "alt": "Schermata home con l'allenamento di oggi"
+        },
+        "library": {
+          "title": "820+ esercizi",
+          "text": "Quasi ogni movimento in video, per muscolo, stile e luogo. Palestra, casa o all'aperto.",
+          "alt": "Schermata Esplora con i gruppi muscolari",
+          "link": "Sfoglia la libreria"
+        },
+        "player": {
+          "title": "Segui e registra ogni serie",
+          "text": "Video, serie, ripetizioni e peso in un unico posto, con l'ultimo e il migliore sempre a portata.",
+          "alt": "Player di allenamento che registra le serie"
+        },
+        "coach": {
+          "title": "Chiedi al tuo coach",
+          "text": "Domande sul tuo allenamento, con risposte basate sui tuoi dati. Scrivi o parla.",
+          "alt": "Chat del coach che risponde a una domanda"
+        },
+        "generator": {
+          "title": "Fatto per te",
+          "text": "Scegli obiettivo, tempo e attrezzi. Ottieni un allenamento o un piano completo in pochi secondi.",
+          "alt": "Generatore di allenamenti",
+          "link": "Vedi gli allenamenti"
+        },
+        "editor": {
+          "title": "Fallo tuo",
+          "text": "Riordina, sostituisci, aggiungi o togli. Cambia serie, ripetizioni e recupero. Riscaldamento e defaticamento inclusi.",
+          "alt": "Editor del piano"
+        },
+        "earn": {
+          "title": "Allenati e guadagna",
+          "text": "Gli allenamenti fanno guadagnare punti, i punti comprano premi e la sfida a premi paga.",
+          "alt": "Scheda Premi",
+          "link": "Come funzionano i punti"
+        },
+        "plan": {
+          "title": "Segui un piano",
+          "text": "Piani di più settimane per massa, perdita di grasso o mobilità. Ogni sessione pianificata, settimana per settimana.",
+          "alt": "Un piano attivo nell'app",
+          "link": "Trova il tuo piano"
+        },
+        "phases": {
+          "title": "Riscaldamento e defaticamento, decidi tu",
+          "text": "Ogni allenamento include riscaldamento e defaticamento. Tienili, disattiva uno dei due prima di iniziare o salta il riscaldamento di default.",
+          "alt": "Una sessione del piano con il riscaldamento attivo"
+        }
+      },
+      "extras": {
+        "heading": "Nell'app trovi anche",
+        "offline": {
+          "title": "Offline",
+          "text": "Salva un piano e allenati senza segnale."
+        },
+        "languages": {
+          "title": "15 lingue",
+          "text": "Indicazioni vocali in 15 lingue, dall'inglese e lo spagnolo al cinese e all'hindi."
+        },
+        "notes": {
+          "title": "Note di preparazione",
+          "text": "Come preparare ogni esercizio."
+        },
+        "equipment": {
+          "title": "Qualsiasi attrezzatura",
+          "text": "Corpo libero, manubri o una palestra completa."
+        },
+        "streak": {
+          "title": "Salva serie",
+          "text": "Un giorno saltato è coperto. La tua serie non torna mai a zero."
+        },
+        "settings": {
+          "title": "Impostazioni che restano",
+          "text": "Salta il riscaldamento di default, unità, indicazioni vocali e altro."
+        }
+      },
+      "premiumText": "Premium sblocca la libreria completa e ti fa guadagnare punti 2×.",
+      "ctaSub": "Download gratuito. Nessuna carta necessaria.",
+      "formats": {
+        "heading": "Allenati a modo tuo",
+        "sub": "Palestra o casa, duro o leggero. Scegli il formato, Libo fa il resto.",
+        "link": "Vedi gli allenamenti",
+        "app": "Nell'app",
+        "gym": {
+          "title": "Palestra",
+          "text": "Macchine, cavi e pesi liberi."
+        },
+        "home": {
+          "title": "Casa",
+          "text": "Corpo libero o un paio di manubri."
+        },
+        "cardio": {
+          "title": "Cardio e HIIT",
+          "text": "Bici, vogatore o nessun attrezzo."
+        },
+        "stretching": {
+          "title": "Stretching e recupero",
+          "text": "Mobilità, defaticamento e giorni leggeri."
+        },
+        "routines": {
+          "title": "Mattina e sera",
+          "text": "Routine brevi per svegliarti o rilassarti."
+        },
+        "programs": {
+          "title": "Programmi di 30 giorni",
+          "text": "Total body, core, la tua prima trazione. Giorno per giorno."
+        }
+      },
+      "moreHeading": "Altro da Libo"
+    },
+    "faq": {
+      "seo": {
+        "title": "FAQ: punti, sfide a premi, giveaway e abbonamento | Libo",
+        "description": "Risposte su Libo Points, sfide a premi, giveaway mensile, abbonamento e app."
+      },
+      "eyebrow": "FAQ",
+      "title": "Domande e risposte.",
+      "tabsLabel": "Argomenti delle domande",
+      "tabs": {
+        "points": "Punti",
+        "challenges": "Sfide",
+        "giveaway": "Giveaway",
+        "membership": "Abbonamento",
+        "app": "L'app"
+      },
+      "rulesLinks": {
+        "rewardsRules": "Regolamento premi",
+        "challengeRules": "Regolamento sfide a premi",
+        "giveawayRules": "Regolamento ufficiale del giveaway"
+      },
+      "contact": "Ancora dubbi? Scrivici a",
+      "qPointsWhat": "Cosa sono i Libo Points?",
+      "aPointsWhat": "Punti che guadagni allenandoti nell'app. Li spendi nel negozio premi in gift card o denaro.",
+      "qPointsEarn": "Come guadagno punti?",
+      "aPointsEarn": "Completa un allenamento, raggiungi un traguardo della serie, completa un giorno di sfida a premi, sblocca un traguardo o invita un amico che si allena. Con Premium guadagni 2×.",
+      "qPointsExpire": "I punti scadono?",
+      "aPointsExpire": "Solo se smetti di allenarti. I tuoi punti scadono solo dopo 6 mesi senza allenamenti, con ogni piano. Un allenamento fa ripartire i 6 mesi e tieni tutti i tuoi punti. Se ricevi le nostre email, ti avvisiamo 2 settimane prima, e l'app mostra la data nelle ultime 2 settimane.",
+      "qPointsSpend": "In cosa posso spenderli?",
+      "aPointsSpend": "Gift card e denaro da €5 (5.000 punti). La carta da €20 e i premi fisici sono per i membri Premium.",
+      "qPointsBuy": "Posso comprare punti?",
+      "aPointsBuy": "No. I punti si guadagnano solo allenandosi.",
+      "qChallengeMiss": "E se salto un giorno?",
+      "aChallengeMiss": "Un salva sfida copre un giorno saltato. Premium ne ha uno per sfida, e chi si è allenato 60 degli ultimi 90 giorni ne guadagna un altro. Salti un giorno senza salva sfida e la corsa finisce.",
+      "qChallengePaid": "Come vengo pagato?",
+      "aChallengePaid": "Quando finisci, richiedi il tuo denaro nell'app e scegli PayPal, Revolut, Wise o bonifico bancario.",
+      "qGiveawayEnter": "Come partecipo al giveaway?",
+      "aGiveawayEnter": "Con Premium non devi fare niente: partecipi automaticamente e un allenamento durante il turno attiva le tue partecipazioni. Chiunque ne abbia i requisiti può anche partecipare gratis per posta.",
+      "qGiveawayPay": "Devo pagare per partecipare?",
+      "aGiveawayPay": "Non serve alcun acquisto: chiunque ne abbia i requisiti può partecipare gratis per posta. Nell'app, i membri Premium ricevono 3 partecipazioni, più altrettante per ogni mese di fila in cui si sono allenati.",
+      "qGiveawayWho": "Chi può partecipare?",
+      "aGiveawayWho": "I membri dai 16 anni in su. I vincitori di 16 o 17 anni vengono pagati tramite un genitore o tutore. Alcuni paesi sono esclusi: vedi il regolamento.",
+      "qGiveawayCash": "Posso prendere denaro al posto del premio?",
+      "aGiveawayCash": "Sì. Ogni premio ha un'alternativa in denaro pari all'80% del suo prezzo.",
+      "qCancel": "Posso disdire Premium?",
+      "aCancel": "Sì, quando vuoi, nelle impostazioni degli abbonamenti di App Store o Google Play. Premium resta attivo fino alla fine del periodo che hai pagato.",
+      "qChallengeHow": "Come funzionano le sfide a premi?",
+      "aChallengeHow": "Partecipa a una sfida di 30 giorni, filma le tue ripetizioni ogni giorno così l'app può verificarle, e vieni pagato in denaro quando finisci. Alla sfida da €5 partecipi gratis; le sfide da €15 e €50 sono per i membri Premium."
+    },
+    "footer": {
+      "trainTitle": "Allenati"
+    },
+    "big": {
+      "earn": "punti per ogni allenamento",
+      "rewards": "punti = €{{value}} in gift card o denaro",
+      "giveaway": "partecipazioni a turno, Premium a 12 mesi",
+      "features": "esercizi nella libreria"
+    },
+    "navDesc": {
+      "features": "Tutto ciò che c'è nell'app, schermata per schermata.",
+      "blueprint": "Il piano gratuito di Noah: da 69 a 77 kg, nell'app.",
+      "creator": "Crea video su Libo, guadagna il 25% per sempre."
+    }
+  },
+  "homeEarn": {
+    "eyebrow": "Allenati e guadagna",
+    "h2a": "Il tuo allenamento",
+    "h2b": "ti ripaga.",
+    "sub": "Libo è più di un'app di allenamento. Ogni allenamento ti fa guadagnare punti per gift card e denaro, Premium ti fa entrare nel giveaway mensile e le sfide a premi pagano soldi veri.",
+    "points": {
+      "title": "Punti",
+      "text": "+{{n}} punti per ogni allenamento completato. Con Premium guadagni 2×.",
+      "link": "Come funzionano i punti"
+    },
+    "rewards": {
+      "title": "Negozio premi",
+      "text": "Scambia i punti con gift card e denaro, da {{pts}} punti.",
+      "link": "Vedi il negozio"
+    },
+    "giveaway": {
+      "title": "Giveaway",
+      "text": "Questo turno: {{prize}}. Con Premium, allenati una volta e sei dentro.",
+      "textNone": "Un grande giveaway ogni mese. Con Premium, allenati una volta e sei dentro.",
+      "link": "Vedi il giveaway"
+    },
+    "challenges": {
+      "title": "Sfide a premi",
+      "text": "Completa 30 giorni di fila e vieni pagato fino a €{{max}}.",
+      "link": "Scegli una sfida"
+    },
+    "stats": {
+      "exercises": "{{n}} esercizi",
+      "l1": "Esercizi nella libreria",
+      "l2": "Allenamenti guidati",
+      "l3": "Premio massimo, 30 giorni di fila",
+      "l4": "Punti per allenamento"
+    }
+  },
+  "findPlan": {
+    "seo": {
+      "title": "Trova il tuo piano | Libo",
+      "description": "Sei domande veloci. Scopri il piano di allenamento che l'app Libo crea per te, in palestra o a casa, e allenamenti gratuiti da iniziare oggi."
+    },
+    "intro": {
+      "eyebrow": "Trova il tuo piano",
+      "title1": "Trova un piano",
+      "title2": "fatto per te.",
+      "sub": "Sei domande veloci. Scopri il piano che l'app Libo crea per te, più allenamenti gratuiti adatti.",
+      "start": "Trova il tuo piano",
+      "note": "Circa un minuto. Non viene salvato niente."
+    },
+    "progress": "Domanda {{n}} di {{total}}",
+    "back": "Indietro",
+    "result": {
+      "eyebrow": "Il tuo piano",
+      "days": "{{count}} giorni a settimana",
+      "weeks": "{{count}} settimane",
+      "split": {
+        "full_body": "Total body",
+        "upper_lower": "Parte alta / parte bassa",
+        "push_pull_legs": "Spinta / tirata / gambe"
+      },
+      "level": {
+        "beginner": "Livello principiante",
+        "intermediate": "Livello intermedio",
+        "advanced": "Livello avanzato"
+      },
+      "ramped": "Inizia con {{count}} giorni a settimana, in base a come ti sei allenato di recente.",
+      "phases": "Riscaldamento e defaticamento in ogni sessione. Disattiva uno dei due quando vuoi.",
+      "appTitle": "Ottieni il piano completo nell'app",
+      "appText": "L'app Libo fa le stesse domande e pianifica ogni sessione del tuo piano, settimana per settimana. Download gratuito.",
+      "restart": "Ricomincia",
+      "qrCaption": "Scansiona con la fotocamera del telefono per scaricare l'app.",
+      "qrAlt": "Codice QR per scaricare l'app Libo"
+    },
+    "questions": {
+      "goal": {
+        "section": "Cosa conta di più",
+        "title": "Il tuo obiettivo principale",
+        "options": {
+          "lose_weight": {
+            "label": "Perdere peso",
+            "sub": "Brucia grasso e asciugati"
+          },
+          "build_muscle": {
+            "label": "Mettere massa",
+            "sub": "Diventa più forte e più grosso"
+          },
+          "improve_mobility": {
+            "label": "Più mobilità",
+            "sub": "Muoviti meglio, stai meglio"
+          },
+          "stay_active": {
+            "label": "Restare attivo",
+            "sub": "Mantieni uno stile di vita sano"
+          },
+          "reduce_stress": {
+            "label": "Meno stress",
+            "sub": "Equilibrio fisico e mentale"
+          }
+        }
+      },
+      "equipment": {
+        "section": "Perché ogni movimento sia adatto",
+        "title": "Con cosa ti alleni",
+        "subtitle": "Scegli il massimo che puoi usare. Decide quali esercizi entrano nel tuo piano.",
+        "options": {
+          "bodyweight": {
+            "label": "Solo corpo libero",
+            "sub": "Nessun attrezzo"
+          },
+          "resistance_bands": {
+            "label": "Elastici",
+            "sub": "Elastici a casa o in viaggio"
+          },
+          "dumbbells": {
+            "label": "Manubri",
+            "sub": "Manubri, un bilanciere o una sbarra"
+          },
+          "full_gym": {
+            "label": "Palestra completa",
+            "sub": "Macchine, cavi e pesi liberi"
+          }
+        }
+      },
+      "experience": {
+        "section": "Per impostare il livello",
+        "title": "La tua esperienza",
+        "options": {
+          "beginner": {
+            "label": "Principiante",
+            "sub": "Nuovo all'allenamento"
+          },
+          "intermediate": {
+            "label": "Intermedio",
+            "sub": "1-2 anni di allenamento"
+          },
+          "advanced": {
+            "label": "Avanzato",
+            "sub": "3+ anni di allenamento costante"
+          }
+        }
+      },
+      "recentTraining": {
+        "section": "Da dove parti",
+        "title": "Ti sei allenato di recente?",
+        "subtitle": "Gli ultimi 3 mesi, sinceramente. Decide quanto velocemente aumentiamo.",
+        "options": {
+          "regular": {
+            "label": "Mi alleno regolarmente",
+            "sub": "3+ sessioni quasi ogni settimana"
+          },
+          "onAndOff": {
+            "label": "A periodi",
+            "sub": "Alcune settimane sì, altre niente"
+          },
+          "comingBack": {
+            "label": "Sto riprendendo",
+            "sub": "Ho fatto una pausa (mesi o più)"
+          },
+          "startingFresh": {
+            "label": "Parto da zero",
+            "sub": "Il mio primo vero ciclo di allenamento"
+          }
+        }
+      },
+      "days": {
+        "section": "Il tuo impegno",
+        "title": "Giorni a settimana",
+        "options": {
+          "2": {
+            "label": "2 giorni",
+            "sub": "Leggero e sostenibile"
+          },
+          "3": {
+            "label": "3 giorni",
+            "sub": "Ottimo per la maggior parte degli obiettivi"
+          },
+          "4": {
+            "label": "4 giorni",
+            "sub": "Impegno solido"
+          },
+          "5": {
+            "label": "5 giorni",
+            "sub": "Grande dedizione"
+          },
+          "6": {
+            "label": "6+ giorni",
+            "sub": "Modalità atleta"
+          }
+        }
+      },
+      "minutes": {
+        "section": "Il tuo impegno",
+        "title": "Durata della sessione",
+        "options": {
+          "20": {
+            "label": "15-20 min",
+            "sub": "Veloce ed efficace"
+          },
+          "45": {
+            "label": "30-45 min",
+            "sub": "Sessioni bilanciate"
+          },
+          "60": {
+            "label": "45-60 min",
+            "sub": "Allenamenti completi"
+          },
+          "75": {
+            "label": "60+ min",
+            "sub": "Sessioni intense"
+          }
+        }
+      }
+    },
+    "theme": {
+      "lose_weight": {
+        "name": "LEAN BURN",
+        "blurb": "Forza più condizionamento per mantenere i muscoli mentre il grasso se ne va."
+      },
+      "build_muscle": {
+        "name": "MASS BUILDER",
+        "blurb": "Sovraccarico progressivo per aumentare volume e forza pura."
+      },
+      "improve_mobility": {
+        "name": "MOVE FREELY",
+        "blurb": "Mobilità e controllo per muoverti meglio ogni giorno."
+      },
+      "stay_active": {
+        "name": "STAY STRONG",
+        "blurb": "Sessioni bilanciate che ti tengono costante e carico."
+      },
+      "reduce_stress": {
+        "name": "CALM & STRONG",
+        "blurb": "Movimento consapevole per sciogliere le tensioni e ripartire."
+      }
+    }
+  },
+  "giveawayBar": {
+    "open": {
+      "full": "Il giveaway {{prize}} è aperto: i membri Premium partecipano automaticamente, termina il {{date}}",
+      "short": "Il giveaway {{prize}} è aperto →"
+    },
+    "upcoming": {
+      "full": "Prossimo giveaway: {{prize}}, apre il {{date}}. I membri Premium partecipano automaticamente",
+      "short": "Prossimo giveaway: {{prize}} →"
+    }
+  },
+  "homeAd": {
+    "label": "Libo: Allenati e guadagna, lo spot",
+    "soundOn": "Attiva audio",
+    "soundOff": "Disattiva audio"
+  },
+  "halfPrice": {
+    "eyebrow": "Prima di andare",
+    "title1": "Allenati e guadagna a",
+    "titleHot": "metà prezzo",
+    "badgeTop": "-50%",
+    "badgeBottom": "3 mesi",
+    "body": "Fatti ripagare per allenarti. Con Premium hai:",
+    "label": "Indirizzo email",
+    "placeholder": "tu@email.com",
+    "cta": "Voglio l'offerta",
+    "sending": "Invio",
+    "price": "€8.99 al mese per 3 mesi, poi €17.99 al mese. Disdici quando vuoi. Per i nuovi membri Premium.",
+    "privacy": "Informativa privacy",
+    "close": "Chiudi",
+    "photoAlt": "Noah di Libo che mostra i muscoli con una persona appesa a ogni braccio in una strada di Porto",
+    "sentTitle": "Controlla la tua email",
+    "sentBody": "Abbiamo inviato un link a {{email}}. Tocca il pulsante nell'email per avere il tuo 50% di sconto.",
+    "sentHint": "Non trovi niente? Guarda nella cartella spam.",
+    "errEmail": "Questa email non sembra corretta. Controllala e riprova.",
+    "errLimited": "Ti abbiamo già inviato un'email. Controlla la posta, oppure riprova tra qualche minuto.",
+    "errServer": "Non ha funzionato. Riprova.",
+    "page": {
+      "loading": "Stiamo confermando la tua email",
+      "okEyebrow": "Email confermata",
+      "okTitle": "Il tuo 50% di sconto è pronto",
+      "step1": "Scarica Libo",
+      "step2": "Crea il tuo account con la stessa email",
+      "step3": "Tocca \"50% di sconto per 3 mesi\" nella scheda Libo",
+      "badTitle": "Questo link non funziona",
+      "badBody": "Potrebbe essere incompleto o vecchio. Chiedine uno nuovo e usa l'email più recente.",
+      "errTitle": "Qualcosa è andato storto",
+      "errBody": "Non siamo riusciti a confermare la tua email in questo momento.",
+      "retry": "Riprova",
+      "again": "Ricevi un nuovo link",
+      "qr": "Scansiona con la fotocamera del telefono"
+    },
+    "perk1": "Punti 2× a ogni allenamento, per gift card, denaro o abbigliamento Libo",
+    "perk2": "€15 in denaro quando completi la sfida Premium di 30 giorni",
+    "perk3": "3 partecipazioni a ogni giveaway",
+    "rules": "Vedi il regolamento"
+  },
+  "blueprintApp": {
+    "eyebrow": "Gratis nell'app Libo",
+    "title": "Ottieni il tuo piano di 12 mesi gratuito",
+    "body": "Come Noah si è allenato e ha mangiato per un anno, da 69 a 77 kg, messo per iscritto. È gratis nell'app: scarica Libo e aprilo dalla Home.",
+    "qrAlt": "Codice QR per scaricare l'app Libo",
+    "qrCaption": "Scansiona con la fotocamera del telefono",
+    "close": "Chiudi",
+    "before": "2023 · 69 kg",
+    "after": "Maggio 2024 · dopo 7 mesi",
+    "beforeAlt": "Noah nel 2023 a 69 kg",
+    "afterAlt": "Noah a maggio 2024, dopo sette mesi"
+  },
+  "blueprintVideos": {
+    "h2": "Guarda la storia",
+    "sub": "Noah racconta l'anno su YouTube.",
+    "long": "La storia completa",
+    "longMeta": "12 min · Guarda su YouTube →",
+    "shortMeta": "Guarda su YouTube →",
+    "short1": "Sette anni a 69 kg",
+    "short2": "Sempre in movimento",
+    "short3": "Il porridge che mangiavo ogni giorno",
+    "short4": "Cosa sbagliavo sulle serie pesanti",
+    "soon": "Su YouTube il 3 dicembre"
+  },
+  "shop": {
+    "seo": {
+      "title": "Libo Essentials | Shop",
+      "description": "Abbigliamento da allenamento di tutti i giorni firmato Libo. Paga con carta, con i tuoi Libo Points o con entrambi."
+    },
+    "eyebrow": "Libo Essentials",
+    "title1": "Allenati con questi.",
+    "title2": "Paga con i punti.",
+    "sub": "La nostra prima collezione di abbigliamento da allenamento di tutti i giorni. Paga con carta, con i tuoi Libo Points o con entrambi.",
+    "rate": "{{points}} Libo Points = {{eur}}",
+    "comingSoon": {
+      "title": "La prima collezione sta arrivando",
+      "sub": "Stiamo scattando le foto proprio adesso. Continua ad allenarti: i tuoi punti saranno pronti."
+    },
+    "loadError": "Impossibile caricare lo shop. Riprova tra un attimo.",
+    "orPoints": "oppure {{points}} punti",
+    "soldOut": "Esaurito",
+    "bag": "Carrello",
+    "bagCount": "Carrello ({{count}})",
+    "product": {
+      "colour": "Colore",
+      "size": "Taglia",
+      "pickSize": "Scegli una taglia",
+      "add": "Aggiungi al carrello",
+      "added": "Aggiunto al carrello",
+      "viewBag": "Vai al carrello",
+      "memberPrice": "Prezzo membri",
+      "memberPriceNote": "Paga con i tuoi Libo Points: {{points}} punti = {{eur}}. Paga tutto in punti, oppure dividi con la carta.",
+      "notFound": "Questo prodotto non è disponibile.",
+      "back": "Tutti gli essentials"
+    },
+    "checkout": {
+      "title": "Il tuo carrello",
+      "empty": "Il tuo carrello è vuoto.",
+      "continue": "Continua lo shopping",
+      "remove": "Rimuovi",
+      "less": "Uno in meno",
+      "more": "Uno in più",
+      "signinTitle": "Accedi con il tuo account Libo",
+      "signinSub": "I tuoi Libo Points sono nel tuo account. Ti inviamo via email un codice di 6 cifre.",
+      "email": "Email",
+      "sendCode": "Invia codice",
+      "code": "Codice di 6 cifre",
+      "verify": "Accedi",
+      "noAccount": "Non siamo riusciti a inviare un codice. Controlla l'email, oppure registrati prima nell'app Libo.",
+      "badCode": "Il codice non ha funzionato. Controllalo o inviane uno nuovo.",
+      "signedInAs": "Accesso come {{email}}",
+      "signOut": "Esci",
+      "changeEmail": "Usa un'altra email",
+      "addressTitle": "Indirizzo di consegna",
+      "name": "Nome e cognome",
+      "line1": "Via e numero civico",
+      "line2": "Interno, piano (facoltativo)",
+      "postcode": "CAP",
+      "city": "Città",
+      "country": "Paese",
+      "pointsTitle": "Usa i tuoi Libo Points",
+      "balance": "Hai {{points}} punti",
+      "noPoints": "Non hai ancora punti da usare. Allenati nell'app per guadagnarli.",
+      "pointsWorth": "{{points}} punti = {{eur}}",
+      "usePoints": "Punti da usare",
+      "subtotal": "Subtotale",
+      "shipping": "Spedizione",
+      "free": "Gratis",
+      "pointsLine": "Libo Points ({{points}})",
+      "toPay": "Da pagare con carta",
+      "total": "Totale",
+      "placeOrder": "Ordina e paga",
+      "payTitle": "Pagamento",
+      "pay": "Paga {{eur}}",
+      "changeOrder": "Modifica ordine",
+      "cardClosed": "Il pagamento con carta apre a breve. Per ora puoi ordinare quando i tuoi punti coprono l'intero ordine.",
+      "gbCard": "Possiamo spedire nel Regno Unito solo quando i tuoi punti coprono l'intero ordine.",
+      "paymentFailed": "Il pagamento non è andato a buon fine. Riprova o usa un'altra carta.",
+      "errors": {
+        "out_of_stock": "Un articolo nel tuo carrello è appena andato esaurito.",
+        "insufficient_points": "Non hai così tanti punti.",
+        "invalid_address": "Controlla l'indirizzo di consegna.",
+        "ship_country": "Non possiamo spedire questo ordine in quel paese.",
+        "card_amount_too_small": "La parte con carta deve essere di almeno 0,50 euro. Usa qualche punto in meno o in più.",
+        "card_checkout_closed": "Il pagamento con carta apre a breve. Per ora puoi ordinare quando i tuoi punti coprono l'intero ordine.",
+        "not_authenticated": "La tua sessione è scaduta. Accedi di nuovo.",
+        "not_available": "Un articolo nel tuo carrello non si può ordinare in questo momento. Ricarica la pagina per aggiornare il carrello.",
+        "generic": "Qualcosa è andato storto e non è stato addebitato nulla. Riprova."
+      },
+      "successTitle": "Ordine effettuato",
+      "successSub": "Ti stiamo inviando una conferma via email, e il numero di tracciamento appena viene spedito.",
+      "successCta": "Torna allo shop"
+    },
+    "preview": {
+      "soon": "Prossimamente"
+    },
+    "orders": {
+      "link": "I miei ordini",
+      "title": "I miei ordini",
+      "loadError": "Impossibile caricare i tuoi ordini. Riprova tra un attimo.",
+      "empty": "Non hai ancora ordinato niente.",
+      "ordered": "Ordinato",
+      "shipped": "Spedito",
+      "delivered": "Consegnato",
+      "paidPoints": "{{points}} punti",
+      "paidCard": "{{eur}} con carta",
+      "number": "Ordine {{id}}",
+      "oneSize": "Taglia unica",
+      "refunded": "Rimborsato. I tuoi punti sono di nuovo nel tuo account; l'eventuale parte pagata con carta torna sulla carta entro qualche giorno.",
+      "pendingPayment": "In attesa del pagamento.",
+      "track": "Traccia il pacco"
+    }
+  },
+  "whatsappPage": {
+    "eyebrow": "Canale WhatsApp",
+    "headline": "Unisciti al canale Libo",
+    "reason1": "Nuove sfide a premi, prima di tutti",
+    "reason2": "Giveaway e nuovi premi",
+    "reason3": "Aggiornamenti brevi, niente spam, esci quando vuoi",
+    "cta": "Unisciti su WhatsApp",
+    "hint": "Il pulsante non si apre? Tocca ⋯ in alto e scegli \"Apri nel browser\".",
+    "soon": "Il canale apre a breve.",
+    "appTitle": "Oppure inizia subito ad allenarti e guadagnare"
+  }
+}

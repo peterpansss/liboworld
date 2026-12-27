@@ -1,4 +1,5 @@
 import type { WorkoutNameTranslations } from '../data/exercises';
+import { nameTranslationLang } from './exerciseLocale';
 
 /**
  * Display name for a workout in the given i18n language, English fallback.
@@ -12,8 +13,8 @@ export function localizedWorkoutName(
   w: { name: string } & WorkoutNameTranslations,
   lang: string,
 ): string {
-  const code = (lang || 'en').split('-')[0];
-  if (code === 'de' || code === 'es' || code === 'fr' || code === 'pt') {
+  const code = nameTranslationLang(lang);
+  if (code) {
     const v = w[`name_${code}`];
     if (typeof v === 'string' && v.length > 0) return v;
   }

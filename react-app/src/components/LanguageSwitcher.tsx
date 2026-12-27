@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { SUPPORTED_LANGUAGES, type LanguageCode } from '../i18n';
+import { AVAILABLE_LANGUAGES, SUPPORTED_LANGUAGES, loadLanguage, type LanguageCode } from '../i18n';
 import './LanguageSwitcher.css';
 
 type Props = { variant?: 'nav' | 'drawer' | 'footer' };
@@ -15,6 +15,9 @@ export default function LanguageSwitcher({ variant = 'nav' }: Props) {
 
   useEffect(() => {
     if (!open) return;
+    // The list scrolls (15 languages); start it at the current one.
+    const active = rootRef.current?.querySelector<HTMLElement>('.lang-switch__option--active');
+    active?.scrollIntoView?.({ block: 'nearest' });
     const onClick = (e: MouseEvent) => {
       if (rootRef.current && !rootRef.current.contains(e.target as Node)) setOpen(false);
     };
@@ -30,7 +33,9 @@ export default function LanguageSwitcher({ variant = 'nav' }: Props) {
   }, [open]);
 
   const pick = (code: LanguageCode) => {
-    i18n.changeLanguage(code);
+    // Fetch a code-split bundle before switching so the page doesn't flash
+    // English. Inlined languages resolve in the same tick.
+    void loadLanguage(code).then(() => i18n.changeLanguage(code));
     try { localStorage.setItem('libo-lang', code); } catch { /* SSR / private mode */ }
     setOpen(false);
   };
@@ -51,7 +56,7 @@ export default function LanguageSwitcher({ variant = 'nav' }: Props) {
       </button>
       {open && (
         <ul className="lang-switch__menu" role="listbox">
-          {(Object.keys(SUPPORTED_LANGUAGES) as LanguageCode[]).map((code) => {
+          {AVAILABLE_LANGUAGES.map((code) => {
             const meta = SUPPORTED_LANGUAGES[code];
             const active = code === current;
             return (
@@ -64,7 +69,7 @@ export default function LanguageSwitcher({ variant = 'nav' }: Props) {
                   onClick={() => pick(code)}
                 >
                   <span className="lang-switch__flag" aria-hidden="true">{meta.flag}</span>
-                  <span>{meta.label}</span>
+                  <span lang={meta.html}>{meta.label}</span>
                 </button>
               </li>
             );

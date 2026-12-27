@@ -1,0 +1,3290 @@
+{
+  "nav": {
+    "features": "Funkcje",
+    "rewards": "Nagrody",
+    "workouts": "Treningi",
+    "goals": "Cele",
+    "cta": "Wczesny dostęp",
+    "downloadCta": "Pobierz",
+    "home": "Start",
+    "exercises": "Ćwiczenia",
+    "blog": "Blog",
+    "careers": "Kariera",
+    "cashChallenges": "Wyzwania o kasę",
+    "giveaways": "Losowania",
+    "getStarted": "Zacznij",
+    "openMenu": "Otwórz menu",
+    "closeMenu": "Zamknij menu",
+    "skipToMain": "Przejdź do treści",
+    "mainNavigation": "Nawigacja główna",
+    "navigationMenu": "Menu nawigacji",
+    "changeLanguage": "Zmień język",
+    "moneyChallenges": "Wyzwania o kasę",
+    "library": "Biblioteka ćwiczeń",
+    "founder": "Założyciel",
+    "press": "Prasa",
+    "joinClub": "Dołącz do klubu →",
+    "foundingMember": "Członek założyciel"
+  },
+  "common": {
+    "clearAll": "Wyczyść wszystko",
+    "clearFilters": "Wyczyść filtry"
+  },
+  "hero": {
+    "headline1": "Trenuj",
+    "headline2": "Gdziekolwiek.",
+    "headline3": "Kiedykolwiek.",
+    "iosOnly": "iPhone i Android",
+    "seePlans": "Zobacz plany →",
+    "scrollIndicator": "Przewiń, aby odkryć"
+  },
+  "marquee": {
+    "bodyweight": "Masa ciała",
+    "gymTraining": "Trening na siłowni",
+    "mobility": "Mobilność",
+    "breathing": "Oddech",
+    "morningRoutines": "Poranne rutyny",
+    "programs": "Programy",
+    "progressTracking": "Śledzenie postępów",
+    "customWorkouts": "Własne treningi",
+    "moneyChallenges": "Wyzwania o kasę",
+    "noEquipment": "Bez sprzętu",
+    "homeGym": "Dom i siłownia",
+    "guidedBreathing": "Oddech z przewodnikiem",
+    "goalPrograms": "Programy pod cel",
+    "eveningRoutines": "Wieczorne rutyny",
+    "flexibility": "Elastyczność",
+    "strengthTraining": "Trening siłowy"
+  },
+  "statement": {
+    "line1": "Jeden klub.",
+    "line2": "Każdy format.",
+    "line3": "Każde miejsce.",
+    "line4": "Każdy cel.",
+    "description": "Libo to klub treningowy stworzony do prawdziwego życia: dom, siłownia, biuro albo cokolwiek pomiędzy. Bez wymówek. Same efekty."
+  },
+  "features": {
+    "eyebrow": "Co jest w środku",
+    "headline": "Wszystko,\nczego potrzebujesz.",
+    "description": "820+ ćwiczeń · 140 treningów · 4 programy wyzwań. Każdy format treningu, od siły ze sztangą po oddech i poranne rutyny.",
+    "exerciseLibrary": "Biblioteka ćwiczeń",
+    "exerciseLibraryDesc": "820+ ćwiczeń: 432 na siłownię, 396 do domu. Każde z opisem sprzętu, pracujących mięśni i wskazówkami do techniki.",
+    "workoutLibrary": "Biblioteka treningów",
+    "workoutLibraryDesc": "140 gotowych sesji: siłownia, dom, cardio, rozciąganie, poranne rutyny i programy wyzwań. Od 5 do 60 minut.",
+    "programs": "Programy",
+    "programsDesc": "Wielotygodniowe plany zaprojektowane, by dać ci realne, mierzalne efekty. Trzymaj się planu, zaufaj procesowi.",
+    "progressTracking": "Śledzenie postępów",
+    "progressTrackingDesc": "Zapisuj każdą serię, powtórzenie i ciężar. Libo pamięta twoją historię i pokazuje dokładnie, jak bardzo urosłeś.",
+    "customBuilder": "Kreator treningów",
+    "customBuilderDesc": "Zbuduj własny trening z pełnej biblioteki ćwiczeń. Ustal kolejność, serie i przerwy. Zapisz i używaj ponownie.",
+    "moneyChallenges": "Wyzwania o kasę",
+    "moneyChallengesDesc": "Dołącz do 30-dniowych wyzwań, rób codzienne powtórzenia, wrzucaj na stories i wygrywaj prawdziwą kasę. 100 powtórzeń dziennie przez 30 dni? To €50 w twojej kieszeni."
+  },
+  "photoBreak1": {
+    "eyebrow": "820+ ćwiczeń",
+    "headline": "Każdy ruch.\nKażdy mięsień.\nJedna aplikacja."
+  },
+  "rewards": {
+    "eyebrow": "Wyzwania o kasę",
+    "headline": "Twoje powtórzenia\nto prawdziwa kasa.",
+    "description": "30 dni. Codzienne powtórzenia. Wrzuć dowód. Wypłać. Bez punktów, bez kart podarunkowych, po prostu kasa w kieszeni.",
+    "chip1": "Prawdziwe wypłaty",
+    "chip2": "30-dniowe serie",
+    "chip3": "Ograniczona liczba miejsc",
+    "badge": "Wyzwanie 30-dniowe",
+    "challengeName": "100 powt. x 30 dni",
+    "challengeSubtitle": "Rób codzienne powtórzenia, nagrywaj się, wrzucaj na stories",
+    "flowStep1": "Powtórzenia",
+    "flowStep2": "Nagraj",
+    "flowStep3": "Udostępnij",
+    "flowStep4": "Wypłać",
+    "spots": "Ograniczona liczba miejsc"
+  },
+  "categories": {
+    "eyebrow": "Formaty treningu",
+    "headline": "Na każdą\nchwilę.",
+    "description": "Każdy format, każde miejsce, każda pora dnia. Ogarnięte.",
+    "homeWorkouts": "Treningi w domu",
+    "homeWorkoutsDesc": "Masa ciała · Bez sprzętu",
+    "gymTraining": "Trening na siłowni",
+    "gymTrainingDesc": "Maszyny · Wolne ciężary · Pełne sesje",
+    "mobilityStretch": "Mobilność i rozciąganie",
+    "mobilityStretchDesc": "Elastyczność · Zdrowe stawy · Regeneracja",
+    "functional": "Trening funkcjonalny",
+    "functionalDesc": "Wzorce ruchowe z prawdziwego życia",
+    "morningRoutines": "Poranne rutyny",
+    "morningRoutinesDesc": "Energia · Aktywacja · Skupienie",
+    "eveningWindDown": "Wieczorne wyciszenie",
+    "eveningWindDownDesc": "Relaks · Regeneracja · Lepszy sen",
+    "breathing": "Oddech",
+    "breathingDesc": "Spokój · Skupienie · Reset układu nerwowego",
+    "goalPrograms": "Programy pod cel",
+    "goalProgramsDesc": "Plany przemiany na 4-12 tygodni"
+  },
+  "goals": {
+    "eyebrow": "Dopasowane do ciebie",
+    "headline": "Jedna aplikacja.\nKażdy\ncel.",
+    "description": "Powiedz Libo, czego chcesz. Zbudujemy plan wokół twojego celu, poziomu i dostępnego sprzętu. Twoja droga, twoje zasady.",
+    "loseWeight": "Schudnij",
+    "loseWeightDesc": "Spalaj kalorie, bądź regularny, zobacz efekty",
+    "buildMuscle": "Zbuduj mięśnie",
+    "buildMuscleDesc": "Progresja obciążenia, uporządkowana objętość",
+    "improveMobility": "Popraw mobilność",
+    "improveMobilityDesc": "Ruszaj się lepiej, czuj się lepiej, unikaj kontuzji",
+    "stayActive": "Bądź aktywny",
+    "stayActiveDesc": "Zdrowe nawyki, które naprawdę zostają",
+    "reduceStress": "Mniej stresu",
+    "reduceStressDesc": "Oddech, ruch, uważne rutyny"
+  },
+  "photoBreak2": {
+    "tagline": "Bez wymówek. Same efekty."
+  },
+  "proof": {
+    "eyebrow": "Pierwsze opinie",
+    "headline": "Ludzie kochają\ntrenować z Libo.",
+    "card1Quote": "\"Zrobiłem wyzwanie 100 powtórzeń i naprawdę dostałem kasę. Codzienne nagrywanie trzyma cię w ryzach. Nie da się oszukać. Najlepsza motywacja, jaką kiedykolwiek miałem.\"",
+    "card1Author": "Marco T.",
+    "card1Meta": "Wyzwanie ukończone · Berlin",
+    "card2Quote": "\"Poranne rutyny zmieniają wszystko. 15 minut przed pracą i czuję się zupełnie inaczej przez cały dzień.\"",
+    "card2Author": "Sophie K.",
+    "card2Meta": "Poranne rutyny · Londyn",
+    "card3Quote": "\"8-tygodniowy program to dokładnie to, czego potrzebowałem. Widzę, jak moje zapisane ciężary rosną co tydzień, i to napędza mnie jak nic innego.\"",
+    "card3Author": "Lucas R.",
+    "card3Meta": "Realizuje program · São Paulo"
+  },
+  "qrCloser": {
+    "eyebrow": "Gotowy, by zacząć?",
+    "headline": "Trenuj lepiej.",
+    "subline": "Za darmo na zawsze. Premium, kiedy zechcesz.",
+    "qrAlt": "Kod QR prowadzący do Libo w App Store",
+    "scanCaption": "Zeskanuj, aby pobrać",
+    "platformNote": "iPhone i Android"
+  },
+  "store": {
+    "appStore": "App Store",
+    "googlePlay": "Google Play",
+    "downloadAppStore": "Pobierz z App Store",
+    "appStoreShort": "App Store",
+    "downloadGooglePlay": "Pobierz z Google Play",
+    "googlePlayShort": "Google Play",
+    "iosFirstNote": "Na iPhone i Android."
+  },
+  "countdown": {
+    "closed": "zamknięte",
+    "closedLabel": "ZAMKNIĘTE",
+    "lessThanMinute": "Zostało mniej niż 1 minuta",
+    "lessThanHour": "Została mniej niż 1 godzina",
+    "remaining": "zostało",
+    "founderLabel": "Cena założycielska do 13 października",
+    "unitDays": "DNI",
+    "unitHours": "GODZ",
+    "unitMinutes": "MIN",
+    "unitSeconds": "SEK",
+    "foundingClosed": "Oferta założycielska zamknięta. Premium kosztuje €89.99/rok"
+  },
+  "community": {
+    "eyebrow": "SPOŁECZNOŚĆ LIBO",
+    "headline": "DOŁĄCZ DO SPOŁECZNOŚCI, KTÓRA TRENUJE Z TOBĄ.",
+    "body": "Prawdziwi ludzie trenujący razem. Zapisują powtórzenia, budują serie, dzielą się wyzwaniami o kasę. Żadnych trenerów sprzedających kursy. Żadnych fitness influencerów. Tylko członkowie, którzy pojawiają się każdego dnia."
+  },
+  "betaReviews": {
+    "eyebrow": "PROGRAM BETA",
+    "headline": "PIERWSZE OPINIE.",
+    "subhead": "Szczere opinie naszych pierwszych beta testerów."
+  },
+  "waitlist": {
+    "upsellHeading": "Omiń kolejkę",
+    "upsellBody": "Członkowie założyciele omijają listę oczekujących i zgarniają 50% zniżki na pierwszy rok: €39.50 zamiast €79.99. Tylko do startu.",
+    "upsellCta": "Zgarnij 50% zniżki →",
+    "buttonLabel": "DOŁĄCZ DO LISTY",
+    "modalHeading": "DOŁĄCZ DO LISTY",
+    "modalSubhead": "Zdobądź wczesny dostęp, gdy Libo wystartuje. Napiszemy do ciebie, gdy będzie gotowe.",
+    "emailPlaceholder": "Twój e-mail",
+    "submitLabel": "WCZESNY DOSTĘP",
+    "disclosure": "Żadnego spamu. Wypisz się w każdej chwili.",
+    "successHeading": "JESTEŚ W ŚRODKU.",
+    "successBody": "Napiszemy do ciebie, gdy Libo wystartuje. Obserwuj @libo, żeby zobaczyć zajawki.",
+    "duplicateMessage": "Już jesteś na liście oczekujących!",
+    "errorMessage": "Coś poszło nie tak. Spróbuj ponownie.",
+    "heroIosFirstLabel": "Najpierw iOS. Darmowy plan na zawsze.",
+    "qrCloserEyebrow": "WCZESNY DOSTĘP",
+    "qrCloserHeading": "BĄDŹ PIERWSZY.",
+    "qrCloserDisclosure": "Napiszemy, gdy aplikacja wystartuje. Bez spamu."
+  },
+  "challengeWaitlist": {
+    "buttonLabel": "POWIADOM MNIE O STARCIE",
+    "modalHeading": "DOSTAŃ INFO O STARCIE",
+    "modalSubhead": "Liczba miejsc jest ograniczona. Gdy ktoś skończy albo zrezygnuje, jego miejsce się zwalnia. Wszyscy czekający dostają powiadomienie w tej samej chwili, a kto pierwszy je zajmie, ten wchodzi. Twoje 30 dni startuje w momencie, gdy wchodzisz. Bez czekania na cykl.",
+    "emailPlaceholder": "Twój e-mail",
+    "submitLabel": "POWIADOM MNIE O STARCIE",
+    "disclosure": "Żadnego spamu. Wypisz się w każdej chwili.",
+    "successHeading": "JESTEŚ NA LIŚCIE.",
+    "successBody": "Jesteś na liście. Napiszemy do ciebie w chwili startu Libo.",
+    "duplicateMessage": "Już jesteś na liście!",
+    "errorMessage": "Coś poszło nie tak. Spróbuj ponownie.",
+    "cardDisclosure": "30-dniowe wyzwanie regularności, które płaci kasą. Najpierw iOS.",
+    "bodyParagraph": "Liczba miejsc jest ograniczona. Gdy ktoś skończy albo zrezygnuje, jego miejsce się zwalnia. Wszyscy czekający dostają powiadomienie w tej samej chwili, a kto pierwszy je zajmie, ten wchodzi.",
+    "heroDiscoveryLink": "Wypłaty w gotówce? Zobacz, jak to działa →"
+  },
+  "blogPreview": {
+    "eyebrow": "Z bloga",
+    "headline": "Poradniki i wiedza.",
+    "seeAll": "Wszystkie wpisy →",
+    "minRead": "min czytania"
+  },
+  "mobileMenu": {
+    "exerciseLibrary": "Biblioteka ćwiczeń",
+    "workouts": "Treningi",
+    "blog": "Blog",
+    "getEarlyAccess": "Wczesny dostęp"
+  },
+  "photoBreak2Full": {
+    "line1": "Bez wymówek.",
+    "line2": "Same efekty."
+  },
+  "footer": {
+    "copyright": "© 2026 Libo World",
+    "privacy": "Polityka prywatności",
+    "rules": "Zasady wyzwań o kasę",
+    "giveawayRules": "Zasady losowań",
+    "rewardsRules": "Zasady nagród",
+    "deleteAccount": "Usuń konto",
+    "terms": "Regulamin",
+    "contact": "Kontakt",
+    "instagram": "Instagram",
+    "tiktok": "TikTok",
+    "siteFooterLabel": "Stopka strony",
+    "footerNavigation": "Nawigacja w stopce",
+    "productTitle": "Produkt",
+    "pricing": "Cennik",
+    "companyTitle": "Firma",
+    "resourcesTitle": "Zasoby",
+    "workoutsTitle": "Treningi",
+    "features": "Funkcje",
+    "rewardsLink": "Nagrody",
+    "workoutsLink": "Treningi",
+    "cashChallenges": "Wyzwania o kasę",
+    "getStarted": "Zacznij",
+    "about": "O nas",
+    "contactUs": "Napisz do nas",
+    "blogLink": "Blog",
+    "exerciseLibrary": "Biblioteka ćwiczeń",
+    "gymWorkouts": "Treningi na siłowni",
+    "homeWorkouts": "Treningi w domu",
+    "stretching": "Rozciąganie",
+    "cardio": "Cardio",
+    "challenges": "Wyzwania",
+    "allRightsReserved": "Wszelkie prawa zastrzeżone.",
+    "termsAndConditions": "Regulamin",
+    "founder": "Założyciel",
+    "moneyChallenges": "Wyzwania o kasę",
+    "pressKit": "Press kit",
+    "copyrightTrainingClub": "© 2026 Libo World · Training Club",
+    "careers": "Kariera",
+    "affiliate": "Program partnerski",
+    "cashChallengesLink": "Wyzwania o kasę",
+    "creatorProgram": "Program dla twórców",
+    "press": "Prasa",
+    "bestWorkoutsTitle": "Najlepsze treningi",
+    "bestUpperBody": "Góra ciała",
+    "bestLowerBody": "Dół ciała",
+    "bestBodyweight": "Masa ciała",
+    "bestDumbbell": "Hantle",
+    "best30Minute": "30 minut",
+    "bestHome": "Treningi w domu",
+    "copyrightShort": "© 2026 Libo World",
+    "tagline": "Klub treningowy, który płaci ci za ukończenie 30 dni.",
+    "popularLabel": "Popularne:",
+    "cookieSettings": "Ustawienia cookies",
+    "discordTitle": "Pogadaj z zespołem na Discordzie",
+    "discordSub": "Pytaj o wszystko, śledź rozwój aplikacji, trenuj razem z innymi, którzy robią 30 dni.",
+    "discordCta": "Dołącz",
+    "whatsappTitle": "Dołącz do kanału Libo na WhatsAppie",
+    "whatsappSub": "Nowe wyzwania o kasę, losowania i dropy jako pierwszy.",
+    "whatsappCta": "Dołącz"
+  },
+  "onboarding": {
+    "topBar": {
+      "goBack": "Wróć",
+      "menu": "Menu",
+      "closeMenu": "Zamknij menu"
+    },
+    "menu": {
+      "home": "Start",
+      "features": "Funkcje",
+      "rewards": "Nagrody",
+      "workouts": "Treningi",
+      "goals": "Cele",
+      "getEarlyAccess": "Wczesny dostęp"
+    },
+    "sections": {
+      "myProfile": "Mój profil",
+      "activity": "Aktywność",
+      "lifestyle": "Styl życia",
+      "yourPlan": "Twój plan"
+    },
+    "buttons": {
+      "continue": "DALEJ",
+      "nextStep": "NASTĘPNY KROK",
+      "getPlan": "POKAŻ MÓJ PLAN",
+      "sending": "WYSYŁANIE...",
+      "sent": "✓ SPRAWDŹ SKRZYNKĘ"
+    },
+    "goalHeadings": {
+      "loseWeight": "Schudnij szybko!",
+      "buildMuscle": "Zbuduj mięśnie szybko!",
+      "improveMobility": "Ruszaj się lepiej każdego dnia!",
+      "stayActive": "Bądź aktywny i silny!",
+      "reduceStress": "Poczuj się spokojniejszy i silniejszy!"
+    },
+    "goalBody": {
+      "loseWeight": "Libo pomoże ci <strong>spalić tłuszcz i wysmuklić sylwetkę treningiem z masą ciała</strong>. <strong>Dopasujemy plan do twojego ciała i celu</strong>, żebyś stale robił postępy.",
+      "buildMuscle": "Libo pomoże ci <strong>zbudować beztłuszczową masę mięśniową treningiem z masą ciała</strong>. <strong>Dopasujemy plan do twojego ciała i celu</strong>, żebyś stale robił postępy.",
+      "improveMobility": "Libo pomoże ci <strong>poprawić elastyczność i jakość ruchu</strong>. <strong>Dopasujemy plan do twojego ciała i celu</strong>, żebyś stale robił postępy.",
+      "stayActive": "Libo pomoże ci <strong>utrzymać aktywny i zdrowy styl życia</strong>. <strong>Dopasujemy plan do twojego ciała i celu</strong>, żebyś stale robił postępy.",
+      "reduceStress": "Libo pomoże ci <strong>się zrelaksować, zregenerować i czuć się najlepiej</strong>. <strong>Dopasujemy plan do twojego ciała i celu</strong>, żebyś stale robił postępy."
+    },
+    "goalLabels": {
+      "loseWeight": "odchudzaniu",
+      "buildMuscle": "budowie mięśni",
+      "improveMobility": "poprawie mobilności",
+      "stayActive": "utrzymaniu aktywności",
+      "reduceStress": "redukcji stresu"
+    },
+    "step1": {
+      "heading": "Jaki jest twój główny cel?",
+      "options": {
+        "loseWeight": "Schudnąć",
+        "buildMuscle": "Zbudować mięśnie",
+        "improveMobility": "Poprawić mobilność",
+        "stayActive": "Być aktywnym",
+        "reduceStress": "Zmniejszyć stres"
+      }
+    },
+    "step3": {
+      "heading": "Co jeszcze chcesz osiągnąć?",
+      "options": {
+        "loseFat": "Pozbyć się upartego tłuszczu",
+        "increaseStamina": "Zwiększyć kondycję i wytrzymałość",
+        "improvePosture": "Poprawić postawę i elastyczność",
+        "buildConfidence": "Zbudować pewność siebie",
+        "none": "Nic z powyższych"
+      }
+    },
+    "step4": {
+      "heading": "Jak oceniasz swój poziom formy?",
+      "options": {
+        "beginnerTitle": "Początkujący",
+        "beginnerDesc": "Dopiero zaczynam",
+        "intermediateTitle": "Średniozaawansowany",
+        "intermediateDesc": "Czasem trenuję",
+        "advancedTitle": "Zaawansowany",
+        "advancedDesc": "Trenuję regularnie"
+      }
+    },
+    "step5": {
+      "heading": "Kiedy byłeś w najlepszej formie w życiu?",
+      "options": {
+        "lessThanYear": "Mniej niż rok temu",
+        "oneToTwoYears": "1-2 lata temu",
+        "moreThanThreeYears": "Ponad 3 lata temu",
+        "never": "Nigdy"
+      }
+    },
+    "step6": {
+      "heading": "Ile pompek zrobisz z rzędu?",
+      "options": {
+        "none": "Nie umiem robić pompek",
+        "oneToTen": "1-10 pompek",
+        "elevenToTwenty": "11-20 pompek",
+        "twentyPlus": "20+ pompek"
+      }
+    },
+    "step7": {
+      "heading": "Jak bardzo jesteś elastyczny?",
+      "options": {
+        "very": "Bardzo elastyczny",
+        "pretty": "Całkiem elastyczny",
+        "notGood": "Nie za bardzo",
+        "notSure": "Nie wiem"
+      }
+    },
+    "step8": {
+      "heading": "Jak często trenowałeś w ostatnich 3 miesiącach?",
+      "options": {
+        "daily": "Prawie codziennie",
+        "weekly": "Kilka razy w tygodniu",
+        "monthly": "Kilka razy w miesiącu",
+        "none": "Nie trenuję"
+      }
+    },
+    "step9": {
+      "heading": "Osiągnij więcej z Libo",
+      "body": "Nasze treningi są proste, przyjemne i zmieszczą się w najbardziej zajętym grafiku. Uwzględnimy twój poziom, żebyś <strong>szybciej osiągnął cel</strong>."
+    },
+    "step10": {
+      "heading": "Na jakich partiach chcesz się skupić?",
+      "options": {
+        "chest": "Klatka",
+        "arms": "Ręce",
+        "core": "Core",
+        "legs": "Nogi",
+        "back": "Plecy",
+        "fullBody": "Całe ciało"
+      }
+    },
+    "step11": {
+      "heading": "Ile razy w tygodniu chcesz trenować?",
+      "options": {
+        "oneToTwo": "1-2 razy",
+        "threeToFour": "3-4 razy",
+        "fivePlus": "5+ razy"
+      }
+    },
+    "step12": {
+      "heading": "Ile mają trwać twoje treningi?",
+      "options": {
+        "tenToFifteen": "10-15 min",
+        "fifteenToTwenty": "15-20 min",
+        "twentyToThirty": "20-30 min",
+        "thirtyPlus": "30+ min",
+        "unsure": "Nie wiem"
+      }
+    },
+    "step13": {
+      "heading": "Jak wygląda twój grafik pracy?",
+      "options": {
+        "nineToFive": "Od 9 do 17",
+        "night": "Nocne zmiany",
+        "flexible": "Mam elastyczne godziny",
+        "retired": "Jestem na emeryturze / nie pracuję"
+      }
+    },
+    "step14": {
+      "heading": "Jaki masz poziom energii w ciągu dnia?",
+      "options": {
+        "low": "Niski i nierówny",
+        "steady": "Stały",
+        "fluctuate": "Zmienia się w ciągu dnia",
+        "high": "Wysoki cały dzień"
+      }
+    },
+    "step15": {
+      "heading": "Ile zwykle śpisz?",
+      "options": {
+        "lessThanFive": "Mniej niż 5 godzin",
+        "fiveToSix": "5-6 godzin",
+        "sevenToEight": "7-8 godzin",
+        "moreThanEight": "Ponad 8 godzin"
+      }
+    },
+    "step16": {
+      "heading": "Libo doda ci energii",
+      "body": "Nasze treningi poprawią twoją kondycję i wytrzymałość. Będziesz mieć <strong>więcej energii i siły</strong> na codzienne obowiązki."
+    },
+    "step17": {
+      "heading": "Do jakiego sprzętu masz dostęp?",
+      "options": {
+        "none": "Brak (tylko masa ciała)",
+        "dumbbells": "Hantle",
+        "resistanceBands": "Gumy oporowe",
+        "pullUpBar": "Drążek",
+        "fullGym": "Pełna siłownia",
+        "kettlebell": "Kettlebell"
+      }
+    },
+    "step18": {
+      "heading": "Co do tej pory przeszkadzało ci w osiągnięciu celów?",
+      "options": {
+        "motivation": "Brak motywacji",
+        "noPlan": "Brak jasnego planu",
+        "time": "Brak czasu",
+        "injuries": "Kontuzje lub ból",
+        "none": "Nic z powyższych"
+      }
+    },
+    "loading": {
+      "preparing": "Przygotowujemy twój plan...",
+      "ready": "Twój spersonalizowany plan treningowy Libo jest gotowy!",
+      "social": "Ponad 10 000 osób wybrało Libo, by pomóc sobie w {{goal}}",
+      "testimonialQuote": "\"Libo całkowicie zmieniło moją rutynę. Treningi są krótkie, skuteczne i teraz naprawdę na nie czekam.\"",
+      "testimonialAuthor": "- Marco T., zweryfikowany użytkownik"
+    },
+    "email": {
+      "headingPrefix": "Odbierz swój spersonalizowany",
+      "trainingPlan": "plan treningowy",
+      "headingMiddle": "pomocny w",
+      "headingSuffix": "!",
+      "placeholder": "Wpisz swój adres e-mail",
+      "successMessage": "Twój plan jest w drodze. Libo jest darmowe w App Store. Pobierz i zacznij już dziś.",
+      "duplicateMessage": "Już jesteś na liście. Sprawdź skrzynkę. Libo jest darmowe w App Store.",
+      "errorMessage": "Coś poszło nie tak. Spróbuj ponownie.",
+      "connectionError": "Błąd połączenia. Spróbuj ponownie."
+    }
+  },
+  "exerciseLibrary": {
+    "title": "Biblioteka ćwiczeń",
+    "breadcrumbLabel": "Ścieżka nawigacji",
+    "breadcrumbHome": "Start",
+    "breadcrumbResources": "Zasoby",
+    "exercisesWord": "Ćwiczenia",
+    "exerciseCount": "{{count}} ćwiczeń",
+    "heroSubtitle": "Filtruj według partii mięśniowej, sprzętu lub szukaj po nazwie.",
+    "searchPlaceholder": "Szukaj ćwiczeń...",
+    "searchAriaLabel": "Szukaj ćwiczeń",
+    "muscleGroupLabel": "Partia mięśniowa",
+    "equipmentLabel": "Sprzęt",
+    "showingPrefix": "Pokazano",
+    "showingOf": "z",
+    "showingSuffix": "ćwiczeń",
+    "loading": "Ładowanie ćwiczeń...",
+    "emptyState": {
+      "title": "Brak ćwiczeń dla tej kombinacji",
+      "description": "Zmień wyszukiwanie lub wyczyść filtry",
+      "descriptionCombo": "Brak ćwiczeń ({{equipment}}) na partię: {{muscle}}. Wybierz inny sprzęt lub inną partię mięśniową."
+    },
+    "previousPage": "Poprzednia strona",
+    "nextPage": "Następna strona",
+    "exploreByMuscleGroup": "Przeglądaj według partii mięśniowej",
+    "filtersToggle": "Filtry",
+    "settingLabel": "Miejsce",
+    "typeLabel": "Typ",
+    "setting": {
+      "all": "Wszystkie",
+      "gym": "Siłownia",
+      "home": "Dom"
+    },
+    "type": {
+      "all": "Wszystkie",
+      "strength": "Siła",
+      "cardio": "Cardio",
+      "hiit": "HIIT",
+      "power": "Moc",
+      "mobility": "Mobilność",
+      "stretching": "Rozciąganie",
+      "core": "Core",
+      "pelvicFloor": "Dno miednicy",
+      "warmUp": "Rozgrzewka"
+    },
+    "showingResults": "Pokazano {{from}}-{{to}} z {{total}} ćwiczeń",
+    "showingResultsFiltered": "Pokazano {{from}}-{{to}} z {{total}}{{context}}",
+    "filterContext": {
+      "muscle": " ćwiczeń ({{muscle}})",
+      "equipment": " ćwiczeń ({{equipment}})",
+      "muscleAndEquipment": " ćwiczeń ({{muscle}}, {{equipment}})"
+    },
+    "muscles": {
+      "all": "Wszystkie",
+      "chest": "Klatka",
+      "back": "Plecy",
+      "shoulders": "Barki",
+      "biceps": "Biceps",
+      "triceps": "Triceps",
+      "core": "Core",
+      "legs": "Nogi",
+      "glutes": "Pośladki",
+      "cardio": "Cardio",
+      "fullBody": "Całe ciało",
+      "forearms": "Przedramiona",
+      "traps": "Czworoboczne",
+      "quads": "Czworogłowe",
+      "hamstrings": "Dwugłowe uda",
+      "calves": "Łydki",
+      "frontDelts": "Przedni akton barków",
+      "sideDelts": "Boczny akton barków",
+      "rearDelts": "Tylny akton barków",
+      "lats": "Najszersze",
+      "rhomboids": "Równoległoboczne",
+      "abs": "Brzuch",
+      "obliques": "Skośne brzucha",
+      "lowerBack": "Dolny odcinek pleców",
+      "hipFlexors": "Zginacze bioder"
+    },
+    "equipment": {
+      "all": "Wszystkie",
+      "bodyweight": "Masa ciała",
+      "barbell": "Sztanga",
+      "dumbbell": "Hantel",
+      "cable": "Wyciąg",
+      "machine": "Maszyna",
+      "kettlebell": "Kettlebell",
+      "resistanceBands": "Gumy oporowe",
+      "bar": "Drążek",
+      "swissBall": "Piłka gimnastyczna"
+    }
+  },
+  "exerciseDetail": {
+    "loading": "Ładowanie...",
+    "howToPerformTitle": "Jak wykonać",
+    "notFoundTitle": "Nie znaleziono ćwiczenia",
+    "notFoundDescription": "Ćwiczenie, którego szukasz, nie istnieje lub zostało usunięte.",
+    "browseAll": "Przeglądaj wszystkie ćwiczenia",
+    "breadcrumbLabel": "Ścieżka nawigacji",
+    "breadcrumbHome": "Start",
+    "breadcrumbExercises": "Ćwiczenia",
+    "muscleGroup": "Partia mięśniowa",
+    "equipment": "Sprzęt",
+    "difficulty": "Poziom",
+    "howToPerform": "Jak wykonać",
+    "quickFacts": "W skrócie",
+    "machineRequired": "Wymaga maszyny",
+    "yes": "Tak",
+    "no": "Nie",
+    "category": "Kategoria",
+    "variation": "Wariant",
+    "ctaTitle": "Śledź to ćwiczenie w aplikacji Libo",
+    "ctaDescription": "Zapisuj serie, powtórzenia i ciężar. Obserwuj swoje postępy w czasie.",
+    "ctaButton": "Dołącz do listy",
+    "relatedTitle": "Podobne ćwiczenia: {{muscle}}",
+    "instructions": "Instrukcja",
+    "tips": "Wskazówki",
+    "breathing": "Oddech",
+    "commonMistakes": "Częste błędy",
+    "alternativeExercisesTitle": "Ćwiczenia, którymi zastąpisz: {{name}}",
+    "voiceMaleHint": "Głos męski (dotknij, by zmienić na żeński)",
+    "voiceFemaleHint": "Głos żeński (dotknij, by zmienić na męski)",
+    "anatomy": {
+      "targetMuscle": "Mięsień docelowy",
+      "front": "Przód",
+      "back": "Tył",
+      "primary": "Główne",
+      "secondary": "Pomocnicze"
+    },
+    "heuristics": {
+      "instructions": {
+        "press": [
+          "Napnij core i utrzymuj kontrolowane tempo przez cały ruch.",
+          "Opuszczaj ciężar pod kontrolą, potem wypchnij go dynamicznie.",
+          "Wyprostuj ręce w górnej fazie, ale nie blokuj stawów."
+        ],
+        "pull": [
+          "Zacznij ruch od ściągnięcia łopatek.",
+          "Przyciągaj z kontrolą, mocno spinając mięśnie w szczytowym momencie.",
+          "Opuszczaj pod kontrolą do pełnego wyprostu."
+        ],
+        "squat": [
+          "Trzymaj klatkę wysoko i napięty core przez cały ruch.",
+          "Schodź z kontrolą, kolana prowadź nad palcami stóp.",
+          "Wypchnij się przez pięty do pozycji wyjściowej."
+        ],
+        "curl": [
+          "Trzymaj łokcie przy tułowiu przez cały ruch.",
+          "Uginaj ciężar z kontrolą, spinając mięsień na górze.",
+          "Opuszczaj powoli i bez bujania."
+        ],
+        "stretch": [
+          "Wchodź w rozciąganie powoli i zatrzymaj się przy lekkim napięciu.",
+          "Oddychaj głęboko i rozluźnij się w pozycji. Nie forsuj.",
+          "Utrzymaj przez zalecany czas, potem łagodnie puść."
+        ],
+        "hold": [
+          "Napnij core i utrzymuj prostą linię od głowy do pięt.",
+          "Oddychaj spokojnie. Nie wstrzymuj oddechu.",
+          "Utrzymaj przez zalecany czas, cały czas pilnując techniki."
+        ],
+        "hinge": [
+          "Zegnij się w biodrach, utrzymując neutralny kręgosłup.",
+          "Wypchnij się przez pięty i spnij pośladki na górze.",
+          "Opuszczaj z kontrolą, utrzymując napięcie w docelowych mięśniach."
+        ],
+        "default": [
+          "Wykonuj ruch w kontrolowanym tempie.",
+          "Skup się na czuciu pracującego mięśnia.",
+          "Zrób wszystkie powtórzenia z dobrą techniką, zanim zwiększysz ciężar."
+        ]
+      },
+      "tips": {
+        "barbell": "Zacznij od mniejszego ciężaru, żeby dopracować technikę, zanim dołożysz.",
+        "advanced": "To zaawansowany ruch. Upewnij się, że opanowałeś wersję podstawową.",
+        "unilateral": "Zaczynaj od słabszej strony, żeby rozwijać się równomiernie.",
+        "sided": "Rób tyle samo powtórzeń na każdą stronę, żeby rozwijać się równomiernie.",
+        "stretch": "Nigdy nie sprężynuj w rozciąganiu. Trzymaj stabilnie i oddychaj."
+      },
+      "mistakes": {
+        "squat": [
+          "Kolana uciekają do środka: prowadź je nad palcami stóp.",
+          "Zaokrąglanie dolnego odcinka pleców na dole: trzymaj klatkę wysoko i napięty core."
+        ],
+        "press": [
+          "Łokcie rozstawione na 90°: trzymaj je pod wygodnym kątem 45-60°.",
+          "Odbijanie ciężaru od klatki: kontroluj opuszczanie."
+        ],
+        "pull": [
+          "Bujanie ciężarem z rozpędu: trzymaj tułów stabilnie.",
+          "Niepełny skurcz: przyciągaj do końca."
+        ],
+        "hinge": [
+          "Zaokrąglanie dolnego odcinka pleców: utrzymuj neutralny kręgosłup.",
+          "Przeprost na górze: zakończ spięciem pośladków, nie odchyleniem."
+        ],
+        "curl": [
+          "Bujanie ciężarem plecami: przyklej łokcie i izoluj biceps.",
+          "Skracanie powtórzeń: prostuj ręce na dole, by pracować w pełnym zakresie."
+        ],
+        "hold": [
+          "Opadające biodra: trzymaj prostą linię od głowy do pięt.",
+          "Wstrzymywanie oddechu: oddychaj spokojnie przez cały czas."
+        ],
+        "stretch": [
+          "Sprężynowanie w rozciąganiu: trzymaj stabilnie, nigdy nie sprężynuj.",
+          "Forsowanie zakresu: rozluźnij się przy lekkim napięciu, nie przy bólu."
+        ]
+      }
+    },
+    "difficultyLevels": {
+      "beginner": "Początkujący",
+      "intermediate": "Średniozaawansowany",
+      "advanced": "Zaawansowany"
+    }
+  },
+  "blog": {
+    "title": "Artykuły",
+    "subtitle": "Poradniki treningowe, wskazówki i wiedza, by wejść na wyższy poziom.",
+    "breadcrumbAria": "Ścieżka nawigacji",
+    "breadcrumbHome": "Start",
+    "breadcrumbBlog": "Artykuły",
+    "filterAria": "Filtruj według kategorii",
+    "categories": {
+      "all": "Wszystkie",
+      "training": "Trening",
+      "nutrition": "Odżywianie",
+      "lifestyle": "Styl życia",
+      "guides": "Poradniki"
+    },
+    "empty": "W tej kategorii nie ma jeszcze artykułów.",
+    "minRead": "{{count}} min czytania"
+  },
+  "blogPost": {
+    "breadcrumbAria": "Ścieżka nawigacji",
+    "breadcrumbHome": "Start",
+    "breadcrumbBlog": "Artykuły",
+    "notFoundTitle": "Nie znaleziono artykułu",
+    "notFoundBody": "Artykuł, którego szukasz, nie istnieje.",
+    "backToBlog": "Wróć do artykułów",
+    "minRead": "{{count}} min czytania",
+    "writtenBy": "Autor: {{author}}",
+    "relatedTitle": "Zobacz też",
+    "relatedExerciseLabel": "Ćwiczenie",
+    "relatedProgramLabel": "Program",
+    "ctaTitle": "Zacznij trenować z Libo",
+    "ctaBody": "820+ ćwiczeń. 140 treningów z przewodnikiem. Uporządkowane programy. Start za darmo.",
+    "ctaButton": "Zacznij",
+    "navAria": "Nawigacja między artykułami",
+    "previous": "Poprzedni",
+    "next": "Następny"
+  },
+  "programLibrary": {
+    "documentTitle": "Treningi",
+    "breadcrumbAria": "Ścieżka nawigacji",
+    "breadcrumb": {
+      "home": "Start",
+      "resources": "Zasoby",
+      "workouts": "Treningi"
+    },
+    "title": "Treningi",
+    "subtitle": "{{count}} treningów z przewodnikiem. Zobacz wybrane, a pełną bibliotekę odblokuj w aplikacji.",
+    "subtitleAll": "{{count}} treningów z przewodnikiem. Wybierz według celu, czasu albo po prostu przeglądaj.",
+    "searchPlaceholder": "Szukaj treningów...",
+    "searchAria": "Szukaj treningów",
+    "viewAll": "Zobacz wszystkie",
+    "filters": {
+      "category": "Kategoria",
+      "goal": "Cel",
+      "duration": "Czas"
+    },
+    "goals": {
+      "all": "Wszystkie",
+      "strength": "Siła",
+      "cardio": "Cardio",
+      "mobility": "Mobilność",
+      "recovery": "Regeneracja",
+      "morning": "Rano",
+      "evening": "Wieczór"
+    },
+    "durations": {
+      "any": "Dowolny",
+      "short": "≤15 min",
+      "medium": "15-30 min",
+      "long": "30-45 min",
+      "xlong": "45+ min"
+    },
+    "categories": {
+      "all": "Wszystkie",
+      "gym": "Siłownia",
+      "home": "Dom",
+      "cardio": "Cardio",
+      "stretching": "Rozciąganie",
+      "morningRoutine": "Poranna rutyna"
+    },
+    "resultsCountPrefix": "Pokazano",
+    "resultsCountOf": "z",
+    "resultsCountSuffix": "treningów",
+    "loading": "Ładowanie treningów...",
+    "empty": {
+      "title": "Brak treningów dla tych filtrów.",
+      "subtitle": "Zmień wyszukiwanie lub wyczyść filtry",
+      "tryRemove": "Spróbuj usunąć filtr →"
+    },
+    "previewFallback": "Brak dokładnego dopasowania w podglądzie. Pełna biblioteka jest w aplikacji.",
+    "card": {
+      "minutes": "{{count}} min"
+    },
+    "difficulty": {
+      "beginner": "Początkujący",
+      "intermediate": "Średniozaawansowany",
+      "advanced": "Zaawansowany"
+    },
+    "moreCta": {
+      "text": "+{{count}} treningów więcej w aplikacji",
+      "button": "Pobierz aplikację"
+    },
+    "loadError": "Nie udało się załadować treningów. Sprawdź połączenie i spróbuj ponownie.",
+    "retry": "Spróbuj ponownie"
+  },
+  "programDetail": {
+    "loading": "Ładowanie treningu...",
+    "breadcrumbAria": "Ścieżka nawigacji",
+    "breadcrumb": {
+      "home": "Start",
+      "workouts": "Treningi"
+    },
+    "notFound": {
+      "title": "Nie znaleziono treningu",
+      "description": "Ten trening nie istnieje lub został usunięty.",
+      "backLink": "← Wróć do wszystkich treningów"
+    },
+    "meta": {
+      "minutes": "{{count}} min",
+      "exercisesCount": "Ćwiczenia: {{count}}"
+    },
+    "phases": {
+      "warmup": "Rozgrzewka",
+      "main": "Trening główny",
+      "cooldown": "Wyciszenie"
+    },
+    "difficulty": {
+      "beginner": "Początkujący",
+      "intermediate": "Średniozaawansowany",
+      "advanced": "Zaawansowany"
+    },
+    "cta": {
+      "title": "Wypróbuj ten trening w aplikacji Libo",
+      "description": "Ćwicz z timerami, przerwami i pokazami ćwiczeń. Śledź postępy i buduj regularność.",
+      "button": "Pobierz aplikację"
+    },
+    "related": {
+      "title": "Więcej treningów: {{category}}",
+      "cardMeta": "{{duration}} min · {{difficulty}} · {{count}} ćw."
+    }
+  },
+  "earlyAccess": {
+    "announceText": "Członkowie założyciele: 50% zniżki do 13 października",
+    "announceTextShort": "Członkowie założyciele: -50% do 13 paź →",
+    "announceDismiss": "Zamknij",
+    "eyebrow": "CZŁONEK ZAŁOŻYCIEL",
+    "headline": "Zarezerwuj Libo przed startem",
+    "description": "Znalazłeś nas wcześnie. Zostań członkiem założycielem i weź pierwszy pełny rok Premium (każdy trening, każda funkcja) za połowę ceny. Twoje 12 miesięcy zaczyna się w dniu startu, więc nie tracisz ani dnia na czekanie.",
+    "bullet1": "12 miesięcy Premium: cała aplikacja, bez limitów",
+    "bullet2": "Twój rok zaczyna się w dniu startu, nie dziś",
+    "bullet3": "Cena założycielska zablokowana: €39.50 zamiast €79.99",
+    "reassurance": "Zmienisz zdanie przed startem? Zwrócimy ci całą kwotę, bez pytań.",
+    "badge": "-50% · PIERWSZY ROK",
+    "priceNote": "Jednorazowa płatność · 12 miesięcy Premium",
+    "cta": "Zostań członkiem założycielem",
+    "deadline": "Oferta założycielska kończy się w dniu startu",
+    "tierName": "CZŁONEK ZAŁOŻYCIEL",
+    "tierSummary": "12 miesięcy Premium",
+    "alreadyPurchased": "Już jesteś członkiem założycielem. Sprawdź skrzynkę, tam jest link do logowania.",
+    "offerEnded": "Oferta założycielska jest zamknięta. Aplikacja jest już dostępna.",
+    "genericError": "Coś poszło nie tak. Spróbuj ponownie.",
+    "modal": {
+      "step1Label": "Dane",
+      "step1Subtitle": "Jak się z tobą skontaktować",
+      "step2Label": "Płatność",
+      "step2Subtitle": "Bezpieczna płatność",
+      "mandatoryNote": "* Pola obowiązkowe",
+      "fullNameLabel": "Imię i nazwisko *",
+      "fullNamePlaceholder": "Twoje imię i nazwisko",
+      "emailLabel": "E-mail *",
+      "emailPlaceholder": "ty@email.com",
+      "phoneLabel": "Numer telefonu *",
+      "phonePlaceholder": "Twój numer telefonu",
+      "cardLabel": "Dane karty *",
+      "cardPlaceholder": "Numer karty",
+      "continueCta": "Przejdź do płatności",
+      "submitCta": "Zapłać €39.50 i zablokuj mój rok",
+      "secureCheckout": "100% bezpieczna i chroniona płatność",
+      "orderItem": "{tier} | {summary}",
+      "orderSummaryItem": "Członek założyciel: 12 miesięcy Premium",
+      "orderTotal": "Suma zamówienia",
+      "backLabel": "Wstecz",
+      "successTitle": "Jesteś członkiem założycielem",
+      "successBody": "Twoje 12 miesięcy Premium jest zablokowane w cenie założycielskiej i zaczyna się w dniu startu. Sprawdź e-mail, tam jest link do logowania. Premium jest już odblokowane na twoim koncie.",
+      "duplicateTitle": "Już jesteś w środku",
+      "duplicateBody": "Ten e-mail należy już do członka założyciela. Sprawdź skrzynkę, tam jest link do logowania.",
+      "errorMsg": "Coś poszło nie tak. Spróbuj ponownie."
+    }
+  },
+  "relaunchHome": {
+    "seo": {
+      "title": "Libo: Twoje powtórzenia to prawdziwa kasa.",
+      "descriptionV2": "Libo to klub treningowy stworzony dla regularności. Dzienną sesję dostajesz gotową, twoja seria nigdy nie spada do zera, a wyzwanie o kasę płaci €5, €15 lub €50 za 30 dni z rzędu.",
+      "titleV2": "Libo: Ukończ 30 dni z rzędu. Zapłacimy ci do €50."
+    },
+    "hero": {
+      "badgeFree": "Darmowy plan",
+      "h1Line1": "Twoje powtórzenia to",
+      "h1Accent": "prawdziwa kasa.",
+      "sub": "820+ ćwiczeń. Generowane plany. 30-dniowe wyzwania o kasę. Jedyny klub treningowy, który płaci ci za to, że się pojawiasz.",
+      "ctaPrimary": "Zostań członkiem założycielem →",
+      "ctaSecondary": "Zobacz, jak to działa ↓",
+      "captureConfirm": "Jesteś w środku. Napiszemy w dniu startu.",
+      "emailPlaceholder": "Twój e-mail",
+      "captureButton": "Wczesny dostęp",
+      "captureNote": "Bez spamu. Jeden e-mail w dniu startu i tyle.",
+      "imgAltLeft": "Zakładka Odkrywaj w Libo",
+      "imgAltCenter": "Zakładka Start w Libo z serią i dzisiejszym treningiem",
+      "imgAltRight": "Zakładka Nagrody w Libo z 436 punktami",
+      "pillLive": "Już dostępne",
+      "pillPlatforms": "iOS · Android",
+      "pillTier": "Darmowy plan",
+      "h1a": "Ukończ 30 dni",
+      "h1b": "z rzędu.",
+      "h1c": "Zapłacimy ci",
+      "h1d": "do €50.",
+      "body": "Wybierz wyzwanie. Rób dzienne powtórzenia przez 30 dni, nagrane i zweryfikowane w aplikacji. Ukończ je, a zapłacimy ci €5, €15 lub €50 prawdziwej kasy, z budżetu Libo. Bez losowania, bez szczęścia. Opuścisz dzień? Chroni cię zamrożenie serii. Udział jest darmowy.",
+      "altLeft": "Zakładka Nagrody w Libo: punkty, seria i wyzwania o kasę, do których możesz dołączyć",
+      "altCenter": "Ekran startowy Libo: aktywny plan, pytanie do trenera i dzisiejszy trening",
+      "altRight": "Odtwarzacz treningu Libo: pokaz ćwiczenia, serie, ciężar i powtórzenia"
+    },
+    "heroStory": {
+      "film": "Nagraj powtórzenia",
+      "days": "30 dni",
+      "paid": "Odbierz kasę",
+      "note": "€5 za darmo. €15 i €50 z Premium.",
+      "rules": "Zasady",
+      "alt": "Telefon nagrywa pompki w aplikacji Libo, 30-dniowy kalendarz zapełnia się dzień po dniu, a monety wylatują"
+    },
+    "proof": {
+      "exercisesValue": "820+",
+      "exercisesLabel": "Ćwiczeń",
+      "workoutsValue": "140",
+      "workoutsLabel": "Treningów",
+      "payoutValue": "€50",
+      "payoutLabel": "Najwyższa wypłata za wyzwanie",
+      "spotsLabel": "Miejsc naraz"
+    },
+    "mechanism": {
+      "eyebrow": "Czym Libo się wyróżnia",
+      "h2Line1": "Większość aplikacji obiecuje motywację.",
+      "h2Accent": "Libo za nią płaci.",
+      "body": "Dołącz do 30-dniowego wyzwania, rób codzienne powtórzenia, wrzucaj dowód i wypłać prawdziwą kasę. Bez punktów, bez kart podarunkowych. Po prostu kasa w kieszeni. Ograniczona liczba miejsc trzyma wszystko w uczciwości.",
+      "quote": "Nie straciłeś €15. Kupiłeś sobie ciało za €0.",
+      "quoteAuthor": "Noah F.",
+      "quoteSource": "30 dni, jeden nawyk, prawdziwa kasa",
+      "steps": [
+        {
+          "num": "01",
+          "name": "Powtórzenia",
+          "desc": "Zrób dzienny cel powtórzeń: od 30 do 100, zależnie od poziomu wyzwania."
+        },
+        {
+          "num": "02",
+          "name": "Nagraj",
+          "desc": "Nagraj, jak kończysz serię. Kamera pilnuje uczciwości wszystkich."
+        },
+        {
+          "num": "03",
+          "name": "Udostępnij",
+          "desc": "Wrzuć dowód na stories. Twoja seria jest publiczna. O to chodzi."
+        },
+        {
+          "num": "04",
+          "name": "Wypłać",
+          "desc": "30 dni zrobione = prawdziwa kasa w kieszeni. Od €5 do €50 za wyzwanie."
+        }
+      ]
+    },
+    "founderStrip": {
+      "quote": "Cofałem się o krok więcej razy, niż potrafię zliczyć. Jedyna zasada: wracasz dwa kroki do przodu. Libo płaci ci dokładnie za to.",
+      "name": "Noah F., założyciel",
+      "link": "Przeczytaj całą historię →",
+      "imgAlt": "Noah F., założyciel Libo"
+    },
+    "library": {
+      "h2Line1": "Wszystko,",
+      "h2Line2": "czego potrzebujesz.",
+      "desc": "820+ ćwiczeń: 432 na siłownię, 396 do domu. 140 treningów. Generowane plany. Każdy format, od siły ze sztangą po poranne rutyny.",
+      "features": [
+        {
+          "num": "01",
+          "name": "Wyzwania o kasę",
+          "desc": "30-dniowe wyzwania, które płacą prawdziwą kasą. 100 powtórzeń dziennie przez 30 dni? To €50 w twojej kieszeni."
+        },
+        {
+          "num": "02",
+          "name": "Biblioteka ćwiczeń",
+          "desc": "820+ ćwiczeń: 432 na siłownię, 396 do domu. Każde z opisem sprzętu i wskazówkami do techniki."
+        },
+        {
+          "num": "03",
+          "name": "Biblioteka treningów",
+          "desc": "140 gotowych sesji: siłownia, dom, cardio, rozciąganie, poranne rutyny. Od 5 do 60 minut."
+        },
+        {
+          "num": "04",
+          "name": "Generator treningów",
+          "desc": "Powiedz Libo, ile masz czasu i jaki sprzęt. Zbuduje prawdziwą sesję pod twój cel i poziom."
+        },
+        {
+          "num": "05",
+          "name": "Śledzenie postępów",
+          "desc": "Zapisuj każdą serię, powtórzenie i ciężar. Libo pamięta twoją historię i pokazuje, jak bardzo urosłeś."
+        },
+        {
+          "num": "06",
+          "name": "Kreator treningów",
+          "desc": "Zbuduj własny trening z pełnej biblioteki. Ustal kolejność, serie i przerwy. Zapisz i używaj ponownie."
+        }
+      ],
+      "c1Name": "Biblioteka ćwiczeń",
+      "c1Desc": "820+ ćwiczeń: 432 na siłownię, 396 do domu. Każde z opisem sprzętu i wskazówkami do techniki.",
+      "c1DescMobile": "820+ ćwiczeń z opisem sprzętu i wskazówkami do techniki.",
+      "c2Name": "Biblioteka treningów",
+      "c2Desc": "140 gotowych sesji: siłownia, dom, cardio, rozciąganie, poranne rutyny. Od 5 do 60 minut.",
+      "c2DescMobile": "140 gotowych sesji, od 5 do 60 minut.",
+      "c3Name": "Generator treningów",
+      "c3Desc": "Powiedz Libo, ile masz czasu i jaki sprzęt. Zbuduje prawdziwą sesję pod twój cel i poziom.",
+      "c3DescMobile": "Powiedz Libo, ile masz czasu i jaki sprzęt, a zbuduje sesję.",
+      "c4Name": "Śledzenie postępów",
+      "c4Desc": "Każda seria, powtórzenie i ciężar zapisane. Historia, rekordy i serie na czytelnych wykresach.",
+      "c4DescMobile": "Każda seria, powtórzenie i ciężar zapisane. Rekordy i serie.",
+      "c5Name": "Kreator treningów",
+      "c5Desc": "Zbuduj własny trening z pełnej biblioteki. Ustal kolejność, serie i przerwy. Zapisz i używaj ponownie.",
+      "c5DescMobile": "Zbuduj własny trening z pełnej biblioteki.",
+      "c6Name": "Wyzwania o kasę",
+      "c6Desc": "30 dni codziennych powtórzeń, a prawdziwa kasa jest dowodem regularności. Szczegóły na stronie wyzwania.",
+      "c6DescMobile": "30 dni codziennych powtórzeń, a kasa jest dowodem.",
+      "h2a": "Wszystko, co dostajesz",
+      "h2b": "z Libo World.",
+      "descMobile": "820+ ćwiczeń: 432 na siłownię, 396 do domu. 140 treningów. Generowane plany.",
+      "phoneAlt": "{{feature}} w aplikacji Libo",
+      "dotsLabel": "Funkcje aplikacji"
+    },
+    "community": {
+      "eyebrow": "Społeczność Libo",
+      "h2Line1": "Klub, który trenuje",
+      "h2Line2": "z tobą.",
+      "desc": "Prawdziwi ludzie, prawdziwe twarze. Zapisują powtórzenia, budują serie, dzielą się wyzwaniami o kasę. Żadnych trenerów ani influencerów sprzedających kursy. Tylko członkowie, którzy pojawiają się każdego dnia.",
+      "members": [
+        {
+          "photo": "beta-tao.png",
+          "name": "Thao",
+          "meta": "@redtao_ · 25, joga + masa ciała"
+        },
+        {
+          "photo": "beta-sarah.png",
+          "name": "Somin",
+          "meta": "@somin · zarobiła €15, utrzymała serię"
+        },
+        {
+          "photo": "beta-danny.png",
+          "name": "Guilherme",
+          "meta": "@guilherme · 30 min + hantle"
+        },
+        {
+          "photo": "beta-marco.png",
+          "name": "Gabriel",
+          "meta": "@gabriel · generowane plany przekonują"
+        },
+        {
+          "photo": "beta-paul.png",
+          "name": "Tony",
+          "meta": "@tony · 63, plany mobilności"
+        }
+      ],
+      "m1Name": "Thao",
+      "m1Meta": "@redtao_ · 25, joga + masa ciała",
+      "m2Name": "Somin",
+      "m2Meta": "@somin · utrzymała serię",
+      "m3Name": "Guilherme",
+      "m3Meta": "@guilherme · 30 min + hantle",
+      "m4Name": "Gabriel",
+      "m4Meta": "@gabriel · generowane plany przekonują",
+      "m5Name": "Tony",
+      "m5Meta": "@tony · 47, plany mobilności",
+      "eyebrowV2": "Społeczność Libo",
+      "h2a": "Twoja społeczność",
+      "h2b": "już jest na Libo.",
+      "h2c": "z tobą.",
+      "descV2": "Prawdziwi ludzie, prawdziwe twarze. Zapisują powtórzenia, trzymają serie. Żadnych trenerów ani influencerów sprzedających kursy. Tylko członkowie, którzy pojawiają się każdego dnia.",
+      "railLabel": "Członkowie Libo"
+    },
+    "offer": {
+      "eyebrow": "Przedsprzedaż · Do dnia startu",
+      "h2Line1": "Zarezerwuj Libo",
+      "h2Line2": "przed startem.",
+      "body": "Członkowie założyciele dostają 12 miesięcy Premium za €39.50 zamiast €79.99, z pełnym zwrotem w dowolnym momencie przed startem. Twoje 12 miesięcy zaczyna się w dniu startu, więc nie tracisz ani dnia na czekanie.",
+      "cta": "Zostań członkiem założycielem →",
+      "cardBadge": "Członek założyciel",
+      "price": "€39.50",
+      "priceStrike": "€89.99",
+      "cardSub": "12 miesięcy Premium · -50% · pełny zwrot do dnia startu",
+      "perks": [
+        "Pełna biblioteka: 820+ ćwiczeń, 140 treningów",
+        "Wyzwania o kasę do €50",
+        "Rok zaczyna się w dniu startu, nie dziś"
+      ]
+    },
+    "reviews": {
+      "eyebrow": "Program beta",
+      "h2": "Pierwsze opinie.",
+      "items": [
+        {
+          "photo": "beta-tao.png",
+          "handle": "@redtao_",
+          "quote": "w ogóle nie jestem typem na siłownię. przyszłam dla jogi i flow z masą ciała, zostałam dla serii. w końcu aplikacja, która nie wciska mi sztangi. moja mobilność jest najlepsza w życiu."
+        },
+        {
+          "photo": "beta-sarah.png",
+          "handle": "@somin",
+          "quote": "TESTUJĘ LIBO W BECIE OD 6 TYGODNI I PRZEPADŁAM. moja technika przysiadów jest dużo lepsza. zarobiłam €15 na wyzwaniu o kasę, ale wciągnęła mnie seria"
+        },
+        {
+          "photo": "beta-danny.png",
+          "handle": "@guilherme",
+          "quote": "zwykle słabo ogarniam aplikacje, ale plany w libo naprawdę mają sens. powiedziałem, że mam 30 min i hantle, a ono zbudowało mi coś konkretnego. zero lania wody."
+        },
+        {
+          "photo": "beta-marco.png",
+          "handle": "@gabriel",
+          "quote": "dołączyłem do bety libo bez większych oczekiwań. generator treningów jest lepszy niż mój stary trener personalny, i to dużo"
+        },
+        {
+          "photo": "beta-paul.png",
+          "handle": "@tony",
+          "quote": "63 lata i sceptycyzm wobec aplikacji dla siłowniowych bro. wziąłem libo w becie i... plany mobilności są nieziemskie. nagrody to głupia, ale fajna zabawa. 2 miesiące za mną"
+        }
+      ],
+      "q1": "w ogóle nie jestem typem na siłownię. przyszłam dla jogi i flow z masą ciała, zostałam dla serii. w końcu aplikacja, która nie wciska mi sztangi. moja mobilność jest najlepsza w życiu.",
+      "q2": "TESTUJĘ LIBO W BECIE OD 6 TYGODNI I PRZEPADŁAM. moja technika przysiadów jest dużo lepsza. zarobiłam €15 na wyzwaniu o kasę, ale wciągnęła mnie seria",
+      "q3": "zwykle słabo ogarniam aplikacje, ale plany w libo naprawdę mają sens. powiedziałem, że mam 30 min i hantle, a ono zbudowało mi coś konkretnego. zero lania wody.",
+      "q4": "dołączyłem do bety libo bez większych oczekiwań. generator treningów jest lepszy niż mój stary trener personalny, i to dużo",
+      "q5": "63 lata i sceptycyzm wobec aplikacji dla siłowniowych bro. wziąłem libo w becie i... plany mobilności są nieziemskie. nagrody to głupia, ale fajna zabawa. 2 miesiące za mną",
+      "eyebrowV2": "Program beta",
+      "h2V2": "Pierwsze opinie."
+    },
+    "videoReviews": {
+      "h2": "Co mówią ludzie tacy jak ty.",
+      "play": "Odtwórz: opinia {{name}}, {{duration}}",
+      "pause": "Pauza: opinia {{name}}"
+    },
+    "faq": {
+      "headline": "Częste pytania.",
+      "q1": "Czym Libo różni się od innych aplikacji fitness?",
+      "a1": "Libo łączy ogromną bibliotekę ćwiczeń, uporządkowane programy, śledzenie postępów i prawdziwe wyzwania o kasę w jednej aplikacji, z eleganckim ciemnym interfejsem, który nie przeszkadza. Bez reklam, bez bałaganu. Większość aplikacji obiecuje motywację, a Libo dosłownie płaci kasą za regularność.",
+      "q2": "Jak działają wyzwania o kasę?",
+      "a2": "Dołącz do 30-dniowego wyzwania (np. 100 powtórzeń dziennie), codziennie nagrywaj, jak robisz powtórzenia (weryfikacja w aplikacji, nie da się oszukać), a po ukończeniu wypłać prawdziwą kasę. Liczba miejsc jest ograniczona, a twoje 30 dni zaczyna się w chwili dołączenia.",
+      "q3": "Czy Libo jest darmowe?",
+      "a3": "Tak. Każdy członek dostaje jednorazowo 14 dni Premium, bez karty, licząc od pierwszych 5 powtórzeń. Potem plan Free zostaje darmowy: 1 trening w tygodniu, Libo Points za każdy trening, wyzwanie o €5 oraz karty podarunkowe lub gotówkowe za €5. Plan Free nie daje szans w losowaniach w aplikacji, ale każda uprawniona osoba może wziąć udział za darmo drogą pocztową (zobacz zasady losowań).",
+      "q4": "Jakiego sprzętu potrzebuję?",
+      "a4": "Żadnego albo wszystkiego. Libo ma 396 ćwiczeń do domu (większość bez sprzętu) i 432 ćwiczenia na siłownię, w tym 50 ruchów mobilizujących. Filtruj według tego, co masz pod ręką.",
+      "q5": "Czy mogę tworzyć własne treningi?",
+      "a5": "Tak. W kreatorze treningów wybierasz z pełnej biblioteki ćwiczeń, ustawiasz własne serie, powtórzenia i przerwy, a potem zapisujesz i używasz treningów, kiedy chcesz.",
+      "q6": "Czy Libo jest dostępne na Androida?",
+      "a6": "Tak. Libo jest w Google Play na Androida i w App Store na iPhone'a, do pobrania za darmo.",
+      "q7": "Czy mogę realizować uporządkowane programy?",
+      "a7": "Tak. Libo ma wielotygodniowe programy pod konkretne cele: budowę mięśni, redukcję tłuszczu, mobilność i inne. Trzymaj się planu, zapisuj postępy i zobacz realne efekty.",
+      "q8": "Czy Libo śledzi moje postępy?",
+      "a8": "Każda seria, powtórzenie i ciężar są zapisywane. Libo śledzi historię treningów, rekordy osobiste i serie, a postępy w czasie pokazuje na czytelnych wykresach."
+    },
+    "finalCapture": {
+      "h2Line1": "Ograniczona liczba miejsc.",
+      "h2Accent": "Startujesz w dniu dołączenia.",
+      "body": "Liczba miejsc jest ograniczona. Gdy ktoś skończy albo zrezygnuje, jego miejsce się zwalnia. Wszyscy czekający dostają powiadomienie w tej samej chwili, a kto pierwszy je zajmie, ten wchodzi.",
+      "confirm": "Jesteś na liście.",
+      "emailPlaceholder": "Twój e-mail",
+      "button": "Powiadom mnie o starcie",
+      "note": "Twoje 30 dni zaczyna się w chwili dołączenia. Bez czekania na cykl."
+    },
+    "blogTeaser": {
+      "h2": "Poradniki i wiedza.",
+      "seeAll": "Wszystkie wpisy →",
+      "posts": [
+        {
+          "cat": "Historia założyciela",
+          "title": "30 dni, jeden nawyk, prawdziwa kasa",
+          "meta": "Noah F. · 6 min czytania"
+        },
+        {
+          "cat": "Trening",
+          "title": "Jak spalić tłuszcz i utrzymać szczupłą sylwetkę",
+          "meta": "8 min czytania"
+        },
+        {
+          "cat": "Odżywianie",
+          "title": "Proste posiłki z dużą ilością białka w 15 minut",
+          "meta": "5 min czytania"
+        }
+      ]
+    },
+    "affiliate": {
+      "eyebrow": "TWÓRCY I PARTNERZY",
+      "h2Line1": "Twoi odbiorcy trenują.",
+      "h2Accent": "Ty zarabiasz 25% dożywotnio.",
+      "body": "Polecaj Libo, a zapłacimy ci 25% prowizji od subskrypcji poleconych osób, tak długo, jak one zostają członkami i ty też. Dla każdego, kto naprawdę trenuje: twórców, trenerów, siłowni i trenerów personalnych, niezależnie od liczby obserwujących.",
+      "cta": "Zostań partnerem →",
+      "cards": [
+        {
+          "value": "25%",
+          "label": "Prowizja, którą płacimy",
+          "desc": "Od każdej płatności za subskrypcję twoich członków, nie tylko pierwszej."
+        },
+        {
+          "value": "∞",
+          "label": "Cyklicznie",
+          "desc": "Zarabiasz co miesiąc, dopóki twój członek ma subskrypcję."
+        }
+      ]
+    },
+    "waitlist": {
+      "confirm": "Jesteś na liście ✓",
+      "confirmNote": "Sprawdź skrzynkę. Potem cisza aż do dnia startu.",
+      "fmFootnote": "Chcesz wejść przed startem? Zostań członkiem założycielem →",
+      "label": "Adres e-mail",
+      "placeholder": "Twój e-mail",
+      "buttonBusy": "Wysyłanie…",
+      "button": "Dołącz do listy",
+      "note": "Napiszemy w dniu startu. Bez spamu.",
+      "noteMerged": "Bez spamu. Jeden e-mail z potwierdzeniem, potem jeden w dniu startu. Chcesz być pierwszy? ",
+      "fmInline": "Zostań członkiem założycielem →",
+      "challengeLink": "Zobacz, jak działa wyzwanie o kasę →",
+      "stickyButton": "Dołącz"
+    },
+    "different": {
+      "card1Name": "Bez decydowania",
+      "card1Desc": "Dzisiejsza sesja jest wybrana za ciebie.",
+      "card2Name": "Chroniona seria",
+      "card2Desc": "Opuszczony dzień odejmuje jeden dzień, nigdy nie zeruje.",
+      "card3Name": "Wyzwanie o kasę",
+      "card3Desc": "30 zweryfikowanych dni. Prawdziwa kasa. Bez losowania, bez szczęścia.",
+      "card4Name": "Prawdziwa stawka, kiedy chcesz",
+      "card4Desc": "Gotowy na presję? Wyzwanie o kasę płaci €5, €15 lub €50 za 30 dni z rzędu, z budżetu Libo, odłożone w chwili, gdy dołączasz.",
+      "eyebrow": "Czym Libo się wyróżnia",
+      "h2a": "Regularność,",
+      "h2b": "czarno na białym.",
+      "body": "Jedna pętla: otwórz aplikację, zrób sesję, utrzymaj serię. Wyzwanie o kasę jest dobrowolne. Kasa to potwierdzenie, nie powód.",
+      "link": "Jak działa wyzwanie o kasę →",
+      "card3RewardsName": "System nagród",
+      "card3RewardsDesc": "+{{n}} punktów za każdy trening. Wydawaj je na karty podarunkowe i gotówkę."
+    },
+    "insideApp": {
+      "cap1Title": "Weryfikacja powtórzeń",
+      "cap1Sub": "przed kamerą · nie da się oszukać",
+      "cap2Title": "Prawdziwa kasa",
+      "cap2Sub": "bez punktów, bez kart podarunkowych",
+      "cap3Title": "30 dni z rzędu",
+      "cap3Sub": "jeden cel powtórzeń · każdego dnia",
+      "cap4Title": "Zamrożenia serii",
+      "cap4Sub": "chronią opuszczony dzień · seria trwa dalej",
+      "eyebrow": "W aplikacji",
+      "h2a": "Poznaj klub",
+      "h2b": "stworzony",
+      "h2c": "dla regularności.",
+      "phoneAlt": "Dzień wyzwania w aplikacji Libo: 30 powt. × 30 dni, dzień 1 z 30, nagrywanie sesji gotowe do startu",
+      "cap3SubMobile": "jeden cel powtórzeń · każdego dnia · zamrożenie chroni opuszczony dzień"
+    },
+    "creators": {
+      "c1Value": "25%",
+      "c1Label": "Dożywotnia prowizja",
+      "c1Desc": "Od każdej płatności za subskrypcję twoich członków, nie tylko pierwszej.",
+      "c2Value": "∞",
+      "c2Label": "Cyklicznie",
+      "c2Desc": "Zarabiasz co miesiąc, dopóki twój członek ma subskrypcję. Bez limitu, bez daty ważności.",
+      "c3Value": "60 dni",
+      "c3Label": "Okno cookie",
+      "c3Desc": "Dwa miesiące, by kliknięcie zamieniło się w członka. I tak dostajesz prowizję.",
+      "eyebrow": "Twórcy i partnerzy",
+      "h2a": "Twoi odbiorcy trenują.",
+      "h2b": "Ty zarabiasz 25% dożywotnio.",
+      "body": "Polecaj Libo, a zapłacimy ci 25% prowizji od subskrypcji poleconych osób, tak długo, jak one zostają członkami i ty też. Dla każdego, kto naprawdę trenuje: twórców, trenerów, siłowni i trenerów personalnych, niezależnie od liczby obserwujących.",
+      "cta": "Zostań partnerem →"
+    },
+    "guides": {
+      "p1Cat": "Historia założyciela",
+      "p1Title": "30 dni, jeden nawyk, prawdziwa kasa",
+      "p1Meta": "Noah F. · 6 min czytania",
+      "p2Cat": "Trening",
+      "p2Title": "Jak spalić tłuszcz i utrzymać szczupłą sylwetkę",
+      "p2Meta": "8 min czytania",
+      "p3Cat": "Odżywianie",
+      "p3Title": "Proste posiłki z dużą ilością białka w 15 minut",
+      "p3Meta": "5 min czytania",
+      "h2": "Poradniki i wiedza.",
+      "seeAll": "Wszystkie wpisy →"
+    },
+    "loop": {
+      "eyebrow": "Pętla",
+      "h2a": "Zmotywowany w tygodniu",
+      "h2b": "pierwszym.",
+      "h2c": "Znikasz w czwartym.",
+      "body": "To nie problem z dyscypliną. Każdy restart wymusza setkę drobnych decyzji: co trenować, kiedy, czy dzisiaj się liczy. Decyzje wyczerpują. Libo je usuwa: dzienna sesja jest wybrana, słaby tydzień cofa twoją serię (nigdy do zera), a gdy chcesz prawdziwej stawki, czeka wyzwanie o kasę."
+    },
+    "challenges": {
+      "eyebrow": "Wyzwania o kasę",
+      "h2a": "Wybierz swoje",
+      "h2b": "wyzwanie.",
+      "meta": "{{reps}} powt. / dzień · {{days}} dni",
+      "cardCta": "Zobacz wyzwanie →",
+      "allCta": "Wszystkie wyzwania →",
+      "allCtaShort": "Wszystkie →"
+    },
+    "final": {
+      "h2a": "Twoje pierwsze wyzwanie",
+      "h2b": "już jest otwarte.",
+      "body": "Pobierz Libo za darmo na iPhone'a lub Androida, wybierz wyzwanie i zacznij dziś. Ukończ 30 dni z rzędu, a zapłacimy ci €5, €15 lub €50 prawdziwej kasy, z budżetu Libo."
+    },
+    "habit": {
+      "s1Name": "Pojaw się",
+      "s1Desc": "Jedna sesja, gotowa dla ciebie. Bez planowania, bez decyzji. Tylko dzisiejsza robota.",
+      "s2Name": "Utrzymaj serię",
+      "s2Desc": "Dzień po dniu seria rośnie, chroniona zamrożeniami, i nigdy nie spada do zera.",
+      "s3Name": "Stań się kimś, kto trenuje",
+      "s3Desc": "Po 30 dniach to już nie wyzwanie. To ty. Właśnie to jest produktem.",
+      "h2a": "Od jednego powtórzenia do",
+      "h2b": "nawyku."
+    },
+    "waitlistBar": {
+      "full": "Wyzwania o kasę startują razem z aplikacją na iOS. Dołącz do listy oczekujących",
+      "short": "Wyzwania o kasę na iOS →"
+    },
+    "liveBar": {
+      "full": "Libo jest już w App Store i Google Play. Pobierz za darmo",
+      "short": "Pobierz na iOS i Androida →"
+    }
+  },
+  "relaunchPricing": {
+    "seo": {
+      "title": "Cennik | Libo Training Club",
+      "description": "Darmowy plan albo €7.50/mies. za wszystko. Bez karty na start, a darmowy plan jest naprawdę darmowy, to nie okres próbny."
+    },
+    "aria": {
+      "plans": "Plany",
+      "guarantees": "Gwarancje",
+      "faq": "Najczęstsze pytania"
+    },
+    "hero": {
+      "badge": "Subskrypcja",
+      "h1Pre": "Darmowy plan. Albo ",
+      "h1Accent": "€7.50/mies.",
+      "h1Post": " za wszystko.",
+      "sub": "Bez karty na start. Trenuj za darmo, jak długo chcesz, albo przejdź na Premium od €7.50/mies."
+    },
+    "guarantee": [
+      {
+        "title": "Bez karty na start",
+        "body": "Darmowy plan jest darmowy na zawsze, to nie okres próbny."
+      },
+      {
+        "title": "Przejdź wyżej, kiedy chcesz",
+        "body": "Żadnego odliczania, które cię pogania. Trenuj za darmo, jak długo chcesz."
+      },
+      {
+        "title": "Przedsprzedaż ze zwrotem",
+        "body": "Członkostwo założycielskie podlega pełnemu zwrotowi do dnia startu."
+      }
+    ],
+    "faq": {
+      "headline": "Częste pytania.",
+      "subhead": "Te same odpowiedzi co na stronie głównej. Jedno źródło prawdy.",
+      "qPrice": "Co znaczy €7.50/mies.?",
+      "aPrice": "Premium jest rozliczane rocznie, €89.99, co daje €7.50 miesięcznie.",
+      "qRefund": "Czy oferta dla członków założycieli naprawdę podlega zwrotowi?",
+      "aRefund": "Pełny zwrot w dowolnym momencie przed startem, bez pytań. A twoje 12 miesięcy zaczyna się w dniu startu, więc nie tracisz ani dnia na czekanie."
+    }
+  },
+  "relaunchFounder": {
+    "seo": {
+      "title": "Założyciel | Libo World · Training Club"
+    },
+    "hero": {
+      "badge": "O Libo",
+      "h1Line1": "Zbudowane na obecności.",
+      "h1Accent": "Każdego dnia.",
+      "sub": "Libo to nie aplikacja fitness jednego założyciela. To klub treningowy zbudowany na prostym przekonaniu: ludzie nie odpadają, bo brakuje im treningów. Odpadają, bo nic nie tracą, kiedy się poddają."
+    },
+    "why": {
+      "imgAlt": "Noah F., założyciel Libo, niesie dwóch przyjaciół na rękach",
+      "badgeName": "Noah F.",
+      "badgeRole": "Założyciel",
+      "h2": "Dlaczego to budujemy",
+      "pillars": [
+        {
+          "num": "01",
+          "title": "Wykuty w sporcie wyczynowym",
+          "body": "Noah wywodzi się ze sportu wyczynowego: lata gry w piłkę w niemieckiej Regionallidze, powołania do DFB Stützpunkt i do Westfalenauswahl z Bonner SC. Dyscyplina trzymała, bo zawsze było o co grać: drużyna, powołanie, sezon. Libo odtwarza tę stawkę dla wszystkich innych."
+        },
+        {
+          "num": "02",
+          "title": "Krok w tył, dwa kroki do przodu",
+          "body": "Poza boiskiem Noah zbudował dwie udane firmy: markę modową Mieuxnoir i firmę produkującą odzież Manufactnow. Ale życie nie raz cofnęło go o krok: złe decyzje, trudne restarty. Za każdym razem wracał dwa kroki do przodu. Właśnie to nagradza Libo. Nie perfekcję, tylko powrót."
+        },
+        {
+          "num": "03",
+          "title": "Standardy wygrywają z motywacją",
+          "body": "Siła woli słabnie, standardy zostają. Libo zamienia trening w zobowiązanie, którego dotrzymujesz przy innych: publiczne serie, małe grupy, klub, który zauważa, gdy się nie pojawisz."
+        },
+        {
+          "num": "04",
+          "title": "Klub, nie widownia",
+          "body": "Żadnych trenerów ani influencerów sprzedających kursy. Ktokolwiek dołączy później do klubu, członkowie dostają wszystko w ramach Premium. Grupy są małe, serie publiczne, a członkowie pilnują się nawzajem. Produktem są ludzie, którzy się pojawiają. Aplikacja tylko liczy punkty."
+        }
+      ]
+    },
+    "pullQuote": {
+      "line1": "„Motywacja doprowadzi cię do dnia trzeciego.",
+      "line2Pre": "",
+      "line2Accent": "Standardy doprowadzą cię do dnia trzydziestego.”",
+      "name": "Noah F.",
+      "source": "z wpisu „30 dni, jeden nawyk”",
+      "cta": "Przeczytaj cały wpis →"
+    },
+    "vision": {
+      "h2Line1": "Dokąd to",
+      "h2Line2": "zmierza.",
+      "desc": "Wizja Noaha to klub: ekosystem, w którym obecność się kumuluje, a trening, wyzwania, społeczność i nagrody napędzają się nawzajem. Wolimy wypuścić coś nowego, niż to zapowiadać.",
+      "cardPre": "Aplikacja to rozdział pierwszy. Co dalej, zostaje w klubie: ",
+      "cardAccent": "niezmienne jest to, że regularność się opłaca."
+    },
+    "joinCta": {
+      "h2Line1": "Bądź częścią",
+      "h2Accent": "rozdziału pierwszego.",
+      "body": "Ograniczona liczba miejsc w wyzwaniu o kasę. Cena dla członków założycieli, która kończy się w dniu startu. To cała oferta.",
+      "ctaPrimary": "Dostań info o starcie →",
+      "ctaSecondary": "Zobacz cennik"
+    }
+  },
+  "relaunchChallenges": {
+    "seo": {
+      "title": "Wyzwania o kasę: trenuj 30 dni, zarób prawdziwą kasę | Libo",
+      "description": "30 dni. Codzienne powtórzenia. Wrzuć dowód. Wypłać. Bez punktów, bez kart podarunkowych. Po prostu prawdziwa kasa. Ograniczona liczba miejsc trzyma wszystko w uczciwości."
+    },
+    "hero": {
+      "badge1": "Wyzwanie 30-dniowe",
+      "badge2": "Ograniczona liczba miejsc",
+      "h1Line1": "Trenuj 30 dni.",
+      "h1Accent": "Zarób prawdziwą kasę.",
+      "sub": "30 dni. Codzienne powtórzenia. Wrzuć dowód. Wypłać. Bez punktów, bez kart podarunkowych. Po prostu kasa w kieszeni. Ograniczona liczba miejsc trzyma wszystko w uczciwości.",
+      "cta": "Dostań info o starcie →",
+      "imgAlt": "Ekran nagród Libo: wyzwanie o kasę, 100 powtórzeń przez 30 dni, nagroda pieniężna"
+    },
+    "howItWorks": {
+      "h2": "Jak to działa.",
+      "steps": [
+        {
+          "num": "01",
+          "name": "Powtórzenia",
+          "desc": "Zrób dzienny cel powtórzeń: od 30 do 100, zależnie od poziomu wyzwania."
+        },
+        {
+          "num": "02",
+          "name": "Nagraj",
+          "desc": "Nagraj w aplikacji, jak kończysz serię. Kamera pilnuje uczciwości wszystkich."
+        },
+        {
+          "num": "03",
+          "name": "Udostępnij",
+          "desc": "Wrzuć dowód na stories. Twoja seria jest publiczna. O to chodzi."
+        },
+        {
+          "num": "04",
+          "name": "Wypłać",
+          "desc": "30 dni zrobione = prawdziwa kasa w kieszeni. Wypłata na koniec cyklu."
+        }
+      ],
+      "quote": "Codzienne nagrywanie trzyma cię w ryzach. Nie da się oszukać. Najlepsza motywacja, jaką kiedykolwiek miałem.",
+      "quoteAuthor": "Gabriel, który ukończył wyzwanie 100 powtórzeń w becie"
+    },
+    "tiers": {
+      "h2": "Wybierz poziom.",
+      "desc": "Wypłata rośnie razem z zaangażowaniem. Ukończ wszystkie 30 dni, a kasa jest twoja. Opuścisz dni, a pula zostaje w klubie.",
+      "dailyLabel": "Dzienne zobowiązanie",
+      "items": [
+        {
+          "plan": "Darmowy plan",
+          "payout": "€5",
+          "name": "Starter",
+          "desc": "Wyzwanie na start, otwarte dla każdego członka. Udowodnij nawyk, zanim podniesiesz stawkę.",
+          "daily": "30 powt. / dzień",
+          "spots": "Ograniczona liczba miejsc"
+        },
+        {
+          "plan": "Premium",
+          "payout": "€15",
+          "name": "Zaangażowany",
+          "desc": "Środkowy poziom dla członków, którzy już trzymają serię i chcą postawić na nią prawdziwą stawkę.",
+          "daily": "50 powt. / dzień",
+          "spots": "Ograniczona liczba miejsc"
+        },
+        {
+          "plan": "Premium",
+          "payout": "€50",
+          "name": "Flagowe",
+          "desc": "100 powtórzeń dziennie, codziennie, przez 30 dni. Wyzwanie, które obserwuje cały klub.",
+          "daily": "100 powt. / dzień",
+          "spots": "Ograniczona liczba miejsc"
+        }
+      ]
+    },
+    "rules": {
+      "h2Line1": "Prawdziwe zasady.",
+      "h2Line2": "Prawdziwa presja.",
+      "h2Accent": "Nic na niby.",
+      "items": [
+        {
+          "title": "Miejsc naprawdę jest mało",
+          "body": "Liczba miejsc jest ograniczona. To nie licznik marketingowy: pula wypłat to prawdziwe pieniądze, więc limit też jest prawdziwy."
+        },
+        {
+          "title": "Dowód jest naprawdę wymagany",
+          "body": "Codzienne nagranie, udostępnione na stories. Opuścisz dzień, a wyzwanie w tym cyklu się kończy. Możesz dołączyć do następnego."
+        },
+        {
+          "title": "Kasa to naprawdę kasa",
+          "body": "Wypłaty w gotówce od €5 do €50 za ukończone wyzwanie, zależnie od poziomu. Bez punktów, bez kart podarunkowych, bez kredytu w sklepie."
+        },
+        {
+          "title": "Termin to naprawdę start",
+          "body": "Twoje 30 dni zaczyna się w chwili dołączenia. Jedyne odliczanie na tej stronie to to, którego nie da się udawać."
+        }
+      ]
+    },
+    "reserve": {
+      "h2Line1": "Ograniczona liczba miejsc.",
+      "h2Accent": "Startujesz w dniu dołączenia.",
+      "body": "Liczba miejsc jest ograniczona. Gdy ktoś skończy albo zrezygnuje, jego miejsce się zwalnia. Wszyscy czekający dostają powiadomienie w tej samej chwili, a kto pierwszy je zajmie, ten wchodzi. Twoje 30 dni startuje w momencie, gdy wchodzisz. Bez czekania na cykl.",
+      "confirm": "Jesteś na liście.",
+      "emailPlaceholder": "Twój e-mail",
+      "button": "Powiadom mnie o starcie",
+      "note": "Żadnego spamu. Wypisz się w każdej chwili."
+    }
+  },
+  "relaunchPress": {
+    "seo": {
+      "title": "Press kit | Libo"
+    },
+    "aria": {
+      "factSheet": "Fakty w skrócie",
+      "download": "Pobierz {{label}}"
+    },
+    "hero": {
+      "badge": "Press kit",
+      "h1Line1": "Wszystko, czego potrzebujesz,",
+      "h1Line2": "by pisać o Libo.",
+      "subPre": "Logo, zrzuty ekranu, bio założyciela i fakty, gotowe do użycia. Wywiady, dostęp do bety albo cokolwiek innego: ",
+      "email": "press@liboworld.com"
+    },
+    "facts": [
+      {
+        "label": "Co",
+        "value": "Klub treningowy, który płaci kasą"
+      },
+      {
+        "label": "Platforma",
+        "value": "iOS"
+      },
+      {
+        "label": "Etap",
+        "value": "Przed startem · lista oczekujących otwarta"
+      },
+      {
+        "label": "Cennik",
+        "value": "Darmowy plan + €89.99/rok"
+      },
+      {
+        "label": "Ćwiczenia",
+        "value": "820+"
+      },
+      {
+        "label": "Treningi",
+        "value": "140"
+      },
+      {
+        "label": "Wypłaty za wyzwania",
+        "value": "€5-€50 / cykl"
+      },
+      {
+        "label": "Grupy wyzwań",
+        "value": "Ograniczona liczba miejsc / 30 dni"
+      }
+    ],
+    "boilerplate": {
+      "title": "O Libo",
+      "titleTag": "· notka",
+      "body": "Libo to klub treningowy, który płaci członkom prawdziwą kasą za regularność. Oprócz biblioteki 820+ ćwiczeń, 140 treningów i generowanych planów treningowych Libo prowadzi 30-dniowe wyzwania o kasę: członkowie wykonują dzienny cel powtórzeń, nagrywają dowód i na koniec cyklu wypłacają od €5 do €50. Nagranie zostaje na twoim urządzeniu, a udostępnianie jest zawsze dobrowolne. Nigdy nie jest warunkiem wypłaty. Libo startuje na iOS z darmowym planem i subskrypcją Premium za €89.99/rok.",
+      "founderTitle": "Noah F.",
+      "founderTag": "· założyciel",
+      "founderBio": "Noah wywodzi się z niemieckiego sportu wyczynowego: lata gry w piłkę w Regionallidze, powołania do DFB Stützpunkt i do Westfalenauswahl z Bonner SC. Jest też projektantem marki modowej Mieuxnoir i założycielem Manufactnow, firmy zajmującej się produkcją odzieży i doradztwem. Jego zakład z Libo: prawdziwa stawka wygrywa z motywacją, więc klub stawia prawdziwe pieniądze na regularność członków. O psychologii, która za tym stoi, pisze na blogu Libo („30 dni, jeden nawyk, prawdziwa kasa”).",
+      "founderLink": "Cała historia założyciela →",
+      "founderImgAlt": "Noah F., założyciel Libo"
+    },
+    "logos": {
+      "h2": "Logo.",
+      "note": "SVG · Nie rozciągaj, nie zmieniaj kolorów, nie dodawaj efektów",
+      "downloadLabel": "Pobierz SVG ↓",
+      "items": [
+        {
+          "label": "Limonka na ciemnym (główne)",
+          "file": "brand/libo-dark.svg"
+        },
+        {
+          "label": "Czarne na jasnym",
+          "file": "brand/libo-light.svg"
+        },
+        {
+          "label": "Sam znak",
+          "file": "brand/libo-mark.svg"
+        }
+      ]
+    },
+    "shots": {
+      "h2": "Zdjęcia produktu.",
+      "note": "Ramki iPhone 15 Pro · PNG 3x",
+      "items": [
+        {
+          "img": "hero-center.png",
+          "label": "Start i seria"
+        },
+        {
+          "img": "hero-left.png",
+          "label": "Odkrywaj i generuj"
+        },
+        {
+          "img": "hero-right.png",
+          "label": "Nagrody"
+        },
+        {
+          "img": "app-workout.png",
+          "label": "Szczegóły treningu"
+        },
+        {
+          "img": "app-rewards.png",
+          "label": "Wyzwanie o kasę"
+        }
+      ]
+    },
+    "contact": {
+      "h2": "Piszesz o nas?",
+      "body": "Odpowiadamy szybko, podajemy prawdziwe liczby, a Noah udziela wywiadów. Dostęp do bety dla dziennikarzy.",
+      "cta": "press@liboworld.com",
+      "email": "press@liboworld.com"
+    }
+  },
+  "cashChallenges": {
+    "seo": {
+      "title": "Wyzwania o kasę: trenuj 30 dni, zarób prawdziwe pieniądze | Libo",
+      "description": "Trzy poziomy, jedna zasada: 30 dni codziennych powtórzeń, dowód na nagraniu, prawdziwa kasa po ukończeniu. Twoje 30 dni zaczyna się w chwili dołączenia."
+    },
+    "eyebrow": "Wyzwania o kasę",
+    "hero": {
+      "line1": "Wybierz swoje",
+      "line2": "wyzwanie.",
+      "sub": "Trzy poziomy, jedna zasada: 30 dni codziennych powtórzeń, dowód na nagraniu, prawdziwa kasa po ukończeniu. Bez cykli, bez czekania. Twoje 30 dni zaczyna się w chwili dołączenia."
+    },
+    "gridLabel": "Poziomy wyzwań",
+    "rulesLink": "Przeczytaj pełne zasady →",
+    "card": {
+      "meta": "{{reps}} powt. / dzień · {{days}} dni",
+      "cta": "Zobacz wyzwanie →"
+    }
+  },
+  "challengeFunnel": {
+    "cta": {
+      "free": "Dołącz za darmo →",
+      "enter": "Kliknij, by dołączyć →",
+      "checkout": "Kliknij, by dołączyć: {{price}}/rok →",
+      "freeApp": "Dołącz za darmo w aplikacji →",
+      "getApp": "Pobierz aplikację →"
+    },
+    "bar": {
+      "full": "⚡ Ograniczona liczba miejsc. Twoje 30 dni zaczyna się w chwili dołączenia ⚡",
+      "short": "⚡ Mało miejsc. Twoje 30 dni startuje od razu ⚡"
+    },
+    "back": "Wróć do wyzwań",
+    "hero": {
+      "line1": "Trenuj 30 dni.",
+      "line2": "Zarób €{{payout}} w gotówce.",
+      "sub": "{{reps}} powtórzeń dziennie. Dowód na nagraniu. Prawdziwa kasa po ukończeniu. Bez punktów, bez kart podarunkowych.",
+      "tierLabel": "Wyzwanie {{name}}"
+    },
+    "stats": {
+      "payout": "Nagroda w gotówce",
+      "reps": "Powtórzeń dziennie",
+      "days": "Dni z rzędu",
+      "spots": "Miejsc naraz",
+      "spotsValue": "Ograniczona"
+    },
+    "pain": {
+      "title": "Nigdy nie potrzebowałeś planu. Potrzebowałeś powodu, żeby go skończyć.",
+      "body": "Pierwszy tydzień zawsze wychodzi. Problemem jest dzień 19, gdy nikt nie zauważa, czy się pojawiasz. W wyzwaniu ktoś zauważa: wszyscy inni uczestnicy i twoje własne pieniądze.",
+      "line1": "Nie potrzebujesz kolejnego planu.",
+      "line2": "Potrzebujesz powodu, żeby go skończyć."
+    },
+    "steps": {
+      "title": "Powtórzenie → dowód → wypłata.",
+      "note": "Bez opłaty za wyzwanie: udział masz w ramach subskrypcji. Twoje 30 dni zaczyna się w chwili dołączenia. Jeśli wyzwanie jest pełne, zgłoś chęć udziału, a dostaniesz powiadomienie, gdy tylko zwolni się miejsce. W aplikacji wyzwania znajdziesz w zakładce Nagrody.",
+      "s1": {
+        "title": "Powtórzenia",
+        "body": "{{reps}} powtórzeń, codziennie, przez 30 dni."
+      },
+      "s2": {
+        "title": "Nagraj",
+        "body": "Nagraj serię w aplikacji. Kamera pilnuje uczciwości."
+      },
+      "s3": {
+        "title": "Udowodnij",
+        "body": "Twoje codzienne nagranie jest dowodem: weryfikacja w aplikacji, nie da się oszukać."
+      },
+      "s4": {
+        "title": "Wypłać",
+        "body": "30 dni zrobione = €{{payout}} w twojej kieszeni."
+      }
+    },
+    "inside": {
+      "eyebrow": "W środku wyzwania",
+      "line1": "Twoje 30 dni",
+      "line2": "na ekranie.",
+      "pill1": "Licznik powtórzeń na żywo",
+      "pill2": "Weryfikacja kamerą",
+      "pill3": "Wypłata w prawdziwej gotówce",
+      "bridge": "W aplikacji wyzwania znajdziesz w zakładce Nagrody.",
+      "altSummary": "Podsumowanie po treningu w aplikacji Libo"
+    },
+    "winners": {
+      "title": "Ukończyli. Dostali kasę.",
+      "earned": "zarobione €{{amount}} · 30 dni"
+    },
+    "offer": {
+      "freeTitle": "Starter jest darmowy.",
+      "freeBody": "Poziom za €5 masz w darmowym planie. Dołącz w dniu startu i zacznij swoje 30 dni w dniu, w którym wejdziesz.",
+      "upsell": "Chcesz poziomy za €15 i €50? Weź Premium →",
+      "title": "Zablokuj rok przed startem.",
+      "per": "/ rok",
+      "body": "Płatne Premium odblokowuje ten poziom. Nie rezerwuje miejsca. Liczba miejsc jest ograniczona, decyduje kolejność. Jeśli wyzwanie jest pełne, zgłoś chęć udziału, a dostaniesz powiadomienie, gdy tylko zwolni się miejsce.",
+      "note": "Pełny zwrot do dnia startu.",
+      "eyebrowFree": "Opcjonalne ulepszenie · -50% do startu",
+      "eyebrow": "Premium · -50% do startu",
+      "sub": "Pierwszy rok Premium · -50% · pełny zwrot do dnia startu",
+      "tick1": "Pełna biblioteka: 820+ ćwiczeń, 140 treningów",
+      "tick2": "Odblokowuje to wyzwanie, decyduje kolejność",
+      "tick3": "Rok zaczyna się w dniu startu, nie dziś",
+      "titleFree": "Odblokuj wyzwanie o €15.",
+      "ledeFree": "Starter za €5 jest darmowy dla każdego członka. Płatne Premium otwiera wyzwanie o €15 (50 powtórzeń dziennie), a teraz pierwszy rok jest za pół ceny.",
+      "ledeFreeClosed": "Starter za €5 jest darmowy dla każdego członka. Płatne Premium otwiera wyzwanie o €15 (50 powtórzeń dziennie) i wyzwanie o €50 (100 powtórzeń dziennie).",
+      "tickUnlock": "Odblokowane wyzwanie o €15: 50 powtórzeń dziennie przez 30 dni",
+      "tickFreeze": "1 zamrożenie serii na wyzwanie, +1 do zdobycia",
+      "ctaFree": "Weź Premium: {{price}}/rok →",
+      "eyebrowClosed": "Premium · już w aplikacji",
+      "titleClosed": "Weź Premium w aplikacji.",
+      "perYear": "/ rok",
+      "perMonth": "/ mies.",
+      "subApp": "lub {{year}} rocznie · Premium w aplikacji",
+      "tick3App": "Anuluj w każdej chwili w App Store lub Google Play",
+      "eyebrowClosedElite": "Elite · już w aplikacji",
+      "titleClosedElite": "Weź Elite w aplikacji.",
+      "subAppElite": "lub {{year}} rocznie · Elite w aplikacji"
+    },
+    "faq": {
+      "title": "Masz pytania?",
+      "scam": {
+        "q": "Czy to oszustwo? Czemu aplikacja miałaby mi płacić?",
+        "a": "Twoja wypłata jest odkładana w gotówce w chwili dołączenia, z budżetu Libo, i nigdy nie zależy od tego, czy inni członkowie odpadną. Bez losowania, bez szczęścia: zrób robotę, dostań kasę."
+      },
+      "pay": {
+        "q": "Czy muszę płacić, żeby dołączyć?",
+        "aFree": "Nie. To wyzwanie masz w darmowym planie. Bez opłaty za wyzwanie i bez karty.",
+        "aPremium": "Nie ma opłaty za wyzwanie. Płatne Premium odblokowuje to wyzwanie, a udział masz w ramach subskrypcji.",
+        "aElite": "Nie ma opłaty za wyzwanie. Płatne Elite odblokowuje to wyzwanie, a udział masz w ramach subskrypcji."
+      },
+      "tooGood": {
+        "q": "„Darmowa kasa”: zbyt piękne, by było prawdziwe?",
+        "a": "Większość ludzi nie kończy 30 dni z rzędu. Właśnie o to chodzi: kasa sprawia, że ostatnie dziesięć dni da się przetrwać, a i tak płaci ją Libo."
+      },
+      "miss": {
+        "q": "Co jeśli opuszczę dzień?",
+        "a": "Chroni cię zamrożenie serii. Premium daje 1 na wyzwanie, a każdy, darmowy czy płacący, może zdobyć drugie, trenując 60 z ostatnich 90 dni. Gdy skończą ci się zamrożenia, opuszczony dzień kończy podejście. Właśnie dlatego ukończenie jest warte kasy. Możesz dołączyć ponownie, gdy zwolni się miejsce."
+      },
+      "equipment": {
+        "q": "Czy potrzebuję sprzętu?",
+        "a": "Nie. Każdy ruch w wyzwaniach to ćwiczenie z masą ciała: pompki, przysiady, wspinaczka, burpees i inne. Sam wybierasz, co robisz danego dnia."
+      },
+      "when": {
+        "q": "Kiedy dostanę kasę?",
+        "a": "Gdy dzień 30 przejdzie weryfikację. Wypłacamy prawdziwą gotówkę. Bez punktów, bez kart podarunkowych, bez kredytu w sklepie."
+      }
+    },
+    "close": {
+      "line1": "Ograniczona liczba miejsc.",
+      "line2": "Startujesz w dniu dołączenia.",
+      "sub": "Płatne Premium odblokowuje ten poziom. Decyduje kolejność, a liczba miejsc jest ograniczona. Jeśli jest pełno, dostaniesz powiadomienie, gdy tylko zwolni się miejsce. Pierwszy rok -50% do startu, z pełnym zwrotem.",
+      "waitlist": "Albo dołącz do darmowej listy oczekujących",
+      "subFree": "Wyzwanie Starter za €5 jest darmowe dla każdego członka. Zostaw e-mail, a zachowamy ci miejsce. Decyduje kolejność.",
+      "upsell": "Chcesz poziomy za €15 i €50? Weź Premium →",
+      "upsellClosed": "Chcesz poziomy za €15 i €50? Weź Premium →",
+      "subClosed": "Płatne Premium odblokowuje ten poziom. Decyduje kolejność, a liczba miejsc jest ograniczona. Jeśli jest pełno, dostaniesz powiadomienie, gdy tylko zwolni się miejsce.",
+      "subFreeApp": "Wyzwanie Starter za €5 jest darmowe dla każdego członka. Pobierz Libo, otwórz Nagrody i dołącz: decyduje kolejność.",
+      "subClosedElite": "Płatne Elite odblokowuje ten poziom. Decyduje kolejność, a liczba miejsc jest ograniczona. Jeśli jest pełno, dostaniesz powiadomienie, gdy tylko zwolni się miejsce."
+    },
+    "footerNote": "Obowiązują zasady wyzwania",
+    "seo": {
+      "title": "Trenuj 30 dni. Zarób €{{payout}} w gotówce. | Libo",
+      "description": "{{reps}} powtórzeń dziennie przez 30 dni. Dowód na nagraniu. Prawdziwa kasa po ukończeniu. Bez punktów, bez kart podarunkowych."
+    },
+    "video": {
+      "title": "Zobacz, jak to działa.",
+      "playLabel": "Odtwórz: wyzwanie o kasę, 2 minuty 24 sekundy",
+      "caption": "Wyzwanie o kasę (2:24)",
+      "rulesLink": "Przeczytaj pełne zasady",
+      "schemaDescription": "Jak działa wyzwanie o kasę w Libo: wybierz wyzwanie, zapisuj powtórzenia w aplikacji przez 30 dni, prześlij dowód i odbierz kasę po ukończeniu."
+    },
+    "social": {
+      "title": "Ludzie, którzy naprawdę dostali kasę.",
+      "titleV2": "Ludzie, którzy naprawdę wytrwali."
+    },
+    "capture": {
+      "confirm": "Jesteś na liście ✓",
+      "label": "Twój e-mail",
+      "placeholder": "Twój e-mail",
+      "btn": "Dołącz za darmo →"
+    }
+  },
+  "joinFunnel": {
+    "screens": {
+      "home": {
+        "alt": "Ekran startowy Libo z aktywnym planem i dzisiejszym treningiem",
+        "caption": "Dzisiejszy trening"
+      },
+      "run": {
+        "alt": "Ekran dnia wyzwania o kasę z 30-dniowym trackerem",
+        "caption": "Dzień wyzwania"
+      },
+      "rewards": {
+        "alt": "Zakładka nagród z punktami, serią i otwartymi wyzwaniami",
+        "caption": "Seria i nagrody"
+      },
+      "titleLine1": "Tak wygląda",
+      "titleLine2": "aplikacja.",
+      "lede": "Prawdziwe ekrany z aplikacji. Nic tu nie jest makietą."
+    },
+    "pills": {
+      "session": "Dzienna sesja wybrana za ciebie",
+      "streak": "Seria, która przetrwa słaby tydzień",
+      "cash": "Wyzwania o kasę z prawdziwymi pieniędzmi w grze"
+    },
+    "stats": {
+      "exercises": {
+        "value": "820+",
+        "label": "Ćwiczeń"
+      },
+      "workouts": {
+        "value": "140",
+        "label": "Treningów z przewodnikiem"
+      },
+      "platforms": {
+        "value": "iOS",
+        "label": "Oba sklepy w dniu startu"
+      },
+      "freeTier": {
+        "value": "Darmowy plan",
+        "label": "Bez karty na start"
+      },
+      "s1": "Ćwiczeń",
+      "s2": "Treningów",
+      "s3": "Poziomy wyzwań o kasę",
+      "s3Mobile": "Poziomy wyzwań",
+      "s4": "Darmowy plan",
+      "label": "Libo w liczbach"
+    },
+    "offer": {
+      "benefit1": "12 miesięcy Premium",
+      "benefit2": "Pierwszy w środku w dniu startu",
+      "benefit3": "Wszystkie poziomy wyzwań o kasę odblokowane",
+      "benefit4": "1 zamrożenie serii na wyzwanie, +1 do zdobycia",
+      "benefit5": "Pełny zwrot do dnia startu",
+      "titleLine1": "Jedna oferta.",
+      "titleLine2": "Jedna cena.",
+      "badge": "Tylko przed startem",
+      "per": "pierwszy rok",
+      "note": "Twój rok zaczyna się w dniu startu, nie w dniu płatności.",
+      "unavailable": "Płatność dla członków założycieli otworzy się za chwilę. Zajrzyj ponownie.",
+      "fine": "Płatność otwiera się tylko z tej karty, a cena jest zawsze widoczna najpierw. Chcesz tylko wiadomości o starcie? Lista oczekujących jest na ",
+      "tick1": "Wszystko z planu Free plus pełna biblioteka",
+      "tick2": "Dostęp do każdego poziomu wyzwań, decyduje kolejność",
+      "tick3": "1 zamrożenie serii na wyzwanie, +1 do zdobycia",
+      "tick4": "Odznaka członka założyciela · pierwszy w środku w dniu startu",
+      "tick5": "Rok zaczyna się w dniu startu · pełny zwrot do dnia startu",
+      "eyebrow": "Przedsprzedaż · do dnia startu",
+      "h2a": "Zablokuj rok",
+      "h2b": "przed startem.",
+      "badgeMobile": "Przed startem",
+      "title": "Członek założyciel",
+      "fineLink": "stronie głównej",
+      "eyebrowClosed": "Subskrypcja",
+      "h2aClosed": "Cały klub,",
+      "h2bClosed": "jedna subskrypcja.",
+      "fineClosed": "Premium kupujesz w aplikacji. Ta karta pokazuje cenę, to nie jest płatność."
+    },
+    "faq": {
+      "q1": "Czym jest Libo?",
+      "a1": "Klubem treningowym: 820+ ćwiczeń, 140 treningów, generowane plany, seria, która nigdy nie spada do zera, i 30-dniowe wyzwania o kasę, które płacą prawdziwe pieniądze za regularność.",
+      "q2": "Ile kosztuje subskrypcja?",
+      "a2": "Jest darmowy plan, bez karty. Premium kosztuje €89.99 rocznie (około €7.50/mies.) lub €17.99 miesięcznie.",
+      "q3": "Kim jest członek założyciel?",
+      "a3": "To oferta przed startem: 12 miesięcy Premium z 50% zniżką, pierwszy w środku w dniu startu, wszystkie poziomy wyzwań odblokowane i pełny zwrot do dnia startu.",
+      "q4": "Czy Libo już jest dostępne?",
+      "a4": "Tak. Libo jest w App Store na iPhone'a i w Google Play na Androida, do pobrania za darmo.",
+      "q5": "Jak działają wyzwania o kasę?",
+      "a5": "30 dni codziennych powtórzeń, nagranych i zweryfikowanych w aplikacji, wypłacanych w prawdziwej gotówce po ukończeniu: €5, €15 lub €50 zależnie od poziomu. Bez losowania, bez szczęścia.",
+      "titleLine1": "Zanim",
+      "titleLine2": "dołączysz.",
+      "title": "Masz pytania?"
+    },
+    "seo": {
+      "title": "Zostań członkiem założycielem | Libo Training Club",
+      "description": "Dołącz do Libo jako członek założyciel za €39.50: 50% zniżki na pierwszy rok, pełny zwrot do dnia startu. Twój rok zaczyna się w dniu, w którym aplikacja wystartuje.",
+      "titleClosed": "Subskrypcja | Libo Training Club",
+      "descriptionClosed": "Premium odblokowuje pełną bibliotekę, wyzwania o €15 i €50 oraz 2× punkty. Jest też darmowy plan, bez karty."
+    },
+    "contextBar": "Oferta założycielska · -50% na pierwszy rok · do 13 października",
+    "contextBarShort": "-50% na pierwszy rok · do 13 paź",
+    "hero": {
+      "eyebrow": "Klub treningowy",
+      "titleLine1": "Wejdź",
+      "titleLine2": "do klubu.",
+      "body": "Dzienny trening gotowy dla ciebie, seria, która nigdy nie spada do zera, i wyzwania o kasę z prawdziwymi pieniędzmi w grze.",
+      "footnote": "-50% na pierwszy rok · pełny zwrot do dnia startu",
+      "photoAlt": "Członek Libo w trakcie sesji",
+      "photoCaption": "W środku klubu",
+      "h1a": "Wejdź",
+      "h1b": "do klubu.",
+      "caption": "W środku klubu",
+      "footnoteClosed": "Pełny rok Premium · już w aplikacji",
+      "videoPlayLabel": "Odtwórz: zostań członkiem założycielem, 2 minuty 44 sekundy",
+      "videoCaption": "W środku klubu (2:44)",
+      "rulesLink": "Przeczytaj pełne warunki",
+      "videoSchemaDescription": "Noah, założyciel Libo, o tym, czym jest oferta dla członków założycieli, co odblokowuje Premium i dlaczego istnieje tylko przed startem."
+    },
+    "pocket": {
+      "titleLine1": "Cały twój klub",
+      "titleLine2": "w kieszeni.",
+      "body": "Plany, sesje z przewodnikiem, serie, wyzwania o kasę i nagrody. Jedna aplikacja, na iOS, od dnia startu.",
+      "photoAlt": "Podsumowanie ukończonej sesji Libo gotowe do udostępnienia",
+      "h2a": "Cały twój klub",
+      "h2b": "w kieszeni.",
+      "lede": "Wszystko w jednej aplikacji: twoja sesja, twoja seria, twoje wyzwania, twoje postępy. Jedno dotknięcie, każdego dnia.",
+      "alt": "Ekran startowy Libo z aktywnym planem i dzisiejszym treningiem",
+      "pill1": "Dzisiejszy trening",
+      "pill2": "Seria i zamrożenia",
+      "pill3": "Śledzenie postępów"
+    },
+    "close": {
+      "titleLine1": "Zacznij dziś.",
+      "titleLine2": "Nie kiedyś.",
+      "body": "-50% na pierwszy rok, z pełnym zwrotem do dnia startu. Czekając, tracisz tylko zniżkę.",
+      "waitlistLink": "Jeszcze nie teraz? Dołącz do darmowej listy oczekujących →",
+      "h2a": "Zacznij dziś.",
+      "h2b": "Nie kiedyś.",
+      "fine": "-50% na pierwszy rok · rok zaczyna się w dniu startu · pełny zwrot do dnia startu",
+      "fineMobile": "-50% na pierwszy rok · rok od dnia startu · zwrot do dnia startu",
+      "fineClosed": "Darmowy plan, bez karty. Premium anulujesz w każdej chwili.",
+      "fineMobileClosed": "Darmowy plan, bez karty. Premium anulujesz w każdej chwili."
+    },
+    "cta": {
+      "sticky": "Zostań członkiem założycielem →",
+      "primary": "Zostań członkiem założycielem: {{price}} →",
+      "unpriced": "Zostań członkiem założycielem →"
+    },
+    "proof": {
+      "m1Name": "Thao",
+      "m1Meta": "@redtao_ · joga + masa ciała",
+      "m2Name": "Somin",
+      "m2Meta": "@somin · zarobiła €15, utrzymała serię",
+      "m3Name": "Guilherme",
+      "m3Meta": "@guilherme · 30 min + hantle",
+      "m4Name": "Tony",
+      "m4Meta": "@tony · 47, plany mobilności",
+      "label": "Prawdziwi członkowie z bety"
+    },
+    "holds": {
+      "c1Title": "Bez decydowania",
+      "c1Body": "Otwórz aplikację. Dzisiejsza sesja jest już wybrana pod twój cel, czas i sprzęt. Nigdy więcej stresu z planowaniem.",
+      "c2Title": "Postęp się sumuje",
+      "c2Body": "Seria nigdy nie spada do zera. Opuszczony dzień odejmuje jeden dzień, a zamrożenia chronią cię, gdy życie się wtrąca.",
+      "c3Title": "Prawdziwa kasa, prawdziwe zasady",
+      "c3Body": "Wyzwania o kasę płacą prawdziwe pieniądze za 30 zweryfikowanych dni. Bez losowania, bez szczęścia. Zrób robotę, dostań kasę.",
+      "h2a": "Dlaczego klub",
+      "h2b": "działa."
+    },
+    "stores": {
+      "ios": "W App Store",
+      "android": "W Google Play"
+    },
+    "capture": {
+      "confirm": "Jesteś na liście ✓",
+      "aria": "Adres e-mail",
+      "placeholder": "Twój e-mail",
+      "btn": "Dołącz do listy"
+    }
+  },
+  "membershipV2": {
+    "plans": {
+      "free": {
+        "name": "Free",
+        "price": "€0",
+        "per": "na zawsze",
+        "blurb": "Wszystko, czego potrzebujesz, by zacząć trenować już dziś. Bez karty, bez odliczania okresu próbnego.",
+        "perk1": "Pełna biblioteka 820+ ćwiczeń",
+        "perk2": "80 ze 140 treningów z przewodnikiem",
+        "perk3": "Generator planów: jeden zapisany plan, do 4 tygodni",
+        "perk4": "Wszystko, co zapiszesz, plus trendy z 7 dni",
+        "perk5": "Wyzwanie o €5, udział za darmo",
+        "cta": "Zacznij za darmo",
+        "perk6": "Szanse w każdym losowaniu: {{count}}, +{{loyalty}} za każdy miesiąc treningów"
+      },
+      "founding": {
+        "name": "Członek założyciel",
+        "badge": "Przedsprzedaż · -50%",
+        "price": "€39.50",
+        "per": "12 miesięcy · cena założycielska do 13 października",
+        "strike": "€89.99",
+        "strikeNote": "zwrot do dnia startu",
+        "blurb": "Zablokuj pełny rok Premium przed startem. Twój rok zaczyna się w dniu startu, nie dziś.",
+        "perk1": "Wszystko z Premium, -50%",
+        "perk2": "Rok zaczyna się w dniu startu",
+        "perk3": "Pełny zwrot do dnia startu",
+        "perk4": "Odznaka członka założyciela",
+        "perk5": "Pierwszy w środku w dniu startu",
+        "cta": "Zostań członkiem założycielem →"
+      },
+      "premium": {
+        "name": "Premium",
+        "price": "€89.99",
+        "per": "/rok · €7.50/mies.",
+        "monthly": "lub €17.99/mies. w trybie miesięcznym, anulujesz w każdej chwili",
+        "blurb": "Ta sama aplikacja, bez sufitów. Głębia, nie dostęp.",
+        "perk1": "Wszystkie 140 treningów z przewodnikiem",
+        "perk2": "Dowolna liczba planów, dowolnej długości",
+        "perk3": "Trendy z 30 i 90 dni plus mapa mięśni",
+        "perk4": "Wyzwania o €15 i €50",
+        "perk5": "1 zamrożenie serii na wyzwanie, +1 do zdobycia, oraz 2× punkty",
+        "cta": "Pobierz Libo z App Store →",
+        "perk6": "Szanse w każdym losowaniu: {{count}}, +{{loyalty}} za każdy miesiąc treningów"
+      }
+    },
+    "guarantee": {
+      "g1": {
+        "title": "Bez karty na start",
+        "body": "Darmowy plan jest naprawdę darmowy, to nie okres próbny."
+      },
+      "g2": {
+        "title": "Przejdź wyżej, kiedy chcesz",
+        "body": "Żadnego odliczania, które cię pogania. Trenuj za darmo, jak długo chcesz."
+      },
+      "g3": {
+        "title": "Przedsprzedaż ze zwrotem",
+        "body": "Członkostwo założycielskie podlega pełnemu zwrotowi do dnia startu."
+      }
+    },
+    "faq": {
+      "free": {
+        "q": "Czy Libo jest darmowe?",
+        "a": "Tak. Każdy członek dostaje jednorazowo 14 dni Premium, bez karty, licząc od pierwszych 5 powtórzeń. Potem plan Free zostaje darmowy: 1 trening w tygodniu, Libo Points za każdy trening, wyzwanie o €5 oraz karty podarunkowe lub gotówkowe za €5. Plan Free nie daje szans w losowaniach w aplikacji, ale każda uprawniona osoba może wziąć udział za darmo drogą pocztową (zobacz zasady losowań)."
+      },
+      "challenges": {
+        "q": "Jak działają wyzwania o kasę?",
+        "a": "Wybierz wyzwanie i rób jego dzienny cel powtórzeń przez 30 dni. Każdą sesję nagrywasz w aplikacji, więc podejście jest zweryfikowane. Nie da się tego podrobić. Twoje 30 dni zaczyna się w chwili dołączenia, a ukończenie wypłaca prawdziwą gotówkę. Płatne Premium odblokowuje wyzwanie o €15 (50 powtórzeń dziennie) i wyzwanie o €50 (100 powtórzeń dziennie). Liczba miejsc jest ograniczona, decyduje kolejność."
+      },
+      "monthlyPrice": {
+        "q": "Co znaczy €7.50/mies.?",
+        "a": "Premium kosztuje €17.99 miesięcznie lub €89.99 rocznie, co daje €7.50 miesięcznie. Płacisz co miesiąc lub co rok, a subskrypcję zakładasz i anulujesz w App Store lub Google Play."
+      },
+      "subhead": "Te same odpowiedzi co na stronie głównej. Jedno źródło prawdy."
+    },
+    "seo": {
+      "title": "Subskrypcja | Libo Training Club",
+      "description": "Premium kosztuje €17.99 miesięcznie lub €89.99 rocznie (około €7.50 miesięcznie). Pierwsze 14 dni masz ze wszystkimi funkcjami Premium i bez karty. Potem plan Free daje 1 trening w tygodniu."
+    },
+    "billing": {
+      "label": "Okres rozliczeniowy",
+      "monthly": "Miesięcznie",
+      "yearly": "Rocznie",
+      "perMonth": "/mies.",
+      "perYear": "/rok · {{pm}}/mies.",
+      "noteMonthly": "Z miesiąca na miesiąc. Anulujesz w każdej chwili.",
+      "noteYearly": "Oszczędzasz {{pct}}% względem miesięcznej."
+    },
+    "hero": {
+      "eyebrow": "Subskrypcja",
+      "h1Pre": "Trenuj i ",
+      "h1Accent": "zarabiaj",
+      "h1Post": ". Na swoim poziomie.",
+      "sub": "Pierwsze 14 dni masz ze wszystkimi funkcjami Premium, bez karty. Potem zostań na Premium miesięcznie lub rocznie. Subskrypcję zakładasz i anulujesz w App Store lub Google Play."
+    },
+    "choose": {
+      "h2": "Wybierz subskrypcję",
+      "save": "Oszczędzasz {{pct}}%",
+      "perMonth": "/mies.",
+      "perYear": "/rok",
+      "yearlyNote": "{{pm}}/mies., płatne rocznie",
+      "monthlyNote": "Płatne miesięcznie. Anulujesz w każdej chwili.",
+      "freePer": "darmowy plan",
+      "freeNote": "Bez karty.",
+      "mostPopular": "Najpopularniejszy",
+      "seeAll": "Zobacz wszystko, co zawiera",
+      "buyNote": "Subskrypcję zakładasz w aplikacji, przez App Store lub Google Play.",
+      "cashNote": "Wyzwania o kasę wypłacają tylko wtedy, gdy zrobisz dzienne powtórzenia przez wszystkie 30 dni, nagrane w aplikacji.",
+      "rulesLink": "Zasady wyzwań o kasę",
+      "comingSoon": "Wkrótce",
+      "saveUpTo": "Oszczędzasz do {{pct}}%"
+    },
+    "tiers": {
+      "free": {
+        "name": "Free",
+        "tagline": "Zacznij trenować dziś. Bez karty, bez odliczania okresu próbnego.",
+        "cta": "Zacznij za darmo w aplikacji",
+        "h1": "820+ ćwiczeń i 80 ze 140 treningów z przewodnikiem",
+        "h2": "Trener AI: 1 wiadomość dziennie",
+        "h3": "€5 w gotówce za 30 powtórzeń dziennie, 30 dni z rzędu",
+        "h4": "Punkty za każdy trening",
+        "h5": "Szanse na rundę losowania: {{count}}, +{{loyalty}} za każdy miesiąc treningów",
+        "i1": "Pełna biblioteka 820+ ćwiczeń",
+        "i2": "80 ze 140 treningów z przewodnikiem",
+        "i3": "Generator planów: jeden zapisany plan, do 4 tygodni",
+        "i4": "Wszystko, co zapiszesz, plus trendy z 7 dni",
+        "i5": "Trener AI: 1 wiadomość tekstowa dziennie",
+        "i6": "Wyzwanie o €5: 30 powtórzeń dziennie przez 30 dni, udział za darmo",
+        "i7": "Punkty za każdy trening, na karty podarunkowe za €5 i €10",
+        "i8": "Szanse na rundę losowania: {{count}}, +{{loyalty}} za każdy miesiąc treningów"
+      },
+      "training": {
+        "name": "Training",
+        "tagline": "Pełna aplikacja treningowa, bez dodatkowych nagród.",
+        "cta": "Weź Training w aplikacji",
+        "h1": "Wszystkie 140 treningów z przewodnikiem, bez limitu planów",
+        "h2": "Trendy z 30 i 90 dni plus mapa mięśni",
+        "h3": "Trener AI: 1 wiadomość dziennie",
+        "h4": "Punkty, losowania i wyzwania o kasę jak w planie Free",
+        "i1": "Wszystko z planu Free",
+        "i2": "Wszystkie 140 treningów z przewodnikiem",
+        "i3": "Dowolna liczba planów, dowolnej długości",
+        "i4": "Trendy z 30 i 90 dni plus mapa mięśni",
+        "i5": "Trener AI: 1 wiadomość tekstowa dziennie, jak w planie Free",
+        "i6": "Punkty, szanse w losowaniach i wyzwania o kasę na poziomie planu Free"
+      },
+      "premium": {
+        "name": "Premium",
+        "tagline": "Pełna aplikacja, bez sufitów.",
+        "cta": "Weź Premium w aplikacji",
+        "h1": "Wszystkie 140 treningów z przewodnikiem, bez limitu planów",
+        "h2": "Trener AI: 10 wiadomości dziennie + notatki głosowe",
+        "h3": "Wyzwania o €15 i €50: 50 lub 100 powtórzeń dziennie, 30 dni",
+        "h4": "2× punkty i wydarzenia społeczności",
+        "h5": "Szanse na rundę losowania: {{count}}, +{{loyalty}} za każdy miesiąc treningów",
+        "i1": "Wszystko z planu Free",
+        "i2": "Wszystkie 140 treningów z przewodnikiem",
+        "i3": "Dowolna liczba planów, dowolnej długości",
+        "i4": "Trendy z 30 i 90 dni plus mapa mięśni",
+        "i5": "Trener AI: 10 wiadomości dziennie plus notatki głosowe",
+        "i6": "Wyzwania o €15 i €50: 50 lub 100 powtórzeń dziennie przez 30 dni",
+        "i7": "1 zamrożenie serii na wyzwanie, +1 do zdobycia",
+        "i8": "2× punkty za każdy trening plus karta podarunkowa za €20",
+        "i9": "Wydarzenia społeczności",
+        "i10": "Szanse na rundę losowania: {{count}}, +{{loyalty}} za każdy miesiąc treningów",
+        "h6": "Nagrody fizyczne o dowolnej wartości",
+        "i11": "Nagrody fizyczne o dowolnej wartości",
+        "i12": "Wczesny dostęp do nowych funkcji"
+      },
+      "elite": {
+        "name": "Elite",
+        "tagline": "Więcej coachingu, wyzwania tylko dla Elite i wydarzenia VIP.",
+        "cta": "Weź Elite w aplikacji",
+        "h0": "Wszystko z Premium",
+        "h1": "Trener AI: 10 wiadomości dziennie + notatki głosowe",
+        "h2": "Wyzwanie o €50 (100 powtórzeń dziennie) + wyzwania twórców tylko dla Elite",
+        "h3": "Wydarzenia VIP i wczesny dostęp do nowych funkcji",
+        "h4": "3× punkty za każdy trening",
+        "h5": "Szanse na rundę losowania: {{count}}, +{{loyalty}} za każdy miesiąc treningów",
+        "i1": "Wszystko z Premium",
+        "i2": "Trener AI: 10 wiadomości dziennie plus notatki głosowe",
+        "i3": "Wyzwania tylko dla Elite: wyzwanie o €50 (100 powtórzeń dziennie przez 30 dni) i wyzwania twórców",
+        "i4": "Wydarzenia VIP",
+        "i5": "Wczesny dostęp do nowych funkcji",
+        "i6": "3× punkty za każdy trening",
+        "i7": "Szanse na rundę losowania: {{count}}, +{{loyalty}} za każdy miesiąc treningów",
+        "h6": "Nagrody fizyczne o dowolnej wartości",
+        "i8": "Nagrody fizyczne o dowolnej wartości"
+      }
+    },
+    "inclusions": {
+      "eyebrow": "Co zawiera",
+      "h2": "Wszystko w planie {{tier}}",
+      "label": "Plan"
+    },
+    "loyalty": {
+      "eyebrow": "Lojalność",
+      "h2": "Trenuj dłużej. Więcej szans.",
+      "sub": "Szanse w losowaniach to bonus do twojej subskrypcji. Za każdy kolejny miesiąc treningów z rzędu znowu dostajesz szanse ze swojego planu.",
+      "month": "Miesiąc {{n}}",
+      "unit": "szans na rundę",
+      "aria": "Szanse na rundę losowania w planie {{tier}}, według miesiąca",
+      "foot": "Miesiąc się liczy, gdy ukończysz co najmniej jeden trening trwający {{min}}+ minut. Liczymy do {{max}} miesięcy, a miesiąc przerwy zeruje licznik. Każda szansa ma takie samo prawdopodobieństwo."
+    },
+    "more": {
+      "h2": "Więcej niż subskrypcja",
+      "t1": "Anulujesz w każdej chwili",
+      "b1": "Zarządzaj lub anuluj w ustawieniach App Store lub Google Play. Bez maili, bez telefonów.",
+      "t2": "Prawdziwy trener w kieszeni",
+      "b2": "Pytaj trenera AI o trening, technikę lub plan. Wiadomości tekstowe w każdym planie, notatki głosowe w Premium.",
+      "t3": "Nagrody, które możesz wydać",
+      "b3": "Każdy trening daje punkty. Wydawaj je na karty podarunkowe w sklepie z nagrodami, a z Premium także na nagrody fizyczne.",
+      "t4": "Wyzwania i wydarzenia tylko dla członków",
+      "b4": "Wydarzenia społeczności w Premium."
+    },
+    "final": {
+      "h2": "Zacznij dziś.",
+      "sub": "Pobierz Libo i zrób pierwsze 5 powtórzeń. Od tego momentu liczy się twoje 14 dni, bez karty."
+    },
+    "ladder": {
+      "starter": {
+        "name": "{{days}} dni za darmo",
+        "tagline": "Wszystkie funkcje Premium przez pierwsze {{days}} dni.",
+        "per": "przez {{days}} dni",
+        "note": "Bez karty. Startuje od pierwszych 5 powtórzeń w aplikacji.",
+        "fine": "Wyzwania o €15 i €50 wymagają płatnego Premium.",
+        "cta": "Pobierz aplikację"
+      },
+      "monthly": {
+        "name": "Premium miesięcznie",
+        "tagline": "Z miesiąca na miesiąc. Anulujesz w każdej chwili."
+      },
+      "yearly": {
+        "name": "Premium rocznie",
+        "tagline": "Cały rok Premium taniej."
+      },
+      "bestValue": "Najlepsza wartość",
+      "perksH": "Każdy plan Premium zawiera",
+      "perks": {
+        "p1": "Trener AI: 10 wiadomości dziennie plus notatki głosowe",
+        "p2": "2× punkty za każdy trening",
+        "p3": "Wyzwania o €15 i €50: 50 lub 100 powtórzeń dziennie przez 30 dni",
+        "p4": "Szanse w każdym losowaniu: {{count}}, +{{loyalty}} za każdy miesiąc treningów",
+        "p5": "Nagrody fizyczne o dowolnej wartości, aż do naszej największej nagrody",
+        "p6": "Wszystkie 140 treningów z przewodnikiem, bez limitu treningów i planów",
+        "p7": "1 zamrożenie serii na wyzwanie, +1 do zdobycia",
+        "p8": "Wczesny dostęp do nowych funkcji"
+      },
+      "afterFree": "Po {{days}} dniach bez Premium: {{n}} trening tygodniowo, za darmo."
+    }
+  },
+  "founderV2": {
+    "pillars": {
+      "03": {
+        "body": "Siła woli słabnie, standardy zostają. Libo zamienia trening w zobowiązanie z prawdziwą stawką: seria, która nigdy nie spada do zera, i wyzwania o kasę, w których ukończenie jest warte prawdziwe pieniądze.",
+        "title": "Standardy wygrywają z motywacją"
+      },
+      "04": {
+        "body": "Żadnych trenerów ani influencerów sprzedających kursy. Członkowie dostają wszystko w ramach subskrypcji. Produktem są ludzie, którzy pojawiają się dzień po dniu. Aplikacja tylko liczy punkty i płaci rachunki."
+      },
+      "01": {
+        "body": "DNA Libo to rywalizacja i samodoskonalenie: stawanie się najlepszą wersją siebie, na treningu i wszędzie indziej. Prowadzi cię tam regularność, a ta trzyma, gdy jest o co grać. Libo wbudowuje tę stawkę w codzienny trening."
+      },
+      "02": {
+        "title": "Stworzony, by kończyć",
+        "body": "Poza boiskiem Noah zbudował dwie udane firmy: markę modową Mieuxnoir i firmę produkującą odzież Manufactnow. Każdy biznes wymagał tego samego co sport: codziennej obecności, trzymania standardu, kończenia tego, co zaczął. Właśnie to nagradza Libo: regularność, która się kumuluje."
+      }
+    },
+    "seo": {
+      "title": "O Libo | Libo World · Training Club"
+    },
+    "vision": {
+      "desc": "Wizja Noaha to klub: ekosystem, w którym obecność się kumuluje, a trening, wyzwania, społeczność i nagrody napędzają się nawzajem. Wolimy wypuścić coś nowego, niż to zapowiadać.",
+      "cardPre": "Aplikacja to rozdział pierwszy. Co dalej, zostaje w klubie: ",
+      "cardAccent": "niezmienne jest to, że obecność się liczy."
+    },
+    "joinCta": {
+      "body": "Wyzwania o kasę otwierają się w dniu startu. Twoje 30 dni zaczyna się w chwili dołączenia. Członkowie założyciele wchodzą pierwsi.",
+      "ctaPrimary": "Zostań członkiem założycielem →",
+      "ctaSecondary": "Zobacz subskrypcję"
+    }
+  },
+  "pressKit": {
+    "facts": {
+      "whatLabel": "Co",
+      "whatValue": "Klub treningowy, który płaci kasą",
+      "platformLabel": "Platforma",
+      "platformValue": "iOS i Android",
+      "stageLabel": "Etap",
+      "stageValue": "Dostępne w App Store i Google Play",
+      "pricingLabel": "Cennik",
+      "pricingValue": "Darmowy plan + €89.99/rok",
+      "exercisesLabel": "Ćwiczenia",
+      "exercisesValue": "820+",
+      "workoutsLabel": "Treningi",
+      "workoutsValue": "140",
+      "payoutLabel": "Wypłaty za wyzwania",
+      "payoutValue": "€5-€50 / cykl",
+      "cohortLabel": "Grupy wyzwań",
+      "cohortValue": "Ograniczona liczba miejsc / 30 dni"
+    },
+    "shots": {
+      "streak": "Seria rozpoczęta",
+      "goal": "Cele serii",
+      "calendar": "Kalendarz serii",
+      "rewards": "Wyzwania o kasę",
+      "summary": "Podsumowanie treningu",
+      "share": "Udostępnij na story",
+      "h2": "Zdjęcia produktu.",
+      "note": "Prawdziwe zrzuty z aplikacji · PNG · bez makiet",
+      "home": "Start · dzisiejszy trening",
+      "run": "Dzień 2 wyzwania"
+    },
+    "seo": {
+      "title": "Prasa | Libo"
+    },
+    "hero": {
+      "badge": "Press kit",
+      "h1Line1": "Wszystko, czego",
+      "h1Line2": "potrzebujesz,",
+      "h1Line3": "by pisać o Libo.",
+      "subPre": "Logo, zrzuty ekranu, bio założyciela i fakty, gotowe do użycia. Wywiady, dostęp do bety albo cokolwiek innego: "
+    },
+    "boilerplate": {
+      "title": "O Libo",
+      "titleTag": "· notka"
+    },
+    "founder": {
+      "title": "Noah F.",
+      "titleTag": "· założyciel",
+      "imgAlt": "Noah F., założyciel Libo",
+      "bio": "Noah wywodzi się z niemieckiego sportu wyczynowego: lata gry w piłkę w Regionallidze, powołania do DFB Stützpunkt i do Westfalenauswahl z Bonner SC. Jest też projektantem marki modowej Mieuxnoir i założycielem Manufactnow, firmy zajmującej się produkcją odzieży i doradztwem. Jego zakład z Libo: prawdziwa stawka wygrywa z motywacją, więc klub stawia prawdziwe pieniądze na regularność członków.",
+      "link": "Cała historia założyciela →"
+    }
+  },
+  "affiliate": {
+    "ctaBtn": "Zgłoś się do programu →",
+    "trustCommission": "Dożywotnia prowizja",
+    "trustFollowers": "Min. liczba obserwujących",
+    "trustCookie": "Okno cookie",
+    "seoTitle": "Program dla twórców: zarabiaj 25% dożywotnio | Libo",
+    "seoDescription": "Polecaj Libo swoim odbiorcom i zarabiaj 25% prowizji od każdej ich płatności za subskrypcję, tak długo, jak zostają członkami.",
+    "contextBar": "25% dożywotniej prowizji od każdej płatności, nie tylko pierwszej",
+    "contextBarShort": "25% dożywotnio od każdej płatności",
+    "headlineLine1": "Twoi odbiorcy trenują.",
+    "headlineLine2": "Ty zarabiasz 25% dożywotnio.",
+    "subhead": "Polecaj swoim odbiorcom aplikację treningową, której sam używasz. 25% prowizji od każdej ich płatności za subskrypcję, tak długo, jak oni zostają członkami i ty też.",
+    "calcHeading": "Ile to jest warte?",
+    "calcSub": "Zamień swoje zaangażowanie w źródło dochodu, które nagradza i twój wysiłek, i twój zasięg.",
+    "calcUsersLabel": "Płacący członkowie, których przyprowadzisz",
+    "calcEarningsLabel": "Szacowany roczny zarobek",
+    "calcTooltip": "Szacunek jako 25% prowizji od rocznej subskrypcji za €89.99. Faktyczny zarobek zależy od planu i tego, jak długo członkowie zostają.",
+    "howHeading": "Link → członkowie → wypłata.",
+    "step1Title": "Zapisz się",
+    "step1Body": "Trenujesz, prowadzisz treningi, masz siłownię albo piszesz o fitnessie? Zgłoś się w niecałe 2 minuty. Bez minimalnej liczby obserwujących.",
+    "step2Title": "Udostępnij link",
+    "step2Body": "Twój unikalny link polecający, gdziekolwiek: bio, opisy, newsletter.",
+    "step3Title": "Zarabiaj co miesiąc",
+    "step3Body": "25% od każdej nowej subskrypcji i każdego odnowienia. Wypłata co miesiąc.",
+    "faqHeading": "Masz pytania?",
+    "ctaHeadline": "Gotowy zarabiać od pierwszego dnia?",
+    "ctaSub": "Zgłoś się teraz, a twój link zadziała przed startem. Każdy członek założyciel, którego przyprowadzisz, liczy się od pierwszej płatności.",
+    "trustFollowersMobile": "Min. obserwujących",
+    "trustPayoutValue": "Co miesiąc",
+    "trustPayout": "Wypłaty",
+    "calcCaption": "25% z €89.99/rok za członka, za każdy rok odnowienia."
+  },
+  "affiliateApply": {
+    "errFirstName": "Imię jest wymagane.",
+    "errLastName": "Nazwisko jest wymagane.",
+    "errEmail": "E-mail jest wymagany.",
+    "errEmailFormat": "Wpisz poprawny adres e-mail.",
+    "errEmailMatch": "Adresy e-mail się różnią.",
+    "errMainChannel": "Dodaj link do swojego głównego kanału.",
+    "errAudience": "Podaj wielkość swojej grupy odbiorców.",
+    "errSubmit": "Nie udało się wysłać zgłoszenia. Spróbuj ponownie lub napisz do nas bezpośrednio na affiliates@liboworld.com.",
+    "seoTitle": "Zgłoś się do programu dla twórców Libo",
+    "seoDescription": "Zgłoś się do programu dla twórców Libo i zarabiaj 25% prowizji od każdej płatności za subskrypcję twoich odbiorców.",
+    "contextBar": "25% dożywotniej prowizji od każdej płatności, nie tylko pierwszej",
+    "contextBarShort": "25% dożywotniej prowizji",
+    "back": "Wróć do programu",
+    "headlineLine1": "Zgłoś się do programu",
+    "headlineLine2": "dla twórców Libo.",
+    "sub": "Opowiedz nam o swoich odbiorcach. Jeśli pasujesz, odezwiemy się w ciągu 5 dni roboczych.",
+    "sentTitle": "Zgłoszenie otrzymane ✓",
+    "sentBody": "Czytamy każde zgłoszenie. Jeśli pasujesz, odezwiemy się w ciągu 5 dni roboczych na podany adres.",
+    "hint": "Pola z gwiazdką (*) są wymagane.",
+    "generalTitle": "Ogólne",
+    "firstName": "Imię",
+    "lastName": "Nazwisko",
+    "email": "E-mail",
+    "emailConfirm": "Potwierdź e-mail",
+    "companyTitle": "Firma",
+    "companyName": "Nazwa firmy / osoby / strony",
+    "audienceTitle": "Odbiorcy",
+    "mainChannel": "Główna strona / media społecznościowe, na których będziesz promować (link)",
+    "audienceSize": "Wielkość grupy odbiorców (opcjonalnie)",
+    "audienceSizePlaceholder": "Każda wielkość jest OK. Możesz zostawić puste",
+    "otherChannels": "Inne strony / media społecznościowe (dodaj wszystkie)",
+    "termsBoxAria": "Warunki programu dla twórców",
+    "submitting": "Wysyłanie…",
+    "submit": "Zgłoś się"
+  },
+  "consent": {
+    "aria": "Wybór cookies",
+    "title": "Ty decydujesz o cookies",
+    "intro": "Nic, co cię śledzi, nie działa, dopóki się nie zgodzisz. Wybierz, na co się zgadzasz. Możesz to zmienić w każdej chwili.",
+    "necessaryLabel": "Niezbędne",
+    "necessaryAlways": "Zawsze włączone",
+    "necessaryBody": "Utrzymują działanie strony i zapamiętują ten wybór. Bez śledzenia, nic nie jest udostępniane.",
+    "analyticsLabel": "Analityka",
+    "analyticsBody": "Google Analytics 4 (Google). Liczy, które strony są odwiedzane, mniej więcej skąd i na jakim urządzeniu, i w tym celu ustawia cookies.",
+    "marketingLabel": "Marketing",
+    "marketingBody": "Meta Pixel (Meta). Pokazuje nam, które reklamy naprawdę prowadzą do rejestracji, ustawia cookies i udostępnia twoją wizytę firmie Meta.",
+    "reject": "Odrzuć wszystkie",
+    "accept": "Akceptuj wszystkie",
+    "manage": "Zarządzaj preferencjami",
+    "save": "Zapisz mój wybór",
+    "privacyLink": "Jak przetwarzamy twoje dane",
+    "note": "Nic nie jest zaznaczone za ciebie. Zmień zdanie w każdej chwili przez „Ustawienia cookies” w stopce."
+  },
+  "earnPages": {
+    "common": {
+      "free": "Free",
+      "premium": "Premium",
+      "elite": "Elite",
+      "points": "punkty",
+      "ctaTitle": "Trenuj i zarabiaj.",
+      "ctaSub": "Za darmo na iPhone i Androida."
+    },
+    "nav": {
+      "earn": "Zarabiaj",
+      "howItWorks": "Jak to działa",
+      "challenges": "Wyzwania o kasę",
+      "giveaway": "Losowanie",
+      "rewards": "Nagrody",
+      "features": "Funkcje",
+      "exercises": "Ćwiczenia",
+      "membership": "Subskrypcja",
+      "faq": "FAQ",
+      "earnMenu": "Menu Zarabiaj",
+      "allFeatures": "Wszystkie funkcje",
+      "blueprint": "12-miesięczny Blueprint",
+      "creatorProgram": "Program dla twórców"
+    },
+    "premiumStrip": {
+      "title": "Premium daje 2× punkty",
+      "text": "I są ważne 90 dni zamiast 30."
+    },
+    "next": {
+      "heading": "Więcej sposobów na zarabianie",
+      "cta": "Zobacz więcej",
+      "earn": {
+        "title": "Libo Points",
+        "text": "Ile daje każdy trening."
+      },
+      "challenges": {
+        "title": "Wyzwania o kasę",
+        "text": "30 dni codziennych powtórzeń, prawdziwa kasa po ukończeniu."
+      },
+      "giveaway": {
+        "title": "Losowanie",
+        "text": "Jedna duża nagroda co miesiąc. Członkowie Premium biorą udział automatycznie."
+      },
+      "rewards": {
+        "title": "Sklep z nagrodami",
+        "text": "Wymieniaj punkty na karty podarunkowe lub gotówkę."
+      }
+    },
+    "earn": {
+      "seo": {
+        "title": "Libo Points: trenuj, zarabiaj, wydawaj | Libo",
+        "description": "Każdy trening daje Libo Points. Wydawaj je na karty podarunkowe i gotówkę w sklepie z nagrodami. Premium daje 2×."
+      },
+      "eyebrow": "Libo Points",
+      "title1": "Trenuj. Zarabiaj.",
+      "title2": "Wydawaj.",
+      "sub": "Każdy trening daje punkty. Wydawaj je na karty podarunkowe i gotówkę.",
+      "ctaRewards": "Zobacz nagrody",
+      "steps": {
+        "heading": "Jak to działa",
+        "s1": {
+          "title": "Trenuj",
+          "text": "Ukończ trening w aplikacji."
+        },
+        "s2": {
+          "title": "Zarabiaj",
+          "text": "Punkty od razu trafiają na twoje saldo."
+        },
+        "s3": {
+          "title": "Wydawaj",
+          "text": "Wymień je na karty podarunkowe lub gotówkę."
+        }
+      },
+      "table": {
+        "heading": "Ile zarabiasz",
+        "toggleLabel": "Pokaż punkty dla",
+        "fine": "Wartości bazowe. Bardzo krótkie lub bardzo łatwe treningi dają mniej.",
+        "screenAlt": "Historia Libo Points w aplikacji"
+      },
+      "actions": {
+        "workout": "Ukończ trening",
+        "challengeDay": "Dzień wyzwania o kasę",
+        "achievement": "Odblokuj osiągnięcie",
+        "friend": "Zaproszony znajomy trenuje",
+        "streak": "Kamienie milowe serii"
+      },
+      "streakDays_one": "{{count}} dzień",
+      "streakDays_few": "{{count}} dni",
+      "streakDays_many": "{{count}} dni",
+      "streakDays_other": "{{count}} dnia",
+      "expiry": "Punkty wygasają dopiero po {{months}} miesiącach bez treningu",
+      "rules": "Zasady nagród"
+    },
+    "rewards": {
+      "seo": {
+        "title": "Sklep z nagrodami: karty podarunkowe i gotówka za treningi | Libo",
+        "description": "Wymieniaj Libo Points na karty podarunkowe lub gotówkę za €5, €10 lub €20. Bez losowania, bez szczęścia: stała cena w punktach."
+      },
+      "eyebrow": "Sklep z nagrodami",
+      "title1": "Twoje punkty.",
+      "title2": "Prawdziwe nagrody.",
+      "sub": "Wymieniaj Libo Points na karty podarunkowe lub gotówkę. Stała cena, bez losowania.",
+      "ctaEarn": "Jak zdobywać punkty",
+      "challengeLink": "Szukasz 30-dniowego wyzwania o kasę?",
+      "gift": {
+        "heading": "Karty podarunkowe",
+        "lead": "Markę wybierasz przy odbiorze.",
+        "alt": "Karta podarunkowa €{{value}}"
+      },
+      "cash": {
+        "heading": "Gotówka",
+        "lead": "Wypłata na PayPal, Revolut, Wise lub konto bankowe.",
+        "alt": "€{{value}} w gotówce"
+      },
+      "items": {
+        "heading": "Duże nagrody",
+        "cash": "Albo €{{cash}} w gotówce",
+        "trademark": "iPhone jest znakiem towarowym Apple Inc. Libo nie jest powiązane z Apple."
+      },
+      "steps": {
+        "heading": "Jak odebrać",
+        "s1": {
+          "title": "Zarabiaj",
+          "text": "Trenuj i zbieraj Libo Points."
+        },
+        "s2": {
+          "title": "Wybierz",
+          "text": "Wybierz kartę w zakładce Nagrody w aplikacji."
+        },
+        "s3": {
+          "title": "Odbierz",
+          "text": "Kod lub gotówka dotrze w ciągu {{days}} dni."
+        }
+      },
+      "premiumText": "Premium daje 2× punkty i odblokowuje kartę za €20.",
+      "rules": "Zasady nagród"
+    },
+    "giveaway": {
+      "seo": {
+        "title": "Wygraj: {{prize}}. Losowanie Libo | Libo",
+        "description": "Członkowie Premium biorą udział automatycznie. Potrenuj raz w trakcie rundy, by aktywować swoje szanse. Wygraj: {{prize}}."
+      },
+      "eyebrow": "Losowanie · Runda {{n}}",
+      "eyebrowNone": "Losowanie",
+      "title1": "Wygraj",
+      "titleNone": "Następne losowanie wkrótce.",
+      "sub": "Członkowie Premium biorą udział automatycznie. Potrenuj raz w trakcie rundy, by aktywować swoje szanse.",
+      "status": {
+        "open": "Otwarte · zamknięcie {{closes}}, 23:59 czasu berlińskiego",
+        "upcoming": "Otwarcie {{opens}} · zamknięcie {{closes}}",
+        "closed": "Zamknięte {{closes}}"
+      },
+      "cash": "Wolisz gotówkę? Weź €{{cash}} zamiast nagrody: {{prize}}.",
+      "steps": {
+        "heading": "Jak wziąć udział",
+        "s1": {
+          "title": "Potrenuj raz",
+          "text": "Jeden trening w trakcie rundy aktywuje twoje szanse."
+        },
+        "s2": {
+          "title": "Jesteś w grze",
+          "text": "Bez formularza. W Premium szanse dodajemy za ciebie."
+        },
+        "s3": {
+          "title": "Losowanie",
+          "text": "Zwycięzcę losujemy po zamknięciu rundy."
+        }
+      },
+      "entries": {
+        "heading": "Twoje szanse",
+        "lead": "Każdy kolejny miesiąc treningów z rzędu dodaje tyle samo.",
+        "caption": "Szanse na rundę według planu i liczby miesięcy treningów z rzędu",
+        "months": "Miesiące z rzędu",
+        "firstRound": "Pierwsza runda",
+        "monthsInRow_one": "{{count}} miesiąc",
+        "monthsInRow_few": "{{count}} miesiące",
+        "monthsInRow_many": "{{count}} miesięcy",
+        "monthsInRow_other": "{{count}} miesiąca"
+      },
+      "screenAlt": "Losowanie w aplikacji",
+      "premiumText": "Premium daje 3 szanse w każdej rundzie, plus 3 za każdy miesiąc treningów z rzędu.",
+      "rules": "Oficjalne zasady losowania",
+      "countdown": {
+        "opensIn": "Otwarcie za",
+        "closesIn": "Zamknięcie za"
+      },
+      "chip": {
+        "open": "Otwarte",
+        "upcoming": "Otwarcie {{date}}",
+        "closed": "Zamknięte"
+      },
+      "timeline": {
+        "draw": "Losowanie po zamknięciu",
+        "announced": "Ogłoszenie zwycięzcy {{date}}"
+      },
+      "trust": {
+        "label": "Jak przebiega losowanie",
+        "random": "Losowanie komputerowe",
+        "promoter": "Organizator: Noah Fofana, działający jako Libo World, Andernach",
+        "post": "Darmowy udział drogą pocztową",
+        "noCancel": "Nigdy nie odwołujemy z powodu małej liczby uczestników",
+        "link": "Przeczytaj zasady"
+      },
+      "prize": {
+        "eyebrow": "Nagroda",
+        "cash": "Albo €{{cash}} w gotówce, jeśli zwycięzca woli.",
+        "rules": "Zasady"
+      },
+      "next": {
+        "eyebrow": "Następne w kolejce",
+        "meta": "Otwarcie {{opens}}"
+      }
+    },
+    "features": {
+      "seo": {
+        "title": "Funkcje: treningi, plany, trener i 820+ ćwiczeń | Libo",
+        "description": "Dzisiejszy trening wybrany za ciebie, 820+ ćwiczeń, treningi na siłowni i w domu, cardio, rozciąganie i regeneracja, plany, które możesz edytować, i trener, który zna twój trening."
+      },
+      "eyebrow": "Aplikacja",
+      "title1": "Wszystko, czego potrzebujesz,",
+      "title2": "by trenować.",
+      "sub": "Treningi wybrane za ciebie, 820+ ćwiczeń i trener, który zna twój trening. Siłownia, dom, cardio, rozciąganie i regeneracja.",
+      "items": {
+        "today": {
+          "title": "Dzisiejszy trening, już wybrany",
+          "text": "Otwierasz aplikację, a dzisiejsza sesja czeka gotowa.",
+          "alt": "Ekran startowy z dzisiejszym treningiem"
+        },
+        "library": {
+          "title": "820+ ćwiczeń",
+          "text": "Prawie każdy ruch na wideo, według mięśni, stylu i miejsca. Siłownia, dom lub na zewnątrz.",
+          "alt": "Ekran Odkrywaj z partiami mięśniowymi",
+          "link": "Przeglądaj bibliotekę"
+        },
+        "player": {
+          "title": "Ćwicz z nami, zapisuj każdą serię",
+          "text": "Wideo, serie, powtórzenia i ciężar w jednym miejscu, a obok twój ostatni i najlepszy wynik.",
+          "alt": "Odtwarzacz treningu zapisujący serie"
+        },
+        "coach": {
+          "title": "Zapytaj trenera",
+          "text": "Pytania o twój trening, odpowiedzi na podstawie twoich danych. Pisz albo mów.",
+          "alt": "Czat z trenerem odpowiadający na pytanie"
+        },
+        "generator": {
+          "title": "Zbudowane dla ciebie",
+          "text": "Wybierz cel, czas i sprzęt. Dostaniesz trening albo pełny plan w kilka sekund.",
+          "alt": "Generator treningów",
+          "link": "Zobacz treningi"
+        },
+        "editor": {
+          "title": "Dopasuj po swojemu",
+          "text": "Zmieniaj kolejność, zamieniaj, dodawaj lub usuwaj. Zmieniaj serie, powtórzenia i przerwy. Rozgrzewka i wyciszenie w zestawie.",
+          "alt": "Edytor planu"
+        },
+        "earn": {
+          "title": "Trenuj i zarabiaj",
+          "text": "Treningi dają punkty, punkty kupują nagrody, a wyzwanie o kasę płaci.",
+          "alt": "Zakładka Nagrody",
+          "link": "Jak działają punkty"
+        },
+        "plan": {
+          "title": "Trzymaj się planu",
+          "text": "Wielotygodniowe plany na mięśnie, redukcję tłuszczu lub mobilność. Każda sesja rozpisana, tydzień po tygodniu.",
+          "alt": "Aktywny plan w aplikacji",
+          "link": "Znajdź swój plan"
+        },
+        "phases": {
+          "title": "Rozgrzewka i wyciszenie, jak wolisz",
+          "text": "Każdy trening ma rozgrzewkę i wyciszenie. Zostaw je, wyłącz którąś przed startem albo domyślnie pomijaj rozgrzewki.",
+          "alt": "Sesja planu z włączoną rozgrzewką"
+        }
+      },
+      "extras": {
+        "heading": "Także w aplikacji",
+        "offline": {
+          "title": "Offline",
+          "text": "Zapisz plan i trenuj bez zasięgu."
+        },
+        "languages": {
+          "title": "15 języków",
+          "text": "Wskazówki głosowe w 15 językach, od angielskiego i hiszpańskiego po chiński i hindi."
+        },
+        "notes": {
+          "title": "Wskazówki ustawienia",
+          "text": "Jak przygotować się do każdego ćwiczenia."
+        },
+        "equipment": {
+          "title": "Dowolny sprzęt",
+          "text": "Masa ciała, hantle albo pełna siłownia."
+        },
+        "streak": {
+          "title": "Zamrożenia serii",
+          "text": "Opuszczony dzień jest chroniony. Twoja seria nigdy nie spada do zera."
+        },
+        "settings": {
+          "title": "Ustawienia, które zostają",
+          "text": "Domyślne pomijanie rozgrzewek, jednostki, komendy głosowe i więcej."
+        }
+      },
+      "premiumText": "Premium odblokowuje pełną bibliotekę i daje 2× punkty.",
+      "ctaSub": "Do pobrania za darmo. Bez karty.",
+      "formats": {
+        "heading": "Trenuj po swojemu",
+        "sub": "Siłownia czy dom, mocno czy lekko. Wybierz format, resztą zajmie się Libo.",
+        "link": "Zobacz treningi",
+        "app": "W aplikacji",
+        "gym": {
+          "title": "Siłownia",
+          "text": "Maszyny, wyciągi i wolne ciężary."
+        },
+        "home": {
+          "title": "Dom",
+          "text": "Masa ciała lub para hantli."
+        },
+        "cardio": {
+          "title": "Cardio i HIIT",
+          "text": "Rower, wioślarz albo zero sprzętu."
+        },
+        "stretching": {
+          "title": "Rozciąganie i regeneracja",
+          "text": "Mobilność, wyciszenia i lżejsze dni."
+        },
+        "routines": {
+          "title": "Rano i wieczorem",
+          "text": "Krótkie rutyny na pobudkę lub wyciszenie."
+        },
+        "programs": {
+          "title": "Programy 30-dniowe",
+          "text": "Całe ciało, core, twoje pierwsze podciągnięcie. Dzień po dniu."
+        }
+      },
+      "moreHeading": "Więcej od Libo"
+    },
+    "faq": {
+      "seo": {
+        "title": "FAQ: punkty, wyzwania o kasę, losowanie i subskrypcja | Libo",
+        "description": "Odpowiedzi o Libo Points, wyzwaniach o kasę, comiesięcznym losowaniu, subskrypcji i aplikacji."
+      },
+      "eyebrow": "FAQ",
+      "title": "Pytania i odpowiedzi.",
+      "tabsLabel": "Tematy pytań",
+      "tabs": {
+        "points": "Punkty",
+        "challenges": "Wyzwania",
+        "giveaway": "Losowanie",
+        "membership": "Subskrypcja",
+        "app": "Aplikacja"
+      },
+      "rulesLinks": {
+        "rewardsRules": "Zasady nagród",
+        "challengeRules": "Zasady wyzwań o kasę",
+        "giveawayRules": "Oficjalne zasady losowania"
+      },
+      "contact": "Dalej masz problem? Napisz do nas na",
+      "qPointsWhat": "Czym są Libo Points?",
+      "aPointsWhat": "To punkty, które zdobywasz, trenując w aplikacji. Wydajesz je w sklepie z nagrodami na karty podarunkowe lub gotówkę.",
+      "qPointsEarn": "Jak zdobywać punkty?",
+      "aPointsEarn": "Ukończ trening, osiągnij kamień milowy serii, zalicz dzień wyzwania o kasę, odblokuj osiągnięcie lub zaproś znajomego, który trenuje. Premium daje 2×.",
+      "qPointsExpire": "Czy punkty wygasają?",
+      "aPointsExpire": "Tylko jeśli przestaniesz trenować. Twoje punkty wygasają dopiero po 6 miesiącach bez treningu, w każdym planie. Jeden trening zaczyna 6 miesięcy od nowa i zachowujesz wszystkie punkty. Jeśli dostajesz nasze maile, ostrzeżemy cię 2 tygodnie wcześniej, a aplikacja pokazuje datę w ostatnich 2 tygodniach.",
+      "qPointsSpend": "Na co mogę je wydać?",
+      "aPointsSpend": "Karty podarunkowe i gotówka od €5 (5000 punktów). Karta za €20 i nagrody fizyczne są dla członków Premium.",
+      "qPointsBuy": "Czy mogę kupić punkty?",
+      "aPointsBuy": "Nie. Punkty zdobywasz tylko treningiem.",
+      "qChallengeMiss": "Co jeśli opuszczę dzień?",
+      "aChallengeMiss": "Zamrożenie chroni jeden opuszczony dzień. Premium daje jedno na wyzwanie, a każdy, kto trenował 60 z ostatnich 90 dni, zdobywa jeszcze jedno. Opuścisz dzień bez zamrożenia, a podejście się kończy.",
+      "qChallengePaid": "Jak dostanę wypłatę?",
+      "aChallengePaid": "Po ukończeniu odbierasz kasę w aplikacji i wybierasz PayPal, Revolut, Wise lub przelew bankowy.",
+      "qGiveawayEnter": "Jak wziąć udział w losowaniu?",
+      "aGiveawayEnter": "W Premium nie musisz nic robić: bierzesz udział automatycznie, a jeden trening w trakcie rundy aktywuje twoje szanse. Każda uprawniona osoba może też wziąć udział za darmo drogą pocztową.",
+      "qGiveawayPay": "Czy muszę płacić, żeby wziąć udział?",
+      "aGiveawayPay": "Zakup nie jest wymagany: każda uprawniona osoba może wziąć udział za darmo drogą pocztową. W aplikacji członkowie Premium dostają 3 szanse, plus tyle samo za każdy miesiąc treningów z rzędu.",
+      "qGiveawayWho": "Kto może wziąć udział?",
+      "aGiveawayWho": "Członkowie w wieku 16 lat lub starsi. Zwycięzcy w wieku 16 lub 17 lat otrzymują nagrodę przez rodzica lub opiekuna. Niektóre kraje są wyłączone: zobacz zasady.",
+      "qGiveawayCash": "Czy mogę wziąć gotówkę zamiast nagrody?",
+      "aGiveawayCash": "Tak. Każda nagroda ma alternatywę w gotówce o wartości 80% jej ceny.",
+      "qCancel": "Czy mogę anulować Premium?",
+      "aCancel": "Tak, w każdej chwili, w ustawieniach subskrypcji App Store lub Google Play. Premium działa do końca opłaconego okresu.",
+      "qChallengeHow": "Jak działają wyzwania o kasę?",
+      "aChallengeHow": "Dołącz do 30-dniowego wyzwania, codziennie nagrywaj powtórzenia, żeby aplikacja mogła je zweryfikować, i odbierz gotówkę po ukończeniu. Wyzwanie o €5 jest darmowe, a wyzwania o €15 i €50 są dla członków Premium."
+    },
+    "footer": {
+      "trainTitle": "Trening"
+    },
+    "big": {
+      "earn": "punktów za każdy trening",
+      "rewards": "punktów = €{{value}} w karcie podarunkowej lub gotówce",
+      "giveaway": "szans na rundę, Premium po 12 miesiącach",
+      "features": "ćwiczeń w bibliotece"
+    },
+    "navDesc": {
+      "features": "Wszystko w aplikacji, ekran po ekranie.",
+      "blueprint": "Darmowy plan Noaha: 69 → 77 kg, w aplikacji.",
+      "creator": "Twórz filmy o Libo, zarabiaj 25% dożywotnio."
+    }
+  },
+  "homeEarn": {
+    "eyebrow": "Trenuj i zarabiaj",
+    "h2a": "Twój trening",
+    "h2b": "ci się opłaca.",
+    "sub": "Libo to więcej niż aplikacja treningowa. Każdy trening daje punkty na karty podarunkowe i gotówkę, Premium wprowadza cię do comiesięcznego losowania, a wyzwania o kasę płacą prawdziwe pieniądze.",
+    "points": {
+      "title": "Punkty",
+      "text": "+{{n}} punktów za każdy ukończony trening. Premium daje 2×.",
+      "link": "Jak działają punkty"
+    },
+    "rewards": {
+      "title": "Sklep z nagrodami",
+      "text": "Wymieniaj punkty na karty podarunkowe i gotówkę, od {{pts}} punktów.",
+      "link": "Zobacz sklep"
+    },
+    "giveaway": {
+      "title": "Losowanie",
+      "text": "W tej rundzie: {{prize}}. W Premium potrenuj raz i jesteś w grze.",
+      "textNone": "Jedno duże losowanie co miesiąc. W Premium potrenuj raz i jesteś w grze.",
+      "link": "Zobacz losowanie"
+    },
+    "challenges": {
+      "title": "Wyzwania o kasę",
+      "text": "Ukończ 30 dni z rzędu i odbierz do €{{max}}.",
+      "link": "Wybierz wyzwanie"
+    },
+    "stats": {
+      "exercises": "Ćwiczenia: {{n}}",
+      "l1": "Ćwiczeń w bibliotece",
+      "l2": "Treningów z przewodnikiem",
+      "l3": "Najwyższa wypłata, 30 dni z rzędu",
+      "l4": "Punktów za trening"
+    }
+  },
+  "findPlan": {
+    "seo": {
+      "title": "Znajdź swój plan | Libo",
+      "description": "Sześć szybkich pytań. Zobacz plan treningowy, który zbuduje dla ciebie aplikacja Libo, na siłownię lub do domu, i darmowe treningi, które zaczniesz już dziś."
+    },
+    "intro": {
+      "eyebrow": "Znajdź swój plan",
+      "title1": "Znajdź plan",
+      "title2": "zbudowany dla ciebie.",
+      "sub": "Sześć szybkich pytań. Zobacz plan, który zbuduje dla ciebie aplikacja Libo, plus pasujące darmowe treningi.",
+      "start": "Znajdź swój plan",
+      "note": "Około minuty. Nic nie zapisujemy."
+    },
+    "progress": "Pytanie {{n}} z {{total}}",
+    "back": "Wstecz",
+    "result": {
+      "eyebrow": "Twój plan",
+      "days": "{{count}} dni w tygodniu",
+      "weeks": "Tygodnie: {{count}}",
+      "split": {
+        "full_body": "Całe ciało",
+        "upper_lower": "Góra / dół",
+        "push_pull_legs": "Push / pull / nogi"
+      },
+      "level": {
+        "beginner": "Poziom początkujący",
+        "intermediate": "Poziom średniozaawansowany",
+        "advanced": "Poziom zaawansowany"
+      },
+      "ramped": "Zaczynasz od {{count}} dni w tygodniu, dopasowanych do tego, jak ostatnio trenowałeś.",
+      "phases": "Rozgrzewka i wyciszenie w każdej sesji. Wyłącz którąś, kiedy chcesz.",
+      "appTitle": "Pełny plan w aplikacji",
+      "appText": "Aplikacja Libo zadaje te same pytania i rozpisuje każdą sesję twojego planu, tydzień po tygodniu. Do pobrania za darmo.",
+      "restart": "Zacznij od nowa",
+      "qrCaption": "Zeskanuj aparatem telefonu, aby pobrać aplikację.",
+      "qrAlt": "Kod QR do pobrania aplikacji Libo"
+    },
+    "questions": {
+      "goal": {
+        "section": "Co jest najważniejsze",
+        "title": "Twój główny cel",
+        "options": {
+          "lose_weight": {
+            "label": "Schudnąć",
+            "sub": "Spalić tłuszcz i wysmuklić sylwetkę"
+          },
+          "build_muscle": {
+            "label": "Zbudować mięśnie",
+            "sub": "Być silniejszym i większym"
+          },
+          "improve_mobility": {
+            "label": "Poprawić mobilność",
+            "sub": "Ruszać się i czuć lepiej"
+          },
+          "stay_active": {
+            "label": "Być aktywnym",
+            "sub": "Utrzymać zdrowy styl życia"
+          },
+          "reduce_stress": {
+            "label": "Zmniejszyć stres",
+            "sub": "Równowaga psychiczna i fizyczna"
+          }
+        }
+      },
+      "equipment": {
+        "section": "Żeby każdy ruch pasował",
+        "title": "Z czym trenujesz",
+        "subtitle": "Wybierz najwięcej, z czego możesz korzystać. Od tego zależy, które ćwiczenia trafią do planu.",
+        "options": {
+          "bodyweight": {
+            "label": "Tylko masa ciała",
+            "sub": "Bez sprzętu"
+          },
+          "resistance_bands": {
+            "label": "Gumy oporowe",
+            "sub": "Gumy w domu lub w drodze"
+          },
+          "dumbbells": {
+            "label": "Hantle",
+            "sub": "Hantle, sztanga lub drążek"
+          },
+          "full_gym": {
+            "label": "Pełna siłownia",
+            "sub": "Maszyny, wyciągi i wolne ciężary"
+          }
+        }
+      },
+      "experience": {
+        "section": "Żeby ustawić poziom",
+        "title": "Twoje doświadczenie",
+        "options": {
+          "beginner": {
+            "label": "Początkujący",
+            "sub": "Dopiero zaczynam trenować"
+          },
+          "intermediate": {
+            "label": "Średniozaawansowany",
+            "sub": "1-2 lata treningu"
+          },
+          "advanced": {
+            "label": "Zaawansowany",
+            "sub": "3+ lata regularnego treningu"
+          }
+        }
+      },
+      "recentTraining": {
+        "section": "Skąd startujesz",
+        "title": "Ostatnio trenujesz?",
+        "subtitle": "Ostatnie 3 miesiące, szczerze. Od tego zależy, jak szybko podkręcamy tempo.",
+        "options": {
+          "regular": {
+            "label": "Trenuję regularnie",
+            "sub": "3+ sesje w większość tygodni"
+          },
+          "onAndOff": {
+            "label": "Z przerwami",
+            "sub": "Raz tak, raz nic przez tydzień"
+          },
+          "comingBack": {
+            "label": "Wracam",
+            "sub": "Miałem przerwę (miesiące lub dłużej)"
+          },
+          "startingFresh": {
+            "label": "Zaczynam od zera",
+            "sub": "Pierwszy prawdziwy blok treningowy"
+          }
+        }
+      },
+      "days": {
+        "section": "Twoje zaangażowanie",
+        "title": "Dni w tygodniu",
+        "options": {
+          "2": {
+            "label": "2 dni",
+            "sub": "Lekko i do utrzymania"
+          },
+          "3": {
+            "label": "3 dni",
+            "sub": "Świetne dla większości celów"
+          },
+          "4": {
+            "label": "4 dni",
+            "sub": "Solidne zaangażowanie"
+          },
+          "5": {
+            "label": "5 dni",
+            "sub": "Duże zaangażowanie"
+          },
+          "6": {
+            "label": "6+ dni",
+            "sub": "Tryb sportowca"
+          }
+        }
+      },
+      "minutes": {
+        "section": "Twoje zaangażowanie",
+        "title": "Długość sesji",
+        "options": {
+          "20": {
+            "label": "15-20 min",
+            "sub": "Szybko i skutecznie"
+          },
+          "45": {
+            "label": "30-45 min",
+            "sub": "Zrównoważone sesje"
+          },
+          "60": {
+            "label": "45-60 min",
+            "sub": "Pełne treningi"
+          },
+          "75": {
+            "label": "60+ min",
+            "sub": "Długie, mocne sesje"
+          }
+        }
+      }
+    },
+    "theme": {
+      "lose_weight": {
+        "name": "SPALANIE",
+        "blurb": "Siła plus kondycja, żeby utrzymać mięśnie, gdy znika tłuszcz."
+      },
+      "build_muscle": {
+        "name": "BUDOWA MASY",
+        "blurb": "Progresja obciążenia, żeby dodać masy i czystej siły."
+      },
+      "improve_mobility": {
+        "name": "SWOBODNY RUCH",
+        "blurb": "Mobilność i kontrola, żebyś ruszał się lepiej każdego dnia."
+      },
+      "stay_active": {
+        "name": "ZAWSZE SILNY",
+        "blurb": "Zrównoważone sesje, które utrzymują regularność i energię."
+      },
+      "reduce_stress": {
+        "name": "SPOKÓJ I SIŁA",
+        "blurb": "Uważny ruch, by puścić napięcie i się zresetować."
+      }
+    }
+  },
+  "giveawayBar": {
+    "open": {
+      "full": "Losowanie trwa, nagroda: {{prize}}. Członkowie Premium biorą udział automatycznie, koniec {{date}}",
+      "short": "Losowanie trwa: {{prize}} →"
+    },
+    "upcoming": {
+      "full": "Następne losowanie: {{prize}}, otwarcie {{date}}. Członkowie Premium biorą udział automatycznie",
+      "short": "Następne losowanie: {{prize}} →"
+    }
+  },
+  "homeAd": {
+    "label": "Libo: Trenuj i zarabiaj, reklama",
+    "soundOn": "Włącz dźwięk",
+    "soundOff": "Wyłącz dźwięk"
+  },
+  "halfPrice": {
+    "eyebrow": "Zanim wyjdziesz",
+    "title1": "Trenuj i zarabiaj za",
+    "titleHot": "pół ceny",
+    "badgeTop": "-50%",
+    "badgeBottom": "3 miesiące",
+    "body": "Trening, który ci się zwraca. Z Premium dostajesz:",
+    "label": "Adres e-mail",
+    "placeholder": "ty@email.com",
+    "cta": "Odbierz ofertę",
+    "sending": "Wysyłanie",
+    "price": "€8.99 miesięcznie przez 3 miesiące, potem €17.99 miesięcznie. Anulujesz w każdej chwili. Dla nowych członków Premium.",
+    "privacy": "Polityka prywatności",
+    "close": "Zamknij",
+    "photoAlt": "Noah z Libo pręży mięśnie, a na każdej jego ręce wisi jedna osoba, na ulicy w Porto",
+    "sentTitle": "Sprawdź e-mail",
+    "sentBody": "Wysłaliśmy link na {{email}}. Dotknij przycisku w wiadomości, by odebrać 50% zniżki.",
+    "sentHint": "Nic nie ma? Zajrzyj do spamu.",
+    "errEmail": "Ten e-mail wygląda na błędny. Sprawdź go i spróbuj ponownie.",
+    "errLimited": "Już wysłaliśmy ci e-mail. Sprawdź skrzynkę lub spróbuj ponownie za kilka minut.",
+    "errServer": "Nie udało się. Spróbuj ponownie.",
+    "page": {
+      "loading": "Potwierdzamy twój e-mail",
+      "okEyebrow": "E-mail potwierdzony",
+      "okTitle": "Twoja zniżka 50% jest gotowa",
+      "step1": "Pobierz Libo",
+      "step2": "Załóż konto na ten sam e-mail",
+      "step3": "Dotknij „-50% przez 3 miesiące” w zakładce Libo",
+      "badTitle": "Ten link nie działa",
+      "badBody": "Może być niepełny lub stary. Poproś o nowy i użyj najnowszego e-maila.",
+      "errTitle": "Coś poszło nie tak",
+      "errBody": "Nie udało się teraz potwierdzić twojego e-maila.",
+      "retry": "Spróbuj ponownie",
+      "again": "Wyślij nowy link",
+      "qr": "Zeskanuj aparatem telefonu"
+    },
+    "perk1": "2× punkty za każdy trening, na karty podarunkowe, gotówkę lub ubrania Libo",
+    "perk2": "€15 w gotówce za ukończenie 30-dniowego wyzwania Premium",
+    "perk3": "3 szanse w każdym losowaniu",
+    "rules": "Zobacz zasady"
+  },
+  "blueprintApp": {
+    "eyebrow": "Za darmo w aplikacji Libo",
+    "title": "Odbierz darmowy 12-miesięczny Blueprint",
+    "body": "Jak Noah trenował i jadł przez rok, 69 → 77 kg, spisane krok po kroku. Jest za darmo w aplikacji: pobierz Libo i otwórz go z ekranu Start.",
+    "qrAlt": "Kod QR do pobrania aplikacji Libo",
+    "qrCaption": "Zeskanuj aparatem telefonu",
+    "close": "Zamknij",
+    "before": "2023 · 69 kg",
+    "after": "Maj 2024 · po 7 miesiącach",
+    "beforeAlt": "Noah w 2023 roku, 69 kg",
+    "afterAlt": "Noah w maju 2024, po siedmiu miesiącach"
+  },
+  "blueprintVideos": {
+    "h2": "Obejrzyj historię",
+    "sub": "Noah opowiada o tym roku na YouTube.",
+    "long": "Cała historia",
+    "longMeta": "12 min · Obejrzyj na YouTube →",
+    "shortMeta": "Obejrzyj na YouTube →",
+    "short1": "Siedem lat na 69 kg",
+    "short2": "Zawsze bądź w ruchu",
+    "short3": "Owsianka, którą jadłem codziennie",
+    "short4": "W czym myliłem się co do ciężkich serii",
+    "soon": "Na YouTube 3 grudnia"
+  },
+  "shop": {
+    "seo": {
+      "title": "Libo Essentials | Sklep",
+      "description": "Codzienne ubrania treningowe od Libo. Płać kartą, Libo Points albo jednym i drugim."
+    },
+    "eyebrow": "Libo Essentials",
+    "title1": "Trenuj w nich.",
+    "title2": "Płać punktami.",
+    "sub": "Nasz pierwszy drop codziennych ubrań treningowych. Płać kartą, Libo Points albo jednym i drugim.",
+    "rate": "{{points}} Libo Points = {{eur}}",
+    "comingSoon": {
+      "title": "Pierwszy drop już wkrótce",
+      "sub": "Właśnie robimy zdjęcia. Trenuj dalej: twoje punkty będą gotowe."
+    },
+    "loadError": "Nie udało się załadować sklepu. Spróbuj ponownie za chwilę.",
+    "orPoints": "lub {{points}} pkt",
+    "soldOut": "Wyprzedane",
+    "bag": "Koszyk",
+    "bagCount": "Koszyk ({{count}})",
+    "product": {
+      "colour": "Kolor",
+      "size": "Rozmiar",
+      "pickSize": "Wybierz rozmiar",
+      "add": "Dodaj do koszyka",
+      "added": "Dodano do koszyka",
+      "viewBag": "Przejdź do koszyka",
+      "memberPrice": "Cena dla członków",
+      "memberPriceNote": "Płać Libo Points: {{points}} punktów = {{eur}}. Zapłać wszystko punktami albo podziel z kartą.",
+      "notFound": "Ten produkt jest niedostępny.",
+      "back": "Wszystkie produkty"
+    },
+    "checkout": {
+      "title": "Twój koszyk",
+      "empty": "Twój koszyk jest pusty.",
+      "continue": "Kupuj dalej",
+      "remove": "Usuń",
+      "less": "Jeden mniej",
+      "more": "Jeden więcej",
+      "signinTitle": "Zaloguj się kontem Libo",
+      "signinSub": "Twoje Libo Points są na twoim koncie. Wyślemy ci e-mailem 6-cyfrowy kod.",
+      "email": "E-mail",
+      "sendCode": "Wyślij kod",
+      "code": "6-cyfrowy kod",
+      "verify": "Zaloguj się",
+      "noAccount": "Nie udało się wysłać kodu. Sprawdź e-mail albo najpierw załóż konto w aplikacji Libo.",
+      "badCode": "Ten kod nie działa. Sprawdź go lub wyślij nowy.",
+      "signedInAs": "Zalogowano jako {{email}}",
+      "signOut": "Wyloguj się",
+      "changeEmail": "Użyj innego e-maila",
+      "addressTitle": "Adres dostawy",
+      "name": "Imię i nazwisko",
+      "line1": "Ulica i numer",
+      "line2": "Mieszkanie, piętro (opcjonalnie)",
+      "postcode": "Kod pocztowy",
+      "city": "Miasto",
+      "country": "Kraj",
+      "pointsTitle": "Użyj Libo Points",
+      "balance": "Masz {{points}} punktów",
+      "noPoints": "Nie masz jeszcze punktów do wykorzystania. Trenuj w aplikacji, by je zdobyć.",
+      "pointsWorth": "{{points}} punktów = {{eur}}",
+      "usePoints": "Punkty do wykorzystania",
+      "subtotal": "Suma częściowa",
+      "shipping": "Dostawa",
+      "free": "Za darmo",
+      "pointsLine": "Libo Points ({{points}})",
+      "toPay": "Do zapłaty kartą",
+      "total": "Razem",
+      "placeOrder": "Zamów i zapłać",
+      "payTitle": "Płatność",
+      "pay": "Zapłać {{eur}}",
+      "changeOrder": "Zmień zamówienie",
+      "cardClosed": "Płatność kartą wkrótce. Na razie możesz zamówić, gdy punkty pokrywają całe zamówienie.",
+      "gbCard": "Do Wielkiej Brytanii wysyłamy tylko wtedy, gdy punkty pokrywają całe zamówienie.",
+      "paymentFailed": "Płatność nie przeszła. Spróbuj ponownie lub użyj innej karty.",
+      "errors": {
+        "out_of_stock": "Coś z twojego koszyka właśnie się wyprzedało.",
+        "insufficient_points": "Nie masz aż tylu punktów.",
+        "invalid_address": "Sprawdź adres dostawy.",
+        "ship_country": "Nie możemy wysłać tego zamówienia do tego kraju.",
+        "card_amount_too_small": "Część płatna kartą musi wynosić co najmniej 0.50 euro. Użyj kilku punktów mniej lub więcej.",
+        "card_checkout_closed": "Płatność kartą wkrótce. Na razie możesz zamówić, gdy punkty pokrywają całe zamówienie.",
+        "not_authenticated": "Twoja sesja wygasła. Zaloguj się ponownie.",
+        "not_available": "Czegoś z twojego koszyka nie da się teraz zamówić. Odśwież stronę, by zaktualizować koszyk.",
+        "generic": "Coś poszło nie tak i nic nie zostało pobrane. Spróbuj ponownie."
+      },
+      "successTitle": "Zamówienie złożone",
+      "successSub": "Właśnie wysyłamy ci potwierdzenie e-mailem, a numer przesyłki dostaniesz po wysyłce.",
+      "successCta": "Wróć do sklepu"
+    },
+    "preview": {
+      "soon": "Wkrótce"
+    },
+    "orders": {
+      "link": "Moje zamówienia",
+      "title": "Moje zamówienia",
+      "loadError": "Nie udało się załadować zamówień. Spróbuj ponownie za chwilę.",
+      "empty": "Nic jeszcze nie zamówiłeś.",
+      "ordered": "Zamówione",
+      "shipped": "Wysłane",
+      "delivered": "Dostarczone",
+      "paidPoints": "{{points}} punktów",
+      "paidCard": "{{eur}} kartą",
+      "number": "Zamówienie {{id}}",
+      "oneSize": "Rozmiar uniwersalny",
+      "refunded": "Zwrócone. Twoje punkty wróciły na konto, a część płatna kartą wróci na kartę w ciągu kilku dni.",
+      "pendingPayment": "Czekamy na twoją płatność.",
+      "track": "Śledź paczkę"
+    }
+  },
+  "whatsappPage": {
+    "eyebrow": "Kanał na WhatsAppie",
+    "headline": "Dołącz do kanału Libo",
+    "reason1": "Nowe wyzwania o kasę, przed wszystkimi",
+    "reason2": "Losowania i nowe nagrody",
+    "reason3": "Krótkie info, bez spamu, wyjdziesz w każdej chwili",
+    "cta": "Dołącz na WhatsAppie",
+    "hint": "Przycisk się nie otwiera? Dotknij ⋯ na górze i wybierz „Otwórz w przeglądarce”.",
+    "soon": "Kanał wkrótce ruszy.",
+    "appTitle": "Albo zacznij trenować i zarabiać już teraz"
+  }
+}

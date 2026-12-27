@@ -68,9 +68,14 @@ export type ShipAddress = {
 };
 
 // ── Formatting ────────────────────────────────────────────────────────────
+const EUR_LOCALES: Record<string, string> = {
+  de: 'de-DE', fr: 'fr-FR', es: 'es-ES', pt: 'pt-PT', it: 'it-IT', nl: 'nl-NL',
+  pl: 'pl-PL', tr: 'tr-TR', ru: 'ru-RU', id: 'id-ID', hi: 'hi-IN', zh: 'zh-CN',
+  ja: 'ja-JP', ko: 'ko-KR',
+};
+
 export function formatEur(cents: number, lang = 'en'): string {
-  const locale = lang.startsWith('de') ? 'de-DE' : lang.startsWith('fr') ? 'fr-FR'
-    : lang.startsWith('es') ? 'es-ES' : lang.startsWith('pt') ? 'pt-PT' : 'en-IE';
+  const locale = EUR_LOCALES[lang.split('-')[0]] ?? 'en-IE';
   const whole = cents % 100 === 0;
   return new Intl.NumberFormat(locale, {
     style: 'currency', currency: 'EUR',

@@ -1,0 +1,3284 @@
+{
+  "nav": {
+    "features": "機能",
+    "rewards": "リワード",
+    "workouts": "ワークアウト",
+    "goals": "目標",
+    "cta": "先行アクセス",
+    "downloadCta": "ダウンロード",
+    "home": "ホーム",
+    "exercises": "種目",
+    "blog": "ブログ",
+    "careers": "採用情報",
+    "cashChallenges": "賞金チャレンジ",
+    "giveaways": "プレゼント抽選",
+    "getStarted": "はじめる",
+    "openMenu": "メニューを開く",
+    "closeMenu": "メニューを閉じる",
+    "skipToMain": "メインコンテンツへスキップ",
+    "mainNavigation": "メインナビゲーション",
+    "navigationMenu": "ナビゲーションメニュー",
+    "changeLanguage": "言語を変更",
+    "moneyChallenges": "賞金チャレンジ",
+    "library": "種目ライブラリ",
+    "founder": "創業者",
+    "press": "プレス",
+    "joinClub": "クラブに参加 →",
+    "foundingMember": "Founding Member"
+  },
+  "common": {
+    "clearAll": "すべてクリア",
+    "clearFilters": "フィルターをクリア"
+  },
+  "hero": {
+    "headline1": "鍛えよう。",
+    "headline2": "どこでも。",
+    "headline3": "いつでも。",
+    "iosOnly": "iPhoneとAndroid",
+    "seePlans": "プランを見る →",
+    "scrollIndicator": "スクロールして見る"
+  },
+  "marquee": {
+    "bodyweight": "自重",
+    "gymTraining": "ジムトレーニング",
+    "mobility": "モビリティ",
+    "breathing": "呼吸法",
+    "morningRoutines": "朝のルーティン",
+    "programs": "プログラム",
+    "progressTracking": "進捗トラッキング",
+    "customWorkouts": "カスタムワークアウト",
+    "moneyChallenges": "賞金チャレンジ",
+    "noEquipment": "器具なし",
+    "homeGym": "自宅とジム",
+    "guidedBreathing": "ガイド付き呼吸法",
+    "goalPrograms": "目標別プログラム",
+    "eveningRoutines": "夜のルーティン",
+    "flexibility": "柔軟性",
+    "strengthTraining": "筋力トレーニング"
+  },
+  "statement": {
+    "line1": "ひとつのクラブ。",
+    "line2": "あらゆる形式。",
+    "line3": "あらゆる場所。",
+    "line4": "あらゆる目標。",
+    "description": "Liboはリアルな毎日のためのトレーニングクラブ。自宅でも、ジムでも、オフィスでも、その間のどこでも。言い訳なし。結果だけ。"
+  },
+  "features": {
+    "eyebrow": "中身をチェック",
+    "headline": "必要なものは\nすべてここに。",
+    "description": "820+種目 · 140ワークアウト · 4つのチャレンジプログラム。バーベルの筋トレから呼吸法、朝のルーティンまで、あらゆるトレーニング形式を網羅。",
+    "exerciseLibrary": "種目ライブラリ",
+    "exerciseLibraryDesc": "820+種目：ジム432、自宅396。すべてに器具メモ、狙う筋肉、フォームのポイント付き。",
+    "workoutLibrary": "ワークアウトライブラリ",
+    "workoutLibraryDesc": "すぐ使える140セッション：ジム、自宅、有酸素、ストレッチ、朝のルーティン、チャレンジプログラム。5分から60分まで。",
+    "programs": "プログラム",
+    "programsDesc": "数週間にわたる構成されたプランで、測れるリアルな結果を。プランに従い、プロセスを信じよう。",
+    "progressTracking": "進捗トラッキング",
+    "progressTrackingDesc": "すべてのセット、回数、重量を記録。Liboが履歴を覚えて、どれだけ成長したかを正確に見せてくれる。",
+    "customBuilder": "カスタムビルダー",
+    "customBuilderDesc": "種目ライブラリ全体から自分だけのワークアウトを作成。順番、セット数、休憩時間を設定。保存して何度でも使える。",
+    "moneyChallenges": "賞金チャレンジ",
+    "moneyChallengesDesc": "30日間のチャレンジに参加して、毎日の回数をこなし、ストーリーでシェアして、リアルな賞金を獲得。30日間、毎日100回？それで€50があなたのものに。"
+  },
+  "photoBreak1": {
+    "eyebrow": "820+種目",
+    "headline": "あらゆる動き。\nあらゆる筋肉。\nひとつのアプリ。"
+  },
+  "rewards": {
+    "eyebrow": "賞金チャレンジ",
+    "headline": "その1回が\nリアルな賞金に。",
+    "description": "30日間。毎日の回数。証拠を投稿。換金。ポイントでもギフトカードでもなく、現金をあなたの手に。",
+    "chip1": "リアルな賞金の支払い",
+    "chip2": "30日連続",
+    "chip3": "枠に限りあり",
+    "badge": "30日チャレンジ",
+    "challengeName": "100回 x 30日",
+    "challengeSubtitle": "毎日の回数をこなし、自分を撮影して、ストーリーでシェア",
+    "flowStep1": "回数をこなす",
+    "flowStep2": "撮影",
+    "flowStep3": "シェア",
+    "flowStep4": "換金",
+    "spots": "枠に限りあり"
+  },
+  "categories": {
+    "eyebrow": "トレーニング形式",
+    "headline": "どんな瞬間にも\n対応。",
+    "description": "あらゆる形式、あらゆる場所、あらゆる時間帯。すべてカバー。",
+    "homeWorkouts": "自宅ワークアウト",
+    "homeWorkoutsDesc": "自重 · 器具不要",
+    "gymTraining": "ジムトレーニング",
+    "gymTrainingDesc": "マシン · フリーウェイト · フルセッション",
+    "mobilityStretch": "モビリティとストレッチ",
+    "mobilityStretchDesc": "柔軟性 · 関節ケア · リカバリー",
+    "functional": "ファンクショナルフィットネス",
+    "functionalDesc": "日常で使う動きのパターン",
+    "morningRoutines": "朝のルーティン",
+    "morningRoutinesDesc": "エネルギー · 活性化 · 集中モードへ",
+    "eveningWindDown": "夜のクールダウン",
+    "eveningWindDownDesc": "リラックス · リカバリー · 質の高い睡眠",
+    "breathing": "呼吸法",
+    "breathingDesc": "落ち着き · 集中 · 神経系のリセット",
+    "goalPrograms": "目標別プログラム",
+    "goalProgramsDesc": "4-12週間の構成された変革プラン"
+  },
+  "goals": {
+    "eyebrow": "あなた専用",
+    "headline": "ひとつのアプリ。\nあらゆる\n目標。",
+    "description": "目指すものをLiboに伝えよう。あなたの目標、体力レベル、使える器具に合わせてプランを組み立てる。あなたの道、あなたのルール。",
+    "loseWeight": "体重を落とす",
+    "loseWeightDesc": "カロリーを燃やし、続けて、結果を出す",
+    "buildMuscle": "筋肉をつける",
+    "buildMuscleDesc": "漸進的過負荷、構成されたボリューム",
+    "improveMobility": "モビリティを高める",
+    "improveMobilityDesc": "よく動き、気分よく、ケガを防ぐ",
+    "stayActive": "アクティブに過ごす",
+    "stayActiveDesc": "本当に続く健康的な習慣を作る",
+    "reduceStress": "ストレスを減らす",
+    "reduceStressDesc": "呼吸、動き、マインドフルなルーティン"
+  },
+  "photoBreak2": {
+    "tagline": "言い訳なし。結果だけ。"
+  },
+  "proof": {
+    "eyebrow": "初期の声",
+    "headline": "Liboでのトレーニングが\n好評です。",
+    "card1Quote": "「100回チャレンジをやって、本当に賞金をもらえた。毎日の撮影があるからごまかせない。ズルは無理。今までで最高のモチベーション。」",
+    "card1Author": "Marco T.",
+    "card1Meta": "チャレンジ完走 · ベルリン",
+    "card2Quote": "「朝のルーティンで世界が変わった。仕事前の15分で、一日中まったく違う気分になる。」",
+    "card2Author": "Sophie K.",
+    "card2Meta": "朝のルーティン · ロンドン",
+    "card3Quote": "「8週間プログラムはまさに求めていたもの。記録した重量が毎週上がっていくのを見ると、何よりもやる気が続く。」",
+    "card3Author": "Lucas R.",
+    "card3Meta": "プログラム実践中 · サンパウロ"
+  },
+  "qrCloser": {
+    "eyebrow": "始める準備はできた？",
+    "headline": "もっといいトレーニングを。",
+    "subline": "ずっと無料。必要なときにPremium。",
+    "qrAlt": "App StoreのLiboにリンクするQRコード",
+    "scanCaption": "スキャンしてダウンロード",
+    "platformNote": "iPhoneとAndroid"
+  },
+  "store": {
+    "appStore": "App Store",
+    "googlePlay": "Google Play",
+    "downloadAppStore": "App Storeからダウンロード",
+    "appStoreShort": "App Store",
+    "downloadGooglePlay": "Google Playで手に入れよう",
+    "googlePlayShort": "Google Play",
+    "iosFirstNote": "iPhoneとAndroidで。"
+  },
+  "countdown": {
+    "closed": "終了",
+    "closedLabel": "終了",
+    "lessThanMinute": "残り1分未満",
+    "lessThanHour": "残り1時間未満",
+    "remaining": "残り",
+    "founderLabel": "創業価格は10月13日まで",
+    "unitDays": "日",
+    "unitHours": "時間",
+    "unitMinutes": "分",
+    "unitSeconds": "秒",
+    "foundingClosed": "Founding Memberの受付は終了。Premiumは年額€89.99"
+  },
+  "community": {
+    "eyebrow": "LIBOコミュニティ",
+    "headline": "一緒に鍛えるコミュニティに参加しよう。",
+    "body": "リアルな人たちが一緒にトレーニング。回数を記録し、連続記録を伸ばし、賞金チャレンジを分け合う。講座を売るコーチはいない。フィットネスインフルエンサーもいない。毎日現れるメンバーだけ。"
+  },
+  "betaReviews": {
+    "eyebrow": "ベータプログラム",
+    "headline": "初期レビュー。",
+    "subhead": "最初のベータテスターからの率直な声。"
+  },
+  "waitlist": {
+    "upsellHeading": "列をスキップ",
+    "upsellBody": "Founding Memberはウェイトリストをスキップして、最初の1年が50%オフ：€79.99ではなく€39.50。ローンチまでの限定。",
+    "upsellCta": "50%オフを確保 →",
+    "buttonLabel": "ウェイトリストに参加",
+    "modalHeading": "ウェイトリストに参加",
+    "modalSubhead": "Liboのローンチ時に先行アクセス。準備ができたらメールでお知らせします。",
+    "emailPlaceholder": "メールアドレス",
+    "submitLabel": "先行アクセスを受け取る",
+    "disclosure": "スパムは送りません。いつでも配信停止できます。",
+    "successHeading": "登録完了。",
+    "successBody": "Liboのローンチ時にメールでお知らせします。@liboをフォローして先行情報をチェック。",
+    "duplicateMessage": "すでにウェイトリストに登録済みです！",
+    "errorMessage": "問題が発生しました。もう一度お試しください。",
+    "heroIosFirstLabel": "まずはiOSから。ずっと無料のプランあり。",
+    "qrCloserEyebrow": "先行アクセス",
+    "qrCloserHeading": "いち早く。",
+    "qrCloserDisclosure": "アプリのローンチ時にメールします。スパムなし。"
+  },
+  "challengeWaitlist": {
+    "buttonLabel": "ローンチ時に通知",
+    "modalHeading": "ローンチのお知らせを受け取る",
+    "modalSubhead": "枠には限りがあります。誰かが完走するか脱落すると、その枠が空きます。待っている全員に同時に通知され、最初に取った人が参加できます。参加した瞬間から30日間がスタート。サイクルを待つ必要はありません。",
+    "emailPlaceholder": "メールアドレス",
+    "submitLabel": "ローンチ時に通知",
+    "disclosure": "スパムは送りません。いつでも配信停止できます。",
+    "successHeading": "リストに登録しました。",
+    "successBody": "リストに登録しました。Liboがローンチした瞬間にメールでお知らせします。",
+    "duplicateMessage": "すでにリストに登録済みです！",
+    "errorMessage": "問題が発生しました。もう一度お試しください。",
+    "cardDisclosure": "賞金が出る30日間の継続チャレンジ。まずはiOSから。",
+    "bodyParagraph": "枠には限りがあります。誰かが完走するか脱落すると、その枠が空きます。待っている全員に同時に通知され、最初に取った人が参加できます。",
+    "heroDiscoveryLink": "賞金の支払い？仕組みを見る →"
+  },
+  "blogPreview": {
+    "eyebrow": "ブログから",
+    "headline": "ガイドとインサイト。",
+    "seeAll": "すべての記事を見る →",
+    "minRead": "分で読める"
+  },
+  "mobileMenu": {
+    "exerciseLibrary": "種目ライブラリ",
+    "workouts": "ワークアウト",
+    "blog": "ブログ",
+    "getEarlyAccess": "先行アクセス"
+  },
+  "photoBreak2Full": {
+    "line1": "言い訳なし。",
+    "line2": "結果だけ。"
+  },
+  "footer": {
+    "copyright": "© 2026 Libo World",
+    "privacy": "プライバシーポリシー",
+    "rules": "賞金チャレンジのルール",
+    "giveawayRules": "プレゼント抽選のルール",
+    "rewardsRules": "リワードのルール",
+    "deleteAccount": "アカウントを削除",
+    "terms": "利用規約",
+    "contact": "お問い合わせ",
+    "instagram": "Instagram",
+    "tiktok": "TikTok",
+    "siteFooterLabel": "サイトフッター",
+    "footerNavigation": "フッターナビゲーション",
+    "productTitle": "プロダクト",
+    "pricing": "料金",
+    "companyTitle": "会社",
+    "resourcesTitle": "リソース",
+    "workoutsTitle": "ワークアウト",
+    "features": "機能",
+    "rewardsLink": "リワード",
+    "workoutsLink": "ワークアウト",
+    "cashChallenges": "賞金チャレンジ",
+    "getStarted": "はじめる",
+    "about": "Liboについて",
+    "contactUs": "お問い合わせ",
+    "blogLink": "ブログ",
+    "exerciseLibrary": "種目ライブラリ",
+    "gymWorkouts": "ジムワークアウト",
+    "homeWorkouts": "自宅ワークアウト",
+    "stretching": "ストレッチ",
+    "cardio": "有酸素",
+    "challenges": "チャレンジ",
+    "allRightsReserved": "All rights reserved.",
+    "termsAndConditions": "利用規約",
+    "founder": "創業者",
+    "moneyChallenges": "賞金チャレンジ",
+    "pressKit": "プレスキット",
+    "copyrightTrainingClub": "© 2026 Libo World · Training Club",
+    "careers": "採用情報",
+    "affiliate": "アフィリエイトプログラム",
+    "cashChallengesLink": "賞金チャレンジ",
+    "creatorProgram": "クリエイタープログラム",
+    "press": "プレス",
+    "bestWorkoutsTitle": "おすすめワークアウト",
+    "bestUpperBody": "上半身",
+    "bestLowerBody": "下半身",
+    "bestBodyweight": "自重",
+    "bestDumbbell": "ダンベル",
+    "best30Minute": "30分",
+    "bestHome": "自宅ワークアウト",
+    "copyrightShort": "© 2026 Libo World",
+    "tagline": "30日間やり切ると賞金がもらえるトレーニングクラブ。",
+    "popularLabel": "人気：",
+    "cookieSettings": "Cookie設定",
+    "discordTitle": "Discordでチームと話そう",
+    "discordSub": "何でも質問して、開発の様子を追いかけ、30日間に挑むみんなと一緒にトレーニング。",
+    "discordCta": "参加",
+    "whatsappTitle": "LiboのWhatsAppチャンネルに参加",
+    "whatsappSub": "新しい賞金チャレンジ、プレゼント抽選、新作情報をいち早く。",
+    "whatsappCta": "参加"
+  },
+  "onboarding": {
+    "topBar": {
+      "goBack": "戻る",
+      "menu": "メニュー",
+      "closeMenu": "メニューを閉じる"
+    },
+    "menu": {
+      "home": "ホーム",
+      "features": "機能",
+      "rewards": "リワード",
+      "workouts": "ワークアウト",
+      "goals": "目標",
+      "getEarlyAccess": "先行アクセス"
+    },
+    "sections": {
+      "myProfile": "プロフィール",
+      "activity": "アクティビティ",
+      "lifestyle": "ライフスタイル",
+      "yourPlan": "あなたのプラン"
+    },
+    "buttons": {
+      "continue": "続ける",
+      "nextStep": "次へ",
+      "getPlan": "プランを受け取る",
+      "sending": "送信中...",
+      "sent": "✓ 受信箱を確認"
+    },
+    "goalHeadings": {
+      "loseWeight": "最速で体重を落とそう！",
+      "buildMuscle": "最速で筋肉をつけよう！",
+      "improveMobility": "毎日もっと動ける体に！",
+      "stayActive": "アクティブで強い体をキープ！",
+      "reduceStress": "心は落ち着き、体は強く！"
+    },
+    "goalBody": {
+      "loseWeight": "Liboが<strong>自重トレーニングで脂肪を燃やし、引き締まった体づくり</strong>をサポート。<strong>あなたの体と目標に合わせてプランを調整</strong>し、着実な進歩につなげます。",
+      "buildMuscle": "Liboが<strong>自重トレーニングで引き締まった筋肉づくり</strong>をサポート。<strong>あなたの体と目標に合わせてプランを調整</strong>し、着実な進歩につなげます。",
+      "improveMobility": "Liboが<strong>柔軟性と動きの質の向上</strong>をサポート。<strong>あなたの体と目標に合わせてプランを調整</strong>し、着実な進歩につなげます。",
+      "stayActive": "Liboが<strong>アクティブで健康的なライフスタイルの維持</strong>をサポート。<strong>あなたの体と目標に合わせてプランを調整</strong>し、着実な進歩につなげます。",
+      "reduceStress": "Liboが<strong>リラックスと回復、最高のコンディションづくり</strong>をサポート。<strong>あなたの体と目標に合わせてプランを調整</strong>し、着実な進歩につなげます。"
+    },
+    "goalLabels": {
+      "loseWeight": "減量",
+      "buildMuscle": "筋肉づくり",
+      "improveMobility": "モビリティ向上",
+      "stayActive": "アクティブな毎日",
+      "reduceStress": "ストレス軽減"
+    },
+    "step1": {
+      "heading": "いちばんの目標は？",
+      "options": {
+        "loseWeight": "体重を落とす",
+        "buildMuscle": "筋肉をつける",
+        "improveMobility": "モビリティを高める",
+        "stayActive": "アクティブに過ごす",
+        "reduceStress": "ストレスを減らす"
+      }
+    },
+    "step3": {
+      "heading": "ほかに達成したいことは？",
+      "options": {
+        "loseFat": "しつこい脂肪を落とす",
+        "increaseStamina": "スタミナと持久力を上げる",
+        "improvePosture": "姿勢と柔軟性を改善する",
+        "buildConfidence": "自信をつける",
+        "none": "どれも当てはまらない"
+      }
+    },
+    "step4": {
+      "heading": "今の体力レベルは？",
+      "options": {
+        "beginnerTitle": "初級",
+        "beginnerDesc": "始めたばかり",
+        "intermediateTitle": "中級",
+        "intermediateDesc": "ときどき運動する",
+        "advancedTitle": "上級",
+        "advancedDesc": "定期的に鍛えている"
+      }
+    },
+    "step5": {
+      "heading": "人生でいちばん体が仕上がっていたのはいつ？",
+      "options": {
+        "lessThanYear": "1年以内",
+        "oneToTwoYears": "1-2年前",
+        "moreThanThreeYears": "3年以上前",
+        "never": "一度もない"
+      }
+    },
+    "step6": {
+      "heading": "腕立て伏せは連続で何回できる？",
+      "options": {
+        "none": "腕立て伏せはできない",
+        "oneToTen": "1-10回",
+        "elevenToTwenty": "11-20回",
+        "twentyPlus": "20回以上"
+      }
+    },
+    "step7": {
+      "heading": "体の柔らかさは？",
+      "options": {
+        "very": "とても柔らかい",
+        "pretty": "まあまあ柔らかい",
+        "notGood": "あまり柔らかくない",
+        "notSure": "わからない"
+      }
+    },
+    "step8": {
+      "heading": "この3か月で何回トレーニングした？",
+      "options": {
+        "daily": "ほぼ毎日",
+        "weekly": "週に数回",
+        "monthly": "月に数回",
+        "none": "運動していない"
+      }
+    },
+    "step9": {
+      "heading": "Liboでもっと大きな結果を",
+      "body": "ワークアウトはシンプルで楽しく、どんなに忙しい日でも組み込めます。あなたの体力レベルを考慮して、<strong>より早く目標に届く</strong>ようサポートします。"
+    },
+    "step10": {
+      "heading": "鍛えたい部位は？",
+      "options": {
+        "chest": "胸",
+        "arms": "腕",
+        "core": "体幹",
+        "legs": "脚",
+        "back": "背中",
+        "fullBody": "全身"
+      }
+    },
+    "step11": {
+      "heading": "週に何回トレーニングしたい？",
+      "options": {
+        "oneToTwo": "1-2回",
+        "threeToFour": "3-4回",
+        "fivePlus": "5回以上"
+      }
+    },
+    "step12": {
+      "heading": "1回のワークアウトの長さは？",
+      "options": {
+        "tenToFifteen": "10-15分",
+        "fifteenToTwenty": "15-20分",
+        "twentyToThirty": "20-30分",
+        "thirtyPlus": "30分以上",
+        "unsure": "わからない"
+      }
+    },
+    "step13": {
+      "heading": "仕事のスケジュールは？",
+      "options": {
+        "nineToFive": "9時から5時",
+        "night": "夜勤",
+        "flexible": "時間は自由に調整できる",
+        "retired": "退職済み / 働いていない"
+      }
+    },
+    "step14": {
+      "heading": "日中のエネルギーレベルは？",
+      "options": {
+        "low": "低くて不安定",
+        "steady": "安定している",
+        "fluctuate": "一日の中で上下する",
+        "high": "一日中高い"
+      }
+    },
+    "step15": {
+      "heading": "普段の睡眠時間は？",
+      "options": {
+        "lessThanFive": "5時間未満",
+        "fiveToSix": "5-6時間",
+        "sevenToEight": "7-8時間",
+        "moreThanEight": "8時間以上"
+      }
+    },
+    "step16": {
+      "heading": "Liboでもっとエネルギッシュに",
+      "body": "ワークアウトでスタミナと持久力がアップ。毎日の活動についていける<strong>エネルギーと強さ</strong>が手に入ります。"
+    },
+    "step17": {
+      "heading": "使える器具は？",
+      "options": {
+        "none": "なし（自重のみ）",
+        "dumbbells": "ダンベル",
+        "resistanceBands": "チューブ",
+        "pullUpBar": "懸垂バー",
+        "fullGym": "ジム設備一式",
+        "kettlebell": "ケトルベル"
+      }
+    },
+    "step18": {
+      "heading": "これまで目標達成を妨げていたものは？",
+      "options": {
+        "motivation": "モチベーション不足",
+        "noPlan": "明確なプランがなかった",
+        "time": "時間がない",
+        "injuries": "ケガや痛み",
+        "none": "どれも当てはまらない"
+      }
+    },
+    "loading": {
+      "preparing": "プランを準備中...",
+      "ready": "あなた専用のLiboトレーニングプランが完成！",
+      "social": "多くの人が{{goal}}のためにLiboを選んでいます",
+      "testimonialQuote": "「Liboで毎日のルーティンがまるごと変わった。ワークアウトは短くて効果的で、今では楽しみになってる。」",
+      "testimonialAuthor": "- Marco T.、認証済みユーザー"
+    },
+    "email": {
+      "headingPrefix": "あなた専用の",
+      "trainingPlan": "トレーニングプラン",
+      "headingMiddle": "で",
+      "headingSuffix": "を！",
+      "placeholder": "メールアドレスを入力",
+      "successMessage": "プランをお送りしています。LiboはApp Storeで無料。ダウンロードして今日から始めよう。",
+      "duplicateMessage": "すでにリストに登録済みです。受信箱を確認してください。LiboはApp Storeで無料です。",
+      "errorMessage": "問題が発生しました。もう一度お試しください。",
+      "connectionError": "接続エラーです。もう一度お試しください。"
+    }
+  },
+  "exerciseLibrary": {
+    "title": "種目ライブラリ",
+    "breadcrumbLabel": "パンくずリスト",
+    "breadcrumbHome": "ホーム",
+    "breadcrumbResources": "リソース",
+    "exercisesWord": "種目",
+    "exerciseCount": "{{count}}種目",
+    "heroSubtitle": "筋肉部位や器具で絞り込むか、名前で検索。",
+    "searchPlaceholder": "種目を検索...",
+    "searchAriaLabel": "種目を検索",
+    "muscleGroupLabel": "筋肉部位",
+    "equipmentLabel": "器具",
+    "showingPrefix": "表示中",
+    "showingOf": "/",
+    "showingSuffix": "種目",
+    "loading": "種目を読み込み中...",
+    "emptyState": {
+      "title": "この組み合わせに合う種目はありません",
+      "description": "検索を変えるか、フィルターをクリアしてみてください",
+      "descriptionCombo": "{{muscle}}を狙う{{equipment}}の種目はありません。別の器具か筋肉部位を試してみてください。"
+    },
+    "previousPage": "前のページ",
+    "nextPage": "次のページ",
+    "exploreByMuscleGroup": "筋肉部位から探す",
+    "filtersToggle": "フィルター",
+    "settingLabel": "場所",
+    "typeLabel": "タイプ",
+    "setting": {
+      "all": "すべて",
+      "gym": "ジム",
+      "home": "自宅"
+    },
+    "type": {
+      "all": "すべて",
+      "strength": "筋力",
+      "cardio": "有酸素",
+      "hiit": "HIIT",
+      "power": "パワー",
+      "mobility": "モビリティ",
+      "stretching": "ストレッチ",
+      "core": "体幹",
+      "pelvicFloor": "骨盤底筋",
+      "warmUp": "ウォームアップ"
+    },
+    "showingResults": "{{total}}種目中 {{from}}-{{to}} を表示",
+    "showingResultsFiltered": "{{total}}{{context}}中 {{from}}-{{to}} を表示",
+    "filterContext": {
+      "muscle": " {{muscle}}の種目",
+      "equipment": " {{equipment}}の種目",
+      "muscleAndEquipment": " {{muscle}}・{{equipment}}の種目"
+    },
+    "muscles": {
+      "all": "すべて",
+      "chest": "胸",
+      "back": "背中",
+      "shoulders": "肩",
+      "biceps": "上腕二頭筋",
+      "triceps": "上腕三頭筋",
+      "core": "体幹",
+      "legs": "脚",
+      "glutes": "お尻",
+      "cardio": "有酸素",
+      "fullBody": "全身",
+      "forearms": "前腕",
+      "traps": "僧帽筋",
+      "quads": "大腿四頭筋",
+      "hamstrings": "ハムストリングス",
+      "calves": "ふくらはぎ",
+      "frontDelts": "三角筋前部",
+      "sideDelts": "三角筋中部",
+      "rearDelts": "三角筋後部",
+      "lats": "広背筋",
+      "rhomboids": "菱形筋",
+      "abs": "腹筋",
+      "obliques": "腹斜筋",
+      "lowerBack": "腰",
+      "hipFlexors": "股関節屈筋"
+    },
+    "equipment": {
+      "all": "すべて",
+      "bodyweight": "自重",
+      "barbell": "バーベル",
+      "dumbbell": "ダンベル",
+      "cable": "ケーブル",
+      "machine": "マシン",
+      "kettlebell": "ケトルベル",
+      "resistanceBands": "チューブ",
+      "bar": "バー",
+      "swissBall": "バランスボール"
+    }
+  },
+  "exerciseDetail": {
+    "loading": "読み込み中...",
+    "howToPerformTitle": "やり方",
+    "notFoundTitle": "種目が見つかりません",
+    "notFoundDescription": "お探しの種目は存在しないか、削除されました。",
+    "browseAll": "すべての種目を見る",
+    "breadcrumbLabel": "パンくずリスト",
+    "breadcrumbHome": "ホーム",
+    "breadcrumbExercises": "種目",
+    "muscleGroup": "筋肉部位",
+    "equipment": "器具",
+    "difficulty": "難易度",
+    "howToPerform": "やり方",
+    "quickFacts": "基本情報",
+    "machineRequired": "マシンが必要",
+    "yes": "はい",
+    "no": "いいえ",
+    "category": "カテゴリー",
+    "variation": "バリエーション",
+    "ctaTitle": "この種目をLiboアプリで記録しよう",
+    "ctaDescription": "セット、回数、重量を記録。時間とともに進捗を確認。",
+    "ctaButton": "ウェイトリストに参加",
+    "relatedTitle": "{{muscle}}の関連種目",
+    "instructions": "手順",
+    "tips": "コツ",
+    "breathing": "呼吸",
+    "commonMistakes": "よくあるミス",
+    "alternativeExercisesTitle": "{{name}}の代わりになる種目",
+    "voiceMaleHint": "男性の声（タップで女性に）",
+    "voiceFemaleHint": "女性の声（タップで男性に）",
+    "anatomy": {
+      "targetMuscle": "狙う筋肉",
+      "front": "前面",
+      "back": "背面",
+      "primary": "メイン",
+      "secondary": "サブ"
+    },
+    "heuristics": {
+      "instructions": {
+        "press": [
+          "体幹を固め、動作全体を通してコントロールしたテンポを保つ。",
+          "ウェイトをコントロールしながら下ろし、爆発的に押し上げる。",
+          "トップでは関節をロックせずにしっかり伸ばす。"
+        ],
+        "pull": [
+          "肩甲骨を寄せて動作をスタートする。",
+          "コントロールしながら体に引き寄せ、最も縮んだところで絞る。",
+          "コントロールしながら下ろし、しっかり伸ばす。"
+        ],
+        "squat": [
+          "動作全体を通して胸を張り、体幹を固める。",
+          "膝をつま先と同じ向きに保ちながら、コントロールして下ろす。",
+          "かかとで床を押して、スタート姿勢に戻る。"
+        ],
+        "curl": [
+          "動作全体を通して肘を体の横に固定する。",
+          "コントロールしながらウェイトを巻き上げ、トップで絞る。",
+          "反動を使わず、ゆっくりコントロールして下ろす。"
+        ],
+        "stretch": [
+          "ゆっくりストレッチに入り、軽い張りを感じるところでキープ。",
+          "深く呼吸して、姿勢の中でリラックス。無理はしない。",
+          "指定の時間キープしたら、やさしく戻す。"
+        ],
+        "hold": [
+          "体幹に力を入れ、頭からかかとまで一直線を保つ。",
+          "一定のリズムで呼吸する。息を止めない。",
+          "フォームを保ったまま、指定の時間キープする。"
+        ],
+        "hinge": [
+          "背骨をニュートラルに保ったまま、股関節から曲げる。",
+          "かかとで床を押し、トップでお尻を締める。",
+          "狙う筋肉の緊張を保ちながら、コントロールして下ろす。"
+        ],
+        "default": [
+          "コントロールしたテンポで動作を行う。",
+          "狙う部位との意識のつながりに集中する。",
+          "重量を上げる前に、正しいフォームで全回数をこなす。"
+        ]
+      },
+      "tips": {
+        "barbell": "重量を増やす前に、軽めの重量でフォームを完璧にしよう。",
+        "advanced": "これは上級の動きです。まず基本バージョンができるようにしよう。",
+        "unilateral": "バランスよく鍛えるため、弱い側から始めよう。",
+        "sided": "バランスよく鍛えるため、左右同じ回数を行おう。",
+        "stretch": "ストレッチで反動はつけない。じっとキープして呼吸しよう。"
+      },
+      "mistakes": {
+        "squat": [
+          "膝が内側に入る：つま先と同じ向きに保つ。",
+          "ボトムで腰が丸まる：胸を高く保ち、体幹を固める。"
+        ],
+        "press": [
+          "肘を90°に開く：無理のない45-60°の角度に保つ。",
+          "ウェイトを胸で弾ませる：下ろす動きをコントロールする。"
+        ],
+        "pull": [
+          "反動でウェイトを振る：上半身を安定させる。",
+          "最後まで縮めきらない：しっかり引ききる。"
+        ],
+        "hinge": [
+          "腰が丸まる：動作全体を通して背骨をニュートラルに保つ。",
+          "トップで反りすぎる：体を反らさず、お尻を締めて終える。"
+        ],
+        "curl": [
+          "背中を使ってウェイトを振る：肘を固定して上腕二頭筋に集中する。",
+          "可動域を短くする：ボトムでしっかり伸ばしてフルレンジで。"
+        ],
+        "hold": [
+          "腰が落ちる：頭からかかとまで一直線を保つ。",
+          "息を止める：常に一定のリズムで呼吸する。"
+        ],
+        "stretch": [
+          "反動をつけてストレッチする：じっとキープし、弾ませない。",
+          "可動域を無理に広げる：痛みではなく、軽い張りの中でリラックスする。"
+        ]
+      }
+    },
+    "difficultyLevels": {
+      "beginner": "初級",
+      "intermediate": "中級",
+      "advanced": "上級"
+    }
+  },
+  "blog": {
+    "title": "記事",
+    "subtitle": "フィットネスをレベルアップするトレーニングガイド、コツ、インサイト。",
+    "breadcrumbAria": "パンくずリスト",
+    "breadcrumbHome": "ホーム",
+    "breadcrumbBlog": "記事",
+    "filterAria": "カテゴリーで絞り込む",
+    "categories": {
+      "all": "すべて",
+      "training": "トレーニング",
+      "nutrition": "栄養",
+      "lifestyle": "ライフスタイル",
+      "guides": "ガイド"
+    },
+    "empty": "このカテゴリーにはまだ記事がありません。",
+    "minRead": "{{count}}分で読める"
+  },
+  "blogPost": {
+    "breadcrumbAria": "パンくずリスト",
+    "breadcrumbHome": "ホーム",
+    "breadcrumbBlog": "記事",
+    "notFoundTitle": "記事が見つかりません",
+    "notFoundBody": "お探しの記事は存在しません。",
+    "backToBlog": "記事一覧に戻る",
+    "minRead": "{{count}}分で読める",
+    "writtenBy": "執筆：{{author}}",
+    "relatedTitle": "関連コンテンツ",
+    "relatedExerciseLabel": "種目",
+    "relatedProgramLabel": "プログラム",
+    "ctaTitle": "Liboでトレーニングを始めよう",
+    "ctaBody": "820+種目。140のガイド付きワークアウト。構成されたプログラム。すべて無料で始められる。",
+    "ctaButton": "はじめる",
+    "navAria": "記事ナビゲーション",
+    "previous": "前へ",
+    "next": "次へ"
+  },
+  "programLibrary": {
+    "documentTitle": "ワークアウト",
+    "breadcrumbAria": "パンくずリスト",
+    "breadcrumb": {
+      "home": "ホーム",
+      "resources": "リソース",
+      "workouts": "ワークアウト"
+    },
+    "title": "ワークアウト",
+    "subtitle": "{{count}}のガイド付きワークアウト。一部をプレビューして、アプリでライブラリ全体をアンロック。",
+    "subtitleAll": "{{count}}のガイド付きワークアウト。目標で、時間で選ぶか、気軽に眺めてみよう。",
+    "searchPlaceholder": "ワークアウトを検索...",
+    "searchAria": "ワークアウトを検索",
+    "viewAll": "すべて見る",
+    "filters": {
+      "category": "カテゴリー",
+      "goal": "目標",
+      "duration": "時間"
+    },
+    "goals": {
+      "all": "すべて",
+      "strength": "筋力",
+      "cardio": "有酸素",
+      "mobility": "モビリティ",
+      "recovery": "リカバリー",
+      "morning": "朝",
+      "evening": "夜"
+    },
+    "durations": {
+      "any": "指定なし",
+      "short": "15分以内",
+      "medium": "15-30分",
+      "long": "30-45分",
+      "xlong": "45分以上"
+    },
+    "categories": {
+      "all": "すべて",
+      "gym": "ジム",
+      "home": "自宅",
+      "cardio": "有酸素",
+      "stretching": "ストレッチ",
+      "morningRoutine": "朝のルーティン"
+    },
+    "resultsCountPrefix": "表示中",
+    "resultsCountOf": "/",
+    "resultsCountSuffix": "ワークアウト",
+    "loading": "ワークアウトを読み込み中...",
+    "empty": {
+      "title": "このフィルターに合うワークアウトはありません。",
+      "subtitle": "検索を変えるか、フィルターをクリアしてみてください",
+      "tryRemove": "フィルターを外してみる →"
+    },
+    "previewFallback": "プレビューに完全一致はありません。ライブラリ全体はアプリで利用できます。",
+    "card": {
+      "minutes": "{{count}}分"
+    },
+    "difficulty": {
+      "beginner": "初級",
+      "intermediate": "中級",
+      "advanced": "上級"
+    },
+    "moreCta": {
+      "text": "アプリではさらに+{{count}}のワークアウト",
+      "button": "アプリを入手"
+    },
+    "loadError": "ワークアウトを読み込めませんでした。接続を確認して、もう一度お試しください。",
+    "retry": "もう一度試す"
+  },
+  "programDetail": {
+    "loading": "ワークアウトを読み込み中...",
+    "breadcrumbAria": "パンくずリスト",
+    "breadcrumb": {
+      "home": "ホーム",
+      "workouts": "ワークアウト"
+    },
+    "notFound": {
+      "title": "ワークアウトが見つかりません",
+      "description": "このワークアウトプログラムは存在しないか、削除された可能性があります。",
+      "backLink": "← すべてのワークアウトに戻る"
+    },
+    "meta": {
+      "minutes": "{{count}}分",
+      "exercisesCount": "{{count}}種目"
+    },
+    "phases": {
+      "warmup": "ウォームアップ",
+      "main": "メインワークアウト",
+      "cooldown": "クールダウン"
+    },
+    "difficulty": {
+      "beginner": "初級",
+      "intermediate": "中級",
+      "advanced": "上級"
+    },
+    "cta": {
+      "title": "このワークアウトをLiboアプリで試そう",
+      "description": "ガイド付きタイマー、休憩時間、種目のデモに合わせて進めよう。進捗を記録して、継続する力をつけよう。",
+      "button": "アプリを入手"
+    },
+    "related": {
+      "title": "{{category}}のワークアウトをもっと",
+      "cardMeta": "{{duration}}分 · {{difficulty}} · {{count}}種目"
+    }
+  },
+  "earlyAccess": {
+    "announceText": "Founding Member：10月13日まで50%オフ",
+    "announceTextShort": "Founding Member：10月13日まで50%オフ →",
+    "announceDismiss": "閉じる",
+    "eyebrow": "FOUNDING MEMBER",
+    "headline": "ローンチ前にLiboを確保しよう",
+    "description": "早くに見つけてくれたあなたへ。Founding Memberになれば、最初の1年分のPremium（すべてのワークアウト、すべての機能）が半額に。12か月はローンチ当日からスタートするので、待っている間も1日も無駄になりません。",
+    "bullet1": "Premium 12か月：アプリのすべてを無制限で",
+    "bullet2": "1年のスタートは今日ではなく、ローンチ当日",
+    "bullet3": "創業価格で確定：€79.99ではなく€39.50",
+    "reassurance": "ローンチ前に気が変わったら？理由を問わず全額返金します。",
+    "badge": "50%オフ · 最初の1年",
+    "priceNote": "一回払い · Premium 12か月",
+    "cta": "Founding Memberになる",
+    "deadline": "創業オファーはローンチ当日に終了",
+    "tierName": "FOUNDING MEMBER",
+    "tierSummary": "Premium 12か月",
+    "alreadyPurchased": "すでにFounding Memberです。受信箱でサインイン用のリンクを確認してください。",
+    "offerEnded": "創業オファーは終了しました。アプリは公開中です。",
+    "genericError": "問題が発生しました。もう一度お試しください。",
+    "modal": {
+      "step1Label": "詳細",
+      "step1Subtitle": "連絡先",
+      "step2Label": "お支払い",
+      "step2Subtitle": "安全な決済",
+      "mandatoryNote": "* は必須項目です",
+      "fullNameLabel": "氏名 *",
+      "fullNamePlaceholder": "お名前",
+      "emailLabel": "メールアドレス *",
+      "emailPlaceholder": "you@email.com",
+      "phoneLabel": "電話番号 *",
+      "phonePlaceholder": "電話番号",
+      "cardLabel": "カード情報 *",
+      "cardPlaceholder": "カード番号",
+      "continueCta": "お支払いへ進む",
+      "submitCta": "€39.50を支払って1年を確保",
+      "secureCheckout": "100%安全・安心の決済",
+      "orderItem": "{tier} | {summary}",
+      "orderSummaryItem": "Founding Member：Premium 12か月",
+      "orderTotal": "合計金額",
+      "backLabel": "戻る",
+      "successTitle": "Founding Memberになりました",
+      "successBody": "Premium 12か月が創業価格で確定し、ローンチ当日からスタートします。サインイン用のリンクをメールで確認してください。Premiumはすでにあなたのアカウントでアンロックされています。",
+      "duplicateTitle": "すでに登録済みです",
+      "duplicateBody": "このメールアドレスはすでにFounding Memberです。受信箱でサインイン用のリンクを確認してください。",
+      "errorMsg": "問題が発生しました。もう一度お試しください。"
+    }
+  },
+  "relaunchHome": {
+    "seo": {
+      "title": "Libo：その1回がリアルな賞金に。",
+      "descriptionV2": "Liboは継続のためのトレーニングクラブ。その日のメニューは用意済み、連続記録はゼロに戻らない。さらに30日間やり切れば、賞金チャレンジで€5、€15、€50がもらえる。",
+      "titleV2": "Libo：30日間やり切ろう。最大€50をお支払い。"
+    },
+    "hero": {
+      "badgeFree": "無料プラン",
+      "h1Line1": "その1回が",
+      "h1Accent": "リアルな賞金に。",
+      "sub": "820+種目。自動生成プラン。30日間の賞金チャレンジ。続けるだけで賞金がもらえる、唯一のトレーニングクラブ。",
+      "ctaPrimary": "Founding Memberになる →",
+      "ctaSecondary": "仕組みを見る ↓",
+      "captureConfirm": "登録完了。ローンチ時にメールします。",
+      "emailPlaceholder": "メールアドレス",
+      "captureButton": "先行アクセスを受け取る",
+      "captureNote": "スパムなし。ローンチ時に1通だけ。",
+      "imgAltLeft": "Liboの探すタブ",
+      "imgAltCenter": "連続記録と今日のワークアウトが表示されたLiboのホームタブ",
+      "imgAltRight": "436ポイントが表示されたLiboのリワードタブ",
+      "pillLive": "公開中",
+      "pillPlatforms": "iOS · Android",
+      "pillTier": "無料プラン",
+      "h1a": "30日間",
+      "h1b": "やり切ろう。",
+      "h1c": "最大€50を",
+      "h1d": "お支払い。",
+      "body": "チャレンジを選ぼう。30日間、毎日の回数をこなし、アプリで撮影して認証。やり切れば、Liboが€5、€15、€50のリアルな賞金を支払います。抽選なし、運もなし。1日逃してもストリーク保護がカバー。参加は無料。",
+      "altLeft": "Liboのリワードタブ：ポイント、連続記録、参加できる賞金チャレンジ",
+      "altCenter": "Liboのホーム画面：進行中のプラン、コーチへの質問、今日のワークアウト",
+      "altRight": "Liboのワークアウトプレーヤー：種目のデモ、セット、重量、回数"
+    },
+    "heroStory": {
+      "film": "回数を撮影",
+      "days": "30日間",
+      "paid": "賞金を受け取る",
+      "note": "€5は無料で参加可能。€15と€50はPremiumで。",
+      "rules": "ルール",
+      "alt": "スマホがLiboアプリで腕立て伏せを撮影し、30日間のカレンダーが1日ずつ埋まり、コインが飛び出す"
+    },
+    "proof": {
+      "exercisesValue": "820+",
+      "exercisesLabel": "種目",
+      "workoutsValue": "140",
+      "workoutsLabel": "ワークアウト",
+      "payoutValue": "€50",
+      "payoutLabel": "チャレンジの最高賞金",
+      "spotsLabel": "同時参加枠"
+    },
+    "mechanism": {
+      "eyebrow": "Liboが違う理由",
+      "h2Line1": "多くのアプリはモチベーションを約束する。",
+      "h2Accent": "Liboはそれにお金を払う。",
+      "body": "30日間のチャレンジに参加して、毎日の回数をこなし、証拠を投稿して、リアルなお金を受け取ろう。ポイントでもギフトカードでもなく、現金をあなたの手に。枠を限定することで公平さを保っています。",
+      "quote": "€15を失ったんじゃない。€0で理想の体を手に入れたんだ。",
+      "quoteAuthor": "Noah F.",
+      "quoteSource": "30日間、ひとつの習慣、リアルなお金",
+      "steps": [
+        {
+          "num": "01",
+          "name": "回数をこなす",
+          "desc": "毎日の目標回数を達成：チャレンジのレベルに応じて30-100回。"
+        },
+        {
+          "num": "02",
+          "name": "撮影",
+          "desc": "セットをやり切る自分を撮影。カメラがみんなを正直にする。"
+        },
+        {
+          "num": "03",
+          "name": "シェア",
+          "desc": "証拠をストーリーに投稿。連続記録は公開。それが狙い。"
+        },
+        {
+          "num": "04",
+          "name": "換金",
+          "desc": "30日間やり切れば、リアルなお金があなたの手に。チャレンジごとに€5-€50。"
+        }
+      ]
+    },
+    "founderStrip": {
+      "quote": "一歩後退したことは数えきれないほどある。唯一のルールは、二歩進んで戻ってくること。Liboはまさにそれに対してお金を払う。",
+      "name": "Noah F.、創業者",
+      "link": "ストーリーを全部読む →",
+      "imgAlt": "Liboの創業者、Noah F."
+    },
+    "library": {
+      "h2Line1": "必要なものは",
+      "h2Line2": "すべてここに。",
+      "desc": "820+種目：ジム432、自宅396。140ワークアウト。自動生成プラン。バーベルの筋トレから朝のルーティンまで、あらゆる形式。",
+      "features": [
+        {
+          "num": "01",
+          "name": "賞金チャレンジ",
+          "desc": "リアルな賞金が出る30日間のチャレンジ。30日間、毎日100回？それで€50があなたのものに。"
+        },
+        {
+          "num": "02",
+          "name": "種目ライブラリ",
+          "desc": "820+種目：ジム432、自宅396。すべてに器具メモとフォームのポイント付き。"
+        },
+        {
+          "num": "03",
+          "name": "ワークアウトライブラリ",
+          "desc": "すぐ使える140セッション：ジム、自宅、有酸素、ストレッチ、朝のルーティン。5分から60分まで。"
+        },
+        {
+          "num": "04",
+          "name": "ワークアウトジェネレーター",
+          "desc": "時間と器具をLiboに伝えよう。あなたの目標とレベルに合わせて、本格的なセッションを組み立てます。"
+        },
+        {
+          "num": "05",
+          "name": "進捗トラッキング",
+          "desc": "すべてのセット、回数、重量を記録。Liboが履歴を覚えて、どれだけ成長したかを見せてくれる。"
+        },
+        {
+          "num": "06",
+          "name": "カスタムビルダー",
+          "desc": "ライブラリ全体から自分だけのワークアウトを作成。順番、セット数、休憩を設定。保存して何度でも使える。"
+        }
+      ],
+      "c1Name": "種目ライブラリ",
+      "c1Desc": "820+種目：ジム432、自宅396。すべてに器具メモとフォームのポイント付き。",
+      "c1DescMobile": "器具メモとフォームのポイント付きの820+種目。",
+      "c2Name": "ワークアウトライブラリ",
+      "c2Desc": "すぐ使える140セッション：ジム、自宅、有酸素、ストレッチ、朝のルーティン。5分から60分まで。",
+      "c2DescMobile": "すぐ使える140セッション、5分から60分まで。",
+      "c3Name": "ワークアウトジェネレーター",
+      "c3Desc": "時間と器具をLiboに伝えよう。あなたの目標とレベルに合わせて、本格的なセッションを組み立てます。",
+      "c3DescMobile": "時間と器具を伝えれば、Liboがセッションを組み立てる。",
+      "c4Name": "進捗トラッキング",
+      "c4Desc": "すべてのセット、回数、重量を記録。履歴、自己ベスト、連続記録をわかりやすいグラフで。",
+      "c4DescMobile": "すべてのセット、回数、重量を記録。自己ベストと連続記録も。",
+      "c5Name": "カスタムビルダー",
+      "c5Desc": "ライブラリ全体から自分だけのワークアウトを作成。順番、セット数、休憩を設定。保存して何度でも使える。",
+      "c5DescMobile": "ライブラリ全体から自分だけのワークアウトを作成。",
+      "c6Name": "賞金チャレンジ",
+      "c6Desc": "毎日の回数を30日間。継続の証はリアルなお金。詳細はチャレンジのページで。",
+      "c6DescMobile": "毎日の回数を30日間。その証はリアルなお金。",
+      "h2a": "Libo Worldで",
+      "h2b": "手に入るすべて。",
+      "descMobile": "820+種目：ジム432、自宅396。140ワークアウト。自動生成プラン。",
+      "phoneAlt": "Liboアプリの{{feature}}",
+      "dotsLabel": "アプリの機能"
+    },
+    "community": {
+      "eyebrow": "Liboコミュニティ",
+      "h2Line1": "一緒に鍛える",
+      "h2Line2": "クラブ。",
+      "desc": "リアルな人たち、リアルな顔。回数を記録し、連続記録を伸ばし、賞金チャレンジを分け合う。講座を売るコーチもインフルエンサーもいない。毎日現れるメンバーだけ。",
+      "members": [
+        {
+          "photo": "beta-tao.png",
+          "name": "Thao",
+          "meta": "@redtao_ · 25歳、ヨガ + 自重"
+        },
+        {
+          "photo": "beta-sarah.png",
+          "name": "Somin",
+          "meta": "@somin · €15を獲得、連続記録をキープ"
+        },
+        {
+          "photo": "beta-danny.png",
+          "name": "Guilherme",
+          "meta": "@guilherme · 30分 + ダンベル"
+        },
+        {
+          "photo": "beta-marco.png",
+          "name": "Gabriel",
+          "meta": "@gabriel · 自動生成プランにハマった"
+        },
+        {
+          "photo": "beta-paul.png",
+          "name": "Tony",
+          "meta": "@tony · 63歳、モビリティプラン"
+        }
+      ],
+      "m1Name": "Thao",
+      "m1Meta": "@redtao_ · 25歳、ヨガ + 自重",
+      "m2Name": "Somin",
+      "m2Meta": "@somin · 連続記録をキープ",
+      "m3Name": "Guilherme",
+      "m3Meta": "@guilherme · 30分 + ダンベル",
+      "m4Name": "Gabriel",
+      "m4Meta": "@gabriel · 自動生成プランにハマった",
+      "m5Name": "Tony",
+      "m5Meta": "@tony · 47歳、モビリティプラン",
+      "eyebrowV2": "Liboコミュニティ",
+      "h2a": "あなたの仲間は、",
+      "h2b": "もうLiboにいる。",
+      "h2c": "一緒に。",
+      "descV2": "リアルな人たち、リアルな顔。回数を記録し、連続記録をキープ。講座を売るコーチもインフルエンサーもいない。毎日現れるメンバーだけ。",
+      "railLabel": "Liboメンバー"
+    },
+    "offer": {
+      "eyebrow": "先行販売 · ローンチで終了",
+      "h2Line1": "ローンチ前に",
+      "h2Line2": "Liboを確保しよう。",
+      "body": "Founding MemberはPremium 12か月が€79.99ではなく€39.50。ローンチ前ならいつでも返金可能。12か月はローンチ当日からスタートするので、待っている間も1日も無駄になりません。",
+      "cta": "Founding Memberになる →",
+      "cardBadge": "Founding Member",
+      "price": "€39.50",
+      "priceStrike": "€89.99",
+      "cardSub": "Premium 12か月 · 50%オフ · ローンチまで全額返金可能",
+      "perks": [
+        "ライブラリ全体：820+種目、140ワークアウト",
+        "最大€50の賞金チャレンジ",
+        "1年のスタートは今日ではなく、ローンチ当日"
+      ]
+    },
+    "reviews": {
+      "eyebrow": "ベータプログラム",
+      "h2": "初期レビュー。",
+      "items": [
+        {
+          "photo": "beta-tao.png",
+          "handle": "@redtao_",
+          "quote": "ジム派じゃ全然ない。ヨガと自重のフローが目当てだったけど、連続記録にハマって続いてる。やっとバーベルを押し付けてこないアプリに出会えた。体の動きは今までで一番いい。"
+        },
+        {
+          "photo": "beta-sarah.png",
+          "handle": "@somin",
+          "quote": "LIBOのベータを6週間テストして完全にハマった。スクワットのフォームがすごく良くなった。賞金チャレンジで€15もらったけど、一番効いたのは連続記録"
+        },
+        {
+          "photo": "beta-danny.png",
+          "handle": "@guilherme",
+          "quote": "普段アプリは本当に苦手なんだけど、Liboのプランはちゃんと筋が通ってる。30分とダンベルがあるって伝えたら、本格的なメニューを組んでくれた。ムダなし。"
+        },
+        {
+          "photo": "beta-marco.png",
+          "handle": "@gabriel",
+          "quote": "期待せずにLiboのベータに参加した。ワークアウトジェネレーターは前のパーソナルトレーナーより上、比べものにならない"
+        },
+        {
+          "photo": "beta-paul.png",
+          "handle": "@tony",
+          "quote": "63歳で、筋トレ男子向けアプリには懐疑的だった。ベータでLiboを始めてみたら…モビリティプランがすごすぎる。リワードはくだらなくて楽しい。2か月目"
+        }
+      ],
+      "q1": "ジム派じゃ全然ない。ヨガと自重のフローが目当てだったけど、連続記録にハマって続いてる。やっとバーベルを押し付けてこないアプリに出会えた。体の動きは今までで一番いい。",
+      "q2": "LIBOのベータを6週間テストして完全にハマった。スクワットのフォームがすごく良くなった。賞金チャレンジで€15もらったけど、一番効いたのは連続記録",
+      "q3": "普段アプリは本当に苦手なんだけど、Liboのプランはちゃんと筋が通ってる。30分とダンベルがあるって伝えたら、本格的なメニューを組んでくれた。ムダなし。",
+      "q4": "期待せずにLiboのベータに参加した。ワークアウトジェネレーターは前のパーソナルトレーナーより上、比べものにならない",
+      "q5": "63歳で、筋トレ男子向けアプリには懐疑的だった。ベータでLiboを始めてみたら…モビリティプランがすごすぎる。リワードはくだらなくて楽しい。2か月目",
+      "eyebrowV2": "ベータプログラム",
+      "h2V2": "初期レビュー。"
+    },
+    "videoReviews": {
+      "h2": "あなたと同じような人たちの声。",
+      "play": "再生：{{name}}のレビュー、{{duration}}",
+      "pause": "一時停止：{{name}}のレビュー"
+    },
+    "faq": {
+      "headline": "よくある質問。",
+      "q1": "Liboはほかのフィットネスアプリと何が違う？",
+      "a1": "Liboは、膨大な種目ライブラリ、構成されたプログラム、進捗トラッキング、リアルな賞金チャレンジをひとつのアプリに。邪魔にならないプレミアムなダークUIで、広告も余計なものもなし。多くのアプリはモチベーションを約束するだけ。Liboは継続に本当にお金を払います。",
+      "q2": "賞金チャレンジの仕組みは？",
+      "a2": "30日間のチャレンジ（例：毎日100回）に参加して、毎日回数をこなす自分を撮影し（アプリ内で認証、ズルは不可能）、やり切ったらリアルなお金を受け取ろう。枠には限りがあり、参加した瞬間から30日間がスタートします。",
+      "q3": "Liboは無料？",
+      "a3": "はい。すべてのメンバーは一度だけ、カード不要で14日間Premiumを利用でき、最初の5回からスタートします。その後もFreeプランは無料のまま：週1回のワークアウト、すべてのワークアウトでLibo Points、€5賞金チャレンジ、€5のギフトカードまたは現金カード。Freeにはアプリ内のプレゼント抽選の応募口数はありませんが、条件を満たす方は誰でも郵送で無料応募できます（プレゼント抽選の規約を参照）。",
+      "q4": "必要な器具は？",
+      "a4": "なしでも、全部でもOK。Liboには自宅向け396種目（ほとんどが器具不要）とジム向け432種目があり、モビリティの動き50種も含まれます。手持ちの器具で絞り込もう。",
+      "q5": "自分でワークアウトを作れる？",
+      "a5": "はい。カスタムビルダーで種目ライブラリ全体から選び、セット数、回数、休憩時間を自分で設定して、ワークアウトを保存し、いつでも使えます。",
+      "q6": "LiboはAndroidで使える？",
+      "a6": "はい。LiboはAndroid向けにGoogle Play、iPhone向けにApp Storeで、無料でダウンロードできます。",
+      "q7": "構成されたプログラムに沿って進められる？",
+      "a7": "はい。Liboには、筋肉づくり、脂肪燃焼、モビリティなど、特定の目標向けに作られた数週間のプログラムがあります。プランに従い、進捗を記録して、リアルな結果を出そう。",
+      "q8": "Liboは進捗を記録してくれる？",
+      "a8": "すべてのセット、回数、重量が記録されます。Liboはワークアウト履歴、自己ベスト、連続記録を記録し、わかりやすいグラフで時間とともに進捗を見せてくれます。"
+    },
+    "finalCapture": {
+      "h2Line1": "枠に限りあり。",
+      "h2Accent": "参加したその日からスタート。",
+      "body": "枠には限りがあります。誰かが完走するか脱落すると、その枠が空きます。待っている全員に同時に通知され、最初に取った人が参加できます。",
+      "confirm": "リストに登録しました。",
+      "emailPlaceholder": "メールアドレス",
+      "button": "ローンチ時に通知",
+      "note": "参加した瞬間から30日間がスタート。サイクルを待つ必要はありません。"
+    },
+    "blogTeaser": {
+      "h2": "ガイドとインサイト。",
+      "seeAll": "すべての記事を見る →",
+      "posts": [
+        {
+          "cat": "創業者ストーリー",
+          "title": "30日間、ひとつの習慣、リアルなお金",
+          "meta": "Noah F. · 6分で読める"
+        },
+        {
+          "cat": "トレーニング",
+          "title": "脂肪を落として引き締まった体をキープする方法",
+          "meta": "8分で読める"
+        },
+        {
+          "cat": "栄養",
+          "title": "15分で作れる簡単高タンパク食",
+          "meta": "5分で読める"
+        }
+      ]
+    },
+    "affiliate": {
+      "eyebrow": "クリエイター & パートナー",
+      "h2Line1": "あなたのフォロワーが鍛える。",
+      "h2Accent": "あなたには生涯25%。",
+      "body": "Liboに人を紹介すると、紹介した人がメンバーである限り、そしてあなたもメンバーである限り、そのサブスクリプションの25%をコミッションとしてお支払いします。本気で鍛えている人なら誰でも参加OK：クリエイター、コーチ、ジム、パーソナルトレーナー、フォロワー数は問いません。",
+      "cta": "パートナーになる →",
+      "cards": [
+        {
+          "value": "25%",
+          "label": "お支払いするコミッション",
+          "desc": "初回だけでなく、紹介したメンバーのすべてのサブスクリプション支払いが対象。"
+        },
+        {
+          "value": "∞",
+          "label": "継続報酬",
+          "desc": "紹介したメンバーがサブスクリプションを続ける限り、毎月報酬が入ります。"
+        }
+      ]
+    },
+    "waitlist": {
+      "confirm": "リストに登録しました ✓",
+      "confirmNote": "受信箱を確認してください。あとはローンチ当日まで何も届きません。",
+      "fmFootnote": "ローンチ前に参加したい？Founding Memberになる →",
+      "label": "メールアドレス",
+      "placeholder": "メールアドレス",
+      "buttonBusy": "送信中…",
+      "button": "ウェイトリストに参加",
+      "note": "ローンチ時にメールします。スパムなし。",
+      "noteMerged": "スパムなし。確認用に1通、ローンチ時に1通だけ。いち早く参加したい？",
+      "fmInline": "Founding Memberになる →",
+      "challengeLink": "賞金チャレンジの仕組みを見る →",
+      "stickyButton": "参加"
+    },
+    "different": {
+      "card1Name": "迷いをなくす",
+      "card1Desc": "今日のメニューは選んである。",
+      "card2Name": "連続記録を守る",
+      "card2Desc": "逃しても1日減るだけ。ゼロには戻らない。",
+      "card3Name": "賞金チャレンジ",
+      "card3Desc": "認証された30日間。リアルなお金。抽選なし、運もなし。",
+      "card4Name": "本気の勝負は、望むときに",
+      "card4Desc": "プレッシャーが欲しい？30日間やり切れば、賞金チャレンジで€5、€15、€50。資金はLiboが負担し、参加した瞬間に確保されます。",
+      "eyebrow": "Liboが違う理由",
+      "h2a": "継続を、",
+      "h2b": "形に残す。",
+      "body": "やることはひとつ：アプリを開き、メニューをこなし、連続記録をキープ。賞金チャレンジは参加自由。お金は証であって、理由ではない。",
+      "link": "賞金チャレンジの仕組み →",
+      "card3RewardsName": "リワードシステム",
+      "card3RewardsDesc": "ワークアウトごとに+{{n}}ポイント。ギフトカードや現金に使おう。"
+    },
+    "insideApp": {
+      "cap1Title": "回数の認証",
+      "cap1Sub": "カメラで記録 · ズルは不可能",
+      "cap2Title": "リアルな賞金",
+      "cap2Sub": "ポイントでもギフトカードでもない",
+      "cap3Title": "30日連続",
+      "cap3Sub": "目標回数はひとつ · 毎日",
+      "cap4Title": "ストリーク保護",
+      "cap4Sub": "逃した1日をカバー · 挑戦を続けられる",
+      "eyebrow": "アプリの中身",
+      "h2a": "継続のために",
+      "h2b": "作られた",
+      "h2c": "クラブを体験しよう。",
+      "phoneAlt": "アプリでのLiboチャレンジの1日：30回 × 30日、30日中1日目、セッションの撮影を開始できる状態",
+      "cap3SubMobile": "目標回数はひとつ · 毎日 · 逃してもストリーク保護がカバー"
+    },
+    "creators": {
+      "c1Value": "25%",
+      "c1Label": "生涯コミッション",
+      "c1Desc": "初回だけでなく、紹介したメンバーのすべてのサブスクリプション支払いが対象。",
+      "c2Value": "∞",
+      "c2Label": "継続報酬",
+      "c2Desc": "紹介したメンバーがサブスクリプションを続ける限り、毎月報酬が入ります。上限なし、期限なし。",
+      "c3Value": "60日",
+      "c3Label": "Cookie有効期間",
+      "c3Desc": "クリックからメンバー登録まで2か月。それでもあなたの紹介としてカウントされます。",
+      "eyebrow": "クリエイター & パートナー",
+      "h2a": "あなたのフォロワーが鍛える。",
+      "h2b": "あなたには生涯25%。",
+      "body": "Liboに人を紹介すると、紹介した人がメンバーである限り、そしてあなたもメンバーである限り、そのサブスクリプションの25%をコミッションとしてお支払いします。本気で鍛えている人なら誰でも参加OK：クリエイター、コーチ、ジム、パーソナルトレーナー、フォロワー数は問いません。",
+      "cta": "パートナーになる →"
+    },
+    "guides": {
+      "p1Cat": "創業者ストーリー",
+      "p1Title": "30日間、ひとつの習慣、リアルなお金",
+      "p1Meta": "Noah F. · 6分で読める",
+      "p2Cat": "トレーニング",
+      "p2Title": "脂肪を落として引き締まった体をキープする方法",
+      "p2Meta": "8分で読める",
+      "p3Cat": "栄養",
+      "p3Title": "15分で作れる簡単高タンパク食",
+      "p3Meta": "5分で読める",
+      "h2": "ガイドとインサイト。",
+      "seeAll": "すべての記事を見る →"
+    },
+    "loop": {
+      "eyebrow": "よくあるパターン",
+      "h2a": "1週目は",
+      "h2b": "やる気満々。",
+      "h2c": "4週目には消えている。",
+      "body": "意志の問題じゃない。やり直すたびに、何を鍛えるか、いつやるか、今日はカウントするのか、小さな決断が山ほど生まれる。決断は消耗する。Liboはそれをなくす：その日のメニューは選んであり、悪い週があっても連続記録は少し戻るだけ（ゼロにはならない）。そして本気の勝負がしたくなったら、賞金チャレンジが待っている。"
+    },
+    "challenges": {
+      "eyebrow": "賞金チャレンジ",
+      "h2a": "チャレンジを",
+      "h2b": "選ぼう。",
+      "meta": "1日{{reps}}回 · {{days}}日間",
+      "cardCta": "チャレンジを見る →",
+      "allCta": "すべてのチャレンジ →",
+      "allCtaShort": "すべて →"
+    },
+    "final": {
+      "h2a": "最初のチャレンジは",
+      "h2b": "もう始まっている。",
+      "body": "iPhoneまたはAndroidでLiboを無料ダウンロードして、チャレンジを選び、今日から始めよう。30日間やり切れば、Liboが€5、€15、€50のリアルな賞金を支払います。"
+    },
+    "habit": {
+      "s1Name": "現れる",
+      "s1Desc": "メニューはひとつ、用意済み。計画も決断もいらない。今日やることだけ。",
+      "s2Name": "連続記録をキープ",
+      "s2Desc": "1日ずつ連続記録が伸びていく。ストリーク保護に守られ、ゼロに戻ることはない。",
+      "s3Name": "鍛える人になる",
+      "s3Desc": "30日後、それはもうチャレンジじゃない。あなた自身になっている。それがLiboのプロダクト。",
+      "h2a": "1回から",
+      "h2b": "習慣へ。"
+    },
+    "waitlistBar": {
+      "full": "賞金チャレンジはiOSアプリと同時にスタート。ウェイトリストに参加",
+      "short": "iOSで賞金チャレンジ →"
+    },
+    "liveBar": {
+      "full": "LiboはApp StoreとGoogle Playで公開中。無料でダウンロード",
+      "short": "iOSとAndroidで入手 →"
+    }
+  },
+  "relaunchPricing": {
+    "seo": {
+      "title": "料金 | Libo Training Club",
+      "description": "Freeプラン、またはすべてが使える月額€7.50。カード不要で始められて、Freeプランはお試しではなく本当に無料。"
+    },
+    "aria": {
+      "plans": "プラン",
+      "guarantees": "保証",
+      "faq": "よくある質問"
+    },
+    "hero": {
+      "badge": "メンバーシップ",
+      "h1Pre": "無料プラン。または",
+      "h1Accent": "月額€7.50",
+      "h1Post": "ですべてを。",
+      "sub": "カード不要で始められる。好きなだけ無料でトレーニングするか、月額€7.50からPremiumへ。"
+    },
+    "guarantee": [
+      {
+        "title": "カード不要で始められる",
+        "body": "無料プランはお試しではなく、ずっと無料。"
+      },
+      {
+        "title": "準備ができたらアップグレード",
+        "body": "決断を急かすカウントダウンはなし。好きなだけ無料でトレーニングしよう。"
+      },
+      {
+        "title": "返金可能な先行販売",
+        "body": "Founding Memberはローンチ当日まで全額返金可能。"
+      }
+    ],
+    "faq": {
+      "headline": "よくある質問。",
+      "subhead": "ホームページと同じ答え。情報源はひとつ。",
+      "qPrice": "月額€7.50とは？",
+      "aPrice": "Premiumは年額€89.99の請求で、月あたり€7.50になります。",
+      "qRefund": "Founding Memberのオファーは本当に返金できる？",
+      "aRefund": "ローンチ前ならいつでも、理由を問わず全額返金。さらに12か月はローンチ当日からスタートするので、待っている間も1日も無駄になりません。"
+    }
+  },
+  "relaunchFounder": {
+    "seo": {
+      "title": "創業者 | Libo World · Training Club"
+    },
+    "hero": {
+      "badge": "Liboについて",
+      "h1Line1": "続けることから生まれた。",
+      "h1Accent": "毎日、欠かさず。",
+      "sub": "Liboは、ひとりの創業者のフィットネスアプリではない。シンプルな信念から生まれたトレーニングクラブだ：人が挫折するのはワークアウトが足りないからではない。やめても何も失わないからだ。"
+    },
+    "why": {
+      "imgAlt": "友人2人を腕に抱えるLiboの創業者、Noah F.",
+      "badgeName": "Noah F.",
+      "badgeRole": "創業者",
+      "h2": "Liboをつくる理由",
+      "pillars": [
+        {
+          "num": "01",
+          "title": "トップスポーツで鍛えられた",
+          "body": "Noahはハイパフォーマンススポーツの出身。ドイツのレギオナルリーガで何年もサッカーをプレーし、Bonner SCからDFBシュテュッツプンクトとヴェストファーレン選抜に選ばれた。規律が続いたのは、いつも本物の何かが懸かっていたから：チーム、選抜、シーズン。Liboは、その本気の勝負をすべての人のためにつくり直す。"
+        },
+        {
+          "num": "02",
+          "title": "一歩下がって、二歩進む",
+          "body": "ピッチの外で、Noahは2つの会社を成功させた。ファッションブランドMieuxnoirと、ファッション生産会社Manufactnow。それでも人生では何度も一歩後退した：判断ミス、厳しい再スタート。そのたびに、二歩進んで戻ってきた。Liboが報いるのはそのパターン。完璧さではなく、カムバックだ。"
+        },
+        {
+          "num": "03",
+          "title": "モチベーションより基準",
+          "body": "意志の力は薄れる。基準は残る。Liboはトレーニングを、仲間の前で守る約束に変える：公開される連続記録、少人数のグループ、来なかったときに気づいてくれるクラブ。"
+        },
+        {
+          "num": "04",
+          "title": "観客ではなく、クラブ",
+          "body": "講座を売るコーチもインフルエンサーもいない。あとから誰がクラブに加わっても、メンバーはPremiumですべてを手にできる。グループは少人数、連続記録は公開、メンバー同士で支え合う。プロダクトは、毎日現れる人たちそのもの。アプリはスコアをつけるだけ。"
+        }
+      ]
+    },
+    "pullQuote": {
+      "line1": "「モチベーションで行けるのは3日目まで。",
+      "line2Pre": "",
+      "line2Accent": "基準があれば30日目まで行ける。」",
+      "name": "Noah F.",
+      "source": "「30日間、ひとつの習慣」より",
+      "cta": "記事を全部読む →"
+    },
+    "vision": {
+      "h2Line1": "この先",
+      "h2Line2": "目指すもの。",
+      "desc": "Noahのビジョンはクラブ。トレーニング、チャレンジ、コミュニティ、リワードが互いを高め合い、続けるほど積み上がるエコシステムだ。次の一手は、発表するより届けたい。",
+      "cardPre": "アプリは第1章。この先のことはクラブの中だけで：",
+      "cardAccent": "変わらないのは、継続が報われるということ。"
+    },
+    "joinCta": {
+      "h2Line1": "第1章の",
+      "h2Accent": "一員になろう。",
+      "body": "賞金チャレンジの枠には限りあり。Founding Member価格はローンチで終了。伝えたいのはそれだけ。",
+      "ctaPrimary": "ローンチのお知らせを受け取る →",
+      "ctaSecondary": "料金を見る"
+    }
+  },
+  "relaunchChallenges": {
+    "seo": {
+      "title": "賞金チャレンジ：30日間鍛えて、リアルな賞金を | Libo",
+      "description": "30日間。毎日の回数。証拠を投稿。換金。ポイントでもギフトカードでもなく、リアルなお金。枠を限定することで公平さを保っています。"
+    },
+    "hero": {
+      "badge1": "30日チャレンジ",
+      "badge2": "枠に限りあり",
+      "h1Line1": "30日間鍛えよう。",
+      "h1Accent": "リアルな賞金を手に。",
+      "sub": "30日間。毎日の回数。証拠を投稿。換金。ポイントでもギフトカードでもなく、現金をあなたの手に。枠を限定することで公平さを保っています。",
+      "cta": "ローンチのお知らせを受け取る →",
+      "imgAlt": "Liboのリワード画面：賞金チャレンジ、30日間で100回、賞金"
+    },
+    "howItWorks": {
+      "h2": "仕組み。",
+      "steps": [
+        {
+          "num": "01",
+          "name": "回数をこなす",
+          "desc": "毎日の目標回数を達成：チャレンジのレベルに応じて30-100回。"
+        },
+        {
+          "num": "02",
+          "name": "撮影",
+          "desc": "アプリ内でセットをやり切る自分を撮影。カメラがみんなを正直にする。"
+        },
+        {
+          "num": "03",
+          "name": "シェア",
+          "desc": "証拠をストーリーに投稿。連続記録は公開。それが狙い。"
+        },
+        {
+          "num": "04",
+          "name": "換金",
+          "desc": "30日間やり切れば、リアルなお金があなたの手に。サイクル終了時にお支払い。"
+        }
+      ],
+      "quote": "毎日の撮影があるからごまかせない。ズルは無理。今までで最高のモチベーション。",
+      "quoteAuthor": "ベータで100回チャレンジを完走したGabriel"
+    },
+    "tiers": {
+      "h2": "レベルを選ぼう。",
+      "desc": "賞金はコミットメントに比例。30日間すべてやり切れば、お金はあなたのもの。日を逃せば、賞金はクラブに残る。",
+      "dailyLabel": "毎日のコミットメント",
+      "items": [
+        {
+          "plan": "無料プラン",
+          "payout": "€5",
+          "name": "スターター",
+          "desc": "すべてのメンバーが参加できるエントリーレベルのチャレンジ。賭け金を上げる前に、習慣を証明しよう。",
+          "daily": "1日30回",
+          "spots": "枠に限りあり"
+        },
+        {
+          "plan": "Premium",
+          "payout": "€15",
+          "name": "コミット",
+          "desc": "すでに連続記録をキープしていて、そこに本気の勝負を懸けたいメンバー向けの中級レベル。",
+          "daily": "1日50回",
+          "spots": "枠に限りあり"
+        },
+        {
+          "plan": "Premium",
+          "payout": "€50",
+          "name": "フラッグシップ",
+          "desc": "30日間、毎日100回。クラブ全体が注目するチャレンジ。",
+          "daily": "1日100回",
+          "spots": "枠に限りあり"
+        }
+      ]
+    },
+    "rules": {
+      "h2Line1": "本物のルール。",
+      "h2Line2": "本物の緊張感。",
+      "h2Accent": "偽りなし。",
+      "items": [
+        {
+          "title": "枠は本当に限られている",
+          "body": "枠には限りがあります。マーケティング用のカウンターではありません：賞金はリアルなお金なので、上限も本物です。"
+        },
+        {
+          "title": "証拠は本当に必要",
+          "body": "毎日撮影して、ストーリーでシェア。1日でも逃せば、そのサイクルのチャレンジは終了。次のサイクルに参加できます。"
+        },
+        {
+          "title": "お金は本当にお金",
+          "body": "完走したチャレンジごとに、レベルに応じて€5-€50の現金をお支払い。ポイントでもギフトカードでもストアクレジットでもありません。"
+        },
+        {
+          "title": "締め切りは本当にローンチ",
+          "body": "参加した瞬間から30日間がスタート。このページにあるカウントダウンは、ごまかしようのないものだけ。"
+        }
+      ]
+    },
+    "reserve": {
+      "h2Line1": "枠に限りあり。",
+      "h2Accent": "参加したその日からスタート。",
+      "body": "枠には限りがあります。誰かが完走するか脱落すると、その枠が空きます。待っている全員に同時に通知され、最初に取った人が参加できます。参加した瞬間から30日間がスタート。サイクルを待つ必要はありません。",
+      "confirm": "リストに登録しました。",
+      "emailPlaceholder": "メールアドレス",
+      "button": "ローンチ時に通知",
+      "note": "スパムは送りません。いつでも配信停止できます。"
+    }
+  },
+  "relaunchPress": {
+    "seo": {
+      "title": "プレスキット | Libo"
+    },
+    "aria": {
+      "factSheet": "ファクトシート",
+      "download": "{{label}}をダウンロード"
+    },
+    "hero": {
+      "badge": "プレスキット",
+      "h1Line1": "Liboを取材するのに",
+      "h1Line2": "必要なものすべて。",
+      "subPre": "ロゴ、スクリーンショット、創業者の経歴、ファクト、すぐに使えます。インタビュー、ベータアクセス、その他のお問い合わせは：",
+      "email": "press@liboworld.com"
+    },
+    "facts": [
+      {
+        "label": "概要",
+        "value": "賞金がもらえるトレーニングクラブ"
+      },
+      {
+        "label": "プラットフォーム",
+        "value": "iOS"
+      },
+      {
+        "label": "ステージ",
+        "value": "ローンチ前 · ウェイトリスト受付中"
+      },
+      {
+        "label": "料金",
+        "value": "Freeプラン + 年額€89.99"
+      },
+      {
+        "label": "種目",
+        "value": "820+"
+      },
+      {
+        "label": "ワークアウト",
+        "value": "140"
+      },
+      {
+        "label": "チャレンジの賞金",
+        "value": "1サイクル€5-€50"
+      },
+      {
+        "label": "チャレンジのグループ",
+        "value": "枠に限りあり / 30日間"
+      }
+    ],
+    "boilerplate": {
+      "title": "Liboについて",
+      "titleTag": "· 会社概要",
+      "body": "Liboは、継続したメンバーにリアルな賞金を支払うトレーニングクラブです。820+種目、140ワークアウト、自動生成のトレーニングプランに加え、30日間の賞金チャレンジを運営しています：メンバーは毎日の目標回数を達成し、証拠を撮影し、サイクル終了時に€5-€50を受け取ります。動画はデバイスに保存され、シェアはいつでも任意。支払いの条件になることはありません。LiboはiOSで、無料プランと年額€89.99のPremiumサブスクリプションとともにローンチします。",
+      "founderTitle": "Noah F.",
+      "founderTag": "· 創業者",
+      "founderBio": "Noahはドイツのハイパフォーマンススポーツ出身。レギオナルリーガで何年もサッカーをプレーし、Bonner SCからDFBシュテュッツプンクトとヴェストファーレン選抜に選ばれた。ファッションブランドMieuxnoirのデザイナーであり、ファッション生産・コンサルティング会社Manufactnowの創業者でもある。Liboでの彼の賭け：本気の勝負はモチベーションに勝る。だからクラブはメンバーの継続にリアルなお金を懸ける。その裏にある心理について、Liboブログで執筆している（「30日間、ひとつの習慣、リアルなお金」）。",
+      "founderLink": "創業者ストーリーを全部読む →",
+      "founderImgAlt": "Liboの創業者、Noah F."
+    },
+    "logos": {
+      "h2": "ロゴ。",
+      "note": "SVG · 引き伸ばし、色の変更、エフェクトの追加はNG",
+      "downloadLabel": "SVGをダウンロード ↓",
+      "items": [
+        {
+          "label": "ダーク背景にライム（メイン）",
+          "file": "brand/libo-dark.svg"
+        },
+        {
+          "label": "ライト背景にブラック",
+          "file": "brand/libo-light.svg"
+        },
+        {
+          "label": "マークのみ",
+          "file": "brand/libo-mark.svg"
+        }
+      ]
+    },
+    "shots": {
+      "h2": "製品画像。",
+      "note": "iPhone 15 Proフレーム · 3x PNG",
+      "items": [
+        {
+          "img": "hero-center.png",
+          "label": "ホームと連続記録"
+        },
+        {
+          "img": "hero-left.png",
+          "label": "探す & 生成"
+        },
+        {
+          "img": "hero-right.png",
+          "label": "リワード"
+        },
+        {
+          "img": "app-workout.png",
+          "label": "ワークアウト詳細"
+        },
+        {
+          "img": "app-rewards.png",
+          "label": "賞金チャレンジ"
+        }
+      ]
+    },
+    "contact": {
+      "h2": "記事を書いてくれる方へ",
+      "body": "返信は早く、数字は本物、Noahはインタビューにも応じます。ジャーナリスト向けにベータアクセスもご用意しています。",
+      "cta": "press@liboworld.com",
+      "email": "press@liboworld.com"
+    }
+  },
+  "cashChallenges": {
+    "seo": {
+      "title": "賞金チャレンジ：30日鍛えて、本物のお金を稼ごう | Libo",
+      "description": "3つのティア、ルールはひとつ：30日間毎日レップをこなし、カメラで証明し、やり切ったら本物の現金。30日間は参加した瞬間にスタート。"
+    },
+    "eyebrow": "賞金チャレンジ",
+    "hero": {
+      "line1": "選ぼう、",
+      "line2": "君のチャレンジ。",
+      "sub": "3つのティア、ルールはひとつ：30日間毎日レップをこなし、カメラで証明し、やり切ったら本物の現金。サイクルも待ち時間もなし。30日間は参加した瞬間にスタート。"
+    },
+    "gridLabel": "チャレンジのティア",
+    "rulesLink": "ルールをすべて読む →",
+    "card": {
+      "meta": "1日{{reps}}回 · {{days}}日間",
+      "cta": "チャレンジを見る →"
+    }
+  },
+  "challengeFunnel": {
+    "cta": {
+      "free": "無料で参加 →",
+      "enter": "クリックして参加 →",
+      "checkout": "クリックして参加：{{price}}/年 →",
+      "freeApp": "アプリで無料参加 →",
+      "getApp": "アプリを入手 →"
+    },
+    "bar": {
+      "full": "⚡ 枠には限りあり。30日間は参加した瞬間にスタート ⚡",
+      "short": "⚡ 枠には限りあり。30日間は参加した瞬間にスタート ⚡"
+    },
+    "back": "チャレンジ一覧に戻る",
+    "hero": {
+      "line1": "30日鍛えて、",
+      "line2": "現金€{{payout}}を稼ごう。",
+      "sub": "1日{{reps}}回。カメラで証明。やり切ったら本物のお金。ポイントでもギフトカードでもない。",
+      "tierLabel": "{{name}}チャレンジ"
+    },
+    "stats": {
+      "payout": "賞金",
+      "reps": "1日の回数",
+      "days": "連続日数",
+      "spots": "同時参加枠",
+      "spotsValue": "限定"
+    },
+    "pain": {
+      "title": "必要なのはプランじゃなかった。やり切る理由だった。",
+      "body": "最初の1週間はいつもうまくいく。問題は19日目、来ても来なくても誰も気づかない日。チャレンジなら、気づく人がいる：一緒に参加している全員と、君自身のお金だ。",
+      "line1": "新しいプランはいらない。",
+      "line2": "必要なのは、やり切る理由。"
+    },
+    "steps": {
+      "title": "レップ → 証明 → 賞金。",
+      "note": "チャレンジごとの参加費はなし：参加はメンバーシップに含まれます。30日間は参加した瞬間にスタート。満員なら参加リクエストを送れば、枠が空いた瞬間に通知が届きます。アプリでは、チャレンジはリワードタブにあります。",
+      "s1": {
+        "title": "レップをこなす",
+        "body": "毎日{{reps}}回、30日間。"
+      },
+      "s2": {
+        "title": "記録する",
+        "body": "アプリでセットを撮影。カメラがごまかしを許さない。"
+      },
+      "s3": {
+        "title": "証明する",
+        "body": "毎日の録画が証明になる：アプリ内で検証、ズルはできない。"
+      },
+      "s4": {
+        "title": "受け取る",
+        "body": "30日やり切れば€{{payout}}が君のものに。"
+      }
+    },
+    "inside": {
+      "eyebrow": "チャレンジの中身",
+      "line1": "君の30日間を、",
+      "line2": "画面で。",
+      "pill1": "リアルタイムのレップカウンター",
+      "pill2": "カメラで検証",
+      "pill3": "本物の現金で支払い",
+      "bridge": "アプリでは、チャレンジはリワードタブにあります。",
+      "altSummary": "Liboアプリのワークアウト後サマリー"
+    },
+    "winners": {
+      "title": "やり切った。そして受け取った。",
+      "earned": "€{{amount}}獲得 · 30日間"
+    },
+    "offer": {
+      "freeTitle": "Starterは無料。",
+      "freeBody": "€5のティアは無料プランに含まれます。ローンチ時に参加して、入ったその日から30日間をスタート。",
+      "upsell": "€15と€50のティアに挑戦したい？Premiumへ →",
+      "title": "ローンチ前に1年分を確保しよう。",
+      "per": "/ 年",
+      "body": "有料のPremiumでこのティアが解放されます。参加枠の予約ではありません。枠には限りがあり、先着順です。満員なら参加リクエストを送れば、枠が空いた瞬間に通知が届きます。",
+      "note": "ローンチまで全額返金可能。",
+      "eyebrowFree": "任意のアップグレード · ローンチまで50%オフ",
+      "eyebrow": "Premium · ローンチまで50%オフ",
+      "sub": "Premium初年度 · 50%オフ · ローンチまで全額返金可能",
+      "tick1": "フルライブラリ：820+種目、140ワークアウト",
+      "tick2": "このチャレンジが解放、先着順",
+      "tick3": "1年間は今日ではなくローンチ日からスタート",
+      "titleFree": "€15チャレンジを解放しよう。",
+      "ledeFree": "€5のStarterはすべてのメンバーが無料。有料のPremiumで€15チャレンジ（1日50回）が解放され、今なら初年度が半額です。",
+      "ledeFreeClosed": "€5のStarterはすべてのメンバーが無料。有料のPremiumで€15チャレンジ（1日50回）と€50チャレンジ（1日100回）が解放されます。",
+      "tickUnlock": "€15賞金チャレンジが解放：30日間、1日50回",
+      "tickFreeze": "チャレンジごとにチャレンジ保護1回、さらに獲得で+1",
+      "ctaFree": "Premiumを入手：{{price}}/年 →",
+      "eyebrowClosed": "Premium · アプリで提供中",
+      "titleClosed": "アプリでPremiumを入手。",
+      "perYear": "/ 年",
+      "perMonth": "/ 月",
+      "subApp": "または年{{year}} · アプリでPremium",
+      "tick3App": "App StoreまたはGoogle Playでいつでも解約可能",
+      "eyebrowClosedElite": "Elite · アプリで提供中",
+      "titleClosedElite": "アプリでEliteを入手。",
+      "subAppElite": "または年{{year}} · アプリでElite"
+    },
+    "faq": {
+      "title": "質問はある？",
+      "scam": {
+        "q": "これって詐欺？なぜアプリがお金を払うの？",
+        "a": "賞金は参加した瞬間に現金で確保されます。資金はLiboが出していて、他のメンバーの脱落には一切左右されません。抽選も運もなし：やり切れば、受け取れる。"
+      },
+      "pay": {
+        "q": "参加にお金はかかる？",
+        "aFree": "かかりません。このチャレンジは無料プランに含まれます。チャレンジごとの参加費もカード登録も不要です。",
+        "aPremium": "チャレンジごとの参加費はありません。有料のPremiumでこのチャレンジが解放され、参加はメンバーシップに含まれます。",
+        "aElite": "チャレンジごとの参加費はありません。有料のEliteでこのチャレンジが解放され、参加はメンバーシップに含まれます。"
+      },
+      "tooGood": {
+        "q": "「タダでお金」：話がうますぎない？",
+        "a": "ほとんどの人は30日連続でやり切れません。そこがポイント：最後の10日間を乗り切らせるのがお金で、どちらにしても資金はLiboが出しています。"
+      },
+      "miss": {
+        "q": "1日逃したらどうなる？",
+        "a": "チャレンジ保護がカバーします。Premiumにはチャレンジごとに1回含まれ、無料でも有料でも、直近90日のうち60日トレーニングすれば誰でも2回目を獲得できます。保護がなくなると、1日逃した時点で挑戦は終了。だからこそ、やり切ることにお金の価値がある。枠が空けばまた参加できます。"
+      },
+      "equipment": {
+        "q": "器具は必要？",
+        "a": "不要です。チャレンジの種目はすべて自重：腕立て伏せ、スクワット、マウンテンクライマー、バーピーなど。毎日どれをやるかは自分で選べます。"
+      },
+      "when": {
+        "q": "お金はいつもらえる？",
+        "a": "30日目の検証が完了した後です。本物の現金で支払われます。ポイントでも、ギフトカードでも、ストアクレジットでもありません。"
+      }
+    },
+    "close": {
+      "line1": "枠には限りあり。",
+      "line2": "参加したその日からスタート。",
+      "sub": "有料のPremiumでこのティアが解放されます。参加は先着順で、枠には限りがあります。満員なら、枠が空いた瞬間に通知が届きます。ローンチまで初年度50%オフ、全額返金可能。",
+      "waitlist": "代わりに無料のウェイトリストに登録",
+      "subFree": "€5のStarterチャレンジはすべてのメンバーが無料。メールアドレスを残せば枠を確保します。先着順です。",
+      "upsell": "€15と€50のティアに挑戦したい？Premiumへ →",
+      "upsellClosed": "€15と€50のティアに挑戦したい？Premiumへ →",
+      "subClosed": "有料のPremiumでこのティアが解放されます。参加は先着順で、枠には限りがあります。満員なら、枠が空いた瞬間に通知が届きます。",
+      "subFreeApp": "€5のStarterチャレンジはすべてのメンバーが無料。Liboをダウンロードして、リワードを開いて参加：先着順です。",
+      "subClosedElite": "有料のEliteでこのティアが解放されます。参加は先着順で、枠には限りがあります。満員なら、枠が空いた瞬間に通知が届きます。"
+    },
+    "footerNote": "チャレンジ規約が適用されます",
+    "seo": {
+      "title": "30日鍛えて、現金€{{payout}}を稼ごう。 | Libo",
+      "description": "30日間、1日{{reps}}回。カメラで証明。やり切ったら本物のお金。ポイントでもギフトカードでもない。"
+    },
+    "video": {
+      "title": "仕組みを動画で見る。",
+      "playLabel": "再生：賞金チャレンジ、2分24秒",
+      "caption": "賞金チャレンジ（2:24）",
+      "rulesLink": "ルールをすべて読む",
+      "schemaDescription": "Liboの賞金チャレンジの仕組み：チャレンジを選び、30日間アプリでレップを記録し、証明を提出して、やり切ったら賞金を受け取る。"
+    },
+    "social": {
+      "title": "実際に賞金を受け取った人たち。",
+      "titleV2": "実際にやり続けた人たち。"
+    },
+    "capture": {
+      "confirm": "登録完了 ✓",
+      "label": "メールアドレス",
+      "placeholder": "メールアドレス",
+      "btn": "無料で参加 →"
+    }
+  },
+  "joinFunnel": {
+    "screens": {
+      "home": {
+        "alt": "進行中のプランと今日のワークアウトが表示されたLiboのホーム画面",
+        "caption": "今日のワークアウト"
+      },
+      "run": {
+        "alt": "30日トラッカーが表示された賞金チャレンジの1日画面",
+        "caption": "チャレンジの1日"
+      },
+      "rewards": {
+        "alt": "ポイント、連続記録、参加可能なチャレンジが表示されたリワードタブ",
+        "caption": "連続記録とリワード"
+      },
+      "titleLine1": "これが",
+      "titleLine2": "アプリだ。",
+      "lede": "実際のビルドの画面です。モックアップはひとつもありません。"
+    },
+    "pills": {
+      "session": "その日のセッションを自動で選択",
+      "streak": "ダメな週でも消えない連続記録",
+      "cash": "本物のお金がかかった賞金チャレンジ"
+    },
+    "stats": {
+      "exercises": {
+        "value": "820+",
+        "label": "種目"
+      },
+      "workouts": {
+        "value": "140",
+        "label": "ガイド付きワークアウト"
+      },
+      "platforms": {
+        "value": "iOS",
+        "label": "ローンチ時に両ストアで"
+      },
+      "freeTier": {
+        "value": "無料プラン",
+        "label": "カード不要で始められる"
+      },
+      "s1": "種目",
+      "s2": "ワークアウト",
+      "s3": "賞金チャレンジのティア",
+      "s3Mobile": "チャレンジのティア",
+      "s4": "無料プラン",
+      "label": "数字で見るLibo"
+    },
+    "offer": {
+      "benefit1": "Premium 12か月",
+      "benefit2": "ローンチ時に一番乗り",
+      "benefit3": "すべての賞金チャレンジのティアが解放",
+      "benefit4": "チャレンジごとにチャレンジ保護1回、さらに獲得で+1",
+      "benefit5": "ローンチまで全額返金可能",
+      "titleLine1": "オファーはひとつ。",
+      "titleLine2": "価格もひとつ。",
+      "badge": "ローンチ前限定",
+      "per": "初年度",
+      "note": "1年間は支払った日ではなく、ローンチ日からスタート。",
+      "unavailable": "Founding Memberの購入受付はまもなく開始します。少し後でまた確認してね。",
+      "fine": "購入はこのカードからのみ、価格は必ず先に表示されます。ローンチのお知らせだけ欲しい？ウェイトリストはこちら：",
+      "tick1": "Freeのすべてに加えて、フルライブラリ",
+      "tick2": "すべてのチャレンジのティアに参加可能、先着順",
+      "tick3": "チャレンジごとにチャレンジ保護1回、さらに獲得で+1",
+      "tick4": "Founding Memberバッジ · ローンチ時に一番乗り",
+      "tick5": "1年間はローンチ日からスタート · ローンチまで全額返金可能",
+      "eyebrow": "先行販売 · ローンチで終了",
+      "h2a": "ローンチ前に",
+      "h2b": "1年分を確保しよう。",
+      "badgeMobile": "ローンチ前",
+      "title": "Founding Member",
+      "fineLink": "ホームページ",
+      "eyebrowClosed": "メンバーシップ",
+      "h2aClosed": "クラブのすべてを、",
+      "h2bClosed": "ひとつのメンバーシップで。",
+      "fineClosed": "Premiumはアプリ内で購入します。このカードは価格の表示のみで、購入画面ではありません。"
+    },
+    "faq": {
+      "q1": "Liboって何？",
+      "a1": "トレーニングクラブです：820+種目、140ワークアウト、自動生成プラン、ゼロに戻らない連続記録、そして継続に本物のお金を払う30日間の賞金チャレンジ。",
+      "q2": "メンバーシップの料金は？",
+      "a2": "カード不要のFreeプランがあります。Premiumは年€89.99（月あたり約€7.50）または月額€17.99。",
+      "q3": "Founding Memberって何？",
+      "a3": "ローンチ前のオファーです：Premium 12か月が50%オフ、ローンチ日に一番乗り、すべてのチャレンジのティアが解放、ローンチまで全額返金可能。",
+      "q4": "Liboはもう使える？",
+      "a4": "はい。LiboはiPhone向けにApp Store、Android向けにGoogle Playで配信中で、ダウンロードは無料です。",
+      "q5": "賞金チャレンジの仕組みは？",
+      "a5": "30日間毎日レップをこなし、アプリで記録・検証され、やり切ったら本物の現金で支払われます：ティアに応じて€5、€15、€50。抽選も運もなし。",
+      "titleLine1": "参加する",
+      "titleLine2": "前に。",
+      "title": "質問はある？"
+    },
+    "seo": {
+      "title": "Founding Memberになろう | Libo Training Club",
+      "description": "€39.50でFounding MemberとしてLiboに参加：初年度50%オフ、ローンチまで全額返金可能。1年間はアプリ公開日からスタート。",
+      "titleClosed": "メンバーシップ | Libo Training Club",
+      "descriptionClosed": "Premiumでフルライブラリ、€15と€50の賞金チャレンジ、2×ポイントが解放。カード不要のFreeプランもあります。"
+    },
+    "contextBar": "創設オファー · 初年度50%オフ · 10月13日まで",
+    "contextBarShort": "初年度50%オフ · 10月13日まで",
+    "hero": {
+      "eyebrow": "トレーニングクラブ",
+      "titleLine1": "クラブへ",
+      "titleLine2": "ようこそ。",
+      "body": "その日のトレーニングはお任せ、ゼロに戻らない連続記録、そして本物のお金がかかった賞金チャレンジ。",
+      "footnote": "初年度50%オフ · ローンチまで全額返金可能",
+      "photoAlt": "セッション中のLiboメンバー",
+      "photoCaption": "クラブの中",
+      "h1a": "クラブへ",
+      "h1b": "ようこそ。",
+      "caption": "クラブの中",
+      "footnoteClosed": "Premium丸1年 · アプリで提供中",
+      "videoPlayLabel": "再生：Founding Memberになろう、2分44秒",
+      "videoCaption": "クラブの中（2:44）",
+      "rulesLink": "規約をすべて読む",
+      "videoSchemaDescription": "Liboの創業者Noahが、Founding Memberオファーの内容、Premiumで解放されるもの、そしてそれがローンチ前にしか存在しない理由を語ります。"
+    },
+    "pocket": {
+      "titleLine1": "クラブのすべてを",
+      "titleLine2": "ポケットに。",
+      "body": "プラン、ガイド付きセッション、連続記録、賞金チャレンジ、リワード。ひとつのアプリで、ローンチ日からiOSで。",
+      "photoAlt": "シェアできる完了したLiboのセッションサマリー",
+      "h2a": "クラブのすべてを、",
+      "h2b": "ポケットに。",
+      "lede": "すべてがひとつのアプリに：セッション、連続記録、チャレンジ、進捗。毎日、タップひとつで。",
+      "alt": "進行中のプランと今日のワークアウトが表示されたLiboのホーム画面",
+      "pill1": "今日のワークアウト",
+      "pill2": "連続記録と保護",
+      "pill3": "進捗トラッキング"
+    },
+    "close": {
+      "titleLine1": "始めるのは今日。",
+      "titleLine2": "いつかじゃない。",
+      "body": "初年度50%オフ、ローンチまで返金可能。待って失うのは割引だけ。",
+      "waitlistLink": "まだ迷ってる？無料のウェイトリストに登録 →",
+      "h2a": "始めるのは今日。",
+      "h2b": "いつかじゃない。",
+      "fine": "初年度50%オフ · 1年間はローンチ日からスタート · ローンチまで全額返金可能",
+      "fineMobile": "初年度50%オフ · 1年間はローンチ日からスタート · ローンチまで返金可能",
+      "fineClosed": "無料プランはカード不要。Premiumはいつでも解約可能。",
+      "fineMobileClosed": "無料プランはカード不要。Premiumはいつでも解約可能。"
+    },
+    "cta": {
+      "sticky": "Founding Memberになる →",
+      "primary": "Founding Memberになる：{{price}} →",
+      "unpriced": "Founding Memberになる →"
+    },
+    "proof": {
+      "m1Name": "Thao",
+      "m1Meta": "@redtao_ · ヨガ + 自重",
+      "m2Name": "Somin",
+      "m2Meta": "@somin · €15獲得、連続記録をキープ",
+      "m3Name": "Guilherme",
+      "m3Meta": "@guilherme · 30分 + ダンベル",
+      "m4Name": "Tony",
+      "m4Meta": "@tony · 47歳、モビリティプラン",
+      "label": "ベータ版の本物のメンバー"
+    },
+    "holds": {
+      "c1Title": "迷いをなくす",
+      "c1Body": "アプリを開くだけ。今日のセッションは目標、時間、器具に合わせてもう選ばれている。計画のストレスはもうゼロ。",
+      "c2Title": "進捗は積み上がる",
+      "c2Body": "連続記録はゼロに戻らない。1日逃しても1日減るだけで、チャレンジ保護がリアルな生活をカバーする。",
+      "c3Title": "本物のお金、本物のルール",
+      "c3Body": "賞金チャレンジは検証済みの30日間に本物のお金を支払う。抽選も運もなし。やり切れば、受け取れる。",
+      "h2a": "クラブが続く",
+      "h2b": "理由。"
+    },
+    "stores": {
+      "ios": "App Storeで配信中",
+      "android": "Google Playで配信中"
+    },
+    "capture": {
+      "confirm": "登録完了 ✓",
+      "aria": "メールアドレス",
+      "placeholder": "メールアドレス",
+      "btn": "ウェイトリストに登録"
+    }
+  },
+  "membershipV2": {
+    "plans": {
+      "free": {
+        "name": "Free",
+        "price": "€0",
+        "per": "ずっと無料",
+        "blurb": "今日からトレーニングを始めるのに必要なものがすべて。カード不要、トライアル期限なし。",
+        "perk1": "820+種目のフルライブラリ",
+        "perk2": "140のガイド付きワークアウトのうち80",
+        "perk3": "プラン作成：プラン1つまで、最大4週間",
+        "perk4": "記録したすべてのデータ、さらに7日間のトレンド",
+        "perk5": "€5賞金チャレンジ、参加無料",
+        "cta": "無料で始める",
+        "perk6": "すべてのプレゼント抽選に{{count}}口、トレーニングした月ごとに+{{loyalty}}口"
+      },
+      "founding": {
+        "name": "Founding Member",
+        "badge": "先行販売 · 50%オフ",
+        "price": "€39.50",
+        "per": "12か月 · 創設価格は10月13日まで",
+        "strike": "€89.99",
+        "strikeNote": "ローンチまで返金可能",
+        "blurb": "ローンチ前にPremium丸1年を確保。1年間は今日ではなくローンチ日からスタート。",
+        "perk1": "Premiumのすべてが50%オフ",
+        "perk2": "1年間はローンチ日からスタート",
+        "perk3": "ローンチまで全額返金可能",
+        "perk4": "Founding Memberバッジ",
+        "perk5": "ローンチ時に一番乗り",
+        "cta": "Founding Memberになる →"
+      },
+      "premium": {
+        "name": "Premium",
+        "price": "€89.99",
+        "per": "/年 · 月あたり€7.50",
+        "monthly": "または月額€17.99、いつでも解約可能",
+        "blurb": "同じアプリから、上限を取り払う。手に入るのはアクセスではなく、深さ。",
+        "perk1": "140のガイド付きワークアウトすべて",
+        "perk2": "プランはいくつでも、期間も自由",
+        "perk3": "30日・90日のトレンド、さらに筋肉ヒートマップ",
+        "perk4": "€15と€50の賞金チャレンジ",
+        "perk5": "チャレンジごとにチャレンジ保護1回、さらに獲得で+1、そして2×ポイント",
+        "cta": "App StoreでLiboを入手 →",
+        "perk6": "すべてのプレゼント抽選に{{count}}口、トレーニングした月ごとに+{{loyalty}}口"
+      }
+    },
+    "guarantee": {
+      "g1": {
+        "title": "カード不要で始められる",
+        "body": "無料プランは本当に無料。トライアルではありません。"
+      },
+      "g2": {
+        "title": "アップグレードは準備ができたら",
+        "body": "決断を急かすカウントダウンはなし。好きなだけ無料でトレーニングしよう。"
+      },
+      "g3": {
+        "title": "返金可能な先行販売",
+        "body": "Founding Memberはローンチ日まで全額返金可能です。"
+      }
+    },
+    "faq": {
+      "free": {
+        "q": "Liboは無料？",
+        "a": "はい。すべてのメンバーは一度だけ、カード不要で14日間Premiumを利用でき、最初の5回からスタートします。その後もFreeプランは無料のまま：週1回のワークアウト、すべてのワークアウトでLibo Points、€5賞金チャレンジ、€5のギフトカードまたは現金カード。Freeにはアプリ内のプレゼント抽選の応募口数はありませんが、条件を満たす方は誰でも郵送で無料応募できます（プレゼント抽選の規約を参照）。"
+      },
+      "challenges": {
+        "q": "賞金チャレンジの仕組みは？",
+        "a": "チャレンジを選び、30日間毎日の目標回数をクリアします。毎回のセッションをアプリで記録するので、挑戦は検証済み。ごまかしはできません。30日間は参加した瞬間にスタートし、やり切れば本物の現金で支払われます。有料のPremiumで€15チャレンジ（1日50回）と€50チャレンジ（1日100回）が解放。枠には限りがあり、先着順です。"
+      },
+      "monthlyPrice": {
+        "q": "「月あたり€7.50」ってどういう意味？",
+        "a": "Premiumは月額€17.99、または年€89.99で、月あたり€7.50になります。支払いは月ごとか年ごとで、登録と解約はApp StoreまたはGoogle Playで行います。"
+      },
+      "subhead": "ホームページと同じ答え。情報源はひとつ。"
+    },
+    "seo": {
+      "title": "メンバーシップ | Libo Training Club",
+      "description": "Premiumは月額€17.99または年€89.99（月あたり約€7.50）。最初の14日間はPremiumのすべての機能つきで、カードも不要。その後もFreeなら週1回のワークアウトが続けられます。"
+    },
+    "billing": {
+      "label": "支払い期間",
+      "monthly": "月払い",
+      "yearly": "年払い",
+      "perMonth": "/月",
+      "perYear": "/年 · 月あたり{{pm}}",
+      "noteMonthly": "月ごとの契約。いつでも解約可能。",
+      "noteYearly": "月払いより{{pct}}%お得。"
+    },
+    "hero": {
+      "eyebrow": "メンバーシップ",
+      "h1Pre": "鍛えて、",
+      "h1Accent": "稼ごう",
+      "h1Post": "。君のレベルで。",
+      "sub": "最初の14日間はPremiumのすべての機能つき、カード不要。その後は月払いか年払いでPremiumを続けよう。登録と解約はApp StoreまたはGoogle Playで。"
+    },
+    "choose": {
+      "h2": "メンバーシップを選ぼう",
+      "save": "{{pct}}%お得",
+      "perMonth": "/月",
+      "perYear": "/年",
+      "yearlyNote": "月あたり{{pm}}、年払い",
+      "monthlyNote": "月払い。いつでも解約可能。",
+      "freePer": "無料プラン",
+      "freeNote": "カード不要。",
+      "mostPopular": "一番人気",
+      "seeAll": "すべての内容を見る",
+      "buyNote": "登録はアプリ内で、App StoreまたはGoogle Playから。",
+      "cashNote": "賞金チャレンジは、30日間すべてで毎日の回数をクリアし、アプリで記録した場合にのみ支払われます。",
+      "rulesLink": "賞金チャレンジのルール",
+      "comingSoon": "近日公開",
+      "saveUpTo": "最大{{pct}}%お得"
+    },
+    "tiers": {
+      "free": {
+        "name": "Free",
+        "tagline": "今日からトレーニングを。カード不要、トライアル期限なし。",
+        "cta": "アプリで無料で始める",
+        "h1": "820+種目と、140のガイド付きワークアウトのうち80",
+        "h2": "AIコーチ：1日1メッセージ",
+        "h3": "1日30回を30日連続で現金€5",
+        "h4": "すべてのワークアウトでポイント",
+        "h5": "抽選ごとに{{count}}口、トレーニングした月ごとに+{{loyalty}}口",
+        "i1": "820+種目のフルライブラリ",
+        "i2": "140のガイド付きワークアウトのうち80",
+        "i3": "プラン作成：プラン1つまで、最大4週間",
+        "i4": "記録したすべてのデータ、さらに7日間のトレンド",
+        "i5": "AIコーチ：1日1テキストメッセージ",
+        "i6": "€5賞金チャレンジ：30日間、1日30回、参加無料",
+        "i7": "すべてのワークアウトでポイント、€5と€10のギフトカードに交換可能",
+        "i8": "抽選ごとに{{count}}口、トレーニングした月ごとに+{{loyalty}}口"
+      },
+      "training": {
+        "name": "Training",
+        "tagline": "トレーニングアプリのすべてを、追加リワードなしで。",
+        "cta": "アプリでTrainingを入手",
+        "h1": "140のガイド付きワークアウトすべて、プラン無制限",
+        "h2": "30日・90日のトレンド、さらに筋肉ヒートマップ",
+        "h3": "AIコーチ：1日1メッセージ",
+        "h4": "ポイント、抽選、賞金チャレンジはFreeと同じ",
+        "i1": "Freeのすべて",
+        "i2": "140のガイド付きワークアウトすべて",
+        "i3": "プランはいくつでも、期間も自由",
+        "i4": "30日・90日のトレンド、さらに筋肉ヒートマップ",
+        "i5": "AIコーチ：Freeと同じく1日1テキストメッセージ",
+        "i6": "ポイント、抽選の応募口数、賞金チャレンジはFreeと同じレベル"
+      },
+      "premium": {
+        "name": "Premium",
+        "tagline": "アプリのすべてを、上限なしで。",
+        "cta": "アプリでPremiumを入手",
+        "h1": "140のガイド付きワークアウトすべて、プラン無制限",
+        "h2": "AIコーチ：1日10メッセージ + ボイスメモ",
+        "h3": "€15と€50の賞金チャレンジ：1日50回または100回、30日間",
+        "h4": "2×ポイントとコミュニティイベント",
+        "h5": "抽選ごとに{{count}}口、トレーニングした月ごとに+{{loyalty}}口",
+        "i1": "Freeのすべて",
+        "i2": "140のガイド付きワークアウトすべて",
+        "i3": "プランはいくつでも、期間も自由",
+        "i4": "30日・90日のトレンド、さらに筋肉ヒートマップ",
+        "i5": "AIコーチ：1日10メッセージ、さらにボイスメモ",
+        "i6": "€15と€50の賞金チャレンジ：30日間、1日50回または100回",
+        "i7": "チャレンジごとにチャレンジ保護1回、さらに獲得で+1",
+        "i8": "すべてのワークアウトで2×ポイント、さらに€20ギフトカード",
+        "i9": "コミュニティイベント",
+        "i10": "抽選ごとに{{count}}口、トレーニングした月ごとに+{{loyalty}}口",
+        "h6": "金額を問わない賞品リワード",
+        "i11": "金額を問わない賞品リワード",
+        "i12": "新機能への先行アクセス"
+      },
+      "elite": {
+        "name": "Elite",
+        "tagline": "さらに充実したコーチング、Elite限定チャレンジ、VIPイベント。",
+        "cta": "アプリでEliteを入手",
+        "h0": "Premiumのすべて",
+        "h1": "AIコーチ：1日10メッセージ + ボイスメモ",
+        "h2": "€50賞金チャレンジ（1日100回）+ Elite限定クリエイターチャレンジ",
+        "h3": "VIPイベントと新機能への先行アクセス",
+        "h4": "すべてのワークアウトで3×ポイント",
+        "h5": "抽選ごとに{{count}}口、トレーニングした月ごとに+{{loyalty}}口",
+        "i1": "Premiumのすべて",
+        "i2": "AIコーチ：1日10メッセージ、さらにボイスメモ",
+        "i3": "Elite限定チャレンジ：€50賞金チャレンジ（30日間、1日100回）とクリエイターチャレンジ",
+        "i4": "VIPイベント",
+        "i5": "新機能への先行アクセス",
+        "i6": "すべてのワークアウトで3×ポイント",
+        "i7": "抽選ごとに{{count}}口、トレーニングした月ごとに+{{loyalty}}口",
+        "h6": "金額の上限なしの賞品リワード",
+        "i8": "金額の上限なしの賞品リワード"
+      }
+    },
+    "inclusions": {
+      "eyebrow": "すべての内容",
+      "h2": "{{tier}}のすべて",
+      "label": "プラン"
+    },
+    "loyalty": {
+      "eyebrow": "ロイヤルティ",
+      "h2": "長く鍛えるほど、応募口数アップ。",
+      "sub": "プレゼント抽選の応募口数は、メンバーシップへのおまけです。トレーニングを続けた月ごとに、プランの応募口数がもう一度加算されます。",
+      "month": "{{n}}か月目",
+      "unit": "口（1ラウンド）",
+      "aria": "{{tier}}での1ラウンドあたりの抽選応募口数、月別",
+      "foot": "{{min}}分以上のワークアウトを1回以上完了した月がカウントされます。最大{{max}}か月までカウント。休んだ月があるとカウントはリセット。どの1口も当選確率は同じです。"
+    },
+    "more": {
+      "h2": "メンバーシップ以上のもの",
+      "t1": "いつでも解約可能",
+      "b1": "App StoreまたはGoogle Playの設定で管理・解約。メールも電話も不要。",
+      "t2": "ポケットに本物のコーチを",
+      "b2": "トレーニング、フォーム、プランについてAIコーチに質問しよう。テキストはすべてのプランで、ボイスメモはPremiumで。",
+      "t3": "使えるリワード",
+      "b3": "すべてのワークアウトでポイントを獲得。リワードショップでギフトカードに、Premiumなら賞品リワードにも使えます。",
+      "t4": "メンバー限定のチャレンジとイベント",
+      "b4": "Premiumにはコミュニティイベント。"
+    },
+    "final": {
+      "h2": "今日から始めよう。",
+      "sub": "Liboをダウンロードして、最初の5回をやろう。そこから14日間がスタート、カード不要。"
+    },
+    "ladder": {
+      "starter": {
+        "name": "{{days}}日間無料",
+        "tagline": "最初の{{days}}日間、Premiumのすべての機能を。",
+        "per": "{{days}}日間",
+        "note": "カード不要。アプリで最初の5回をやるとスタート。",
+        "fine": "€15と€50の賞金チャレンジには有料のPremiumが必要です。",
+        "cta": "アプリを入手"
+      },
+      "monthly": {
+        "name": "Premium 月払い",
+        "tagline": "月ごとの契約。いつでも解約可能。"
+      },
+      "yearly": {
+        "name": "Premium 年払い",
+        "tagline": "まる1年のPremiumをおトクに。"
+      },
+      "bestValue": "いちばんおトク",
+      "perksH": "すべてのPremiumプランに含まれるもの",
+      "perks": {
+        "p1": "AIコーチ：1日10メッセージ、さらにボイスメモ",
+        "p2": "すべてのワークアウトで2×ポイント",
+        "p3": "€15と€50の賞金チャレンジ：30日間、1日50回または100回",
+        "p4": "すべてのプレゼント抽選に{{count}}口、トレーニングした月ごとに+{{loyalty}}口",
+        "p5": "金額を問わない賞品リワード、いちばん大きなリワードまで",
+        "p6": "140のガイド付きワークアウトすべて、ワークアウトとプランは無制限",
+        "p7": "チャレンジごとにストリーク保護1つ、さらに1つ獲得可能",
+        "p8": "新機能への先行アクセス"
+      },
+      "afterFree": "{{days}}日間が過ぎてPremiumなしの場合：週{{n}}回のワークアウトが無料。"
+    }
+  },
+  "founderV2": {
+    "pillars": {
+      "03": {
+        "body": "意志力は薄れる。基準は揺るがない。Liboはトレーニングを、本物の賭けがかかったコミットメントに変える：ゼロに戻らない連続記録と、やり切ることが本物のお金になる賞金チャレンジ。",
+        "title": "モチベーションより基準"
+      },
+      "04": {
+        "body": "講座を売るコーチもインフルエンサーもいない。メンバーはメンバーシップですべてを手にする。プロダクトは、毎日やって来る人たちそのもの。アプリはスコアをつけて、約束どおり支払うだけ。"
+      },
+      "01": {
+        "body": "LiboのDNAは競争と自己成長：トレーニングでも、それ以外のすべてでも、最高の自分になること。そこへ連れて行ってくれるのが継続で、本物の何かがかかっているときにこそ継続は続く。Liboはその賭けを毎日のトレーニングに組み込んでいる。"
+      },
+      "02": {
+        "title": "やり切るために作られた",
+        "body": "ピッチの外で、Noahは2つの会社を成功させた：ファッションレーベルのMieuxnoirと、ファッション生産会社のManufactnow。どの挑戦も、スポーツと同じものを求めた：毎日現れること、基準を守ること、始めたことをやり切ること。それこそがLiboが報いるパターン：積み重なる継続だ。"
+      }
+    },
+    "seo": {
+      "title": "Liboについて | Libo World · Training Club"
+    },
+    "vision": {
+      "desc": "Noahのビジョンはクラブ：毎日現れることが積み重なるエコシステム。トレーニング、チャレンジ、コミュニティ、リワードが互いを支え合う。次に来るものは、発表するより届けたい。",
+      "cardPre": "アプリは第1章。この先はクラブの中だけで：",
+      "cardAccent": "変わらないのは、現れることに価値があるということ。"
+    },
+    "joinCta": {
+      "body": "賞金チャレンジはローンチ日にスタート。30日間は参加した瞬間に始まる。Founding Memberが一番乗り。",
+      "ctaPrimary": "Founding Memberになる →",
+      "ctaSecondary": "メンバーシップを見る"
+    }
+  },
+  "pressKit": {
+    "facts": {
+      "whatLabel": "概要",
+      "whatValue": "現金を支払うトレーニングクラブ",
+      "platformLabel": "プラットフォーム",
+      "platformValue": "iOSとAndroid",
+      "stageLabel": "ステージ",
+      "stageValue": "App StoreとGoogle Playで配信中",
+      "pricingLabel": "料金",
+      "pricingValue": "Freeプラン + €89.99/年",
+      "exercisesLabel": "種目",
+      "exercisesValue": "820+",
+      "workoutsLabel": "ワークアウト",
+      "workoutsValue": "140",
+      "payoutLabel": "チャレンジの賞金",
+      "payoutValue": "€5-€50 / サイクル",
+      "cohortLabel": "チャレンジのコホート",
+      "cohortValue": "限定枠 / 30日間"
+    },
+    "shots": {
+      "streak": "連続記録スタート",
+      "goal": "連続記録の目標",
+      "calendar": "連続記録カレンダー",
+      "rewards": "賞金チャレンジ",
+      "summary": "ワークアウトのサマリー",
+      "share": "ストーリーにシェア",
+      "h2": "プロダクト画像。",
+      "note": "実際のアプリ画面 · PNG · モックアップなし",
+      "home": "ホーム · 今日のワークアウト",
+      "run": "チャレンジ2日目"
+    },
+    "seo": {
+      "title": "プレス | Libo"
+    },
+    "hero": {
+      "badge": "プレスキット",
+      "h1Line1": "Liboを取材するのに",
+      "h1Line2": "必要なもの",
+      "h1Line3": "すべて。",
+      "subPre": "ロゴ、スクリーンショット、創業者のプロフィール、そして事実情報、すぐに使えます。インタビュー、ベータアクセス、その他のお問い合わせは："
+    },
+    "boilerplate": {
+      "title": "Liboについて",
+      "titleTag": "· 会社概要"
+    },
+    "founder": {
+      "title": "Noah F.",
+      "titleTag": "· 創業者",
+      "imgAlt": "Liboの創業者、Noah F.",
+      "bio": "Noahはドイツのハイパフォーマンススポーツ出身：長年レギオナルリーガでサッカーをプレーし、DFBシュトゥッツプンクトとボンナーSCでのヴェストファーレン選抜に選ばれた。ファッションレーベルMieuxnoirのデザイナーであり、ファッション生産・コンサルティング会社Manufactnowの創業者でもある。Liboでの彼の賭け：本物の賭けはモチベーションに勝る。だからクラブはメンバーの継続に本物のお金をかける。",
+      "link": "創業者ストーリーを読む →"
+    }
+  },
+  "affiliate": {
+    "ctaBtn": "プログラムに応募する →",
+    "trustCommission": "生涯コミッション",
+    "trustFollowers": "最低フォロワー数",
+    "trustCookie": "Cookie有効期間",
+    "seoTitle": "クリエイタープログラム：生涯25%を獲得 | Libo",
+    "seoDescription": "オーディエンスをLiboに紹介して、メンバーである限り、彼らのすべてのサブスクリプション支払いの25%をコミッションとして獲得しよう。",
+    "contextBar": "初回だけでなく、すべての支払いに25%の生涯コミッション",
+    "contextBarShort": "すべての支払いに25%の生涯コミッション",
+    "headlineLine1": "オーディエンスが鍛える。",
+    "headlineLine2": "君は生涯25%を稼ぐ。",
+    "subhead": "君が実際に使っているトレーニングアプリを、オーディエンスに紹介しよう。紹介した人がメンバーである限り、そして君もメンバーである限り、すべてのサブスクリプション支払いの25%がコミッションに。",
+    "calcHeading": "どれくらいになる？",
+    "calcSub": "君の熱意を、努力と影響力の両方に報いる収入源に変えよう。",
+    "calcUsersLabel": "紹介する有料メンバー数",
+    "calcEarningsLabel": "年間の推定収入",
+    "calcTooltip": "€89.99の年間サブスクリプションに対する25%のコミッションとして推定。実際の収入はプランとメンバーの継続期間によって異なります。",
+    "howHeading": "リンク → メンバー → 支払い。",
+    "step1Title": "登録する",
+    "step1Body": "トレーニングしている、コーチしている、ジムを運営している、フィットネスについて発信している？2分以内で応募できます。最低フォロワー数なし。",
+    "step2Title": "リンクをシェア",
+    "step2Body": "君専用の紹介リンクを、どこにでも：プロフィール、キャプション、概要欄、ニュースレター。",
+    "step3Title": "毎月稼ぐ",
+    "step3Body": "すべての新規サブスクリプションと更新に25%。毎月支払い。",
+    "faqHeading": "質問はある？",
+    "ctaHeadline": "初日から稼ぐ準備はできた？",
+    "ctaSub": "今応募すれば、ローンチ前に君のリンクが有効に。紹介したFounding Memberは、最初の支払いからカウントされます。",
+    "trustFollowersMobile": "最低フォロワー数",
+    "trustPayoutValue": "毎月",
+    "trustPayout": "支払い",
+    "calcCaption": "メンバー1人あたり€89.99/年の25%、更新するたびに毎年。"
+  },
+  "affiliateApply": {
+    "errFirstName": "名は必須です。",
+    "errLastName": "姓は必須です。",
+    "errEmail": "メールアドレスは必須です。",
+    "errEmailFormat": "有効なメールアドレスを入力してください。",
+    "errEmailMatch": "メールアドレスが一致しません。",
+    "errMainChannel": "メインチャンネルのリンクを追加してください。",
+    "errAudience": "オーディエンスの規模を教えてください。",
+    "errSubmit": "応募を送信できませんでした。もう一度お試しいただくか、affiliates@liboworld.com まで直接メールしてください。",
+    "seoTitle": "Liboクリエイタープログラムに応募",
+    "seoDescription": "Liboクリエイタープログラムに応募して、オーディエンスのすべてのサブスクリプション支払いの25%をコミッションとして獲得しよう。",
+    "contextBar": "初回だけでなく、すべての支払いに25%の生涯コミッション",
+    "contextBarShort": "25%の生涯コミッション",
+    "back": "プログラムに戻る",
+    "headlineLine1": "Liboクリエイター",
+    "headlineLine2": "プログラムに応募。",
+    "sub": "君のオーディエンスについて教えてください。条件に合えば、5営業日以内に連絡します。",
+    "sentTitle": "応募を受け付けました ✓",
+    "sentBody": "すべての応募に目を通しています。条件に合えば、いただいたアドレスに5営業日以内に連絡します。",
+    "hint": "アスタリスク（*）の付いた項目は必須です。",
+    "generalTitle": "基本情報",
+    "firstName": "名",
+    "lastName": "姓",
+    "email": "メールアドレス",
+    "emailConfirm": "メールアドレス（確認）",
+    "companyTitle": "会社",
+    "companyName": "会社名 / 個人名 / ウェブサイト名",
+    "audienceTitle": "オーディエンス",
+    "mainChannel": "宣伝に使うメインのウェブサイト / SNS（リンク）",
+    "audienceSize": "オーディエンスの規模（任意）",
+    "audienceSizePlaceholder": "規模は問いません。空欄でもOK",
+    "otherChannels": "その他のウェブサイト / SNS（すべて追加）",
+    "termsBoxAria": "クリエイタープログラム規約",
+    "submitting": "送信中…",
+    "submit": "応募する"
+  },
+  "consent": {
+    "aria": "Cookieの選択",
+    "title": "Cookieは君が決める",
+    "intro": "君が許可するまで、トラッキングは一切動きません。OKなものを選んでね。いつでも変更できます。",
+    "necessaryLabel": "必須",
+    "necessaryAlways": "常にオン",
+    "necessaryBody": "サイトを動かし、この選択を記憶します。トラッキングなし、共有もなし。",
+    "analyticsLabel": "分析",
+    "analyticsBody": "Google Analytics 4（Google）。どのページが、おおよそどの地域から、どんな端末で見られたかを集計し、そのためにCookieを設定します。",
+    "marketingLabel": "マーケティング",
+    "marketingBody": "Meta Pixel（Meta）。どの広告が実際に登録につながったかを把握し、Cookieを設定し、君の訪問をMetaと共有します。",
+    "reject": "すべて拒否",
+    "accept": "すべて許可",
+    "manage": "設定を管理",
+    "save": "選択を保存",
+    "privacyLink": "データの取り扱いについて",
+    "note": "最初から選択されている項目はありません。フッターの「Cookie設定」からいつでも変更できます。"
+  },
+  "earnPages": {
+    "common": {
+      "free": "Free",
+      "premium": "Premium",
+      "elite": "Elite",
+      "points": "ポイント",
+      "ctaTitle": "鍛えて、稼ごう。",
+      "ctaSub": "iPhoneとAndroidで無料。"
+    },
+    "nav": {
+      "earn": "獲得",
+      "howItWorks": "仕組み",
+      "challenges": "賞金チャレンジ",
+      "giveaway": "プレゼント抽選",
+      "rewards": "リワード",
+      "features": "機能",
+      "exercises": "種目",
+      "membership": "メンバーシップ",
+      "faq": "よくある質問",
+      "earnMenu": "獲得メニュー",
+      "allFeatures": "すべての機能",
+      "blueprint": "12か月ブループリント",
+      "creatorProgram": "クリエイタープログラム"
+    },
+    "premiumStrip": {
+      "title": "Premiumは2×ポイント",
+      "text": "さらに有効期限は30日ではなく90日。"
+    },
+    "next": {
+      "heading": "ほかにも稼ぐ方法",
+      "cta": "もっと見る",
+      "earn": {
+        "title": "Libo Points",
+        "text": "ワークアウトごとに獲得できるもの。"
+      },
+      "challenges": {
+        "title": "賞金チャレンジ",
+        "text": "30日間毎日レップをこなし、やり切ったら本物の現金。"
+      },
+      "giveaway": {
+        "title": "プレゼント抽選",
+        "text": "毎月ひとつの大きな賞品。Premiumメンバーは自動で応募済み。"
+      },
+      "rewards": {
+        "title": "リワードショップ",
+        "text": "ポイントをギフトカードや現金に交換。"
+      }
+    },
+    "earn": {
+      "seo": {
+        "title": "Libo Points：鍛えて、稼いで、使おう | Libo",
+        "description": "すべてのワークアウトでLibo Pointsを獲得。リワードショップでギフトカードや現金に使えます。Premiumは2×。"
+      },
+      "eyebrow": "Libo Points",
+      "title1": "鍛える。稼ぐ。",
+      "title2": "使う。",
+      "sub": "すべてのワークアウトでポイントを獲得。ギフトカードや現金に使おう。",
+      "ctaRewards": "リワードを見る",
+      "steps": {
+        "heading": "仕組み",
+        "s1": {
+          "title": "鍛える",
+          "text": "アプリでワークアウトを完了。"
+        },
+        "s2": {
+          "title": "稼ぐ",
+          "text": "ポイントがすぐに残高に入る。"
+        },
+        "s3": {
+          "title": "使う",
+          "text": "ギフトカードや現金に交換。"
+        }
+      },
+      "table": {
+        "heading": "獲得できるポイント",
+        "toggleLabel": "ポイントを表示",
+        "fine": "基本値です。非常に短い、または非常に軽いワークアウトは獲得ポイントが少なくなります。",
+        "screenAlt": "アプリのLibo Points履歴"
+      },
+      "actions": {
+        "workout": "ワークアウトを完了",
+        "challengeDay": "賞金チャレンジの1日",
+        "achievement": "実績を解除",
+        "friend": "招待した友達がトレーニング",
+        "streak": "連続記録のマイルストーン"
+      },
+      "streakDays_other": "{{count}}日",
+      "expiry": "ポイントが失効するのは、ワークアウトなしで{{months}}か月たったときだけ",
+      "rules": "リワードのルール"
+    },
+    "rewards": {
+      "seo": {
+        "title": "リワードショップ：ワークアウトでギフトカードと現金を | Libo",
+        "description": "Libo Pointsを€5、€10、€20のギフトカードや現金に交換。抽選も運もなし：ポイントでの固定価格。"
+      },
+      "eyebrow": "リワードショップ",
+      "title1": "君のポイントが、",
+      "title2": "本物のリワードに。",
+      "sub": "Libo Pointsをギフトカードや現金に交換。固定価格、抽選なし。",
+      "ctaEarn": "ポイントの稼ぎ方",
+      "challengeLink": "30日間の賞金チャレンジをお探し？",
+      "gift": {
+        "heading": "ギフトカード",
+        "lead": "ブランドは交換時に選べます。",
+        "alt": "€{{value}}ギフトカード"
+      },
+      "cash": {
+        "heading": "現金",
+        "lead": "PayPal、Revolut、Wise、または銀行口座に支払い。",
+        "alt": "現金€{{value}}"
+      },
+      "items": {
+        "heading": "ビッグリワード",
+        "cash": "または代わりに現金€{{cash}}",
+        "trademark": "iPhoneはApple Inc.の商標です。LiboはAppleと提携していません。"
+      },
+      "steps": {
+        "heading": "交換方法",
+        "s1": {
+          "title": "稼ぐ",
+          "text": "トレーニングしてLibo Pointsを集める。"
+        },
+        "s2": {
+          "title": "選ぶ",
+          "text": "アプリのリワードタブでカードを選ぶ。"
+        },
+        "s3": {
+          "title": "受け取る",
+          "text": "コードまたは現金が{{days}}日以内に届く。"
+        }
+      },
+      "premiumText": "Premiumは2×ポイントで、€20カードも解放。",
+      "rules": "リワードのルール"
+    },
+    "giveaway": {
+      "seo": {
+        "title": "{{prize}}が当たる：Liboのプレゼント抽選 | Libo",
+        "description": "Premiumメンバーは自動で応募済み。ラウンド中に1回トレーニングすれば応募が有効に。{{prize}}を当てよう。"
+      },
+      "eyebrow": "プレゼント抽選 · ラウンド{{n}}",
+      "eyebrowNone": "プレゼント抽選",
+      "title1": "当てよう：",
+      "titleNone": "次のプレゼント抽選はまもなく。",
+      "sub": "Premiumメンバーは自動で応募済み。ラウンド中に1回トレーニングすれば応募が有効に。",
+      "status": {
+        "open": "受付中 · {{closes}} 23:59（ベルリン時間）締切",
+        "upcoming": "{{opens}}開始 · {{closes}}締切",
+        "closed": "{{closes}}に締切"
+      },
+      "cash": "現金がいい？{{prize}}の代わりに€{{cash}}を受け取れます。",
+      "steps": {
+        "heading": "応募方法",
+        "s1": {
+          "title": "1回トレーニング",
+          "text": "ラウンド中のワークアウト1回で応募が有効に。"
+        },
+        "s2": {
+          "title": "応募完了",
+          "text": "フォームは不要。Premiumなら応募は自動で追加されます。"
+        },
+        "s3": {
+          "title": "抽選",
+          "text": "ラウンド終了時に当選者を抽選します。"
+        }
+      },
+      "entries": {
+        "heading": "君の応募口数",
+        "lead": "トレーニングを続けた月ごとに、同じ口数がもう一度加算。",
+        "caption": "プランと連続トレーニング月数ごとの1ラウンドあたりの応募口数",
+        "months": "連続月数",
+        "firstRound": "初回ラウンド",
+        "monthsInRow_other": "{{count}}か月"
+      },
+      "screenAlt": "アプリのプレゼント抽選",
+      "premiumText": "Premiumは毎ラウンド3口、さらに連続でトレーニングした月ごとに3口追加。",
+      "rules": "プレゼント抽選の公式ルール",
+      "countdown": {
+        "opensIn": "開始まで",
+        "closesIn": "締切まで"
+      },
+      "chip": {
+        "open": "受付中",
+        "upcoming": "{{date}}開始",
+        "closed": "締切"
+      },
+      "timeline": {
+        "draw": "締切時に抽選",
+        "announced": "{{date}}に当選者発表"
+      },
+      "trust": {
+        "label": "プレゼント抽選の運営について",
+        "random": "コンピューターによる無作為抽選",
+        "promoter": "運営：Noah Fofana（屋号Libo World、アンダーナッハ）",
+        "post": "郵送による無料応募",
+        "noCancel": "参加者が少なくても中止しません",
+        "link": "ルールを読む"
+      },
+      "prize": {
+        "eyebrow": "賞品",
+        "cash": "当選者が希望すれば、代わりに現金€{{cash}}。",
+        "rules": "ルール"
+      },
+      "next": {
+        "eyebrow": "次回",
+        "meta": "{{opens}}開始"
+      }
+    },
+    "features": {
+      "seo": {
+        "title": "機能：ワークアウト、プラン、コーチ、820+種目 | Libo",
+        "description": "君のために選ばれた今日のワークアウト、820+種目、ジムと自宅のワークアウト、有酸素、ストレッチ、リカバリー、編集できるプラン、そして君のトレーニングを知るコーチ。"
+      },
+      "eyebrow": "アプリ",
+      "title1": "トレーニングに必要な",
+      "title2": "すべてを。",
+      "sub": "君のために選ばれたワークアウト、820+種目、そして君のトレーニングを知るコーチ。ジム、自宅、有酸素、ストレッチ、リカバリー。",
+      "items": {
+        "today": {
+          "title": "今日のワークアウトはお任せ",
+          "text": "アプリを開けば、今日のセッションがもう準備できている。",
+          "alt": "今日のワークアウトが表示されたホーム画面"
+        },
+        "library": {
+          "title": "820+種目",
+          "text": "ほぼすべての動きを動画で、部位、スタイル、場所別に。ジムでも、自宅でも、屋外でも。",
+          "alt": "部位別の探す画面",
+          "link": "ライブラリを見る"
+        },
+        "player": {
+          "title": "動画と一緒に、全セットを記録",
+          "text": "動画、セット、回数、重量をひとつの画面に。前回とベストもすぐそこに。",
+          "alt": "セットを記録するワークアウトプレイヤー"
+        },
+        "coach": {
+          "title": "コーチに聞こう",
+          "text": "トレーニングの疑問に、君自身のデータから答える。入力でも、話しかけてもOK。",
+          "alt": "質問に答えるコーチのチャット"
+        },
+        "generator": {
+          "title": "君のために作る",
+          "text": "目標、時間、器具を選ぶだけ。数秒でワークアウトやフルプランが完成。",
+          "alt": "ワークアウト作成",
+          "link": "ワークアウトを見る"
+        },
+        "editor": {
+          "title": "自分仕様に",
+          "text": "並べ替え、入れ替え、追加、削除。セット、回数、休憩も変更可能。ウォームアップとクールダウン付き。",
+          "alt": "プラン編集"
+        },
+        "earn": {
+          "title": "鍛えて、稼ごう",
+          "text": "ワークアウトでポイントを獲得、ポイントでリワードを手に入れ、賞金チャレンジは現金を支払う。",
+          "alt": "リワードタブ",
+          "link": "ポイントの仕組み"
+        },
+        "plan": {
+          "title": "プランに沿って",
+          "text": "筋肉、減量、モビリティのための数週間プラン。すべてのセッションを週ごとに組み立て済み。",
+          "alt": "アプリで進行中のプラン",
+          "link": "プランを探す"
+        },
+        "phases": {
+          "title": "ウォームアップとクールダウンは自由に",
+          "text": "すべてのワークアウトにウォームアップとクールダウン付き。そのまま使うのも、始める前にどちらかをオフにするのも、ウォームアップを常にスキップするのも自由。",
+          "alt": "ウォームアップをオンにしたプランのセッション"
+        }
+      },
+      "extras": {
+        "heading": "アプリにはこんな機能も",
+        "offline": {
+          "title": "オフライン",
+          "text": "プランを保存すれば、電波がなくてもトレーニングできる。"
+        },
+        "languages": {
+          "title": "15言語",
+          "text": "音声ガイドは15言語に対応。英語やスペイン語から中国語、ヒンディー語まで。"
+        },
+        "notes": {
+          "title": "セットアップのメモ",
+          "text": "すべての種目のセットアップ方法。"
+        },
+        "equipment": {
+          "title": "器具は何でも",
+          "text": "自重、ダンベル、またはフル装備のジム。"
+        },
+        "streak": {
+          "title": "ストリーク保護",
+          "text": "1日逃してもカバー。連続記録はゼロに戻らない。"
+        },
+        "settings": {
+          "title": "設定はそのまま",
+          "text": "ウォームアップの常時スキップ、単位、音声ガイドなど。"
+        }
+      },
+      "premiumText": "Premiumでフルライブラリが解放され、2×ポイント。",
+      "ctaSub": "ダウンロード無料。カード不要。",
+      "formats": {
+        "heading": "君のやり方で鍛えよう",
+        "sub": "ジムでも自宅でも、ハードでも軽めでも。形式を選べば、あとはLiboにお任せ。",
+        "link": "ワークアウトを見る",
+        "app": "アプリで",
+        "gym": {
+          "title": "ジム",
+          "text": "マシン、ケーブル、フリーウェイト。"
+        },
+        "home": {
+          "title": "自宅",
+          "text": "自重、またはダンベル1組。"
+        },
+        "cardio": {
+          "title": "有酸素とHIIT",
+          "text": "バイク、ローイング、または器具なし。"
+        },
+        "stretching": {
+          "title": "ストレッチとリカバリー",
+          "text": "モビリティ、クールダウン、軽めの日に。"
+        },
+        "routines": {
+          "title": "朝と夜",
+          "text": "目覚めや寝る前のための短いルーティン。"
+        },
+        "programs": {
+          "title": "30日プログラム",
+          "text": "全身、体幹、初めての懸垂。1日ずつ。"
+        }
+      },
+      "moreHeading": "Liboのその他のコンテンツ"
+    },
+    "faq": {
+      "seo": {
+        "title": "よくある質問：ポイント、賞金チャレンジ、プレゼント抽選、メンバーシップ | Libo",
+        "description": "Libo Points、賞金チャレンジ、毎月のプレゼント抽選、メンバーシップ、アプリについての回答。"
+      },
+      "eyebrow": "よくある質問",
+      "title": "質問に、答えます。",
+      "tabsLabel": "質問のトピック",
+      "tabs": {
+        "points": "ポイント",
+        "challenges": "チャレンジ",
+        "giveaway": "プレゼント抽選",
+        "membership": "メンバーシップ",
+        "app": "アプリ"
+      },
+      "rulesLinks": {
+        "rewardsRules": "リワードのルール",
+        "challengeRules": "賞金チャレンジのルール",
+        "giveawayRules": "プレゼント抽選の公式ルール"
+      },
+      "contact": "まだ解決しない？こちらまでご連絡を：",
+      "qPointsWhat": "Libo Pointsって何？",
+      "aPointsWhat": "アプリでトレーニングすると獲得できるポイントです。リワードショップでギフトカードや現金に使えます。",
+      "qPointsEarn": "ポイントはどうやって稼ぐ？",
+      "aPointsEarn": "ワークアウトを完了する、連続記録のマイルストーンを達成する、賞金チャレンジの1日をクリアする、実績を解除する、またはトレーニングする友達を招待する。Premiumは2×。",
+      "qPointsExpire": "ポイントに有効期限はある？",
+      "aPointsExpire": "トレーニングをやめた場合だけです。ポイントが失効するのは、どのプランでもワークアウトなしで6か月たったときだけ。ワークアウトを1回すれば6か月がリセットされ、ポイントはすべてそのまま。メールを受け取っている場合は2週間前にお知らせし、最後の2週間はアプリに日付が表示されます。",
+      "qPointsSpend": "何に使える？",
+      "aPointsSpend": "€5（5,000ポイント）からギフトカードや現金に。€20カードと賞品リワードはPremiumメンバー向けです。",
+      "qPointsBuy": "ポイントは買える？",
+      "aPointsBuy": "買えません。ポイントはトレーニングでしか手に入りません。",
+      "qChallengeMiss": "1日逃したら？",
+      "aChallengeMiss": "保護が逃した1日をカバーします。Premiumはチャレンジごとに1回、直近90日のうち60日トレーニングした人はさらに1回獲得。保護なしで1日逃すと挑戦は終了です。",
+      "qChallengePaid": "どうやって支払われる？",
+      "aChallengePaid": "やり切ったらアプリで現金を申請し、PayPal、Revolut、Wise、または銀行振込を選べます。",
+      "qGiveawayEnter": "プレゼント抽選にはどう応募する？",
+      "aGiveawayEnter": "Premiumなら何もする必要はありません：自動で応募済みで、ラウンド中のワークアウト1回で応募が有効になります。条件を満たす方は誰でも郵送で無料応募することもできます。",
+      "qGiveawayPay": "応募にお金はかかる？",
+      "aGiveawayPay": "購入は不要です：条件を満たす方は誰でも郵送で無料応募できます。アプリでは、Premiumメンバーは3口、さらにトレーニングを続けた月ごとに同じ口数が加算されます。",
+      "qGiveawayWho": "誰が応募できる？",
+      "aGiveawayWho": "16歳以上のメンバーです。16歳または17歳の当選者には、保護者を通じて支払われます。一部の国は対象外です：ルールを参照。",
+      "qGiveawayCash": "賞品の代わりに現金をもらえる？",
+      "aGiveawayCash": "もらえます。すべての賞品に、価格の80%の現金オプションがあります。",
+      "qCancel": "Premiumは解約できる？",
+      "aCancel": "はい、App StoreまたはGoogle Playのサブスクリプション設定でいつでも。Premiumは支払い済みの期間が終わるまで使えます。",
+      "qChallengeHow": "賞金チャレンジの仕組みは？",
+      "aChallengeHow": "30日間のチャレンジに参加し、アプリが検証できるよう毎日レップを撮影し、やり切ったら現金で受け取る。€5は参加無料、€15と€50のチャレンジはPremiumメンバー向けです。"
+    },
+    "footer": {
+      "trainTitle": "トレーニング"
+    },
+    "big": {
+      "earn": "ポイント（ワークアウトごと）",
+      "rewards": "ポイント = ギフトカードまたは現金で€{{value}}",
+      "giveaway": "口（1ラウンド、Premium 12か月目）",
+      "features": "種目（ライブラリ）"
+    },
+    "navDesc": {
+      "features": "アプリのすべてを、画面ごとに。",
+      "blueprint": "Noahの無料プラン：69 → 77 kg、アプリで。",
+      "creator": "Liboの動画を作って、生涯25%を稼ごう。"
+    }
+  },
+  "homeEarn": {
+    "eyebrow": "鍛えて、稼ごう",
+    "h2a": "君のトレーニングが",
+    "h2b": "君に還ってくる。",
+    "sub": "Liboはただのトレーニングアプリじゃない。すべてのワークアウトでギフトカードや現金に使えるポイントを獲得し、Premiumなら毎月のプレゼント抽選に参加でき、賞金チャレンジは本物のお金を支払う。",
+    "points": {
+      "title": "ポイント",
+      "text": "ワークアウトを完了するごとに+{{n}}ポイント。Premiumは2×。",
+      "link": "ポイントの仕組み"
+    },
+    "rewards": {
+      "title": "リワードショップ",
+      "text": "{{pts}}ポイントから、ギフトカードや現金に交換。",
+      "link": "ショップを見る"
+    },
+    "giveaway": {
+      "title": "プレゼント抽選",
+      "text": "今回のラウンド：{{prize}}。Premiumなら1回トレーニングすれば応募完了。",
+      "textNone": "毎月ひとつの大きなプレゼント抽選。Premiumなら1回トレーニングすれば応募完了。",
+      "link": "プレゼント抽選を見る"
+    },
+    "challenges": {
+      "title": "賞金チャレンジ",
+      "text": "30日連続でやり切って、最大€{{max}}を受け取ろう。",
+      "link": "チャレンジを選ぶ"
+    },
+    "stats": {
+      "exercises": "{{n}}種目",
+      "l1": "ライブラリの種目数",
+      "l2": "ガイド付きワークアウト",
+      "l3": "最高賞金、30日連続",
+      "l4": "ワークアウトごとのポイント"
+    }
+  },
+  "findPlan": {
+    "seo": {
+      "title": "君のプランを見つけよう | Libo",
+      "description": "6つの簡単な質問。Liboアプリが君のために作るトレーニングプラン（ジムでも自宅でも）と、今日から始められる無料のワークアウトをチェック。"
+    },
+    "intro": {
+      "eyebrow": "プランを見つける",
+      "title1": "君のために作られた",
+      "title2": "プランを見つけよう。",
+      "sub": "6つの簡単な質問。Liboアプリが君のために作るプランと、それに合った無料のワークアウトをチェック。",
+      "start": "プランを見つける",
+      "note": "約1分。何も保存されません。"
+    },
+    "progress": "質問{{n}} / {{total}}",
+    "back": "戻る",
+    "result": {
+      "eyebrow": "君のプラン",
+      "days": "週{{count}}日",
+      "weeks": "{{count}}週間",
+      "split": {
+        "full_body": "全身",
+        "upper_lower": "上半身 / 下半身",
+        "push_pull_legs": "プッシュ / プル / 脚"
+      },
+      "level": {
+        "beginner": "初級レベル",
+        "intermediate": "中級レベル",
+        "advanced": "上級レベル"
+      },
+      "ramped": "最近のトレーニング状況に合わせて、週{{count}}日からスタート。",
+      "phases": "すべてのセッションにウォームアップとクールダウン付き。どちらもいつでもオフにできます。",
+      "appTitle": "アプリでフルプランを手に入れよう",
+      "appText": "Liboアプリが同じ質問をして、プランのすべてのセッションを週ごとに組み立てます。ダウンロード無料。",
+      "restart": "最初からやり直す",
+      "qrCaption": "スマホのカメラでスキャンしてアプリを入手。",
+      "qrAlt": "LiboアプリをダウンロードするためのQRコード"
+    },
+    "questions": {
+      "goal": {
+        "section": "一番大事なこと",
+        "title": "メインの目標",
+        "options": {
+          "lose_weight": {
+            "label": "減量",
+            "sub": "脂肪を燃やして引き締める"
+          },
+          "build_muscle": {
+            "label": "筋肉をつける",
+            "sub": "もっと強く、もっと大きく"
+          },
+          "improve_mobility": {
+            "label": "可動性アップ",
+            "sub": "動きを良くして、調子を上げる"
+          },
+          "stay_active": {
+            "label": "アクティブに過ごす",
+            "sub": "健康的なライフスタイルを維持"
+          },
+          "reduce_stress": {
+            "label": "ストレス軽減",
+            "sub": "心と体のバランス"
+          }
+        }
+      },
+      "equipment": {
+        "section": "すべての動きが合うように",
+        "title": "使える器具",
+        "subtitle": "使えるものを最大限選んでね。プランに入る種目がこれで決まります。",
+        "options": {
+          "bodyweight": {
+            "label": "自重のみ",
+            "sub": "器具は不要"
+          },
+          "resistance_bands": {
+            "label": "チューブ",
+            "sub": "自宅でも外出先でもチューブ"
+          },
+          "dumbbells": {
+            "label": "ダンベル",
+            "sub": "ダンベル、バーベル、または懸垂バー"
+          },
+          "full_gym": {
+            "label": "フル装備のジム",
+            "sub": "マシン、ケーブル、フリーウェイト"
+          }
+        }
+      },
+      "experience": {
+        "section": "レベルを合わせるために",
+        "title": "トレーニング経験",
+        "options": {
+          "beginner": {
+            "label": "初級",
+            "sub": "トレーニングは初めて"
+          },
+          "intermediate": {
+            "label": "中級",
+            "sub": "トレーニング歴1-2年"
+          },
+          "advanced": {
+            "label": "上級",
+            "sub": "3年以上継続してトレーニング"
+          }
+        }
+      },
+      "recentTraining": {
+        "section": "これまでの状況",
+        "title": "最近トレーニングしてる？",
+        "subtitle": "直近3か月を正直に。ペースの上げ方がこれで決まります。",
+        "options": {
+          "regular": {
+            "label": "定期的に鍛えている",
+            "sub": "ほとんどの週で3回以上"
+          },
+          "onAndOff": {
+            "label": "やったりやらなかったり",
+            "sub": "やる週もあれば、まったくやらない週も"
+          },
+          "comingBack": {
+            "label": "復帰",
+            "sub": "休んでいた（数か月以上）"
+          },
+          "startingFresh": {
+            "label": "初めて",
+            "sub": "初めての本格的なトレーニング期間"
+          }
+        }
+      },
+      "days": {
+        "section": "君のコミットメント",
+        "title": "週の日数",
+        "options": {
+          "2": {
+            "label": "2日",
+            "sub": "軽めで続けやすい"
+          },
+          "3": {
+            "label": "3日",
+            "sub": "ほとんどの目標に最適"
+          },
+          "4": {
+            "label": "4日",
+            "sub": "しっかりコミット"
+          },
+          "5": {
+            "label": "5日",
+            "sub": "高い本気度"
+          },
+          "6": {
+            "label": "6日以上",
+            "sub": "アスリートモード"
+          }
+        }
+      },
+      "minutes": {
+        "section": "君のコミットメント",
+        "title": "セッションの長さ",
+        "options": {
+          "20": {
+            "label": "15-20分",
+            "sub": "短く効率的に"
+          },
+          "45": {
+            "label": "30-45分",
+            "sub": "バランスの良いセッション"
+          },
+          "60": {
+            "label": "45-60分",
+            "sub": "しっかりワークアウト"
+          },
+          "75": {
+            "label": "60分以上",
+            "sub": "じっくりトレーニング"
+          }
+        }
+      }
+    },
+    "theme": {
+      "lose_weight": {
+        "name": "リーンバーン",
+        "blurb": "筋力トレーニングとコンディショニングで、脂肪を落としながら筋肉をキープ。"
+      },
+      "build_muscle": {
+        "name": "マスビルダー",
+        "blurb": "漸進的過負荷で、サイズと純粋な筋力をアップ。"
+      },
+      "improve_mobility": {
+        "name": "ムーブフリー",
+        "blurb": "可動性とコントロールで、毎日の動きをもっと良く。"
+      },
+      "stay_active": {
+        "name": "ステイストロング",
+        "blurb": "継続とエネルギーを保つバランスの良いセッション。"
+      },
+      "reduce_stress": {
+        "name": "カーム＆ストロング",
+        "blurb": "マインドフルな動きで緊張をほぐしてリセット。"
+      }
+    }
+  },
+  "giveawayBar": {
+    "open": {
+      "full": "{{prize}}のプレゼント抽選を開催中：Premiumメンバーは自動で応募済み、{{date}}締切",
+      "short": "{{prize}}のプレゼント抽選を開催中 →"
+    },
+    "upcoming": {
+      "full": "次のプレゼント抽選：{{prize}}、{{date}}開始。Premiumメンバーは自動で応募済み",
+      "short": "次のプレゼント抽選：{{prize}} →"
+    }
+  },
+  "homeAd": {
+    "label": "Libo：鍛えて、稼ごう、広告動画",
+    "soundOn": "サウンドオン",
+    "soundOff": "サウンドオフ"
+  },
+  "halfPrice": {
+    "eyebrow": "その前に",
+    "title1": "鍛えて、稼ごう。",
+    "titleHot": "半額で",
+    "badgeTop": "50%オフ",
+    "badgeBottom": "3か月",
+    "body": "トレーニングでお金が還ってくる。Premiumなら：",
+    "label": "メールアドレス",
+    "placeholder": "you@email.com",
+    "cta": "オファーを受け取る",
+    "sending": "送信中",
+    "price": "3か月間は月€8.99、その後は月€17.99。いつでも解約可能。Premiumの新規メンバー向け。",
+    "privacy": "プライバシーポリシー",
+    "close": "閉じる",
+    "photoAlt": "ポルトの路上で、両腕に1人ずつぶら下げて力こぶを見せるLiboのNoah",
+    "sentTitle": "メールを確認してね",
+    "sentBody": "{{email}}にリンクを送りました。メール内のボタンをタップして50%オフを受け取ろう。",
+    "sentHint": "届いていない？迷惑メールフォルダを確認してね。",
+    "errEmail": "メールアドレスが正しくないようです。確認してもう一度試してね。",
+    "errLimited": "すでにメールを送信済みです。受信トレイを確認するか、数分後にもう一度試してね。",
+    "errServer": "うまくいきませんでした。もう一度試してね。",
+    "page": {
+      "loading": "メールアドレスを確認中",
+      "okEyebrow": "メールアドレス確認済み",
+      "okTitle": "50%オフの準備ができました",
+      "step1": "Liboをダウンロード",
+      "step2": "同じメールアドレスでアカウントを作成",
+      "step3": "Liboタブの「3か月間50%オフ」をタップ",
+      "badTitle": "このリンクは使えません",
+      "badBody": "不完全か古いリンクの可能性があります。新しいリンクをリクエストして、最新のメールを使ってね。",
+      "errTitle": "問題が発生しました",
+      "errBody": "今はメールアドレスを確認できませんでした。",
+      "retry": "もう一度試す",
+      "again": "新しいリンクを受け取る",
+      "qr": "スマホのカメラでスキャン"
+    },
+    "perk1": "すべてのワークアウトで2×ポイント、ギフトカード、現金、Liboグッズに",
+    "perk2": "30日間のPremiumチャレンジをやり切ると現金€15",
+    "perk3": "すべてのプレゼント抽選に3口",
+    "rules": "ルールを見る"
+  },
+  "blueprintApp": {
+    "eyebrow": "Liboアプリで無料",
+    "title": "無料の12か月ブループリントを手に入れよう",
+    "body": "Noahが1年間どうトレーニングし、どう食べたか、69 → 77 kgの記録。アプリ内で無料：Liboをダウンロードして、ホームから開こう。",
+    "qrAlt": "LiboアプリをダウンロードするためのQRコード",
+    "qrCaption": "スマホのカメラでスキャン",
+    "close": "閉じる",
+    "before": "2023年 · 69 kg",
+    "after": "2024年5月 · 7か月後",
+    "beforeAlt": "2023年、69 kgのNoah",
+    "afterAlt": "2024年5月、7か月後のNoah"
+  },
+  "blueprintVideos": {
+    "h2": "ストーリーを見る",
+    "sub": "NoahがYouTubeでこの1年を語ります。",
+    "long": "フルストーリー",
+    "longMeta": "12分 · YouTubeで見る →",
+    "shortMeta": "YouTubeで見る →",
+    "short1": "69 kgのままの7年間",
+    "short2": "いつも体を動かし続けろ",
+    "short3": "毎日食べていたオートミール",
+    "short4": "高重量セットについての勘違い",
+    "soon": "12月3日にYouTubeで公開"
+  },
+  "shop": {
+    "seo": {
+      "title": "Libo Essentials | ショップ",
+      "description": "Liboの毎日使えるトレーニングギア。カード、Libo Points、またはその両方で支払えます。"
+    },
+    "eyebrow": "Libo Essentials",
+    "title1": "着て鍛える。",
+    "title2": "ポイントで払う。",
+    "sub": "毎日使えるトレーニングギアの第1弾。カード、Libo Points、またはその両方で支払えます。",
+    "rate": "{{points}} Libo Points = {{eur}}",
+    "comingSoon": {
+      "title": "第1弾はまもなく登場",
+      "sub": "今まさに写真を撮影中。トレーニングを続けよう：ポイントはそのときのために貯まっていく。"
+    },
+    "loadError": "ショップを読み込めませんでした。少し後でもう一度試してね。",
+    "orPoints": "または{{points}}ポイント",
+    "soldOut": "完売",
+    "bag": "バッグ",
+    "bagCount": "バッグ（{{count}}）",
+    "product": {
+      "colour": "カラー",
+      "size": "サイズ",
+      "pickSize": "サイズを選ぶ",
+      "add": "バッグに追加",
+      "added": "バッグに追加しました",
+      "viewBag": "バッグへ",
+      "memberPrice": "メンバー価格",
+      "memberPriceNote": "Libo Pointsで支払い：{{points}}ポイント = {{eur}}。全額ポイントでも、カードと組み合わせてもOK。",
+      "notFound": "この商品はご利用いただけません。",
+      "back": "Essentials一覧"
+    },
+    "checkout": {
+      "title": "君のバッグ",
+      "empty": "バッグは空です。",
+      "continue": "買い物を続ける",
+      "remove": "削除",
+      "less": "1つ減らす",
+      "more": "1つ増やす",
+      "signinTitle": "Liboアカウントでサインイン",
+      "signinSub": "Libo Pointsは君のアカウントにあります。6桁のコードをメールで送ります。",
+      "email": "メールアドレス",
+      "sendCode": "コードを送信",
+      "code": "6桁のコード",
+      "verify": "サインイン",
+      "noAccount": "コードを送信できませんでした。メールアドレスを確認するか、先にLiboアプリで登録してね。",
+      "badCode": "そのコードは使えませんでした。確認するか、新しいコードを送信してね。",
+      "signedInAs": "{{email}}でサインイン中",
+      "signOut": "サインアウト",
+      "changeEmail": "別のメールアドレスを使う",
+      "addressTitle": "お届け先住所",
+      "name": "氏名",
+      "line1": "番地・通り",
+      "line2": "部屋番号・階（任意）",
+      "postcode": "郵便番号",
+      "city": "市区町村",
+      "country": "国",
+      "pointsTitle": "Libo Pointsを使う",
+      "balance": "{{points}}ポイントあります",
+      "noPoints": "使えるポイントはまだありません。アプリでトレーニングして獲得しよう。",
+      "pointsWorth": "{{points}}ポイント = {{eur}}",
+      "usePoints": "使うポイント",
+      "subtotal": "小計",
+      "shipping": "送料",
+      "free": "無料",
+      "pointsLine": "Libo Points（{{points}}）",
+      "toPay": "カードでの支払い額",
+      "total": "合計",
+      "placeOrder": "注文して支払う",
+      "payTitle": "支払い",
+      "pay": "{{eur}}を支払う",
+      "changeOrder": "注文を変更",
+      "cardClosed": "カード決済はまもなく開始。現在は、ポイントで注文全額をまかなえる場合に注文できます。",
+      "gbCard": "英国への発送は、ポイントで注文全額をまかなえる場合のみ可能です。",
+      "paymentFailed": "支払いが完了しませんでした。もう一度試すか、別のカードを使ってね。",
+      "errors": {
+        "out_of_stock": "バッグ内の商品がたった今完売しました。",
+        "insufficient_points": "ポイントが足りません。",
+        "invalid_address": "お届け先住所を確認してね。",
+        "ship_country": "この注文はその国には発送できません。",
+        "card_amount_too_small": "カードでの支払い額は0.50ユーロ以上が必要です。使うポイントを少し減らすか増やしてね。",
+        "card_checkout_closed": "カード決済はまもなく開始。現在は、ポイントで注文全額をまかなえる場合に注文できます。",
+        "not_authenticated": "サインインの有効期限が切れました。もう一度サインインしてね。",
+        "not_available": "バッグ内の商品が現在注文できません。ページを再読み込みしてバッグを更新してね。",
+        "generic": "問題が発生しましたが、請求は一切ありません。もう一度試してね。"
+      },
+      "successTitle": "注文完了",
+      "successSub": "確認メールを今お送りしています。発送後には追跡番号もお送りします。",
+      "successCta": "ショップに戻る"
+    },
+    "preview": {
+      "soon": "近日登場"
+    },
+    "orders": {
+      "link": "注文履歴",
+      "title": "注文履歴",
+      "loadError": "注文を読み込めませんでした。少し後でもう一度試してね。",
+      "empty": "まだ何も注文していません。",
+      "ordered": "注文済み",
+      "shipped": "発送済み",
+      "delivered": "配達済み",
+      "paidPoints": "{{points}}ポイント",
+      "paidCard": "カードで{{eur}}",
+      "number": "注文{{id}}",
+      "oneSize": "フリーサイズ",
+      "refunded": "返金済み。ポイントはアカウントに戻りました。カードでの支払い分は数日以内にカードに返金されます。",
+      "pendingPayment": "お支払い待ちです。",
+      "track": "荷物を追跡"
+    }
+  },
+  "whatsappPage": {
+    "eyebrow": "WhatsAppチャンネル",
+    "headline": "Liboチャンネルに参加しよう",
+    "reason1": "新しい賞金チャレンジを誰よりも早く",
+    "reason2": "プレゼント抽選とリワードの新着情報",
+    "reason3": "短いお知らせだけ、スパムなし、いつでも退出OK",
+    "cta": "WhatsAppで参加",
+    "hint": "ボタンが開かない？上部の⋯をタップして「ブラウザで開く」を選んでね。",
+    "soon": "チャンネルはまもなく開設。",
+    "appTitle": "または今すぐ鍛えて、稼ごう"
+  }
+}

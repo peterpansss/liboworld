@@ -36,7 +36,9 @@ const TIMES: Array<[number, number]> = [
   [8.6, 10.65], [10.7, 13.2], [13.24, 14.25], [14.3, 17.05], [17.1, 19.55], [19.6, 21.5],
 ];
 
-const LINES: Record<'es' | 'fr' | 'pt', string[]> = {
+type SubtitleLang = 'es' | 'fr' | 'pt' | 'it' | 'nl' | 'pl' | 'ru' | 'zh';
+
+const LINES: Record<SubtitleLang, string[]> = {
   es: [
     'Acababa de volver a entrenar,',
     'y entonces llegó el fin de semana.',
@@ -79,14 +81,85 @@ const LINES: Record<'es' | 'fr' | 'pt', string[]> = {
     'E agora estou em forma de novo, e valeu a pena.',
     'Libo. Train and earn.',
   ],
+  it: [
+    'Avevo appena ripreso ad allenarmi,',
+    'poi è arrivato il weekend.',
+    'Festival, drink,',
+    'non ho nemmeno guardato il conto in banca,',
+    'ed ero di nuovo fuori forma.',
+    'Ed è qui che entra in gioco Libo.',
+    'Ogni allenamento che fai ti dà punti.',
+    'Puoi scambiarli con gift card,',
+    'con giveaway',
+    'o con soldi (fino a 50 €) quando finisci la tua sfida di 30 giorni.',
+    'E ora sono di nuovo in forma, e ne è valsa la pena.',
+    'Libo. Train and earn.',
+  ],
+  nl: [
+    'Ik was net weer begonnen met trainen,',
+    'en toen kwam het weekend.',
+    'Festival, drankjes,',
+    'niet eens naar mijn bankrekening gekeken,',
+    'en weer uit vorm.',
+    'Daar komt Libo in beeld.',
+    'Elke workout die je doet levert punten op.',
+    'Die punten wissel je in voor cadeaukaarten,',
+    'voor giveaways',
+    'of voor geld (tot 50 €) als je je 30-dagen challenge afmaakt.',
+    'En nu ben ik weer in vorm, en het was het waard.',
+    'Libo. Train and earn.',
+  ],
+  pl: [
+    'Dopiero co wróciłem do treningów,',
+    'a potem przyszedł weekend.',
+    'Festiwal, drinki,',
+    'nawet nie spojrzałem na konto,',
+    'i znowu byłem bez formy.',
+    'I tu wchodzi Libo.',
+    'Każdy trening daje ci punkty.',
+    'Możesz wymienić je na karty podarunkowe,',
+    'na losowania',
+    'albo na pieniądze (do 50 €), gdy ukończysz swoje 30-dniowe wyzwanie.',
+    'A teraz znowu jestem w formie i było warto.',
+    'Libo. Train and earn.',
+  ],
+  ru: [
+    'Я только вернулся к тренировкам,',
+    'а потом настали выходные.',
+    'Фестиваль, выпивка,',
+    'даже не смотрел на банковский счёт,',
+    'и снова не в форме.',
+    'Вот тут и появляется Libo.',
+    'Каждая тренировка приносит тебе баллы.',
+    'Их можно обменять на подарочные карты,',
+    'на розыгрыши',
+    'или на деньги (до 50 €), когда завершишь свой 30-дневный челлендж.',
+    'И теперь я снова в форме, и это того стоило.',
+    'Libo. Train and earn.',
+  ],
+  zh: [
+    '我刚刚重新开始训练，',
+    '然后周末就来了。',
+    '音乐节，喝酒，',
+    '连银行账户都没看一眼，',
+    '结果又走样了。',
+    '这时候就轮到 Libo 了。',
+    '你完成的每次训练都能赚积分。',
+    '积分可以兑换礼品卡、',
+    '抽奖机会，',
+    '或者在完成 30 天挑战后兑换现金（最高 50 €）。',
+    '现在我又恢复了状态，一切都值了。',
+    'Libo. Train and earn.',
+  ],
 };
 
 /** Which cut a site language gets, and its subtitles (null = the voice is already in that language). */
 export function adForLanguage(lng: string | undefined): { lang: AdLang; cues: Cue[] | null } {
   const code = (lng ?? 'en').slice(0, 2).toLowerCase();
   if (code === 'de') return { lang: 'de', cues: null };
-  if (code === 'es' || code === 'fr' || code === 'pt') {
-    return { lang: 'en', cues: TIMES.map(([start, end], i) => ({ start, end, text: LINES[code][i] })) };
+  if (Object.hasOwn(LINES, code)) {
+    const lines = LINES[code as SubtitleLang];
+    return { lang: 'en', cues: TIMES.map(([start, end], i) => ({ start, end, text: lines[i] })) };
   }
   return { lang: 'en', cues: null };
 }

@@ -1,0 +1,3284 @@
+{
+  "nav": {
+    "features": "Fitur",
+    "rewards": "Hadiah",
+    "workouts": "Latihan",
+    "goals": "Target",
+    "cta": "Dapatkan Akses Awal",
+    "downloadCta": "Unduh",
+    "home": "Beranda",
+    "exercises": "Gerakan",
+    "blog": "Blog",
+    "careers": "Karier",
+    "cashChallenges": "Tantangan Hadiah Uang",
+    "giveaways": "Giveaway",
+    "getStarted": "Mulai",
+    "openMenu": "Buka menu",
+    "closeMenu": "Tutup menu",
+    "skipToMain": "Langsung ke konten utama",
+    "mainNavigation": "Navigasi utama",
+    "navigationMenu": "Menu navigasi",
+    "changeLanguage": "Ganti bahasa",
+    "moneyChallenges": "Tantangan Uang",
+    "library": "Pustaka Gerakan",
+    "founder": "Pendiri",
+    "press": "Pers",
+    "joinClub": "Gabung klub →",
+    "foundingMember": "Founding Member"
+  },
+  "common": {
+    "clearAll": "Hapus semua",
+    "clearFilters": "Hapus filter"
+  },
+  "hero": {
+    "headline1": "Latihan",
+    "headline2": "Di Mana Saja.",
+    "headline3": "Kapan Saja.",
+    "iosOnly": "iPhone dan Android",
+    "seePlans": "Lihat paket →",
+    "scrollIndicator": "Gulir untuk menjelajah"
+  },
+  "marquee": {
+    "bodyweight": "Berat Badan",
+    "gymTraining": "Latihan Gym",
+    "mobility": "Mobilitas",
+    "breathing": "Pernapasan",
+    "morningRoutines": "Rutinitas Pagi",
+    "programs": "Program",
+    "progressTracking": "Lacak Progres",
+    "customWorkouts": "Latihan Custom",
+    "moneyChallenges": "Tantangan Uang",
+    "noEquipment": "Tanpa Alat",
+    "homeGym": "Rumah & Gym",
+    "guidedBreathing": "Pernapasan Terpandu",
+    "goalPrograms": "Program Target",
+    "eveningRoutines": "Rutinitas Malam",
+    "flexibility": "Fleksibilitas",
+    "strengthTraining": "Latihan Kekuatan"
+  },
+  "statement": {
+    "line1": "Satu klub.",
+    "line2": "Semua format.",
+    "line3": "Semua tempat.",
+    "line4": "Semua target.",
+    "description": "Libo adalah klub latihan untuk hidup nyata: di rumah, gym, kantor, atau di mana pun. Tanpa alasan. Cuma hasil."
+  },
+  "features": {
+    "eyebrow": "Isinya",
+    "headline": "Semua yang\nkamu butuhkan.",
+    "description": "820+ gerakan · 140 latihan · 4 program tantangan. Semua format latihan, dari kekuatan barbel sampai pernapasan dan rutinitas pagi.",
+    "exerciseLibrary": "Pustaka Gerakan",
+    "exerciseLibraryDesc": "820+ gerakan: 432 gym, 396 rumah. Semuanya lengkap dengan catatan alat, otot sasaran, dan petunjuk teknik.",
+    "workoutLibrary": "Pustaka Latihan",
+    "workoutLibraryDesc": "140 sesi siap pakai: gym, rumah, kardio, peregangan, rutinitas pagi, dan program tantangan. 5 sampai 60 menit.",
+    "programs": "Program",
+    "programsDesc": "Rencana terstruktur beberapa minggu untuk hasil nyata yang bisa diukur. Ikuti rencananya, percaya prosesnya.",
+    "progressTracking": "Lacak Progres",
+    "progressTrackingDesc": "Catat setiap set, rep, dan beban. Libo menyimpan riwayatmu dan menunjukkan seberapa jauh kamu berkembang.",
+    "customBuilder": "Pembuat Latihan",
+    "customBuilderDesc": "Susun latihanmu sendiri dari seluruh pustaka gerakan. Atur urutan, set, waktu istirahat. Simpan dan pakai lagi.",
+    "moneyChallenges": "Tantangan Uang",
+    "moneyChallengesDesc": "Ikut tantangan 30 hari, capai rep harianmu, bagikan ke stories, dan menangkan uang tunai. 100 rep sehari selama 30 hari? Itu €50 di kantongmu."
+  },
+  "photoBreak1": {
+    "eyebrow": "820+ Gerakan",
+    "headline": "Setiap gerakan.\nSetiap otot.\nSatu aplikasi."
+  },
+  "rewards": {
+    "eyebrow": "Tantangan Uang",
+    "headline": "Rep-mu\nmenghasilkan uang.",
+    "description": "30 hari. Rep harian. Unggah buktinya. Cairkan. Tanpa poin, tanpa kartu hadiah, cuma uang di kantongmu.",
+    "chip1": "Pencairan Uang Tunai",
+    "chip2": "Streak 30 Hari",
+    "chip3": "Slot Terbatas",
+    "badge": "Tantangan 30 Hari",
+    "challengeName": "100 Rep x 30 Hari",
+    "challengeSubtitle": "Selesaikan rep harian, rekam dirimu, bagikan ke stories",
+    "flowStep1": "Lakukan Rep",
+    "flowStep2": "Rekam",
+    "flowStep3": "Bagikan",
+    "flowStep4": "Cairkan",
+    "spots": "Slot terbatas"
+  },
+  "categories": {
+    "eyebrow": "Format Latihan",
+    "headline": "Dibuat untuk\nsetiap momen.",
+    "description": "Semua format, semua tempat, kapan pun. Semua ada.",
+    "homeWorkouts": "Latihan di Rumah",
+    "homeWorkoutsDesc": "Berat badan · Tanpa alat",
+    "gymTraining": "Latihan Gym",
+    "gymTrainingDesc": "Mesin · Beban bebas · Sesi lengkap",
+    "mobilityStretch": "Mobilitas & Peregangan",
+    "mobilityStretchDesc": "Fleksibilitas · Kesehatan sendi · Pemulihan",
+    "functional": "Functional Fitness",
+    "functionalDesc": "Pola gerak dunia nyata",
+    "morningRoutines": "Rutinitas Pagi",
+    "morningRoutinesDesc": "Bertenaga · Aktif · Fokus",
+    "eveningWindDown": "Santai di Malam Hari",
+    "eveningWindDownDesc": "Rileks · Pulih · Tidur lebih nyenyak",
+    "breathing": "Pernapasan",
+    "breathingDesc": "Tenang · Fokus · Reset sistem saraf",
+    "goalPrograms": "Program Target",
+    "goalProgramsDesc": "Rencana transformasi terstruktur 4-12 minggu"
+  },
+  "goals": {
+    "eyebrow": "Dipersonalisasi Untukmu",
+    "headline": "Satu aplikasi.\nSemua\ntarget.",
+    "description": "Bilang ke Libo apa yang kamu mau. Kami susun rencana sesuai targetmu, level kebugaranmu, dan alat yang kamu punya. Perjalananmu, aturanmu.",
+    "loseWeight": "Turunkan Berat Badan",
+    "loseWeightDesc": "Bakar kalori, tetap konsisten, lihat hasilnya",
+    "buildMuscle": "Bangun Otot",
+    "buildMuscleDesc": "Progressive overload, volume terstruktur",
+    "improveMobility": "Tingkatkan Mobilitas",
+    "improveMobilityDesc": "Gerak lebih baik, rasa lebih baik, cegah cedera",
+    "stayActive": "Tetap Aktif",
+    "stayActiveDesc": "Bangun kebiasaan sehat yang benar-benar bertahan",
+    "reduceStress": "Kurangi Stres",
+    "reduceStressDesc": "Pernapasan, gerakan, rutinitas mindful"
+  },
+  "photoBreak2": {
+    "tagline": "Tanpa alasan. Cuma hasil."
+  },
+  "proof": {
+    "eyebrow": "Feedback Awal",
+    "headline": "Orang suka\nlatihan bareng Libo.",
+    "card1Quote": "\"Aku ikut tantangan 100 rep dan beneran dibayar. Rekaman harian bikin kamu jujur. Nggak bisa curang. Motivasi terbaik yang pernah aku punya.\"",
+    "card1Author": "Marco T.",
+    "card1Meta": "Tantangan selesai · Berlin",
+    "card2Quote": "\"Rutinitas paginya mengubah segalanya. 15 menit sebelum kerja dan rasanya beda total seharian.\"",
+    "card2Author": "Sophie K.",
+    "card2Meta": "Rutinitas pagi · London",
+    "card3Quote": "\"Program 8 minggunya pas banget buat aku. Lihat beban yang aku catat naik tiap minggu bikin aku terus semangat.\"",
+    "card3Author": "Lucas R.",
+    "card3Meta": "Ikut program · São Paulo"
+  },
+  "qrCloser": {
+    "eyebrow": "Siap mulai?",
+    "headline": "Latihan lebih baik.",
+    "subline": "Gratis selamanya. Premium kalau kamu mau.",
+    "qrAlt": "Kode QR ke Libo di App Store",
+    "scanCaption": "Pindai untuk unduh",
+    "platformNote": "iPhone dan Android"
+  },
+  "store": {
+    "appStore": "App Store",
+    "googlePlay": "Google Play",
+    "downloadAppStore": "Unduh di App Store",
+    "appStoreShort": "App Store",
+    "downloadGooglePlay": "Dapatkan di Google Play",
+    "googlePlayShort": "Google Play",
+    "iosFirstNote": "Di iPhone dan Android."
+  },
+  "countdown": {
+    "closed": "ditutup",
+    "closedLabel": "DITUTUP",
+    "lessThanMinute": "Kurang dari 1 menit lagi",
+    "lessThanHour": "Kurang dari 1 jam lagi",
+    "remaining": "tersisa",
+    "founderLabel": "Harga pendiri berakhir 13 Oktober",
+    "unitDays": "HARI",
+    "unitHours": "JAM",
+    "unitMinutes": "MNT",
+    "unitSeconds": "DTK",
+    "foundingClosed": "Founding ditutup. Premium €89.99/thn"
+  },
+  "community": {
+    "eyebrow": "KOMUNITAS LIBO",
+    "headline": "GABUNG KOMUNITAS YANG LATIHAN BARENG KAMU.",
+    "body": "Orang sungguhan latihan bareng. Mencatat rep, menjaga streak, berbagi tantangan hadiah uang. Tanpa coach jualan kursus. Tanpa influencer fitness. Cuma member yang muncul setiap hari."
+  },
+  "betaReviews": {
+    "eyebrow": "PROGRAM BETA",
+    "headline": "ULASAN AWAL.",
+    "subhead": "Feedback jujur dari beta tester pertama kami."
+  },
+  "waitlist": {
+    "upsellHeading": "Lewati antrean",
+    "upsellBody": "Founding Member melewati waitlist dan mengunci diskon 50% untuk tahun pertama: €39.50, bukan €79.99. Hanya sampai kami launching.",
+    "upsellCta": "Kunci diskon 50% →",
+    "buttonLabel": "GABUNG WAITLIST",
+    "modalHeading": "GABUNG WAITLIST",
+    "modalSubhead": "Dapatkan akses awal saat Libo launching. Kami kirim email kalau sudah siap.",
+    "emailPlaceholder": "Email kamu",
+    "submitLabel": "DAPATKAN AKSES AWAL",
+    "disclosure": "Kami nggak akan spam. Berhenti berlangganan kapan saja.",
+    "successHeading": "KAMU MASUK.",
+    "successBody": "Kami kirim email saat Libo launching. Follow @libo untuk bocoran.",
+    "duplicateMessage": "Kamu sudah ada di waitlist!",
+    "errorMessage": "Ada yang salah. Coba lagi.",
+    "heroIosFirstLabel": "iOS duluan. Tier gratis selamanya.",
+    "qrCloserEyebrow": "DAPATKAN AKSES AWAL",
+    "qrCloserHeading": "JADI YANG PERTAMA.",
+    "qrCloserDisclosure": "Kami kirim email saat aplikasi launching. Tanpa spam."
+  },
+  "challengeWaitlist": {
+    "buttonLabel": "KABARI AKU SAAT LAUNCHING",
+    "modalHeading": "DAPATKAN INFO LAUNCHING",
+    "modalSubhead": "Slot terbatas. Saat seseorang selesai atau keluar, slotnya terbuka. Semua yang menunggu diberi tahu di saat yang sama, dan yang pertama ambil langsung masuk. 30 harimu mulai begitu kamu masuk. Tanpa menunggu siklus.",
+    "emailPlaceholder": "Email kamu",
+    "submitLabel": "KABARI AKU SAAT LAUNCHING",
+    "disclosure": "Kami nggak akan spam. Berhenti berlangganan kapan saja.",
+    "successHeading": "KAMU SUDAH TERDAFTAR.",
+    "successBody": "Kamu sudah terdaftar. Kami kirim email begitu Libo launching.",
+    "duplicateMessage": "Kamu sudah terdaftar!",
+    "errorMessage": "Ada yang salah. Coba lagi.",
+    "cardDisclosure": "Tantangan Konsistensi 30 hari yang bayar uang tunai. iOS duluan.",
+    "bodyParagraph": "Slot terbatas. Saat seseorang selesai atau keluar, slotnya terbuka. Semua yang menunggu diberi tahu di saat yang sama, dan yang pertama ambil langsung masuk.",
+    "heroDiscoveryLink": "Pencairan uang tunai? Lihat cara kerjanya →"
+  },
+  "blogPreview": {
+    "eyebrow": "Dari Blog",
+    "headline": "Panduan & wawasan.",
+    "seeAll": "Lihat semua artikel →",
+    "minRead": "mnt baca"
+  },
+  "mobileMenu": {
+    "exerciseLibrary": "Pustaka Gerakan",
+    "workouts": "Latihan",
+    "blog": "Blog",
+    "getEarlyAccess": "Dapatkan Akses Awal"
+  },
+  "photoBreak2Full": {
+    "line1": "Tanpa alasan.",
+    "line2": "Cuma hasil."
+  },
+  "footer": {
+    "copyright": "© 2026 Libo World",
+    "privacy": "Kebijakan Privasi",
+    "rules": "Aturan Tantangan Hadiah Uang",
+    "giveawayRules": "Aturan Giveaway",
+    "rewardsRules": "Aturan Hadiah",
+    "deleteAccount": "Hapus akun",
+    "terms": "Ketentuan",
+    "contact": "Kontak",
+    "instagram": "Instagram",
+    "tiktok": "TikTok",
+    "siteFooterLabel": "Footer situs",
+    "footerNavigation": "Navigasi footer",
+    "productTitle": "Produk",
+    "pricing": "Harga",
+    "companyTitle": "Perusahaan",
+    "resourcesTitle": "Sumber",
+    "workoutsTitle": "Latihan",
+    "features": "Fitur",
+    "rewardsLink": "Hadiah",
+    "workoutsLink": "Latihan",
+    "cashChallenges": "Tantangan Hadiah Uang",
+    "getStarted": "Mulai",
+    "about": "Tentang",
+    "contactUs": "Hubungi Kami",
+    "blogLink": "Blog",
+    "exerciseLibrary": "Pustaka Gerakan",
+    "gymWorkouts": "Latihan Gym",
+    "homeWorkouts": "Latihan di Rumah",
+    "stretching": "Peregangan",
+    "cardio": "Kardio",
+    "challenges": "Tantangan",
+    "allRightsReserved": "Hak cipta dilindungi.",
+    "termsAndConditions": "Syarat & Ketentuan",
+    "founder": "Pendiri",
+    "moneyChallenges": "Tantangan Uang",
+    "pressKit": "Press kit",
+    "copyrightTrainingClub": "© 2026 Libo World · Training Club",
+    "careers": "Karier",
+    "affiliate": "Program Afiliasi",
+    "cashChallengesLink": "Tantangan Hadiah Uang",
+    "creatorProgram": "Program Kreator",
+    "press": "Pers",
+    "bestWorkoutsTitle": "Latihan Terbaik",
+    "bestUpperBody": "Tubuh Atas",
+    "bestLowerBody": "Tubuh Bawah",
+    "bestBodyweight": "Berat Badan",
+    "bestDumbbell": "Dumbel",
+    "best30Minute": "30 Menit",
+    "bestHome": "Latihan di Rumah",
+    "copyrightShort": "© 2026 Libo World",
+    "tagline": "Klub latihan yang membayarmu untuk menuntaskan 30 hari.",
+    "popularLabel": "Populer:",
+    "cookieSettings": "Pengaturan cookie",
+    "discordTitle": "Ngobrol dengan tim di Discord",
+    "discordSub": "Tanya apa saja, ikuti proses pembuatannya, latihan bareng semua yang menjalani 30 hari.",
+    "discordCta": "Gabung",
+    "whatsappTitle": "Gabung channel WhatsApp Libo",
+    "whatsappSub": "Tantangan hadiah uang baru, giveaway, dan rilis terbaru, duluan.",
+    "whatsappCta": "Gabung"
+  },
+  "onboarding": {
+    "topBar": {
+      "goBack": "Kembali",
+      "menu": "Menu",
+      "closeMenu": "Tutup menu"
+    },
+    "menu": {
+      "home": "Beranda",
+      "features": "Fitur",
+      "rewards": "Hadiah",
+      "workouts": "Latihan",
+      "goals": "Target",
+      "getEarlyAccess": "Dapatkan Akses Awal"
+    },
+    "sections": {
+      "myProfile": "Profilku",
+      "activity": "Aktivitas",
+      "lifestyle": "Gaya Hidup",
+      "yourPlan": "Rencanamu"
+    },
+    "buttons": {
+      "continue": "LANJUT",
+      "nextStep": "LANGKAH BERIKUTNYA",
+      "getPlan": "AMBIL RENCANAKU",
+      "sending": "MENGIRIM...",
+      "sent": "✓ CEK INBOX-MU"
+    },
+    "goalHeadings": {
+      "loseWeight": "Turunkan berat badan dengan cepat!",
+      "buildMuscle": "Bangun otot dengan cepat!",
+      "improveMobility": "Bergerak lebih baik setiap hari!",
+      "stayActive": "Tetap aktif dan kuat!",
+      "reduceStress": "Lebih tenang dan lebih kuat!"
+    },
+    "goalBody": {
+      "loseWeight": "Libo akan membantumu <strong>membakar lemak dan jadi lebih ramping dengan latihan berat badan</strong>. Kami akan <strong>menyesuaikan rencana dengan tubuh dan targetmu</strong> supaya progresmu terus jalan.",
+      "buildMuscle": "Libo akan membantumu <strong>membangun otot dengan latihan berat badan</strong>. Kami akan <strong>menyesuaikan rencana dengan tubuh dan targetmu</strong> supaya progresmu terus jalan.",
+      "improveMobility": "Libo akan membantumu <strong>meningkatkan fleksibilitas dan kualitas gerak</strong>. Kami akan <strong>menyesuaikan rencana dengan tubuh dan targetmu</strong> supaya progresmu terus jalan.",
+      "stayActive": "Libo akan membantumu <strong>menjaga gaya hidup aktif dan sehat</strong>. Kami akan <strong>menyesuaikan rencana dengan tubuh dan targetmu</strong> supaya progresmu terus jalan.",
+      "reduceStress": "Libo akan membantumu <strong>rileks, pulih, dan merasa dalam kondisi terbaik</strong>. Kami akan <strong>menyesuaikan rencana dengan tubuh dan targetmu</strong> supaya progresmu terus jalan."
+    },
+    "goalLabels": {
+      "loseWeight": "menurunkan berat badan",
+      "buildMuscle": "membangun otot",
+      "improveMobility": "meningkatkan mobilitas",
+      "stayActive": "tetap aktif",
+      "reduceStress": "mengurangi stres"
+    },
+    "step1": {
+      "heading": "Apa target utamamu?",
+      "options": {
+        "loseWeight": "Turunkan berat badan",
+        "buildMuscle": "Bangun otot",
+        "improveMobility": "Tingkatkan mobilitas",
+        "stayActive": "Tetap aktif",
+        "reduceStress": "Kurangi stres"
+      }
+    },
+    "step3": {
+      "heading": "Apa lagi yang ingin kamu capai?",
+      "options": {
+        "loseFat": "Hilangkan lemak yang membandel",
+        "increaseStamina": "Tingkatkan stamina dan daya tahan",
+        "improvePosture": "Perbaiki postur dan fleksibilitas",
+        "buildConfidence": "Bangun rasa percaya diri",
+        "none": "Tidak ada"
+      }
+    },
+    "step4": {
+      "heading": "Bagaimana level kebugaranmu?",
+      "options": {
+        "beginnerTitle": "Pemula",
+        "beginnerDesc": "Baru mulai",
+        "intermediateTitle": "Menengah",
+        "intermediateDesc": "Kadang-kadang latihan",
+        "advancedTitle": "Mahir",
+        "advancedDesc": "Latihan rutin"
+      }
+    },
+    "step5": {
+      "heading": "Kapan terakhir kamu dalam kondisi terbaik dalam hidupmu?",
+      "options": {
+        "lessThanYear": "Kurang dari setahun lalu",
+        "oneToTwoYears": "1 sampai 2 tahun lalu",
+        "moreThanThreeYears": "Lebih dari 3 tahun lalu",
+        "never": "Belum pernah"
+      }
+    },
+    "step6": {
+      "heading": "Berapa push-up yang bisa kamu lakukan tanpa berhenti?",
+      "options": {
+        "none": "Aku belum bisa push-up",
+        "oneToTen": "1-10 push-up",
+        "elevenToTwenty": "11-20 push-up",
+        "twentyPlus": "20+ push-up"
+      }
+    },
+    "step7": {
+      "heading": "Seberapa lentur tubuhmu?",
+      "options": {
+        "very": "Sangat lentur",
+        "pretty": "Cukup lentur",
+        "notGood": "Kurang lentur",
+        "notSure": "Nggak yakin"
+      }
+    },
+    "step8": {
+      "heading": "Berapa kali kamu latihan dalam 3 bulan terakhir?",
+      "options": {
+        "daily": "Hampir setiap hari",
+        "weekly": "Beberapa kali seminggu",
+        "monthly": "Beberapa kali sebulan",
+        "none": "Aku nggak latihan"
+      }
+    },
+    "step9": {
+      "heading": "Raih hasil lebih besar dengan Libo",
+      "body": "Latihan kami simpel, seru, dan muat di jadwal sepadat apa pun. Kami memperhitungkan level kebugaranmu supaya kamu <strong>mencapai target lebih cepat</strong>."
+    },
+    "step10": {
+      "heading": "Area mana yang ingin kamu latih?",
+      "options": {
+        "chest": "Dada",
+        "arms": "Lengan",
+        "core": "Core",
+        "legs": "Kaki",
+        "back": "Punggung",
+        "fullBody": "Seluruh tubuh"
+      }
+    },
+    "step11": {
+      "heading": "Berapa kali seminggu kamu ingin latihan?",
+      "options": {
+        "oneToTwo": "1-2 kali",
+        "threeToFour": "3-4 kali",
+        "fivePlus": "5+ kali"
+      }
+    },
+    "step12": {
+      "heading": "Berapa lama durasi latihan yang kamu mau?",
+      "options": {
+        "tenToFifteen": "10-15 mnt",
+        "fifteenToTwenty": "15-20 mnt",
+        "twentyToThirty": "20-30 mnt",
+        "thirtyPlus": "30+ mnt",
+        "unsure": "Nggak tahu"
+      }
+    },
+    "step13": {
+      "heading": "Seperti apa jadwal kerjamu?",
+      "options": {
+        "nineToFive": "Jam kantor (9 sampai 5)",
+        "night": "Shift malam",
+        "flexible": "Jam kerjaku fleksibel",
+        "retired": "Pensiun / tidak bekerja"
+      }
+    },
+    "step14": {
+      "heading": "Bagaimana tingkat energimu sepanjang hari?",
+      "options": {
+        "low": "Rendah dan naik turun",
+        "steady": "Stabil",
+        "fluctuate": "Berubah-ubah sepanjang hari",
+        "high": "Tinggi seharian"
+      }
+    },
+    "step15": {
+      "heading": "Biasanya kamu tidur berapa lama?",
+      "options": {
+        "lessThanFive": "Kurang dari 5 jam",
+        "fiveToSix": "5-6 jam",
+        "sevenToEight": "7-8 jam",
+        "moreThanEight": "Lebih dari 8 jam"
+      }
+    },
+    "step16": {
+      "heading": "Libo akan membuatmu lebih bertenaga",
+      "body": "Latihan kami membantu meningkatkan stamina dan daya tahanmu. Kamu akan punya <strong>lebih banyak energi dan kekuatan</strong> untuk aktivitas sehari-hari."
+    },
+    "step17": {
+      "heading": "Alat apa yang kamu punya?",
+      "options": {
+        "none": "Tidak ada (cuma berat badan)",
+        "dumbbells": "Dumbel",
+        "resistanceBands": "Resistance band",
+        "pullUpBar": "Palang pull-up",
+        "fullGym": "Gym lengkap",
+        "kettlebell": "Kettlebell"
+      }
+    },
+    "step18": {
+      "heading": "Apa yang selama ini menghambatmu mencapai target?",
+      "options": {
+        "motivation": "Kurang motivasi",
+        "noPlan": "Nggak punya rencana yang jelas",
+        "time": "Kurang waktu",
+        "injuries": "Cedera atau nyeri",
+        "none": "Tidak ada"
+      }
+    },
+    "loading": {
+      "preparing": "Menyiapkan rencanamu...",
+      "ready": "Rencana Latihan Libo personalmu sudah siap!",
+      "social": "Banyak orang memilih Libo untuk {{goal}}",
+      "testimonialQuote": "\"Libo mengubah rutinitasku total. Latihannya cepat, efektif, dan sekarang aku malah menantikannya.\"",
+      "testimonialAuthor": "- Marco T., pengguna terverifikasi"
+    },
+    "email": {
+      "headingPrefix": "Dapatkan",
+      "trainingPlan": "Rencana Latihan",
+      "headingMiddle": "personalmu untuk",
+      "headingSuffix": "!",
+      "placeholder": "Masukkan alamat email kamu",
+      "successMessage": "Rencanamu sedang dikirim. Libo gratis di App Store. Unduh dan mulai hari ini.",
+      "duplicateMessage": "Kamu sudah terdaftar. Cek inbox-mu. Libo gratis di App Store.",
+      "errorMessage": "Ada yang salah. Coba lagi.",
+      "connectionError": "Koneksi bermasalah. Coba lagi."
+    }
+  },
+  "exerciseLibrary": {
+    "title": "Pustaka Gerakan",
+    "breadcrumbLabel": "Breadcrumb",
+    "breadcrumbHome": "Beranda",
+    "breadcrumbResources": "Sumber",
+    "exercisesWord": "Gerakan",
+    "exerciseCount": "{{count}} gerakan",
+    "heroSubtitle": "Filter berdasarkan kelompok otot, alat, atau cari nama.",
+    "searchPlaceholder": "Cari gerakan...",
+    "searchAriaLabel": "Cari gerakan",
+    "muscleGroupLabel": "Kelompok Otot",
+    "equipmentLabel": "Alat",
+    "showingPrefix": "Menampilkan",
+    "showingOf": "dari",
+    "showingSuffix": "gerakan",
+    "loading": "Memuat gerakan...",
+    "emptyState": {
+      "title": "Tidak ada gerakan untuk kombinasi ini",
+      "description": "Coba ubah pencarian atau hapus filter",
+      "descriptionCombo": "Tidak ada gerakan {{equipment}} untuk {{muscle}}. Coba jenis alat atau kelompok otot lain."
+    },
+    "previousPage": "Halaman sebelumnya",
+    "nextPage": "Halaman berikutnya",
+    "exploreByMuscleGroup": "Jelajahi per Kelompok Otot",
+    "filtersToggle": "Filter",
+    "settingLabel": "Tempat",
+    "typeLabel": "Jenis",
+    "setting": {
+      "all": "Semua",
+      "gym": "Gym",
+      "home": "Rumah"
+    },
+    "type": {
+      "all": "Semua",
+      "strength": "Kekuatan",
+      "cardio": "Kardio",
+      "hiit": "HIIT",
+      "power": "Power",
+      "mobility": "Mobilitas",
+      "stretching": "Peregangan",
+      "core": "Core",
+      "pelvicFloor": "Dasar Panggul",
+      "warmUp": "Pemanasan"
+    },
+    "showingResults": "Menampilkan {{from}}-{{to}} dari {{total}} gerakan",
+    "showingResultsFiltered": "Menampilkan {{from}}-{{to}} dari {{total}}{{context}}",
+    "filterContext": {
+      "muscle": " gerakan {{muscle}}",
+      "equipment": " gerakan {{equipment}}",
+      "muscleAndEquipment": " gerakan {{muscle}} {{equipment}}"
+    },
+    "muscles": {
+      "all": "Semua",
+      "chest": "Dada",
+      "back": "Punggung",
+      "shoulders": "Bahu",
+      "biceps": "Bisep",
+      "triceps": "Trisep",
+      "core": "Core",
+      "legs": "Kaki",
+      "glutes": "Bokong",
+      "cardio": "Kardio",
+      "fullBody": "Seluruh Tubuh",
+      "forearms": "Lengan Bawah",
+      "traps": "Trapezius",
+      "quads": "Paha Depan",
+      "hamstrings": "Paha Belakang",
+      "calves": "Betis",
+      "frontDelts": "Delt Depan",
+      "sideDelts": "Delt Samping",
+      "rearDelts": "Delt Belakang",
+      "lats": "Lats",
+      "rhomboids": "Rhomboid",
+      "abs": "Perut",
+      "obliques": "Perut Samping",
+      "lowerBack": "Punggung Bawah",
+      "hipFlexors": "Fleksor Pinggul"
+    },
+    "equipment": {
+      "all": "Semua",
+      "bodyweight": "Berat Badan",
+      "barbell": "Barbel",
+      "dumbbell": "Dumbel",
+      "cable": "Kabel",
+      "machine": "Mesin",
+      "kettlebell": "Kettlebell",
+      "resistanceBands": "Resistance Band",
+      "bar": "Palang",
+      "swissBall": "Gym Ball"
+    }
+  },
+  "exerciseDetail": {
+    "loading": "Memuat...",
+    "howToPerformTitle": "Cara Melakukan",
+    "notFoundTitle": "Gerakan Tidak Ditemukan",
+    "notFoundDescription": "Gerakan yang kamu cari tidak ada atau sudah dihapus.",
+    "browseAll": "Lihat semua gerakan",
+    "breadcrumbLabel": "Breadcrumb",
+    "breadcrumbHome": "Beranda",
+    "breadcrumbExercises": "Gerakan",
+    "muscleGroup": "Kelompok Otot",
+    "equipment": "Alat",
+    "difficulty": "Tingkat Kesulitan",
+    "howToPerform": "Cara Melakukan",
+    "quickFacts": "Info Singkat",
+    "machineRequired": "Butuh Mesin",
+    "yes": "Ya",
+    "no": "Tidak",
+    "category": "Kategori",
+    "variation": "Variasi",
+    "ctaTitle": "Lacak gerakan ini di aplikasi Libo",
+    "ctaDescription": "Catat set, rep, dan beban. Lihat progresmu dari waktu ke waktu.",
+    "ctaButton": "Gabung Waitlist",
+    "relatedTitle": "Gerakan {{muscle}} Lainnya",
+    "instructions": "Instruksi",
+    "tips": "Tips",
+    "breathing": "Pernapasan",
+    "commonMistakes": "Kesalahan Umum",
+    "alternativeExercisesTitle": "Gerakan Alternatif pengganti {{name}}",
+    "voiceMaleHint": "Suara pria (ketuk untuk wanita)",
+    "voiceFemaleHint": "Suara wanita (ketuk untuk pria)",
+    "anatomy": {
+      "targetMuscle": "Otot Sasaran",
+      "front": "Depan",
+      "back": "Belakang",
+      "primary": "Utama",
+      "secondary": "Pendukung"
+    },
+    "heuristics": {
+      "instructions": {
+        "press": [
+          "Kencangkan core dan jaga tempo terkontrol sepanjang gerakan.",
+          "Turunkan beban dengan terkontrol, lalu dorong ke atas secara eksplosif.",
+          "Luruskan penuh di atas tanpa mengunci sendi."
+        ],
+        "pull": [
+          "Mulai gerakan dengan menarik tulang belikat ke belakang.",
+          "Tarik ke arah tubuh dengan terkontrol, remas di puncak kontraksi.",
+          "Turunkan dengan terkontrol sampai lurus penuh."
+        ],
+        "squat": [
+          "Jaga dada tetap tegak dan core kencang sepanjang gerakan.",
+          "Turun dengan terkontrol, lutut searah dengan jari kaki.",
+          "Dorong lewat tumit untuk kembali ke posisi awal."
+        ],
+        "curl": [
+          "Jaga siku tetap menempel di samping tubuh sepanjang gerakan.",
+          "Angkat beban dengan terkontrol, remas di bagian atas.",
+          "Turunkan perlahan dengan terkontrol dan hindari mengayun."
+        ],
+        "stretch": [
+          "Masuk ke peregangan perlahan dan tahan di titik tegangan ringan.",
+          "Bernapas dalam dan rileks di posisi itu. Jangan dipaksa.",
+          "Tahan sesuai durasi yang ditentukan, lalu lepaskan perlahan."
+        ],
+        "hold": [
+          "Aktifkan core dan jaga garis lurus dari kepala sampai tumit.",
+          "Bernapas dengan stabil. Jangan menahan napas.",
+          "Tahan sesuai durasi yang ditentukan, jaga teknik sampai akhir."
+        ],
+        "hinge": [
+          "Tekuk di pinggul, jaga tulang belakang tetap netral sepanjang gerakan.",
+          "Dorong lewat tumit dan remas bokong di bagian atas.",
+          "Turunkan dengan terkontrol, jaga tegangan di otot sasaran."
+        ],
+        "default": [
+          "Lakukan gerakan dengan tempo terkontrol.",
+          "Fokus pada koneksi pikiran dan otot di area sasaran.",
+          "Selesaikan semua rep dengan teknik yang benar sebelum menambah beban."
+        ]
+      },
+      "tips": {
+        "barbell": "Mulai dengan beban ringan untuk menyempurnakan teknik sebelum menambah beban.",
+        "advanced": "Ini gerakan tingkat mahir. Pastikan kamu sudah bisa versi dasarnya dulu.",
+        "unilateral": "Mulai dari sisi yang lebih lemah supaya perkembangannya seimbang.",
+        "sided": "Lakukan rep yang sama di kedua sisi supaya perkembangannya seimbang.",
+        "stretch": "Jangan memantul saat peregangan. Tahan stabil dan bernapas."
+      },
+      "mistakes": {
+        "squat": [
+          "Lutut jatuh ke dalam: jaga lutut searah dengan jari kaki.",
+          "Punggung bawah membulat di posisi bawah: jaga dada tegak dan core kencang."
+        ],
+        "press": [
+          "Siku terbuka 90°: jaga di sudut nyaman 45-60°.",
+          "Memantulkan beban dari dada: kontrol saat turun."
+        ],
+        "pull": [
+          "Pakai momentum untuk mengayun beban: jaga badan tetap stabil.",
+          "Berhenti sebelum kontraksi penuh: tarik sampai habis."
+        ],
+        "hinge": [
+          "Punggung bawah membulat: jaga tulang belakang tetap netral sepanjang gerakan.",
+          "Terlalu melengkung ke belakang di atas: akhiri dengan meremas, bukan bersandar."
+        ],
+        "curl": [
+          "Mengayun beban pakai punggung: kunci siku dan isolasi bisep.",
+          "Rep terpotong: luruskan penuh di bawah untuk jangkauan penuh."
+        ],
+        "hold": [
+          "Pinggul turun: jaga garis lurus dari kepala sampai tumit.",
+          "Menahan napas: bernapas dengan stabil sepanjang gerakan."
+        ],
+        "stretch": [
+          "Memantul saat peregangan: tahan stabil, jangan pernah memantul.",
+          "Memaksa jangkauan: rileks di tegangan ringan, bukan sakit."
+        ]
+      }
+    },
+    "difficultyLevels": {
+      "beginner": "Pemula",
+      "intermediate": "Menengah",
+      "advanced": "Mahir"
+    }
+  },
+  "blog": {
+    "title": "Artikel",
+    "subtitle": "Panduan latihan, tips, dan wawasan untuk naik level.",
+    "breadcrumbAria": "Breadcrumb",
+    "breadcrumbHome": "Beranda",
+    "breadcrumbBlog": "Artikel",
+    "filterAria": "Filter berdasarkan kategori",
+    "categories": {
+      "all": "Semua",
+      "training": "Latihan",
+      "nutrition": "Nutrisi",
+      "lifestyle": "Gaya Hidup",
+      "guides": "Panduan"
+    },
+    "empty": "Belum ada artikel di kategori ini.",
+    "minRead": "{{count}} mnt baca"
+  },
+  "blogPost": {
+    "breadcrumbAria": "Breadcrumb",
+    "breadcrumbHome": "Beranda",
+    "breadcrumbBlog": "Artikel",
+    "notFoundTitle": "Artikel Tidak Ditemukan",
+    "notFoundBody": "Artikel yang kamu cari tidak ada.",
+    "backToBlog": "Kembali ke Artikel",
+    "minRead": "{{count}} mnt baca",
+    "writtenBy": "Ditulis oleh {{author}}",
+    "relatedTitle": "Jelajahi Terkait",
+    "relatedExerciseLabel": "Gerakan",
+    "relatedProgramLabel": "Program",
+    "ctaTitle": "Mulai Latihan dengan Libo",
+    "ctaBody": "820+ gerakan. 140 latihan terpandu. Program terstruktur. Semua gratis untuk mulai.",
+    "ctaButton": "Mulai",
+    "navAria": "Navigasi artikel",
+    "previous": "Sebelumnya",
+    "next": "Berikutnya"
+  },
+  "programLibrary": {
+    "documentTitle": "Latihan",
+    "breadcrumbAria": "Breadcrumb",
+    "breadcrumb": {
+      "home": "Beranda",
+      "resources": "Sumber",
+      "workouts": "Latihan"
+    },
+    "title": "Latihan",
+    "subtitle": "{{count}} latihan terpandu. Lihat sebagian, lalu buka seluruh pustaka di aplikasi.",
+    "subtitleAll": "{{count}} latihan terpandu. Pilih sesuai target, waktu, atau lihat-lihat saja.",
+    "searchPlaceholder": "Cari latihan...",
+    "searchAria": "Cari latihan",
+    "viewAll": "Lihat semua",
+    "filters": {
+      "category": "Kategori",
+      "goal": "Target",
+      "duration": "Durasi"
+    },
+    "goals": {
+      "all": "Semua",
+      "strength": "Kekuatan",
+      "cardio": "Kardio",
+      "mobility": "Mobilitas",
+      "recovery": "Pemulihan",
+      "morning": "Pagi",
+      "evening": "Malam"
+    },
+    "durations": {
+      "any": "Semua",
+      "short": "≤15 mnt",
+      "medium": "15-30 mnt",
+      "long": "30-45 mnt",
+      "xlong": "45+ mnt"
+    },
+    "categories": {
+      "all": "Semua",
+      "gym": "Gym",
+      "home": "Rumah",
+      "cardio": "Kardio",
+      "stretching": "Peregangan",
+      "morningRoutine": "Rutinitas Pagi"
+    },
+    "resultsCountPrefix": "Menampilkan",
+    "resultsCountOf": "dari",
+    "resultsCountSuffix": "latihan",
+    "loading": "Memuat latihan...",
+    "empty": {
+      "title": "Tidak ada latihan yang cocok dengan filter ini.",
+      "subtitle": "Coba ubah pencarian atau hapus filter",
+      "tryRemove": "Coba hapus satu filter →"
+    },
+    "previewFallback": "Tidak ada yang persis cocok di pratinjau. Pustaka lengkap ada di aplikasi.",
+    "card": {
+      "minutes": "{{count}} mnt"
+    },
+    "difficulty": {
+      "beginner": "Pemula",
+      "intermediate": "Menengah",
+      "advanced": "Mahir"
+    },
+    "moreCta": {
+      "text": "+{{count}} latihan lagi di aplikasi",
+      "button": "Unduh Aplikasinya"
+    },
+    "loadError": "Latihan gagal dimuat. Cek koneksimu dan coba lagi.",
+    "retry": "Coba lagi"
+  },
+  "programDetail": {
+    "loading": "Memuat latihan...",
+    "breadcrumbAria": "Breadcrumb",
+    "breadcrumb": {
+      "home": "Beranda",
+      "workouts": "Latihan"
+    },
+    "notFound": {
+      "title": "Latihan Tidak Ditemukan",
+      "description": "Program latihan ini tidak ada atau mungkin sudah dihapus.",
+      "backLink": "← Kembali ke semua latihan"
+    },
+    "meta": {
+      "minutes": "{{count}} mnt",
+      "exercisesCount": "{{count}} gerakan"
+    },
+    "phases": {
+      "warmup": "Pemanasan",
+      "main": "Latihan Utama",
+      "cooldown": "Pendinginan"
+    },
+    "difficulty": {
+      "beginner": "Pemula",
+      "intermediate": "Menengah",
+      "advanced": "Mahir"
+    },
+    "cta": {
+      "title": "Coba latihan ini di aplikasi Libo",
+      "description": "Ikuti timer terpandu, waktu istirahat, dan demo gerakan. Lacak progresmu dan bangun konsistensi.",
+      "button": "Unduh Aplikasinya"
+    },
+    "related": {
+      "title": "Latihan {{category}} Lainnya",
+      "cardMeta": "{{duration}} mnt · {{difficulty}} · {{count}} gerakan"
+    }
+  },
+  "earlyAccess": {
+    "announceText": "Founding Member: diskon 50% sampai 13 Oktober",
+    "announceTextShort": "Founding Member: diskon 50% sampai 13 Okt →",
+    "announceDismiss": "Tutup",
+    "eyebrow": "FOUNDING MEMBER",
+    "headline": "Amankan Libo sebelum kami launching",
+    "description": "Kamu menemukan kami lebih awal. Jadi Founding Member dan dapatkan tahun pertama Premium penuh (semua latihan, semua fitur) dengan setengah harga. 12 bulanmu mulai di hari kami launching, jadi kamu nggak kehilangan satu hari pun selama menunggu.",
+    "bullet1": "12 bulan Premium: aplikasi lengkap, tanpa batas",
+    "bullet2": "Tahunmu mulai di hari launching, bukan hari ini",
+    "bullet3": "Harga founding terkunci: €39.50, bukan €79.99",
+    "reassurance": "Berubah pikiran sebelum launching? Kami kembalikan uangmu penuh, tanpa banyak tanya.",
+    "badge": "DISKON 50% · TAHUN PERTAMA",
+    "priceNote": "Sekali bayar · 12 bulan Premium",
+    "cta": "Jadi Founding Member",
+    "deadline": "Penawaran founding berakhir di hari kami launching",
+    "tierName": "FOUNDING MEMBER",
+    "tierSummary": "12 bulan Premium",
+    "alreadyPurchased": "Kamu sudah jadi Founding Member. Cek inbox-mu untuk link masuk.",
+    "offerEnded": "Penawaran founding sudah ditutup. Aplikasinya sudah rilis.",
+    "genericError": "Ada yang salah. Coba lagi.",
+    "modal": {
+      "step1Label": "Detail",
+      "step1Subtitle": "Ke mana kami menghubungimu",
+      "step2Label": "Pembayaran",
+      "step2Subtitle": "Checkout aman",
+      "mandatoryNote": "* Wajib diisi",
+      "fullNameLabel": "Nama Lengkap *",
+      "fullNamePlaceholder": "Nama kamu",
+      "emailLabel": "Email *",
+      "emailPlaceholder": "kamu@email.com",
+      "phoneLabel": "Nomor Telepon *",
+      "phonePlaceholder": "Nomor telepon kamu",
+      "cardLabel": "Detail Kartu *",
+      "cardPlaceholder": "Nomor kartu",
+      "continueCta": "Lanjut ke pembayaran",
+      "submitCta": "Bayar €39.50 dan kunci tahunku",
+      "secureCheckout": "Checkout 100% Aman & Terjamin",
+      "orderItem": "{tier} | {summary}",
+      "orderSummaryItem": "Founding Member: 12 bulan Premium",
+      "orderTotal": "Total Pesanan",
+      "backLabel": "Kembali",
+      "successTitle": "Kamu sekarang Founding Member",
+      "successBody": "12 bulan Premium-mu terkunci di harga founding, mulai di hari kami launching. Cek email-mu untuk link masuk. Premium sudah aktif di akunmu.",
+      "duplicateTitle": "Kamu sudah masuk",
+      "duplicateBody": "Email ini sudah terdaftar sebagai Founding Member. Cek inbox-mu untuk link masuk.",
+      "errorMsg": "Ada yang salah. Coba lagi."
+    }
+  },
+  "relaunchHome": {
+    "seo": {
+      "title": "Libo: Rep-mu menghasilkan uang tunai.",
+      "descriptionV2": "Libo adalah klub latihan yang dibuat untuk konsistensi. Sesi harianmu sudah disiapkan, streak-mu tidak pernah kembali ke nol, dan tantangan hadiah uang membayar €5, €15 atau €50 untuk 30 hari berturut-turut.",
+      "titleV2": "Libo: Tuntaskan 30 hari berturut-turut. Kami bayar kamu sampai €50."
+    },
+    "hero": {
+      "badgeFree": "Tier gratis",
+      "h1Line1": "Rep-mu menghasilkan",
+      "h1Accent": "uang tunai.",
+      "sub": "820+ gerakan. Rencana otomatis. Tantangan hadiah uang 30 hari. Satu-satunya klub latihan yang membayarmu untuk muncul.",
+      "ctaPrimary": "Jadi Founding Member →",
+      "ctaSecondary": "Lihat cara kerjanya ↓",
+      "captureConfirm": "Kamu masuk. Kami kirim email saat launching.",
+      "emailPlaceholder": "Email kamu",
+      "captureButton": "Dapatkan akses awal",
+      "captureNote": "Tanpa spam. Satu email saat launching, itu saja.",
+      "imgAltLeft": "Tab Jelajahi Libo",
+      "imgAltCenter": "Tab Beranda Libo dengan streak dan latihan hari ini",
+      "imgAltRight": "Tab Hadiah Libo dengan 436 poin",
+      "pillLive": "Sudah rilis",
+      "pillPlatforms": "iOS · Android",
+      "pillTier": "Tier gratis",
+      "h1a": "Tuntaskan 30 hari",
+      "h1b": "berturut-turut.",
+      "h1c": "Kami bayar kamu",
+      "h1d": "sampai €50.",
+      "body": "Pilih tantangan. Capai rep harianmu selama 30 hari, direkam dan diverifikasi di aplikasi. Tuntaskan dan kami bayar €5, €15 atau €50 uang tunai, didanai oleh Libo. Bukan undian, bukan keberuntungan. Terlewat sehari? Pelindung tantangan menyelamatkanmu. Ikutnya gratis.",
+      "altLeft": "Tab Hadiah Libo: poin, streak, dan tantangan hadiah uang yang bisa kamu ikuti",
+      "altCenter": "Layar beranda Libo: rencana aktif, tanya pelatihmu, dan latihan hari ini",
+      "altRight": "Pemutar latihan Libo: demo gerakan, set, beban, dan rep"
+    },
+    "heroStory": {
+      "film": "Rekam rep-mu",
+      "days": "30 hari",
+      "paid": "Dibayar",
+      "note": "Tantangan €5 gratis diikuti. €15 dan €50 dengan Premium.",
+      "rules": "Aturan",
+      "alt": "Ponsel merekam push-up di aplikasi Libo, kalender 30 hari terisi hari demi hari, dan koin berhamburan"
+    },
+    "proof": {
+      "exercisesValue": "820+",
+      "exercisesLabel": "Gerakan",
+      "workoutsValue": "140",
+      "workoutsLabel": "Latihan",
+      "payoutValue": "€50",
+      "payoutLabel": "Hadiah tantangan tertinggi",
+      "spotsLabel": "Slot sekaligus"
+    },
+    "mechanism": {
+      "eyebrow": "Bedanya Libo",
+      "h2Line1": "Kebanyakan aplikasi menjanjikan motivasi.",
+      "h2Accent": "Libo membayarnya.",
+      "body": "Ikut tantangan 30 hari, capai rep harianmu, unggah buktinya, dan cairkan uang sungguhan. Tanpa poin, tanpa kartu hadiah. Cuma uang di kantongmu. Slot terbatas menjaga semuanya jujur.",
+      "quote": "Kamu nggak kehilangan €15. Kamu membeli tubuh baru seharga €0.",
+      "quoteAuthor": "Noah F.",
+      "quoteSource": "30 Days, One Habit, Real Money",
+      "steps": [
+        {
+          "num": "01",
+          "name": "Lakukan rep",
+          "desc": "Capai target rep harianmu: 30 sampai 100 rep tergantung tier tantanganmu."
+        },
+        {
+          "num": "02",
+          "name": "Rekam",
+          "desc": "Rekam dirimu menyelesaikan set. Kamera menjaga semua orang tetap jujur."
+        },
+        {
+          "num": "03",
+          "name": "Bagikan",
+          "desc": "Unggah buktinya ke stories. Streak-mu terlihat publik. Memang itu intinya."
+        },
+        {
+          "num": "04",
+          "name": "Cairkan",
+          "desc": "30 hari selesai = uang sungguhan di kantongmu. €5 sampai €50 per tantangan."
+        }
+      ]
+    },
+    "founderStrip": {
+      "quote": "Aku sudah mundur selangkah lebih sering dari yang bisa kuhitung. Satu-satunya aturan: kamu kembali dua langkah lebih maju. Libo membayarmu persis untuk itu.",
+      "name": "Noah F., Pendiri",
+      "link": "Baca kisah lengkapnya →",
+      "imgAlt": "Noah F., pendiri Libo"
+    },
+    "library": {
+      "h2Line1": "Semua yang",
+      "h2Line2": "kamu butuhkan.",
+      "desc": "820+ gerakan: 432 gym, 396 rumah. 140 latihan. Rencana otomatis. Semua format dari kekuatan barbel sampai rutinitas pagi.",
+      "features": [
+        {
+          "num": "01",
+          "name": "Tantangan Uang",
+          "desc": "Tantangan 30 hari yang membayar uang tunai. 100 rep sehari selama 30 hari? Itu €50 di kantongmu."
+        },
+        {
+          "num": "02",
+          "name": "Pustaka Gerakan",
+          "desc": "820+ gerakan: 432 gym, 396 rumah. Semuanya dengan catatan alat dan petunjuk teknik."
+        },
+        {
+          "num": "03",
+          "name": "Pustaka Latihan",
+          "desc": "140 sesi siap pakai: gym, rumah, kardio, peregangan, rutinitas pagi. 5 sampai 60 menit."
+        },
+        {
+          "num": "04",
+          "name": "Pembuat Latihan Otomatis",
+          "desc": "Bilang ke Libo waktu dan alat yang kamu punya. Libo menyusun sesi sungguhan sesuai target dan levelmu."
+        },
+        {
+          "num": "05",
+          "name": "Lacak Progres",
+          "desc": "Catat setiap set, rep, dan beban. Libo menyimpan riwayatmu dan menunjukkan seberapa jauh kamu berkembang."
+        },
+        {
+          "num": "06",
+          "name": "Pembuat Latihan Custom",
+          "desc": "Susun latihanmu sendiri dari seluruh pustaka. Atur urutan, set, istirahat. Simpan dan pakai lagi."
+        }
+      ],
+      "c1Name": "Pustaka gerakan",
+      "c1Desc": "820+ gerakan: 432 gym, 396 rumah. Semuanya dengan catatan alat dan petunjuk teknik.",
+      "c1DescMobile": "820+ gerakan dengan catatan alat dan petunjuk teknik.",
+      "c2Name": "Pustaka latihan",
+      "c2Desc": "140 sesi siap pakai: gym, rumah, kardio, peregangan, rutinitas pagi. 5 sampai 60 menit.",
+      "c2DescMobile": "140 sesi siap pakai, 5 sampai 60 menit.",
+      "c3Name": "Pembuat latihan otomatis",
+      "c3Desc": "Bilang ke Libo waktu dan alat yang kamu punya. Libo menyusun sesi sungguhan sesuai target dan levelmu.",
+      "c3DescMobile": "Bilang ke Libo waktu dan alatmu, Libo yang menyusun sesinya.",
+      "c4Name": "Lacak progres",
+      "c4Desc": "Setiap set, rep, dan beban tercatat. Riwayat, PR, dan streak dalam grafik yang jelas.",
+      "c4DescMobile": "Setiap set, rep, dan beban tercatat. PR dan streak.",
+      "c5Name": "Pembuat latihan custom",
+      "c5Desc": "Susun latihanmu sendiri dari seluruh pustaka. Atur urutan, set, istirahat. Simpan dan pakai lagi.",
+      "c5DescMobile": "Susun latihanmu sendiri dari seluruh pustaka.",
+      "c6Name": "Tantangan hadiah uang",
+      "c6Desc": "30 hari rep harian dengan uang sungguhan sebagai bukti konsistensi. Detailnya di halaman tantangan.",
+      "c6DescMobile": "30 hari rep harian dengan uang sungguhan sebagai buktinya.",
+      "h2a": "Semua yang kamu dapat",
+      "h2b": "dengan Libo World.",
+      "descMobile": "820+ gerakan: 432 gym, 396 rumah. 140 latihan. Rencana otomatis.",
+      "phoneAlt": "{{feature}} di aplikasi Libo",
+      "dotsLabel": "Fitur aplikasi"
+    },
+    "community": {
+      "eyebrow": "Komunitas Libo",
+      "h2Line1": "Klub yang latihan",
+      "h2Line2": "bareng kamu.",
+      "desc": "Orang sungguhan, wajah sungguhan. Mencatat rep, menjaga streak, berbagi tantangan hadiah uang. Tanpa coach atau influencer yang jualan kursus. Cuma member yang muncul setiap hari.",
+      "members": [
+        {
+          "photo": "beta-tao.png",
+          "name": "Thao",
+          "meta": "@redtao_ · 25, yoga + berat badan"
+        },
+        {
+          "photo": "beta-sarah.png",
+          "name": "Somin",
+          "meta": "@somin · dapat €15, streak terjaga"
+        },
+        {
+          "photo": "beta-danny.png",
+          "name": "Guilherme",
+          "meta": "@guilherme · 30 mnt + dumbel"
+        },
+        {
+          "photo": "beta-marco.png",
+          "name": "Gabriel",
+          "meta": "@gabriel · yakin karena rencana otomatis"
+        },
+        {
+          "photo": "beta-paul.png",
+          "name": "Tony",
+          "meta": "@tony · 63, rencana mobilitas"
+        }
+      ],
+      "m1Name": "Thao",
+      "m1Meta": "@redtao_ · 25, yoga + berat badan",
+      "m2Name": "Somin",
+      "m2Meta": "@somin · streak terjaga",
+      "m3Name": "Guilherme",
+      "m3Meta": "@guilherme · 30 mnt + dumbel",
+      "m4Name": "Gabriel",
+      "m4Meta": "@gabriel · yakin karena rencana otomatis",
+      "m5Name": "Tony",
+      "m5Meta": "@tony · 47, rencana mobilitas",
+      "eyebrowV2": "Komunitas Libo",
+      "h2a": "Komunitasmu,",
+      "h2b": "sudah ada di Libo.",
+      "h2c": "bareng kamu.",
+      "descV2": "Orang sungguhan, wajah sungguhan. Mencatat rep, menjaga streak. Tanpa coach atau influencer yang jualan kursus. Cuma member yang muncul setiap hari.",
+      "railLabel": "Member Libo"
+    },
+    "offer": {
+      "eyebrow": "Pre-sale · Berakhir saat launching",
+      "h2Line1": "Amankan Libo",
+      "h2Line2": "sebelum kami launching.",
+      "body": "Founding Member dapat 12 bulan Premium seharga €39.50, bukan €79.99, bisa direfund kapan saja sebelum launching. 12 bulanmu mulai di hari kami launching, jadi kamu nggak kehilangan satu hari pun selama menunggu.",
+      "cta": "Jadi Founding Member →",
+      "cardBadge": "Founding Member",
+      "price": "€39.50",
+      "priceStrike": "€89.99",
+      "cardSub": "12 bulan Premium · diskon 50% · bisa direfund penuh sampai launching",
+      "perks": [
+        "Pustaka lengkap: 820+ gerakan, 140 latihan",
+        "Tantangan hadiah uang sampai €50",
+        "Tahunmu mulai di hari launching, bukan hari ini"
+      ]
+    },
+    "reviews": {
+      "eyebrow": "Program beta",
+      "h2": "Ulasan awal.",
+      "items": [
+        {
+          "photo": "beta-tao.png",
+          "handle": "@redtao_",
+          "quote": "aku sama sekali bukan anak gym. datang buat flow yoga + berat badan, bertahan karena streak-nya. akhirnya ada aplikasi yang nggak maksa aku pakai barbel. mobilitasku sekarang paling bagus sepanjang hidupku."
+        },
+        {
+          "photo": "beta-sarah.png",
+          "handle": "@somin",
+          "quote": "BETA TESTING LIBO 6 MINGGU DAN AKU KETAGIHAN. teknik squat-ku jauh lebih bagus. dapat €15 dari tantangan hadiah uang tapi yang bikin nagih itu streak-nya"
+        },
+        {
+          "photo": "beta-danny.png",
+          "handle": "@guilherme",
+          "quote": "biasanya aku payah banget sama aplikasi tapi rencana dari libo beneran masuk akal. aku bilang punya 30 menit dan dumbel, langsung dibuatin yang beneran. nggak ada basa-basi."
+        },
+        {
+          "photo": "beta-marco.png",
+          "handle": "@gabriel",
+          "quote": "ikut beta libo tanpa ekspektasi tinggi. pembuat latihannya lebih bagus dari PT lamaku, jauh banget"
+        },
+        {
+          "photo": "beta-paul.png",
+          "handle": "@tony",
+          "quote": "umur 63 dan skeptis sama aplikasi gym-bro. coba libo waktu beta dan... rencana mobilitasnya luar biasa. fitur hadiahnya seru-seruan aja. sudah 2 bulan"
+        }
+      ],
+      "q1": "aku sama sekali bukan anak gym. datang buat flow yoga + berat badan, bertahan karena streak-nya. akhirnya ada aplikasi yang nggak maksa aku pakai barbel. mobilitasku sekarang paling bagus sepanjang hidupku.",
+      "q2": "BETA TESTING LIBO 6 MINGGU DAN AKU KETAGIHAN. teknik squat-ku jauh lebih bagus. dapat €15 dari tantangan hadiah uang tapi yang bikin nagih itu streak-nya",
+      "q3": "biasanya aku payah banget sama aplikasi tapi rencana dari libo beneran masuk akal. aku bilang punya 30 menit dan dumbel, langsung dibuatin yang beneran. nggak ada basa-basi.",
+      "q4": "ikut beta libo tanpa ekspektasi tinggi. pembuat latihannya lebih bagus dari PT lamaku, jauh banget",
+      "q5": "umur 63 dan skeptis sama aplikasi gym-bro. coba libo waktu beta dan... rencana mobilitasnya luar biasa. fitur hadiahnya seru-seruan aja. sudah 2 bulan",
+      "eyebrowV2": "Program beta",
+      "h2V2": "Ulasan awal."
+    },
+    "videoReviews": {
+      "h2": "Kata orang-orang seperti kamu.",
+      "play": "Putar: ulasan {{name}}, {{duration}}",
+      "pause": "Jeda: ulasan {{name}}"
+    },
+    "faq": {
+      "headline": "Pertanyaan umum.",
+      "q1": "Apa bedanya Libo dengan aplikasi fitness lain?",
+      "a1": "Libo menggabungkan pustaka gerakan yang besar, program terstruktur, pelacakan progres, dan tantangan hadiah uang sungguhan dalam satu aplikasi, dengan tampilan gelap premium yang nggak mengganggu. Tanpa iklan, tanpa ribet. Kebanyakan aplikasi menjanjikan motivasi; Libo benar-benar membayar uang tunai untuk konsistensi.",
+      "q2": "Bagaimana cara kerja Tantangan Hadiah Uang?",
+      "a2": "Ikut tantangan 30 hari (misalnya 100 rep sehari), rekam dirimu menyelesaikan rep setiap hari (diverifikasi di aplikasi, nggak bisa curang) dan cairkan uang sungguhan saat kamu selesai. Slot terbatas, dan 30 harimu mulai begitu kamu bergabung.",
+      "q3": "Apakah Libo gratis?",
+      "a3": "Ya. Setiap member mendapat 14 hari Premium satu kali, tanpa kartu, dimulai dari 5 rep pertamamu. Setelah itu paket Free tetap gratis: 1 latihan seminggu, Libo Points di setiap latihan, tantangan uang €5, dan kartu hadiah atau kartu uang tunai €5. Free tidak mendapat kesempatan giveaway di aplikasi, tapi siapa pun yang memenuhi syarat bisa ikut gratis lewat pos (lihat aturan giveaway).",
+      "q4": "Alat apa yang aku butuhkan?",
+      "a4": "Nggak perlu apa-apa, atau semuanya. Libo punya 396 gerakan di rumah (kebanyakan tanpa alat) dan 432 gerakan gym, termasuk 50 gerakan mobilitas. Filter sesuai alat yang kamu punya.",
+      "q5": "Bisakah aku membuat latihanku sendiri?",
+      "a5": "Bisa. Pembuat Latihan Custom memungkinkanmu memilih dari seluruh pustaka gerakan, mengatur set, rep, dan waktu istirahat sendiri, lalu menyimpan dan memakai lagi latihanmu kapan saja.",
+      "q6": "Apakah Libo tersedia di Android?",
+      "a6": "Ya. Libo ada di Google Play untuk Android dan di App Store untuk iPhone, gratis diunduh.",
+      "q7": "Bisakah aku mengikuti program terstruktur?",
+      "a7": "Bisa. Libo punya program beberapa minggu untuk target tertentu: membangun otot, membakar lemak, mobilitas, dan lainnya. Ikuti rencananya, catat progresmu, dan lihat hasil nyata.",
+      "q8": "Apakah Libo melacak progresku?",
+      "a8": "Setiap set, rep, dan beban tercatat. Libo melacak riwayat latihan, rekor pribadi, streak, dan menunjukkan progresmu dari waktu ke waktu dengan grafik yang jelas."
+    },
+    "finalCapture": {
+      "h2Line1": "Slot terbatas.",
+      "h2Accent": "Mulai di hari kamu bergabung.",
+      "body": "Slot terbatas. Saat seseorang selesai atau keluar, slotnya terbuka. Semua yang menunggu diberi tahu di saat yang sama, dan yang pertama ambil langsung masuk.",
+      "confirm": "Kamu sudah terdaftar.",
+      "emailPlaceholder": "Email kamu",
+      "button": "Kabari aku saat launching",
+      "note": "30 harimu mulai begitu kamu bergabung. Tanpa menunggu siklus."
+    },
+    "blogTeaser": {
+      "h2": "Panduan & wawasan.",
+      "seeAll": "Lihat semua artikel →",
+      "posts": [
+        {
+          "cat": "Kisah pendiri",
+          "title": "30 Hari, Satu Kebiasaan, Uang Sungguhan",
+          "meta": "Noah F. · 6 mnt baca"
+        },
+        {
+          "cat": "Latihan",
+          "title": "Cara Membakar Lemak dan Tetap Ramping",
+          "meta": "8 mnt baca"
+        },
+        {
+          "cat": "Nutrisi",
+          "title": "Menu Tinggi Protein Simpel dalam 15 Menit",
+          "meta": "5 mnt baca"
+        }
+      ]
+    },
+    "affiliate": {
+      "eyebrow": "KREATOR & PARTNER",
+      "h2Line1": "Audiensmu latihan.",
+      "h2Accent": "Kamu dapat 25% seumur hidup.",
+      "body": "Ajak orang ke Libo dan kami bayar komisi 25% dari langganan mereka, selama mereka tetap jadi member dan kamu juga. Terbuka untuk siapa pun yang benar-benar latihan: kreator, coach, gym, dan PT, berapa pun jumlah follower-nya.",
+      "cta": "Jadi partner →",
+      "cards": [
+        {
+          "value": "25%",
+          "label": "Komisi dari kami",
+          "desc": "Dari setiap pembayaran langganan member-mu, bukan cuma yang pertama."
+        },
+        {
+          "value": "∞",
+          "label": "Berulang",
+          "desc": "Kamu dapat setiap bulan selama member-mu tetap berlangganan."
+        }
+      ]
+    },
+    "waitlist": {
+      "confirm": "Kamu sudah terdaftar ✓",
+      "confirmNote": "Cek inbox-mu. Setelah itu nggak ada apa-apa sampai hari launching.",
+      "fmFootnote": "Mau masuk sebelum launching? Jadi Founding Member →",
+      "label": "Alamat email",
+      "placeholder": "Email kamu",
+      "buttonBusy": "Mengirim…",
+      "button": "Gabung waitlist",
+      "note": "Kami kirim email saat launching. Tanpa spam.",
+      "noteMerged": "Tanpa spam. Satu email konfirmasi, lalu satu saat launching. Mau masuk duluan? ",
+      "fmInline": "Jadi Founding Member →",
+      "challengeLink": "Lihat cara kerja tantangan hadiah uang →",
+      "stickyButton": "Gabung"
+    },
+    "different": {
+      "card1Name": "Tanpa perlu mikir",
+      "card1Desc": "Sesi hari ini sudah dipilihkan.",
+      "card2Name": "Streak terlindungi",
+      "card2Desc": "Terlewat sehari cuma mengurangi satu hari, nggak pernah balik ke nol.",
+      "card3Name": "Tantangan hadiah uang",
+      "card3Desc": "30 hari terverifikasi. Uang sungguhan. Bukan undian, bukan keberuntungan.",
+      "card4Name": "Taruhan nyata, kalau kamu mau",
+      "card4Desc": "Siap ditantang? Tantangan hadiah uang membayar €5, €15 atau €50 untuk 30 hari berturut-turut, didanai oleh Libo, disisihkan begitu kamu bergabung.",
+      "eyebrow": "Bedanya Libo",
+      "h2a": "Konsistensi,",
+      "h2b": "dengan bukti.",
+      "body": "Satu siklus: buka aplikasi, jalani sesinya, jaga streak-nya. Tantangan hadiah uang itu opsional. Uang adalah buktinya, bukan alasannya.",
+      "link": "Cara kerja tantangan hadiah uang →",
+      "card3RewardsName": "Sistem hadiah",
+      "card3RewardsDesc": "+{{n}} poin setiap latihan. Tukar dengan kartu hadiah dan uang tunai."
+    },
+    "insideApp": {
+      "cap1Title": "Verifikasi rep",
+      "cap1Sub": "di kamera · nggak bisa curang",
+      "cap2Title": "Uang sungguhan",
+      "cap2Sub": "tanpa poin, tanpa kartu hadiah",
+      "cap3Title": "30 hari berturut-turut",
+      "cap3Sub": "satu target rep · setiap hari",
+      "cap4Title": "Pelindung tantangan",
+      "cap4Sub": "menutup hari yang terlewat · run tetap jalan",
+      "eyebrow": "Di dalam aplikasi",
+      "h2a": "Rasakan klub",
+      "h2b": "yang dibuat",
+      "h2c": "untuk konsistensi.",
+      "phoneAlt": "Satu hari tantangan Libo di aplikasi: 30 rep × 30 hari, hari 1 dari 30, dengan Rekam sesi siap dimulai",
+      "cap3SubMobile": "satu target rep · setiap hari · pelindung menutup hari terlewat"
+    },
+    "creators": {
+      "c1Value": "25%",
+      "c1Label": "Komisi seumur hidup",
+      "c1Desc": "Dari setiap pembayaran langganan member-mu, bukan cuma yang pertama.",
+      "c2Value": "∞",
+      "c2Label": "Berulang",
+      "c2Desc": "Kamu dapat setiap bulan selama member-mu tetap berlangganan. Tanpa batas, tanpa kedaluwarsa.",
+      "c3Value": "60d",
+      "c3Label": "Masa cookie",
+      "c3Desc": "Dua bulan bagi satu klik untuk jadi member. Kamu tetap dapat kreditnya.",
+      "eyebrow": "Kreator & partner",
+      "h2a": "Audiensmu latihan.",
+      "h2b": "Kamu dapat 25% seumur hidup.",
+      "body": "Ajak orang ke Libo dan kami bayar komisi 25% dari langganan mereka, selama mereka tetap jadi member dan kamu juga. Terbuka untuk siapa pun yang benar-benar latihan: kreator, coach, gym, dan PT, berapa pun jumlah follower-nya.",
+      "cta": "Jadi partner →"
+    },
+    "guides": {
+      "p1Cat": "Kisah pendiri",
+      "p1Title": "30 Hari, Satu Kebiasaan, Uang Sungguhan",
+      "p1Meta": "Noah F. · 6 mnt baca",
+      "p2Cat": "Latihan",
+      "p2Title": "Cara Membakar Lemak dan Tetap Ramping",
+      "p2Meta": "8 mnt baca",
+      "p3Cat": "Nutrisi",
+      "p3Title": "Menu Tinggi Protein Simpel dalam 15 Menit",
+      "p3Meta": "5 mnt baca",
+      "h2": "Panduan & wawasan.",
+      "seeAll": "Lihat semua artikel →"
+    },
+    "loop": {
+      "eyebrow": "Siklusnya",
+      "h2a": "Semangat di minggu",
+      "h2b": "pertama.",
+      "h2c": "Hilang di minggu keempat.",
+      "body": "Ini bukan soal disiplin. Setiap kali mulai lagi, kamu dipaksa membuat ratusan keputusan kecil: latih apa, kapan, apakah hari ini dihitung. Keputusan itu menguras. Libo menghapusnya: sesi hari ini sudah dipilih, minggu yang buruk memundurkan streak-mu (tapi nggak pernah ke nol), dan saat kamu mau taruhan nyata, tantangan hadiah uang sudah menunggu."
+    },
+    "challenges": {
+      "eyebrow": "Tantangan hadiah uang",
+      "h2a": "Pilih",
+      "h2b": "tantanganmu.",
+      "meta": "{{reps}} rep / hari · {{days}} hari",
+      "cardCta": "Lihat tantangan →",
+      "allCta": "Semua tantangan →",
+      "allCtaShort": "Semua →"
+    },
+    "final": {
+      "h2a": "Tantangan pertamamu",
+      "h2b": "sudah dibuka.",
+      "body": "Unduh Libo gratis di iPhone atau Android, pilih tantangan, dan mulai hari ini. Tuntaskan 30 hari berturut-turut dan kami bayar €5, €15 atau €50 uang tunai, didanai oleh Libo."
+    },
+    "habit": {
+      "s1Name": "Muncul",
+      "s1Desc": "Satu sesi, sudah disiapkan. Tanpa rencana, tanpa keputusan. Cuma latihan hari ini.",
+      "s2Name": "Jaga streak-nya",
+      "s2Desc": "Hari demi hari streak-mu tumbuh, dilindungi pelindung streak, dan nggak pernah kembali ke nol.",
+      "s3Name": "Jadi orang yang rutin latihan",
+      "s3Desc": "Setelah 30 hari, ini bukan tantangan lagi. Ini dirimu. Itulah produknya.",
+      "h2a": "Dari satu rep jadi",
+      "h2b": "kebiasaan."
+    },
+    "waitlistBar": {
+      "full": "Tantangan hadiah uang dibuka bersama aplikasi iOS. Gabung waitlist",
+      "short": "Tantangan hadiah uang di iOS →"
+    },
+    "liveBar": {
+      "full": "Libo sudah tersedia di App Store dan Google Play. Unduh gratis",
+      "short": "Dapatkan di iOS & Android →"
+    }
+  },
+  "relaunchPricing": {
+    "seo": {
+      "title": "Harga | Libo Training Club",
+      "description": "Tier Free, atau €7.50/bln untuk semuanya. Mulai tanpa kartu, dan tier Free benar-benar gratis, bukan uji coba."
+    },
+    "aria": {
+      "plans": "Paket",
+      "guarantees": "Jaminan",
+      "faq": "Pertanyaan umum"
+    },
+    "hero": {
+      "badge": "Langganan",
+      "h1Pre": "Tier gratis. Atau ",
+      "h1Accent": "€7.50/bln",
+      "h1Post": " untuk semuanya.",
+      "sub": "Mulai tanpa kartu. Latihan gratis selama yang kamu mau, atau pilih Premium mulai €7.50/bln."
+    },
+    "guarantee": [
+      {
+        "title": "Mulai tanpa kartu",
+        "body": "Tier gratis itu gratis selamanya, bukan uji coba."
+      },
+      {
+        "title": "Upgrade saat kamu siap",
+        "body": "Tanpa hitung mundur yang memaksamu memutuskan. Latihan gratis selama yang kamu mau."
+      },
+      {
+        "title": "Pre-sale bisa direfund",
+        "body": "Founding Member bisa direfund penuh sampai hari launching."
+      }
+    ],
+    "faq": {
+      "headline": "Pertanyaan umum.",
+      "subhead": "Jawaban yang sama dengan halaman utama. Satu sumber kebenaran.",
+      "qPrice": "Apa maksud €7.50/bln?",
+      "aPrice": "Premium ditagih tahunan €89.99, jadi €7.50 per bulan.",
+      "qRefund": "Apakah penawaran Founding Member benar-benar bisa direfund?",
+      "aRefund": "Bisa direfund penuh kapan saja sebelum launching, tanpa banyak tanya. Dan 12 bulanmu mulai di hari kami launching, jadi kamu nggak kehilangan satu hari pun selama menunggu."
+    }
+  },
+  "relaunchFounder": {
+    "seo": {
+      "title": "Pendiri | Libo World · Training Club"
+    },
+    "hero": {
+      "badge": "Tentang Libo",
+      "h1Line1": "Dibangun dari konsistensi.",
+      "h1Accent": "Setiap hari.",
+      "sub": "Libo bukan aplikasi fitness milik satu pendiri. Ini klub latihan yang dibangun dari satu keyakinan sederhana: orang gagal bukan karena kurang latihan. Mereka gagal karena tidak ada yang dipertaruhkan saat mereka berhenti."
+    },
+    "why": {
+      "imgAlt": "Noah F., pendiri Libo, menggendong dua temannya di lengannya",
+      "badgeName": "Noah F.",
+      "badgeRole": "Pendiri",
+      "h2": "Kenapa kami membangun ini",
+      "pillars": [
+        {
+          "num": "01",
+          "title": "Ditempa di olahraga prestasi",
+          "body": "Noah berasal dari olahraga prestasi tinggi: bertahun-tahun main sepak bola Regionalliga di Jerman, terpilih untuk DFB Stützpunkt dan Westfalenauswahl bersama Bonner SC. Disiplin bertahan karena selalu ada yang nyata dipertaruhkan: tim, seleksi, satu musim. Libo menghadirkan taruhan itu untuk semua orang."
+        },
+        {
+          "num": "02",
+          "title": "Mundur satu langkah, maju dua langkah",
+          "body": "Di luar lapangan, Noah membangun dua perusahaan sukses: label fashion Mieuxnoir dan perusahaan produksi fashion Manufactnow. Tapi hidup lebih dari sekali membuatnya mundur selangkah: keputusan yang salah, mulai lagi dari nol. Setiap kali, dia kembali dua langkah lebih maju. Itulah pola yang dihargai Libo. Bukan kesempurnaan, tapi bangkit kembali."
+        },
+        {
+          "num": "03",
+          "title": "Standar mengalahkan motivasi",
+          "body": "Tekad memudar; standar bertahan. Libo mengubah latihan jadi komitmen yang kamu jaga di depan orang lain: streak publik, kelompok kecil, klub yang sadar kalau kamu nggak muncul."
+        },
+        {
+          "num": "04",
+          "title": "Klub, bukan penonton",
+          "body": "Tanpa coach atau influencer yang jualan kursus. Siapa pun yang bergabung nanti, member dapat semuanya lewat Premium. Kelompok tetap kecil, streak terlihat publik, dan member saling menjaga. Produknya adalah orang-orang yang muncul. Aplikasinya cuma mencatat skor."
+        }
+      ]
+    },
+    "pullQuote": {
+      "line1": "“Motivasi membawamu sampai hari ketiga.",
+      "line2Pre": "",
+      "line2Accent": "Standar membawamu sampai hari ketiga puluh.”",
+      "name": "Noah F.",
+      "source": "dari “30 Days, One Habit”",
+      "cta": "Baca artikel lengkapnya →"
+    },
+    "vision": {
+      "h2Line1": "Ke mana",
+      "h2Line2": "arahnya.",
+      "desc": "Visi Noah adalah sebuah klub: ekosistem di mana konsistensi terus berlipat: latihan, tantangan, komunitas, dan hadiah saling menguatkan. Kami lebih suka merilis langkah berikutnya daripada mengumumkannya.",
+      "cardPre": "Aplikasi ini bab pertama. Apa yang berikutnya tetap di dalam klub: ",
+      "cardAccent": "yang tidak pernah berubah, konsistensi selalu terbayar."
+    },
+    "joinCta": {
+      "h2Line1": "Jadi bagian dari",
+      "h2Accent": "bab pertama.",
+      "body": "Slot terbatas di tantangan hadiah uang. Harga Founding Member yang berakhir saat launching. Itu saja intinya.",
+      "ctaPrimary": "Dapatkan info launching →",
+      "ctaSecondary": "Lihat harga"
+    }
+  },
+  "relaunchChallenges": {
+    "seo": {
+      "title": "Tantangan Uang: Latihan 30 Hari, Dapat Uang Tunai | Libo",
+      "description": "30 hari. Rep harian. Unggah buktinya. Cairkan. Tanpa poin, tanpa kartu hadiah. Uang sungguhan. Slot terbatas menjaga semuanya jujur."
+    },
+    "hero": {
+      "badge1": "Tantangan 30 hari",
+      "badge2": "Slot terbatas",
+      "h1Line1": "Latihan 30 hari.",
+      "h1Accent": "Dapat uang tunai.",
+      "sub": "30 hari. Rep harian. Unggah buktinya. Cairkan. Tanpa poin, tanpa kartu hadiah. Cuma uang di kantongmu. Slot terbatas menjaga semuanya jujur.",
+      "cta": "Dapatkan info launching →",
+      "imgAlt": "Layar hadiah Libo: tantangan uang, 100 rep selama 30 hari, hadiah uang tunai"
+    },
+    "howItWorks": {
+      "h2": "Cara kerjanya.",
+      "steps": [
+        {
+          "num": "01",
+          "name": "Lakukan rep",
+          "desc": "Capai target rep harianmu: 30 sampai 100 rep tergantung tier tantanganmu."
+        },
+        {
+          "num": "02",
+          "name": "Rekam",
+          "desc": "Rekam dirimu menyelesaikan set di dalam aplikasi. Kamera menjaga semua orang tetap jujur."
+        },
+        {
+          "num": "03",
+          "name": "Bagikan",
+          "desc": "Unggah buktinya ke stories. Streak-mu terlihat publik. Memang itu intinya."
+        },
+        {
+          "num": "04",
+          "name": "Cairkan",
+          "desc": "30 hari selesai = uang sungguhan di kantongmu. Dibayar di akhir siklus."
+        }
+      ],
+      "quote": "Rekaman harian bikin kamu jujur. Nggak bisa curang. Motivasi terbaik yang pernah aku punya.",
+      "quoteAuthor": "Gabriel, yang menuntaskan tantangan 100 rep saat beta"
+    },
+    "tiers": {
+      "h2": "Pilih tier-mu.",
+      "desc": "Hadiahnya naik sesuai komitmen. Tuntaskan 30 hari dan uangnya milikmu. Kalau ada hari yang terlewat, uangnya tetap di klub.",
+      "dailyLabel": "Komitmen harian",
+      "items": [
+        {
+          "plan": "Tier gratis",
+          "payout": "€5",
+          "name": "Starter",
+          "desc": "Tantangan level awal, terbuka untuk semua member. Buktikan kebiasaanmu sebelum menaikkan taruhan.",
+          "daily": "30 rep / hari",
+          "spots": "Slot terbatas"
+        },
+        {
+          "plan": "Premium",
+          "payout": "€15",
+          "name": "Committed",
+          "desc": "Tier tengah untuk member yang sudah punya streak dan ingin taruhan sungguhan.",
+          "daily": "50 rep / hari",
+          "spots": "Slot terbatas"
+        },
+        {
+          "plan": "Premium",
+          "payout": "€50",
+          "name": "Flagship",
+          "desc": "100 rep sehari, setiap hari, selama 30 hari. Tantangan yang ditonton seluruh klub.",
+          "daily": "100 rep / hari",
+          "spots": "Slot terbatas"
+        }
+      ]
+    },
+    "rules": {
+      "h2Line1": "Aturan nyata.",
+      "h2Line2": "Urgensi nyata.",
+      "h2Accent": "Tanpa palsu.",
+      "items": [
+        {
+          "title": "Slotnya memang terbatas",
+          "body": "Slot terbatas. Bukan penghitung marketing: dana hadiahnya uang sungguhan, jadi batasnya juga nyata."
+        },
+        {
+          "title": "Buktinya memang wajib",
+          "body": "Rekaman harian, dibagikan ke stories. Lewatkan satu hari dan tantanganmu selesai untuk siklus ini. Kamu bisa ikut siklus berikutnya."
+        },
+        {
+          "title": "Uangnya memang uang",
+          "body": "Pencairan uang tunai €5-€50 per tantangan yang selesai, tergantung tier-mu. Tanpa poin, tanpa kartu hadiah, tanpa kredit toko."
+        },
+        {
+          "title": "Tenggatnya memang saat launching",
+          "body": "30 harimu mulai begitu kamu bergabung. Satu-satunya hitung mundur di halaman ini adalah yang nggak bisa kami palsukan."
+        }
+      ]
+    },
+    "reserve": {
+      "h2Line1": "Slot terbatas.",
+      "h2Accent": "Mulai di hari kamu bergabung.",
+      "body": "Slot terbatas. Saat seseorang selesai atau keluar, slotnya terbuka. Semua yang menunggu diberi tahu di saat yang sama, dan yang pertama ambil langsung masuk. 30 harimu mulai begitu kamu masuk. Tanpa menunggu siklus.",
+      "confirm": "Kamu sudah terdaftar.",
+      "emailPlaceholder": "Email kamu",
+      "button": "Kabari aku saat launching",
+      "note": "Kami nggak akan spam. Berhenti berlangganan kapan saja."
+    }
+  },
+  "relaunchPress": {
+    "seo": {
+      "title": "Press Kit | Libo"
+    },
+    "aria": {
+      "factSheet": "Lembar fakta",
+      "download": "Unduh {{label}}"
+    },
+    "hero": {
+      "badge": "Press kit",
+      "h1Line1": "Semua yang kamu butuhkan",
+      "h1Line2": "untuk meliput Libo.",
+      "subPre": "Logo, screenshot, bio pendiri, dan fakta, siap pakai. Untuk wawancara, akses beta, atau hal lainnya: ",
+      "email": "press@liboworld.com"
+    },
+    "facts": [
+      {
+        "label": "Apa",
+        "value": "Klub latihan yang membayar uang tunai"
+      },
+      {
+        "label": "Platform",
+        "value": "iOS"
+      },
+      {
+        "label": "Tahap",
+        "value": "Pra-launching · waitlist dibuka"
+      },
+      {
+        "label": "Harga",
+        "value": "Tier Free + €89.99/thn"
+      },
+      {
+        "label": "Gerakan",
+        "value": "820+"
+      },
+      {
+        "label": "Latihan",
+        "value": "140"
+      },
+      {
+        "label": "Hadiah tantangan",
+        "value": "€5-€50 / siklus"
+      },
+      {
+        "label": "Kelompok tantangan",
+        "value": "Slot terbatas / 30 hari"
+      }
+    ],
+    "boilerplate": {
+      "title": "Tentang Libo",
+      "titleTag": "· boilerplate",
+      "body": "Libo adalah klub latihan yang membayar member dengan uang tunai untuk konsistensi. Selain pustaka 820+ gerakan, 140 latihan, dan rencana latihan yang dibuat otomatis, Libo menjalankan tantangan uang 30 hari: member mencapai target rep harian, merekam buktinya, dan mencairkan €5-€50 di akhir siklus. Rekamannya tetap di perangkatmu dan berbagi selalu opsional. Itu tidak pernah jadi syarat untuk dibayar. Libo launching di iOS dengan tier gratis dan langganan Premium €89.99/tahun.",
+      "founderTitle": "Noah F.",
+      "founderTag": "· pendiri",
+      "founderBio": "Noah berasal dari olahraga prestasi tinggi Jerman: bertahun-tahun main sepak bola Regionalliga, terpilih untuk DFB Stützpunkt dan Westfalenauswahl bersama Bonner SC. Dia juga desainer di balik label fashion Mieuxnoir dan pendiri Manufactnow, perusahaan produksi dan konsultasi fashion. Taruhannya dengan Libo: taruhan nyata mengalahkan motivasi, jadi klub ini memasang uang sungguhan untuk konsistensi member. Dia menulis tentang psikologi di baliknya di blog Libo (\"30 Days, One Habit, Real Money\").",
+      "founderLink": "Kisah lengkap pendiri →",
+      "founderImgAlt": "Noah F., pendiri Libo"
+    },
+    "logos": {
+      "h2": "Logo.",
+      "note": "SVG · Jangan direntangkan, diwarnai ulang, atau diberi efek",
+      "downloadLabel": "Unduh SVG ↓",
+      "items": [
+        {
+          "label": "Lime di atas gelap (utama)",
+          "file": "brand/libo-dark.svg"
+        },
+        {
+          "label": "Hitam di atas terang",
+          "file": "brand/libo-light.svg"
+        },
+        {
+          "label": "Ikon saja",
+          "file": "brand/libo-mark.svg"
+        }
+      ]
+    },
+    "shots": {
+      "h2": "Foto produk.",
+      "note": "Bingkai iPhone 15 Pro · PNG 3x",
+      "items": [
+        {
+          "img": "hero-center.png",
+          "label": "Beranda & streak"
+        },
+        {
+          "img": "hero-left.png",
+          "label": "Jelajahi & buat"
+        },
+        {
+          "img": "hero-right.png",
+          "label": "Hadiah"
+        },
+        {
+          "img": "app-workout.png",
+          "label": "Detail latihan"
+        },
+        {
+          "img": "app-rewards.png",
+          "label": "Tantangan uang"
+        }
+      ]
+    },
+    "contact": {
+      "h2": "Menulis tentang kami?",
+      "body": "Kami cepat menjawab, kami kasih angka sungguhan, dan Noah bersedia diwawancara. Akses beta tersedia untuk jurnalis.",
+      "cta": "press@liboworld.com",
+      "email": "press@liboworld.com"
+    }
+  },
+  "cashChallenges": {
+    "seo": {
+      "title": "Tantangan uang: latihan 30 hari, dapat uang sungguhan | Libo",
+      "description": "Tiga level, satu aturan: rep harian selama 30 hari, bukti di kamera, uang sungguhan saat kamu selesai. 30 harimu mulai saat kamu bergabung."
+    },
+    "eyebrow": "Tantangan uang",
+    "hero": {
+      "line1": "Pilih",
+      "line2": "tantanganmu.",
+      "sub": "Tiga level, satu aturan: rep harian selama 30 hari, bukti di kamera, uang sungguhan saat kamu selesai. Tanpa siklus, tanpa menunggu. 30 harimu mulai saat kamu bergabung."
+    },
+    "gridLabel": "Level tantangan",
+    "rulesLink": "Baca aturan lengkapnya →",
+    "card": {
+      "meta": "{{reps}} rep / hari · {{days}} hari",
+      "cta": "Lihat tantangan →"
+    }
+  },
+  "challengeFunnel": {
+    "cta": {
+      "free": "Gabung gratis →",
+      "enter": "Klik untuk ikut →",
+      "checkout": "Klik untuk ikut: {{price}}/thn →",
+      "freeApp": "Gabung gratis di aplikasi →",
+      "getApp": "Download aplikasinya →"
+    },
+    "bar": {
+      "full": "⚡ Tempat terbatas. 30 harimu mulai saat kamu bergabung ⚡",
+      "short": "⚡ Tempat terbatas. 30 harimu mulai saat kamu bergabung ⚡"
+    },
+    "back": "Kembali ke tantangan",
+    "hero": {
+      "line1": "Latihan 30 hari.",
+      "line2": "Dapat €{{payout}} tunai.",
+      "sub": "{{reps}} rep sehari. Bukti di kamera. Uang sungguhan saat kamu selesai. Bukan poin, bukan kartu hadiah.",
+      "tierLabel": "Tantangan {{name}}"
+    },
+    "stats": {
+      "payout": "Hadiah uang",
+      "reps": "Rep per hari",
+      "days": "Hari berturut-turut",
+      "spots": "Tempat sekaligus",
+      "spotsValue": "Terbatas"
+    },
+    "pain": {
+      "title": "Kamu tidak pernah butuh rencana. Kamu butuh alasan untuk menyelesaikannya.",
+      "body": "Minggu pertama selalu lancar. Masalahnya ada di hari ke-19, saat tidak ada yang peduli kamu datang atau tidak. Di tantangan ini, ada yang peduli: semua peserta lain, dan uangmu sendiri.",
+      "line1": "Kamu tidak butuh rencana baru.",
+      "line2": "Kamu butuh alasan untuk menyelesaikannya."
+    },
+    "steps": {
+      "title": "Rep → bukti → pencairan.",
+      "note": "Tanpa biaya per tantangan: ikut sudah termasuk dalam langgananmu. 30 harimu mulai saat kamu bergabung; kalau tantangan penuh, minta bergabung dan kamu langsung diberi tahu begitu ada tempat kosong. Di aplikasi, tantangan ada di tab Hadiah.",
+      "s1": {
+        "title": "Lakukan rep",
+        "body": "{{reps}} rep, setiap hari, selama 30 hari."
+      },
+      "s2": {
+        "title": "Rekam",
+        "body": "Rekam set-mu di aplikasi. Kamera menjaga semuanya jujur."
+      },
+      "s3": {
+        "title": "Buktikan",
+        "body": "Rekaman harianmu adalah buktinya: diverifikasi di aplikasi, tidak bisa dicurangi."
+      },
+      "s4": {
+        "title": "Cairkan",
+        "body": "30 hari selesai = €{{payout}} masuk kantongmu."
+      }
+    },
+    "inside": {
+      "eyebrow": "Di dalam tantangan",
+      "line1": "30 harimu,",
+      "line2": "di layar.",
+      "pill1": "Penghitung rep live",
+      "pill2": "Verifikasi kamera",
+      "pill3": "Pencairan uang sungguhan",
+      "bridge": "Di aplikasi, tantangan ada di tab Hadiah.",
+      "altSummary": "Ringkasan setelah latihan di aplikasi Libo"
+    },
+    "winners": {
+      "title": "Mereka selesai. Mereka dibayar.",
+      "earned": "dapat €{{amount}} · 30 hari"
+    },
+    "offer": {
+      "freeTitle": "Starter gratis.",
+      "freeBody": "Level €5 sudah termasuk di level gratis. Gabung saat peluncuran dan mulai 30 harimu di hari kamu masuk.",
+      "upsell": "Mau level €15 dan €50? Ambil Premium →",
+      "title": "Kunci tahunmu sebelum kami meluncur.",
+      "per": "/ tahun",
+      "body": "Premium berbayar membuka level ini. Tapi tidak memesan tempat. Tempat terbatas dan siapa cepat dia dapat. Kalau tantangan penuh, minta bergabung dan kamu langsung diberi tahu begitu ada tempat kosong.",
+      "note": "Bisa refund penuh sampai peluncuran.",
+      "eyebrowFree": "Upgrade opsional · diskon 50% sampai peluncuran",
+      "eyebrow": "Premium · diskon 50% sampai peluncuran",
+      "sub": "Tahun pertama Premium · diskon 50% · bisa refund penuh sampai peluncuran",
+      "tick1": "Library lengkap: 820+ gerakan, 140 latihan",
+      "tick2": "Membuka tantangan ini, siapa cepat dia dapat",
+      "tick3": "Tahunmu mulai di hari peluncuran, bukan hari ini",
+      "titleFree": "Buka tantangan €15.",
+      "ledeFree": "Starter €5 gratis untuk setiap member. Premium berbayar membuka tantangan €15 (50 rep sehari), dan sekarang tahun pertamanya setengah harga.",
+      "ledeFreeClosed": "Starter €5 gratis untuk setiap member. Premium berbayar membuka tantangan €15 (50 rep sehari) dan tantangan €50 (100 rep sehari).",
+      "tickUnlock": "Tantangan uang €15 terbuka: 50 rep sehari selama 30 hari",
+      "tickFreeze": "1 pelindung streak per tantangan, +1 yang bisa kamu dapatkan",
+      "ctaFree": "Ambil Premium: {{price}}/thn →",
+      "eyebrowClosed": "Premium · sekarang di aplikasi",
+      "titleClosed": "Ambil Premium di aplikasi.",
+      "perYear": "/ tahun",
+      "perMonth": "/ bulan",
+      "subApp": "atau {{year}} per tahun · Premium di aplikasi",
+      "tick3App": "Batalkan kapan saja di App Store atau Google Play",
+      "eyebrowClosedElite": "Elite · sekarang di aplikasi",
+      "titleClosedElite": "Ambil Elite di aplikasi.",
+      "subAppElite": "atau {{year}} per tahun · Elite di aplikasi"
+    },
+    "faq": {
+      "title": "Ada pertanyaan?",
+      "scam": {
+        "q": "Ini penipuan? Kenapa aplikasi mau membayarku?",
+        "a": "Bayaranmu disisihkan dalam bentuk uang tunai begitu kamu bergabung, didanai oleh Libo, tidak pernah bergantung pada member lain yang gagal. Tanpa undian, tanpa keberuntungan: selesaikan tugasnya, dapat bayaran."
+      },
+      "pay": {
+        "q": "Apakah aku harus bayar untuk ikut?",
+        "aFree": "Tidak. Tantangan ini sudah termasuk di level gratis. Tidak ada biaya per tantangan dan tidak perlu kartu.",
+        "aPremium": "Tidak ada biaya per tantangan. Premium berbayar membuka tantangan ini, dan ikut sudah termasuk dalam langgananmu.",
+        "aElite": "Tidak ada biaya per tantangan. Elite berbayar membuka tantangan ini, dan ikut sudah termasuk dalam langgananmu."
+      },
+      "tooGood": {
+        "q": "\"Uang gratis\": terlalu bagus untuk jadi kenyataan?",
+        "a": "Kebanyakan orang tidak menyelesaikan 30 hari berturut-turut. Justru itu intinya: uangnya yang membuat sepuluh hari terakhir bisa dilewati, dan didanai oleh Libo apa pun hasilnya."
+      },
+      "miss": {
+        "q": "Bagaimana kalau aku melewatkan satu hari?",
+        "a": "Pelindung streak menutupinya. Premium sudah termasuk 1 per tantangan, dan semua orang, gratis atau berbayar, bisa mendapatkan yang kedua dengan latihan 60 dari 90 hari terakhir. Kalau pelindung habis, hari yang terlewat mengakhiri run-mu. Itulah yang membuat menyelesaikannya bernilai uang. Kamu bisa ikut lagi saat ada tempat kosong."
+      },
+      "equipment": {
+        "q": "Apakah aku butuh alat?",
+        "a": "Tidak. Semua gerakan tantangan pakai berat badan: push-up, squat, mountain climber, burpee, dan lainnya. Kamu pilih gerakan mana yang kamu lakukan setiap hari."
+      },
+      "when": {
+        "q": "Kapan aku dapat uangnya?",
+        "a": "Setelah hari ke-30 lolos verifikasi. Dibayarkan sebagai uang tunai sungguhan. Bukan poin, bukan kartu hadiah, bukan kredit toko."
+      }
+    },
+    "close": {
+      "line1": "Tempat terbatas.",
+      "line2": "Mulai di hari kamu bergabung.",
+      "sub": "Premium berbayar membuka level ini. Siapa cepat dia dapat, dan tempatnya terbatas. Kalau penuh, kamu langsung diberi tahu begitu ada tempat kosong. Tahun pertama diskon 50% sampai peluncuran, bisa refund penuh.",
+      "waitlist": "Gabung waitlist gratis saja",
+      "subFree": "Tantangan Starter €5 gratis untuk setiap member. Tinggalkan email-mu dan kami simpan tempatmu. Siapa cepat dia dapat.",
+      "upsell": "Mau level €15 dan €50? Ambil Premium →",
+      "upsellClosed": "Mau level €15 dan €50? Ambil Premium →",
+      "subClosed": "Premium berbayar membuka level ini. Siapa cepat dia dapat, dan tempatnya terbatas. Kalau penuh, kamu langsung diberi tahu begitu ada tempat kosong.",
+      "subFreeApp": "Tantangan Starter €5 gratis untuk setiap member. Download Libo, buka Hadiah, lalu gabung: siapa cepat dia dapat.",
+      "subClosedElite": "Elite berbayar membuka level ini. Siapa cepat dia dapat, dan tempatnya terbatas. Kalau penuh, kamu langsung diberi tahu begitu ada tempat kosong."
+    },
+    "footerNote": "Berlaku ketentuan tantangan",
+    "seo": {
+      "title": "Latihan 30 hari. Dapat €{{payout}} tunai. | Libo",
+      "description": "{{reps}} rep sehari selama 30 hari. Bukti di kamera. Uang sungguhan saat kamu selesai. Bukan poin, bukan kartu hadiah."
+    },
+    "video": {
+      "title": "Tonton cara kerjanya.",
+      "playLabel": "Putar: tantangan uang, 2 menit 24 detik",
+      "caption": "Tantangan uang (2:24)",
+      "rulesLink": "Baca aturan lengkapnya",
+      "schemaDescription": "Cara kerja tantangan uang Libo: pilih tantangan, catat rep-mu di aplikasi selama 30 hari, kirim buktimu, dan dapat bayaran saat kamu selesai."
+    },
+    "social": {
+      "title": "Orang-orang yang benar-benar dibayar.",
+      "titleV2": "Orang-orang yang benar-benar bertahan."
+    },
+    "capture": {
+      "confirm": "Kamu sudah masuk daftar ✓",
+      "label": "Email-mu",
+      "placeholder": "Email-mu",
+      "btn": "Gabung gratis →"
+    }
+  },
+  "joinFunnel": {
+    "screens": {
+      "home": {
+        "alt": "Layar beranda Libo dengan rencana aktif dan latihan hari ini",
+        "caption": "Latihan hari ini"
+      },
+      "run": {
+        "alt": "Layar hari tantangan uang dengan pelacak 30 hari",
+        "caption": "Hari tantangan"
+      },
+      "rewards": {
+        "alt": "Tab hadiah dengan poin, streak, dan tantangan yang terbuka",
+        "caption": "Streak & hadiah"
+      },
+      "titleLine1": "Inilah",
+      "titleLine2": "aplikasinya.",
+      "lede": "Layar asli dari build. Tidak ada mock-up di sini."
+    },
+    "pills": {
+      "session": "Sesi hari ini, sudah dipilihkan untukmu",
+      "streak": "Streak yang tetap bertahan di minggu yang berat",
+      "cash": "Tantangan uang dengan uang sungguhan dipertaruhkan"
+    },
+    "stats": {
+      "exercises": {
+        "value": "820+",
+        "label": "Gerakan"
+      },
+      "workouts": {
+        "value": "140",
+        "label": "Latihan terpandu"
+      },
+      "platforms": {
+        "value": "iOS",
+        "label": "Di kedua store saat peluncuran"
+      },
+      "freeTier": {
+        "value": "Level gratis",
+        "label": "Tidak perlu kartu untuk mulai"
+      },
+      "s1": "Gerakan",
+      "s2": "Latihan",
+      "s3": "Level tantangan uang",
+      "s3Mobile": "Level tantangan",
+      "s4": "Level gratis",
+      "label": "Libo dalam angka"
+    },
+    "offer": {
+      "benefit1": "12 bulan Premium",
+      "benefit2": "Masuk paling dulu saat peluncuran",
+      "benefit3": "Semua level tantangan uang terbuka",
+      "benefit4": "1 pelindung streak per tantangan, +1 yang bisa kamu dapatkan",
+      "benefit5": "Bisa refund penuh sampai peluncuran",
+      "titleLine1": "Satu penawaran.",
+      "titleLine2": "Satu harga.",
+      "badge": "Khusus pra-peluncuran",
+      "per": "tahun pertama",
+      "note": "Tahunmu mulai saat peluncuran, bukan di hari kamu bayar.",
+      "unavailable": "Checkout Founding Member segera dibuka. Cek lagi sebentar lagi.",
+      "fine": "Checkout hanya dibuka dari kartu ini, harga selalu ditampilkan lebih dulu. Cuma mau kabar peluncuran? Waitlist ada di ",
+      "tick1": "Semua yang ada di Free, plus library lengkap",
+      "tick2": "Bisa ikut semua level tantangan, siapa cepat dia dapat",
+      "tick3": "1 pelindung streak per tantangan, +1 yang bisa kamu dapatkan",
+      "tick4": "Badge Founding Member · masuk paling dulu saat peluncuran",
+      "tick5": "Tahun mulai di hari peluncuran · bisa refund penuh sampai peluncuran",
+      "eyebrow": "Pra-penjualan · berakhir saat peluncuran",
+      "h2a": "Kunci tahunmu",
+      "h2b": "sebelum kami meluncur.",
+      "badgeMobile": "Pra-peluncuran",
+      "title": "Founding Member",
+      "fineLink": "halaman utama",
+      "eyebrowClosed": "Langganan",
+      "h2aClosed": "Seluruh klub,",
+      "h2bClosed": "satu langganan.",
+      "fineClosed": "Premium dibeli di dalam aplikasi. Kartu ini menampilkan harga, bukan checkout."
+    },
+    "faq": {
+      "q1": "Apa itu Libo?",
+      "a1": "Sebuah training club: 820+ gerakan, 140 latihan, rencana yang dibuat otomatis, streak yang tidak pernah kembali ke nol, dan tantangan uang 30 hari yang membayar uang sungguhan untuk konsistensi.",
+      "q2": "Berapa biaya langganannya?",
+      "a2": "Ada level Free, tidak perlu kartu. Premium €89.99 per tahun (sekitar €7.50/bln) atau €17.99 per bulan.",
+      "q3": "Apa itu Founding Member?",
+      "a3": "Penawaran pra-peluncuran: 12 bulan Premium dengan diskon 50%, masuk paling dulu di hari peluncuran, semua level tantangan terbuka, dan bisa refund penuh sampai peluncuran.",
+      "q4": "Libo sudah rilis?",
+      "a4": "Sudah. Libo ada di App Store untuk iPhone dan di Google Play untuk Android, gratis untuk di-download.",
+      "q5": "Bagaimana cara kerja tantangan uang?",
+      "a5": "Rep harian selama 30 hari, direkam dan diverifikasi di aplikasi, dibayar sebagai uang tunai sungguhan saat kamu selesai: €5, €15, atau €50 tergantung levelnya. Tanpa undian, tanpa keberuntungan.",
+      "titleLine1": "Sebelum kamu",
+      "titleLine2": "bergabung.",
+      "title": "Ada pertanyaan?"
+    },
+    "seo": {
+      "title": "Jadi Founding Member | Libo Training Club",
+      "description": "Gabung Libo sebagai Founding Member seharga €39.50: diskon 50% untuk tahun pertama, bisa refund penuh sampai peluncuran. Tahunmu mulai di hari aplikasi live.",
+      "titleClosed": "Langganan | Libo Training Club",
+      "descriptionClosed": "Premium membuka library lengkap, tantangan uang €15 dan €50, dan poin 2×. Ada juga level Free, tidak perlu kartu."
+    },
+    "contextBar": "Penawaran founding · diskon 50% tahun pertama · sampai 13 Oktober",
+    "contextBarShort": "Diskon 50% tahun pertama · sampai 13 Okt",
+    "hero": {
+      "eyebrow": "The Training Club",
+      "titleLine1": "Masuk ke",
+      "titleLine2": "klub.",
+      "body": "Latihan hari ini sudah disiapkan untukmu, streak yang tidak pernah kembali ke nol, dan tantangan uang dengan uang sungguhan dipertaruhkan.",
+      "footnote": "Diskon 50% tahun pertama · bisa refund penuh sampai peluncuran",
+      "photoAlt": "Member Libo di tengah sesi",
+      "photoCaption": "Di dalam klub",
+      "h1a": "Masuk ke",
+      "h1b": "klub.",
+      "caption": "Di dalam klub",
+      "footnoteClosed": "Setahun penuh Premium · sekarang di aplikasi",
+      "videoPlayLabel": "Putar: jadi Founding Member, 2 menit 44 detik",
+      "videoCaption": "Di dalam klub (2:44)",
+      "rulesLink": "Baca ketentuan lengkapnya",
+      "videoSchemaDescription": "Noah, founder Libo, menjelaskan apa itu penawaran Founding Member, apa yang dibuka Premium, dan kenapa penawaran ini hanya ada sebelum peluncuran."
+    },
+    "pocket": {
+      "titleLine1": "Seluruh klubmu",
+      "titleLine2": "di sakumu.",
+      "body": "Rencana, sesi terpandu, streak, tantangan uang, dan hadiah. Satu aplikasi, di iOS, sejak hari peluncuran.",
+      "photoAlt": "Ringkasan sesi Libo yang selesai, siap dibagikan",
+      "h2a": "Seluruh klubmu,",
+      "h2b": "di sakumu.",
+      "lede": "Semuanya ada di satu aplikasi: sesimu, streak-mu, tantanganmu, progresmu. Sekali ketuk, setiap hari.",
+      "alt": "Layar beranda Libo dengan rencana aktif dan latihan hari ini",
+      "pill1": "Latihan hari ini",
+      "pill2": "Streak & pelindung",
+      "pill3": "Pelacakan progres"
+    },
+    "close": {
+      "titleLine1": "Mulai hari ini.",
+      "titleLine2": "Bukan suatu hari nanti.",
+      "body": "Diskon 50% tahun pertama, bisa refund sampai peluncuran. Satu-satunya yang hilang kalau kamu menunggu adalah diskonnya.",
+      "waitlistLink": "Belum siap? Gabung waitlist gratis →",
+      "h2a": "Mulai hari ini.",
+      "h2b": "Bukan suatu hari nanti.",
+      "fine": "Diskon 50% tahun pertama · tahun mulai di hari peluncuran · bisa refund penuh sampai peluncuran",
+      "fineMobile": "Diskon 50% tahun pertama · tahun mulai di hari peluncuran · bisa refund sampai peluncuran",
+      "fineClosed": "Level gratis, tidak perlu kartu. Batalkan Premium kapan saja.",
+      "fineMobileClosed": "Level gratis, tidak perlu kartu. Batalkan Premium kapan saja."
+    },
+    "cta": {
+      "sticky": "Jadi Founding Member →",
+      "primary": "Jadi Founding Member: {{price}} →",
+      "unpriced": "Jadi Founding Member →"
+    },
+    "proof": {
+      "m1Name": "Thao",
+      "m1Meta": "@redtao_ · yoga + berat badan",
+      "m2Name": "Somin",
+      "m2Meta": "@somin · dapat €15, streak tetap jalan",
+      "m3Name": "Guilherme",
+      "m3Meta": "@guilherme · 30 mnt + dumbel",
+      "m4Name": "Tony",
+      "m4Meta": "@tony · 47, rencana mobilitas",
+      "label": "Member asli dari beta"
+    },
+    "holds": {
+      "c1Title": "Tanpa perlu memutuskan",
+      "c1Body": "Buka aplikasinya. Sesi hari ini sudah dipilih sesuai target, waktu, dan alatmu. Tidak ada lagi pusing merencanakan.",
+      "c2Title": "Progres terus bertambah",
+      "c2Body": "Streak tidak pernah kembali ke nol. Hari yang terlewat mengurangi satu hari, dan pelindung streak menutupi kehidupan nyata.",
+      "c3Title": "Uang sungguhan, aturan nyata",
+      "c3Body": "Tantangan uang membayar uang sungguhan untuk 30 hari terverifikasi. Tanpa undian, tanpa keberuntungan. Selesaikan tugasnya, dapat bayaran.",
+      "h2a": "Kenapa klub ini",
+      "h2b": "bertahan."
+    },
+    "stores": {
+      "ios": "Di App Store",
+      "android": "Di Google Play"
+    },
+    "capture": {
+      "confirm": "Kamu sudah masuk daftar ✓",
+      "aria": "Alamat email",
+      "placeholder": "Email-mu",
+      "btn": "Gabung waitlist"
+    }
+  },
+  "membershipV2": {
+    "plans": {
+      "free": {
+        "name": "Free",
+        "price": "€0",
+        "per": "selamanya",
+        "blurb": "Semua yang kamu butuhkan untuk mulai latihan hari ini. Tanpa kartu, tanpa hitungan mundur uji coba.",
+        "perk1": "Library lengkap 820+ gerakan",
+        "perk2": "80 dari 140 latihan terpandu",
+        "perk3": "Pembuat rencana: simpan satu rencana, hingga 4 minggu",
+        "perk4": "Semua yang kamu catat, plus tren 7 hari",
+        "perk5": "Tantangan uang €5, gratis untuk ikut",
+        "cta": "Mulai gratis",
+        "perk6": "{{count}} kesempatan di setiap giveaway, +{{loyalty}} untuk setiap bulan kamu latihan"
+      },
+      "founding": {
+        "name": "Founding Member",
+        "badge": "Pra-penjualan · diskon 50%",
+        "price": "€39.50",
+        "per": "12 bulan · harga Founding sampai 13 Oktober",
+        "strike": "€89.99",
+        "strikeNote": "bisa refund sampai peluncuran",
+        "blurb": "Kunci setahun penuh Premium sebelum peluncuran. Tahunmu mulai di hari peluncuran, bukan hari ini.",
+        "perk1": "Semua yang ada di Premium, diskon 50%",
+        "perk2": "Tahun mulai di hari peluncuran",
+        "perk3": "Bisa refund penuh sampai peluncuran",
+        "perk4": "Badge Founding Member",
+        "perk5": "Masuk paling dulu saat peluncuran",
+        "cta": "Jadi Founding Member →"
+      },
+      "premium": {
+        "name": "Premium",
+        "price": "€89.99",
+        "per": "/tahun · €7.50/bln",
+        "monthly": "atau €17.99/bln per bulan, batalkan kapan saja",
+        "blurb": "Aplikasi yang sama, tanpa batasan. Lebih dalam, bukan sekadar akses.",
+        "perk1": "Semua 140 latihan terpandu",
+        "perk2": "Simpan rencana sebanyak yang kamu mau, durasi berapa pun",
+        "perk3": "Tren 30 dan 90 hari, plus heatmap otot",
+        "perk4": "Tantangan uang €15 dan €50",
+        "perk5": "1 pelindung streak per tantangan, +1 yang bisa kamu dapatkan, dan poin 2×",
+        "cta": "Download Libo di App Store →",
+        "perk6": "{{count}} kesempatan di setiap giveaway, +{{loyalty}} untuk setiap bulan kamu latihan"
+      }
+    },
+    "guarantee": {
+      "g1": {
+        "title": "Tanpa kartu untuk mulai",
+        "body": "Level gratisnya benar-benar gratis, bukan uji coba."
+      },
+      "g2": {
+        "title": "Upgrade saat kamu siap",
+        "body": "Tidak ada hitungan mundur yang memaksamu memutuskan. Latihan gratis selama yang kamu mau."
+      },
+      "g3": {
+        "title": "Pra-penjualan bisa refund",
+        "body": "Founding Member bisa refund penuh sampai hari peluncuran."
+      }
+    },
+    "faq": {
+      "free": {
+        "q": "Apakah Libo gratis?",
+        "a": "Ya. Setiap member mendapat 14 hari Premium satu kali, tanpa kartu, dimulai dari 5 rep pertamamu. Setelah itu paket Free tetap gratis: 1 latihan seminggu, Libo Points di setiap latihan, tantangan uang €5, dan kartu hadiah atau kartu uang tunai €5. Free tidak mendapat kesempatan giveaway di aplikasi, tapi siapa pun yang memenuhi syarat bisa ikut gratis lewat pos (lihat aturan giveaway)."
+      },
+      "challenges": {
+        "q": "Bagaimana cara kerja tantangan uang?",
+        "a": "Pilih tantangan dan capai target rep hariannya selama 30 hari. Kamu merekam setiap sesi di aplikasi, jadi run-mu terverifikasi. Tidak ada cara untuk memalsukannya. 30 harimu mulai saat kamu bergabung, dan menyelesaikannya dibayar dengan uang tunai sungguhan. Premium berbayar membuka tantangan €15 (50 rep sehari) dan tantangan €50 (100 rep sehari); tempat terbatas dan siapa cepat dia dapat."
+      },
+      "monthlyPrice": {
+        "q": "Apa maksud €7.50/bln?",
+        "a": "Premium €17.99 per bulan, atau €89.99 per tahun, yang setara €7.50 per bulan. Tagihan bulanan atau tahunan, dan kamu berlangganan serta membatalkan di App Store atau Google Play."
+      },
+      "subhead": "Jawaban yang sama dengan halaman utama. Satu sumber kebenaran."
+    },
+    "seo": {
+      "title": "Langganan | Libo Training Club",
+      "description": "Premium €17.99 per bulan atau €89.99 per tahun (sekitar €7.50 per bulan). 14 hari pertamamu sudah termasuk semua fitur Premium, tanpa kartu. Setelah itu, Free tetap memberi 1 latihan seminggu."
+    },
+    "billing": {
+      "label": "Periode tagihan",
+      "monthly": "Bulanan",
+      "yearly": "Tahunan",
+      "perMonth": "/bulan",
+      "perYear": "/tahun · {{pm}}/bln",
+      "noteMonthly": "Per bulan. Batalkan kapan saja.",
+      "noteYearly": "Hemat {{pct}}% dibanding bulanan."
+    },
+    "hero": {
+      "eyebrow": "Langganan",
+      "h1Pre": "Latihan dan ",
+      "h1Accent": "dapat hadiah",
+      "h1Post": ". Sesuai levelmu.",
+      "sub": "14 hari pertamamu sudah termasuk semua fitur Premium, tanpa kartu. Setelah itu, lanjutkan Premium bulanan atau tahunan. Kamu berlangganan dan membatalkan di App Store atau Google Play."
+    },
+    "choose": {
+      "h2": "Pilih langgananmu",
+      "save": "Hemat {{pct}}%",
+      "perMonth": "/bulan",
+      "perYear": "/tahun",
+      "yearlyNote": "{{pm}}/bln, ditagih tahunan",
+      "monthlyNote": "Ditagih bulanan. Batalkan kapan saja.",
+      "freePer": "level gratis",
+      "freeNote": "Tidak perlu kartu.",
+      "mostPopular": "Paling populer",
+      "seeAll": "Lihat semua isinya",
+      "buyNote": "Kamu berlangganan di aplikasi, lewat App Store atau Google Play.",
+      "cashNote": "Tantangan uang hanya dibayar kalau kamu mencapai rep harian selama 30 hari penuh, direkam di aplikasi.",
+      "rulesLink": "Aturan tantangan uang",
+      "comingSoon": "Segera hadir",
+      "saveUpTo": "Hemat hingga {{pct}}%"
+    },
+    "tiers": {
+      "free": {
+        "name": "Free",
+        "tagline": "Mulai latihan hari ini. Tanpa kartu, tanpa hitungan mundur uji coba.",
+        "cta": "Mulai gratis di aplikasi",
+        "h1": "820+ gerakan dan 80 dari 140 latihan terpandu",
+        "h2": "Pelatih AI: 1 pesan sehari",
+        "h3": "€5 tunai untuk 30 rep sehari, 30 hari berturut-turut",
+        "h4": "Poin di setiap latihan",
+        "h5": "{{count}} kesempatan giveaway per putaran, +{{loyalty}} setiap bulan kamu latihan",
+        "i1": "Library lengkap 820+ gerakan",
+        "i2": "80 dari 140 latihan terpandu",
+        "i3": "Pembuat rencana: simpan satu rencana, hingga 4 minggu",
+        "i4": "Semua yang kamu catat, plus tren 7 hari",
+        "i5": "Pelatih AI: 1 pesan teks sehari",
+        "i6": "Tantangan uang €5: 30 rep sehari selama 30 hari, gratis untuk ikut",
+        "i7": "Poin di setiap latihan, untuk kartu hadiah €5 dan €10",
+        "i8": "{{count}} kesempatan giveaway per putaran, +{{loyalty}} untuk setiap bulan kamu latihan"
+      },
+      "training": {
+        "name": "Training",
+        "tagline": "Aplikasi latihan lengkap, tanpa hadiah tambahan.",
+        "cta": "Ambil Training di aplikasi",
+        "h1": "Semua 140 latihan terpandu, rencana tanpa batas",
+        "h2": "Tren 30 dan 90 hari, plus heatmap otot",
+        "h3": "Pelatih AI: 1 pesan sehari",
+        "h4": "Poin, giveaway, dan tantangan uang seperti di Free",
+        "i1": "Semua yang ada di Free",
+        "i2": "Semua 140 latihan terpandu",
+        "i3": "Simpan rencana sebanyak yang kamu mau, durasi berapa pun",
+        "i4": "Tren 30 dan 90 hari, plus heatmap otot",
+        "i5": "Pelatih AI: 1 pesan teks sehari, seperti di Free",
+        "i6": "Poin, kesempatan giveaway, dan tantangan uang tetap di level Free"
+      },
+      "premium": {
+        "name": "Premium",
+        "tagline": "Aplikasi lengkap, tanpa batasan.",
+        "cta": "Ambil Premium di aplikasi",
+        "h1": "Semua 140 latihan terpandu, rencana tanpa batas",
+        "h2": "Pelatih AI: 10 pesan sehari + pesan suara",
+        "h3": "Tantangan uang €15 dan €50: 50 atau 100 rep sehari, 30 hari",
+        "h4": "Poin 2× dan event komunitas",
+        "h5": "{{count}} kesempatan giveaway per putaran, +{{loyalty}} setiap bulan kamu latihan",
+        "i1": "Semua yang ada di Free",
+        "i2": "Semua 140 latihan terpandu",
+        "i3": "Simpan rencana sebanyak yang kamu mau, durasi berapa pun",
+        "i4": "Tren 30 dan 90 hari, plus heatmap otot",
+        "i5": "Pelatih AI: 10 pesan sehari, plus pesan suara",
+        "i6": "Tantangan uang €15 dan €50: 50 atau 100 rep sehari selama 30 hari",
+        "i7": "1 pelindung streak per tantangan, +1 yang bisa kamu dapatkan",
+        "i8": "Poin 2× di setiap latihan, plus kartu hadiah €20",
+        "i9": "Event komunitas",
+        "i10": "{{count}} kesempatan giveaway per putaran, +{{loyalty}} untuk setiap bulan kamu latihan",
+        "h6": "Hadiah fisik dengan nilai berapa pun",
+        "i11": "Hadiah fisik dengan nilai berapa pun",
+        "i12": "Akses awal ke fitur baru"
+      },
+      "elite": {
+        "name": "Elite",
+        "tagline": "Lebih banyak coaching, tantangan khusus Elite, dan event VIP.",
+        "cta": "Ambil Elite di aplikasi",
+        "h0": "Semua yang ada di Premium",
+        "h1": "Pelatih AI: 10 pesan sehari + pesan suara",
+        "h2": "Tantangan uang €50 (100 rep sehari) + tantangan kreator khusus Elite",
+        "h3": "Event VIP dan akses awal ke fitur baru",
+        "h4": "Poin 3× di setiap latihan",
+        "h5": "{{count}} kesempatan giveaway per putaran, +{{loyalty}} setiap bulan kamu latihan",
+        "i1": "Semua yang ada di Premium",
+        "i2": "Pelatih AI: 10 pesan sehari, plus pesan suara",
+        "i3": "Tantangan khusus Elite: tantangan uang €50 (100 rep sehari selama 30 hari) dan tantangan kreator",
+        "i4": "Event VIP",
+        "i5": "Akses awal ke fitur baru",
+        "i6": "Poin 3× di setiap latihan",
+        "i7": "{{count}} kesempatan giveaway per putaran, +{{loyalty}} untuk setiap bulan kamu latihan",
+        "h6": "Hadiah fisik dengan nilai berapa pun",
+        "i8": "Hadiah fisik dengan nilai berapa pun"
+      }
+    },
+    "inclusions": {
+      "eyebrow": "Isi lengkap",
+      "h2": "Semua yang ada di {{tier}}",
+      "label": "Paket"
+    },
+    "loyalty": {
+      "eyebrow": "Loyalitas",
+      "h2": "Latihan lebih lama. Lebih banyak kesempatan.",
+      "sub": "Kesempatan giveaway adalah bonus di atas langgananmu. Setiap bulan berturut-turut kamu latihan, kamu dapat kesempatan dari paketmu lagi.",
+      "month": "Bulan {{n}}",
+      "unit": "kesempatan per putaran",
+      "aria": "Kesempatan giveaway per putaran di {{tier}}, per bulan",
+      "foot": "Satu bulan dihitung kalau kamu menyelesaikan minimal satu latihan {{min}}+ menit. Dihitung hingga {{max}} bulan; satu bulan absen membuat hitungan mulai dari awal. Setiap kesempatan punya peluang yang sama."
+    },
+    "more": {
+      "h2": "Lebih dari sekadar langganan",
+      "t1": "Batalkan kapan saja",
+      "b1": "Atur atau batalkan di pengaturan App Store atau Google Play. Tanpa email, tanpa telepon.",
+      "t2": "Pelatih sungguhan di sakumu",
+      "b2": "Tanya pelatih AI soal latihanmu, teknikmu, atau rencanamu. Teks di setiap paket, pesan suara di Premium.",
+      "t3": "Hadiah yang bisa kamu belanjakan",
+      "b3": "Setiap latihan memberi poin. Tukar di toko hadiah dengan kartu hadiah, dan dengan hadiah fisik di Premium.",
+      "t4": "Tantangan & event khusus member",
+      "b4": "Event komunitas di Premium."
+    },
+    "final": {
+      "h2": "Mulai hari ini.",
+      "sub": "Download Libo dan lakukan 5 rep pertamamu. 14 harimu dimulai dari situ, tanpa kartu."
+    },
+    "ladder": {
+      "starter": {
+        "name": "{{days}} hari gratis",
+        "tagline": "Semua fitur Premium untuk {{days}} hari pertamamu.",
+        "per": "selama {{days}} hari",
+        "note": "Tanpa kartu. Dimulai dari 5 rep pertamamu di aplikasi.",
+        "fine": "Tantangan uang €15 dan €50 butuh Premium berbayar.",
+        "cta": "Download aplikasinya"
+      },
+      "monthly": {
+        "name": "Premium bulanan",
+        "tagline": "Per bulan. Batalkan kapan saja."
+      },
+      "yearly": {
+        "name": "Premium tahunan",
+        "tagline": "Setahun penuh Premium dengan harga lebih hemat."
+      },
+      "bestValue": "Paling hemat",
+      "perksH": "Setiap paket Premium termasuk",
+      "perks": {
+        "p1": "Pelatih AI: 10 pesan sehari, plus pesan suara",
+        "p2": "Poin 2× di setiap latihan",
+        "p3": "Tantangan uang €15 dan €50: 50 atau 100 rep sehari selama 30 hari",
+        "p4": "{{count}} kesempatan di setiap giveaway, +{{loyalty}} untuk setiap bulan kamu latihan",
+        "p5": "Hadiah fisik dengan nilai berapa pun, hingga hadiah terbesar kami",
+        "p6": "Semua 140 latihan terpandu, latihan dan rencana tanpa batas",
+        "p7": "1 pelindung tantangan per tantangan, +1 yang bisa kamu dapatkan",
+        "p8": "Akses awal ke fitur baru"
+      },
+      "afterFree": "Setelah {{days}} hari tanpa Premium: {{n}} latihan seminggu, gratis."
+    }
+  },
+  "founderV2": {
+    "pillars": {
+      "03": {
+        "body": "Tekad bisa pudar; standar tetap bertahan. Libo mengubah latihan jadi komitmen dengan taruhan nyata: streak yang tidak pernah kembali ke nol, dan tantangan uang di mana menyelesaikannya bernilai uang sungguhan.",
+        "title": "Standar mengalahkan motivasi"
+      },
+      "04": {
+        "body": "Tidak ada pelatih atau influencer yang jualan kursus. Member mendapat semuanya lewat langganan. Produknya adalah orang-orang yang terus datang, hari demi hari. Aplikasinya cuma mencatat skor dan membayar hasilnya."
+      },
+      "01": {
+        "body": "DNA Libo adalah kompetisi dan pengembangan diri: jadi versi terbaik dirimu, dalam latihan dan di semua hal lain. Konsistensi yang membawamu ke sana, dan konsistensi bertahan saat ada sesuatu yang nyata dipertaruhkan. Libo menanamkan taruhan itu ke latihan sehari-hari."
+      },
+      "02": {
+        "title": "Dibangun untuk menyelesaikan",
+        "body": "Di luar lapangan, Noah membangun dua perusahaan yang sukses: label fashion Mieuxnoir dan perusahaan produksi fashion Manufactnow. Setiap usaha menuntut hal yang sama dengan olahraga: datang setiap hari, menjaga standar, menyelesaikan apa yang sudah dimulai. Itu pola yang dihargai Libo: konsistensi yang terus bertambah nilainya."
+      }
+    },
+    "seo": {
+      "title": "Tentang Libo | Libo World · Training Club"
+    },
+    "vision": {
+      "desc": "Visi Noah adalah sebuah klub: ekosistem di mana setiap kali kamu datang, hasilnya bertambah: latihan, tantangan, komunitas, dan hadiah saling menguatkan. Kami lebih suka merilis yang berikutnya daripada mengumumkannya.",
+      "cardPre": "Aplikasi ini adalah bab pertama. Apa yang berikutnya tetap di dalam klub: ",
+      "cardAccent": "yang tidak pernah berubah adalah setiap kali kamu datang, itu dihitung."
+    },
+    "joinCta": {
+      "body": "Tantangan uang dibuka di hari peluncuran. 30 harimu mulai saat kamu bergabung. Founding Member masuk paling dulu.",
+      "ctaPrimary": "Jadi Founding Member →",
+      "ctaSecondary": "Lihat langganan"
+    }
+  },
+  "pressKit": {
+    "facts": {
+      "whatLabel": "Apa",
+      "whatValue": "Training club yang membayar uang tunai",
+      "platformLabel": "Platform",
+      "platformValue": "iOS dan Android",
+      "stageLabel": "Tahap",
+      "stageValue": "Live di App Store dan Google Play",
+      "pricingLabel": "Harga",
+      "pricingValue": "Level Free + €89.99/thn",
+      "exercisesLabel": "Gerakan",
+      "exercisesValue": "820+",
+      "workoutsLabel": "Latihan",
+      "workoutsValue": "140",
+      "payoutLabel": "Pencairan tantangan",
+      "payoutValue": "€5-€50 / siklus",
+      "cohortLabel": "Kohort tantangan",
+      "cohortValue": "Tempat terbatas / 30 hari"
+    },
+    "shots": {
+      "streak": "Streak dimulai",
+      "goal": "Target streak",
+      "calendar": "Kalender streak",
+      "rewards": "Tantangan uang",
+      "summary": "Ringkasan latihan",
+      "share": "Bagikan ke story",
+      "h2": "Foto produk.",
+      "note": "Tangkapan layar asli dari aplikasi · PNG · tanpa mock-up",
+      "home": "Beranda · latihan hari ini",
+      "run": "Tantangan hari ke-2"
+    },
+    "seo": {
+      "title": "Pers | Libo"
+    },
+    "hero": {
+      "badge": "Press kit",
+      "h1Line1": "Semua yang kamu",
+      "h1Line2": "butuhkan",
+      "h1Line3": "untuk meliput Libo.",
+      "subPre": "Logo, screenshot, bio founder, dan fakta-faktanya, siap dipakai. Untuk wawancara, akses beta, atau hal lain: "
+    },
+    "boilerplate": {
+      "title": "Tentang Libo",
+      "titleTag": "· boilerplate"
+    },
+    "founder": {
+      "title": "Noah F.",
+      "titleTag": "· founder",
+      "imgAlt": "Noah F., founder Libo",
+      "bio": "Noah berasal dari dunia olahraga prestasi Jerman: bertahun-tahun bermain sepak bola di Regionalliga, terpilih untuk DFB Stützpunkt dan Westfalenauswahl bersama Bonner SC. Ia juga desainer di balik label fashion Mieuxnoir dan pendiri Manufactnow, perusahaan produksi dan konsultasi fashion. Taruhannya dengan Libo: taruhan nyata mengalahkan motivasi, jadi klub ini menaruh uang sungguhan pada konsistensi member.",
+      "link": "Kisah lengkap founder →"
+    }
+  },
+  "affiliate": {
+    "ctaBtn": "Daftar ke program →",
+    "trustCommission": "Komisi seumur hidup",
+    "trustFollowers": "Min. jumlah follower",
+    "trustCookie": "Durasi cookie",
+    "seoTitle": "Creator Program: dapat 25% seumur hidup | Libo",
+    "seoDescription": "Ajak audiensmu ke Libo dan dapat komisi 25% dari setiap pembayaran langganan mereka, selama mereka tetap jadi member.",
+    "contextBar": "Komisi seumur hidup 25% dari setiap pembayaran, bukan cuma yang pertama",
+    "contextBarShort": "Komisi seumur hidup 25% dari setiap pembayaran",
+    "headlineLine1": "Audiensmu latihan.",
+    "headlineLine2": "Kamu dapat 25% seumur hidup.",
+    "subhead": "Ajak audiensmu ke aplikasi latihan yang benar-benar kamu pakai. Komisi 25% dari setiap pembayaran langganan mereka, selama mereka tetap jadi member dan kamu juga.",
+    "calcHeading": "Berapa nilainya?",
+    "calcSub": "Ubah dedikasimu jadi sumber penghasilan yang menghargai usaha dan pengaruhmu.",
+    "calcUsersLabel": "Member berbayar yang kamu bawa",
+    "calcEarningsLabel": "Perkiraan penghasilan per tahun",
+    "calcTooltip": "Diperkirakan dari komisi 25% atas langganan tahunan €89.99. Penghasilan sebenarnya tergantung paket dan berapa lama member bertahan.",
+    "howHeading": "Link → member → pencairan.",
+    "step1Title": "Daftar",
+    "step1Body": "Kamu latihan, melatih, punya gym, atau posting soal fitness? Daftar dalam kurang dari 2 menit. Tanpa minimum follower.",
+    "step2Title": "Bagikan link-mu",
+    "step2Body": "Link referral unikmu, di mana saja: bio, caption, deskripsi, newsletter.",
+    "step3Title": "Dapat tiap bulan",
+    "step3Body": "25% dari setiap langganan baru dan setiap perpanjangan. Dibayarkan tiap bulan.",
+    "faqHeading": "Ada pertanyaan?",
+    "ctaHeadline": "Siap dapat penghasilan dari hari pertama?",
+    "ctaSub": "Daftar sekarang dan link-mu sudah aktif sebelum kami meluncur. Setiap Founding Member yang kamu bawa dihitung sejak pembayaran pertamanya.",
+    "trustFollowersMobile": "Min. follower",
+    "trustPayoutValue": "Bulanan",
+    "trustPayout": "Pencairan",
+    "calcCaption": "25% dari €89.99/thn per member, setiap tahun mereka perpanjang."
+  },
+  "affiliateApply": {
+    "errFirstName": "Nama depan wajib diisi.",
+    "errLastName": "Nama belakang wajib diisi.",
+    "errEmail": "Email wajib diisi.",
+    "errEmailFormat": "Masukkan email yang valid.",
+    "errEmailMatch": "Alamat email tidak sama.",
+    "errMainChannel": "Tambahkan link ke channel utamamu.",
+    "errAudience": "Beri tahu kami ukuran audiensmu.",
+    "errSubmit": "Lamaranmu gagal dikirim. Coba lagi, atau email kami langsung di affiliates@liboworld.com.",
+    "seoTitle": "Daftar ke Libo Creator Program",
+    "seoDescription": "Daftar ke Libo Creator Program dan dapat komisi 25% dari setiap pembayaran langganan audiensmu.",
+    "contextBar": "Komisi seumur hidup 25% dari setiap pembayaran, bukan cuma yang pertama",
+    "contextBarShort": "Komisi seumur hidup 25%",
+    "back": "Kembali ke program",
+    "headlineLine1": "Daftar ke Libo",
+    "headlineLine2": "Creator Program.",
+    "sub": "Ceritakan soal audiensmu. Kalau cocok, kami akan menghubungimu dalam 5 hari kerja.",
+    "sentTitle": "Lamaran diterima ✓",
+    "sentBody": "Kami membaca setiap lamaran. Kalau cocok, kami akan menghubungimu dalam 5 hari kerja di alamat yang kamu berikan.",
+    "hint": "Kolom bertanda bintang (*) wajib diisi.",
+    "generalTitle": "Umum",
+    "firstName": "Nama depan",
+    "lastName": "Nama belakang",
+    "email": "Email",
+    "emailConfirm": "Konfirmasi email",
+    "companyTitle": "Perusahaan",
+    "companyName": "Nama perusahaan / pribadi / website",
+    "audienceTitle": "Audiens",
+    "mainChannel": "Website / media sosial utama tempat kamu akan beriklan (link)",
+    "audienceSize": "Ukuran audiens (opsional)",
+    "audienceSizePlaceholder": "Berapa pun boleh. Kosongkan kalau mau",
+    "otherChannels": "Website / media sosial lain (tambahkan semua)",
+    "termsBoxAria": "Ketentuan Creator Program",
+    "submitting": "Mengirim…",
+    "submit": "Daftar"
+  },
+  "consent": {
+    "aria": "Pilihan cookie",
+    "title": "Soal cookie, kamu yang tentukan",
+    "intro": "Tidak ada yang melacakmu sebelum kamu mengizinkan. Pilih yang kamu setujui. Kamu bisa mengubahnya kapan saja.",
+    "necessaryLabel": "Wajib",
+    "necessaryAlways": "Selalu aktif",
+    "necessaryBody": "Membuat situs tetap berfungsi dan mengingat pilihan ini. Tanpa pelacakan, tidak ada yang dibagikan.",
+    "analyticsLabel": "Analitik",
+    "analyticsBody": "Google Analytics 4 (Google). Menghitung halaman mana yang dikunjungi, kira-kira dari mana dan dengan jenis perangkat apa, dan memasang cookie untuk itu.",
+    "marketingLabel": "Pemasaran",
+    "marketingBody": "Meta Pixel (Meta). Memberi tahu kami iklan mana yang benar-benar menghasilkan pendaftaran, memasang cookie, dan membagikan kunjunganmu ke Meta.",
+    "reject": "Tolak semua",
+    "accept": "Terima semua",
+    "manage": "Atur preferensi",
+    "save": "Simpan pilihanku",
+    "privacyLink": "Cara kami mengelola datamu",
+    "note": "Tidak ada yang dicentang untukmu. Ubah pikiranmu kapan saja lewat “Pengaturan cookie” di footer."
+  },
+  "earnPages": {
+    "common": {
+      "free": "Free",
+      "premium": "Premium",
+      "elite": "Elite",
+      "points": "poin",
+      "ctaTitle": "Latihan dan dapat hadiah.",
+      "ctaSub": "Gratis di iPhone dan Android."
+    },
+    "nav": {
+      "earn": "Dapatkan",
+      "howItWorks": "Cara kerjanya",
+      "challenges": "Tantangan uang",
+      "giveaway": "Giveaway",
+      "rewards": "Hadiah",
+      "features": "Fitur",
+      "exercises": "Gerakan",
+      "membership": "Langganan",
+      "faq": "FAQ",
+      "earnMenu": "Menu Dapatkan",
+      "allFeatures": "Semua fitur",
+      "blueprint": "12-Month Blueprint",
+      "creatorProgram": "Creator Program"
+    },
+    "premiumStrip": {
+      "title": "Premium dapat poin 2×",
+      "text": "Dan poinnya berlaku 90 hari, bukan 30."
+    },
+    "next": {
+      "heading": "Cara lain untuk dapat hadiah",
+      "cta": "Lihat lagi",
+      "earn": {
+        "title": "Libo Points",
+        "text": "Yang kamu dapat dari setiap latihan."
+      },
+      "challenges": {
+        "title": "Tantangan uang",
+        "text": "Rep harian selama 30 hari, uang sungguhan saat kamu selesai."
+      },
+      "giveaway": {
+        "title": "Giveaway",
+        "text": "Satu hadiah besar setiap bulan. Member Premium otomatis ikut."
+      },
+      "rewards": {
+        "title": "Toko hadiah",
+        "text": "Tukar poin dengan kartu hadiah atau uang tunai."
+      }
+    },
+    "earn": {
+      "seo": {
+        "title": "Libo Points: latihan, kumpulkan, tukar | Libo",
+        "description": "Setiap latihan memberi Libo Points. Tukar di toko hadiah dengan kartu hadiah dan uang tunai. Premium dapat 2×."
+      },
+      "eyebrow": "Libo Points",
+      "title1": "Latihan. Kumpulkan.",
+      "title2": "Tukar.",
+      "sub": "Setiap latihan memberi poin. Tukar dengan kartu hadiah dan uang tunai.",
+      "ctaRewards": "Lihat hadiahnya",
+      "steps": {
+        "heading": "Cara kerjanya",
+        "s1": {
+          "title": "Latihan",
+          "text": "Selesaikan latihan di aplikasi."
+        },
+        "s2": {
+          "title": "Kumpulkan",
+          "text": "Poin langsung masuk ke saldomu."
+        },
+        "s3": {
+          "title": "Tukar",
+          "text": "Tukar dengan kartu hadiah atau uang tunai."
+        }
+      },
+      "table": {
+        "heading": "Yang kamu dapat",
+        "toggleLabel": "Tampilkan poin untuk",
+        "fine": "Nilai dasar. Latihan yang sangat singkat atau sangat ringan dapat lebih sedikit.",
+        "screenAlt": "Riwayat Libo Points di aplikasi"
+      },
+      "actions": {
+        "workout": "Selesaikan latihan",
+        "challengeDay": "Hari tantangan uang",
+        "achievement": "Buka pencapaian",
+        "friend": "Teman yang kamu ajak latihan",
+        "streak": "Pencapaian streak"
+      },
+      "streakDays_other": "{{count}} hari",
+      "expiry": "Poin hanya kedaluwarsa setelah {{months}} bulan tanpa latihan",
+      "rules": "Aturan hadiah"
+    },
+    "rewards": {
+      "seo": {
+        "title": "Toko hadiah: kartu hadiah dan uang tunai untuk latihanmu | Libo",
+        "description": "Tukar Libo Points dengan kartu hadiah atau uang tunai €5, €10, atau €20. Tanpa undian, tanpa keberuntungan: harga tetap dalam poin."
+      },
+      "eyebrow": "Toko hadiah",
+      "title1": "Poinmu.",
+      "title2": "Hadiah nyata.",
+      "sub": "Tukar Libo Points dengan kartu hadiah atau uang tunai. Harga tetap, tanpa undian.",
+      "ctaEarn": "Cara dapat poin",
+      "challengeLink": "Datang untuk tantangan uang 30 hari?",
+      "gift": {
+        "heading": "Kartu hadiah",
+        "lead": "Pilih merek saat kamu menukarkan.",
+        "alt": "Kartu hadiah €{{value}}"
+      },
+      "cash": {
+        "heading": "Uang tunai",
+        "lead": "Dibayar ke PayPal, Revolut, Wise, atau rekening bankmu.",
+        "alt": "€{{value}} tunai"
+      },
+      "items": {
+        "heading": "Hadiah besar",
+        "cash": "Atau €{{cash}} tunai sebagai gantinya",
+        "trademark": "iPhone adalah merek dagang Apple Inc. Libo tidak berafiliasi dengan Apple."
+      },
+      "steps": {
+        "heading": "Cara menukarkan",
+        "s1": {
+          "title": "Kumpulkan",
+          "text": "Latihan dan kumpulkan Libo Points."
+        },
+        "s2": {
+          "title": "Pilih",
+          "text": "Pilih kartu di tab Hadiah di aplikasi."
+        },
+        "s3": {
+          "title": "Terima",
+          "text": "Kode atau uangmu tiba dalam {{days}} hari."
+        }
+      },
+      "premiumText": "Premium dapat poin 2× dan membuka kartu €20.",
+      "rules": "Aturan hadiah"
+    },
+    "giveaway": {
+      "seo": {
+        "title": "Menangkan {{prize}}: giveaway Libo | Libo",
+        "description": "Member Premium otomatis ikut. Latihan sekali selama putaran berlangsung untuk mengaktifkan kesempatanmu. Menangkan {{prize}}."
+      },
+      "eyebrow": "Giveaway · Putaran {{n}}",
+      "eyebrowNone": "Giveaway",
+      "title1": "Menangkan",
+      "titleNone": "Giveaway berikutnya segera.",
+      "sub": "Member Premium otomatis ikut. Latihan sekali selama putaran berlangsung untuk mengaktifkan kesempatanmu.",
+      "status": {
+        "open": "Dibuka sekarang · ditutup {{closes}}, 23:59 waktu Berlin",
+        "upcoming": "Dibuka {{opens}} · ditutup {{closes}}",
+        "closed": "Ditutup pada {{closes}}"
+      },
+      "cash": "Lebih suka uang tunai? Ambil €{{cash}} sebagai ganti {{prize}}.",
+      "steps": {
+        "heading": "Cara ikut",
+        "s1": {
+          "title": "Latihan sekali",
+          "text": "Satu latihan selama putaran mengaktifkan kesempatanmu."
+        },
+        "s2": {
+          "title": "Kamu ikut",
+          "text": "Tanpa formulir. Di Premium, kesempatan ditambahkan untukmu."
+        },
+        "s3": {
+          "title": "Undian",
+          "text": "Pemenang diundi saat putaran ditutup."
+        }
+      },
+      "entries": {
+        "heading": "Kesempatanmu",
+        "lead": "Setiap bulan berturut-turut kamu latihan, jumlah yang sama ditambahkan lagi.",
+        "caption": "Kesempatan per putaran menurut paket dan bulan latihan berturut-turut",
+        "months": "Bulan berturut-turut",
+        "firstRound": "Putaran pertama",
+        "monthsInRow_other": "{{count}} bulan"
+      },
+      "screenAlt": "Giveaway di aplikasi",
+      "premiumText": "Premium dapat 3 kesempatan setiap putaran, plus 3 untuk setiap bulan berturut-turut kamu latihan.",
+      "rules": "Aturan resmi giveaway",
+      "countdown": {
+        "opensIn": "Dibuka dalam",
+        "closesIn": "Ditutup dalam"
+      },
+      "chip": {
+        "open": "Dibuka sekarang",
+        "upcoming": "Dibuka {{date}}",
+        "closed": "Ditutup"
+      },
+      "timeline": {
+        "draw": "Diundi saat penutupan",
+        "announced": "Pemenang diumumkan {{date}}"
+      },
+      "trust": {
+        "label": "Cara giveaway dijalankan",
+        "random": "Diundi secara acak oleh komputer",
+        "promoter": "Dijalankan oleh Noah Fofana, dengan nama usaha Libo World, Andernach",
+        "post": "Ikut gratis lewat pos",
+        "noCancel": "Tidak pernah dibatalkan karena peserta sedikit",
+        "link": "Baca aturannya"
+      },
+      "prize": {
+        "eyebrow": "Hadiahnya",
+        "cash": "Atau €{{cash}} tunai sebagai gantinya, kalau pemenang mau.",
+        "rules": "Aturan"
+      },
+      "next": {
+        "eyebrow": "Dibuka berikutnya",
+        "meta": "Dibuka {{opens}}"
+      }
+    },
+    "features": {
+      "seo": {
+        "title": "Fitur: latihan, rencana, pelatih, dan 820+ gerakan | Libo",
+        "description": "Latihan hari ini dipilihkan untukmu, 820+ gerakan, latihan di gym dan di rumah, kardio, peregangan dan pemulihan, rencana yang bisa kamu edit, dan pelatih yang paham latihanmu."
+      },
+      "eyebrow": "Aplikasinya",
+      "title1": "Semua yang kamu butuhkan",
+      "title2": "untuk latihan.",
+      "sub": "Latihan yang dipilihkan untukmu, 820+ gerakan, dan pelatih yang paham latihanmu. Gym, rumah, kardio, peregangan, dan pemulihan.",
+      "items": {
+        "today": {
+          "title": "Latihan hari ini, sudah dipilih",
+          "text": "Buka aplikasinya dan sesi hari ini sudah siap.",
+          "alt": "Layar beranda dengan latihan hari ini"
+        },
+        "library": {
+          "title": "820+ gerakan",
+          "text": "Hampir setiap gerakan ada videonya, per otot, gaya, dan tempat. Gym, rumah, atau di luar.",
+          "alt": "Layar Jelajahi dengan kelompok otot",
+          "link": "Jelajahi library"
+        },
+        "player": {
+          "title": "Ikuti, catat setiap set",
+          "text": "Video, set, rep, dan beban di satu tempat, dengan hasil terakhir dan terbaikmu langsung terlihat.",
+          "alt": "Pemutar latihan mencatat set"
+        },
+        "coach": {
+          "title": "Tanya pelatihmu",
+          "text": "Pertanyaan soal latihanmu, dijawab dari datamu sendiri. Ketik atau bicara.",
+          "alt": "Chat pelatih menjawab pertanyaan"
+        },
+        "generator": {
+          "title": "Dibuat untukmu",
+          "text": "Pilih target, waktu, dan alatmu. Dapatkan latihan atau rencana lengkap dalam hitungan detik.",
+          "alt": "Pembuat latihan",
+          "link": "Lihat latihannya"
+        },
+        "editor": {
+          "title": "Sesuaikan sendiri",
+          "text": "Ubah urutan, tukar, tambah, atau hapus. Ubah set, rep, dan istirahat. Pemanasan dan pendinginan sudah termasuk.",
+          "alt": "Editor rencana"
+        },
+        "earn": {
+          "title": "Latihan dan dapat hadiah",
+          "text": "Latihan memberi poin, poin ditukar hadiah, dan tantangan uang membayar.",
+          "alt": "Tab Hadiah",
+          "link": "Cara kerja poin"
+        },
+        "plan": {
+          "title": "Ikuti rencana",
+          "text": "Rencana beberapa minggu untuk otot, turun lemak, atau mobilitas. Setiap sesi tersusun, minggu demi minggu.",
+          "alt": "Rencana aktif di aplikasi",
+          "link": "Cari rencanamu"
+        },
+        "phases": {
+          "title": "Pemanasan dan pendinginan, kamu yang tentukan",
+          "text": "Setiap latihan dilengkapi pemanasan dan pendinginan. Pakai keduanya, matikan salah satu sebelum mulai, atau lewati pemanasan secara default.",
+          "alt": "Sesi rencana dengan pemanasan aktif"
+        }
+      },
+      "extras": {
+        "heading": "Juga di aplikasi",
+        "offline": {
+          "title": "Offline",
+          "text": "Simpan rencana dan latihan tanpa sinyal."
+        },
+        "languages": {
+          "title": "15 bahasa",
+          "text": "Panduan suara dalam 15 bahasa, dari Inggris dan Spanyol sampai Mandarin dan Hindi."
+        },
+        "notes": {
+          "title": "Catatan persiapan",
+          "text": "Cara menyiapkan setiap gerakan."
+        },
+        "equipment": {
+          "title": "Alat apa pun",
+          "text": "Berat badan, dumbel, atau gym lengkap."
+        },
+        "streak": {
+          "title": "Pelindung streak",
+          "text": "Hari yang terlewat tertutupi. Streak-mu tidak pernah kembali ke nol."
+        },
+        "settings": {
+          "title": "Pengaturan yang tersimpan",
+          "text": "Lewati pemanasan secara default, satuan, panduan suara, dan lainnya."
+        }
+      },
+      "premiumText": "Premium membuka library lengkap dan dapat poin 2×.",
+      "ctaSub": "Gratis di-download. Tidak perlu kartu.",
+      "formats": {
+        "heading": "Latihan dengan caramu",
+        "sub": "Gym atau rumah, berat atau ringan. Pilih formatnya, Libo urus sisanya.",
+        "link": "Lihat latihan",
+        "app": "Di aplikasi",
+        "gym": {
+          "title": "Gym",
+          "text": "Mesin, kabel, dan beban bebas."
+        },
+        "home": {
+          "title": "Rumah",
+          "text": "Berat badan atau sepasang dumbel."
+        },
+        "cardio": {
+          "title": "Kardio dan HIIT",
+          "text": "Sepeda, rower, atau tanpa alat sama sekali."
+        },
+        "stretching": {
+          "title": "Peregangan dan pemulihan",
+          "text": "Mobilitas, pendinginan, dan hari santai."
+        },
+        "routines": {
+          "title": "Pagi dan malam",
+          "text": "Rutinitas singkat untuk bangun atau bersantai."
+        },
+        "programs": {
+          "title": "Program 30 hari",
+          "text": "Seluruh tubuh, core, pull-up pertamamu. Hari demi hari."
+        }
+      },
+      "moreHeading": "Lainnya dari Libo"
+    },
+    "faq": {
+      "seo": {
+        "title": "FAQ: poin, tantangan uang, giveaway, dan langganan | Libo",
+        "description": "Jawaban soal Libo Points, tantangan uang, giveaway bulanan, langganan, dan aplikasinya."
+      },
+      "eyebrow": "FAQ",
+      "title": "Pertanyaan, terjawab.",
+      "tabsLabel": "Topik pertanyaan",
+      "tabs": {
+        "points": "Poin",
+        "challenges": "Tantangan",
+        "giveaway": "Giveaway",
+        "membership": "Langganan",
+        "app": "Aplikasi"
+      },
+      "rulesLinks": {
+        "rewardsRules": "Aturan hadiah",
+        "challengeRules": "Aturan tantangan uang",
+        "giveawayRules": "Aturan resmi giveaway"
+      },
+      "contact": "Masih bingung? Tulis ke kami di",
+      "qPointsWhat": "Apa itu Libo Points?",
+      "aPointsWhat": "Poin yang kamu dapat dengan latihan di aplikasi. Kamu menukarnya di toko hadiah dengan kartu hadiah atau uang tunai.",
+      "qPointsEarn": "Bagaimana cara dapat poin?",
+      "aPointsEarn": "Selesaikan latihan, capai pencapaian streak, selesaikan hari tantangan uang, buka pencapaian, atau ajak teman yang latihan. Premium dapat 2×.",
+      "qPointsExpire": "Apakah poin bisa kedaluwarsa?",
+      "aPointsExpire": "Hanya kalau kamu berhenti latihan. Poinmu hanya kedaluwarsa setelah 6 bulan tanpa latihan, di setiap paket. Satu latihan memulai lagi hitungan 6 bulan dan semua poinmu tetap aman. Kalau kamu menerima email kami, kami ingatkan 2 minggu sebelumnya, dan aplikasi menampilkan tanggalnya di 2 minggu terakhir.",
+      "qPointsSpend": "Bisa ditukar dengan apa?",
+      "aPointsSpend": "Kartu hadiah dan uang tunai mulai dari €5 (5.000 poin). Kartu €20 dan hadiah fisik untuk member Premium.",
+      "qPointsBuy": "Bisakah aku membeli poin?",
+      "aPointsBuy": "Tidak. Poin hanya didapat dari latihan.",
+      "qChallengeMiss": "Bagaimana kalau aku melewatkan satu hari?",
+      "aChallengeMiss": "Pelindung streak menutupi satu hari yang terlewat. Premium dapat satu per tantangan, dan siapa pun yang latihan 60 dari 90 hari terakhir dapat satu lagi. Lewatkan satu hari tanpa pelindung dan run-mu berakhir.",
+      "qChallengePaid": "Bagaimana aku dibayar?",
+      "aChallengePaid": "Saat kamu selesai, klaim uangmu di aplikasi dan pilih PayPal, Revolut, Wise, atau transfer bank.",
+      "qGiveawayEnter": "Bagaimana cara ikut giveaway?",
+      "aGiveawayEnter": "Di Premium kamu tidak perlu melakukan apa pun: kamu otomatis ikut, dan satu latihan selama putaran mengaktifkan kesempatanmu. Siapa pun yang memenuhi syarat juga bisa ikut gratis lewat pos.",
+      "qGiveawayPay": "Apakah aku harus bayar untuk ikut?",
+      "aGiveawayPay": "Tidak perlu pembelian: siapa pun yang memenuhi syarat bisa ikut gratis lewat pos. Di aplikasi, member Premium dapat 3 kesempatan, plus jumlah yang sama lagi untuk setiap bulan berturut-turut mereka latihan.",
+      "qGiveawayWho": "Siapa yang bisa ikut?",
+      "aGiveawayWho": "Member berusia 16 tahun ke atas. Pemenang berusia 16 atau 17 tahun dibayar lewat orang tua atau wali. Beberapa negara dikecualikan: lihat aturannya.",
+      "qGiveawayCash": "Bisakah aku ambil uang tunai sebagai ganti hadiahnya?",
+      "aGiveawayCash": "Bisa. Setiap hadiah punya alternatif uang tunai sebesar 80% dari harganya.",
+      "qCancel": "Bisakah aku membatalkan Premium?",
+      "aCancel": "Bisa, kapan saja, di pengaturan langganan App Store atau Google Play. Premium tetap berjalan sampai akhir periode yang sudah kamu bayar.",
+      "qChallengeHow": "Bagaimana cara kerja tantangan uang?",
+      "aChallengeHow": "Ikut tantangan 30 hari, rekam rep-mu setiap hari supaya aplikasi bisa memverifikasinya, dan dapat bayaran tunai saat kamu selesai. Tantangan €5 gratis untuk ikut; tantangan €15 dan €50 untuk member Premium."
+    },
+    "footer": {
+      "trainTitle": "Latihan"
+    },
+    "big": {
+      "earn": "poin untuk setiap latihan",
+      "rewards": "poin = €{{value}} sebagai kartu hadiah atau uang tunai",
+      "giveaway": "kesempatan per putaran, Premium di bulan ke-12",
+      "features": "gerakan di library"
+    },
+    "navDesc": {
+      "features": "Semua yang ada di aplikasi, layar demi layar.",
+      "blueprint": "Rencana gratis Noah: 69 → 77 kg, di aplikasi.",
+      "creator": "Buat video Libo, dapat 25% seumur hidup."
+    }
+  },
+  "homeEarn": {
+    "eyebrow": "Latihan dan dapat hadiah",
+    "h2a": "Latihanmu",
+    "h2b": "membayarmu kembali.",
+    "sub": "Libo lebih dari sekadar aplikasi latihan. Setiap latihan memberi poin untuk kartu hadiah dan uang tunai, Premium membuatmu ikut giveaway bulanan, dan tantangan uang membayar uang sungguhan.",
+    "points": {
+      "title": "Poin",
+      "text": "+{{n}} poin untuk setiap latihan yang kamu selesaikan. Premium dapat 2×.",
+      "link": "Cara kerja poin"
+    },
+    "rewards": {
+      "title": "Toko hadiah",
+      "text": "Tukar poin dengan kartu hadiah dan uang tunai, mulai dari {{pts}} poin.",
+      "link": "Lihat tokonya"
+    },
+    "giveaway": {
+      "title": "Giveaway",
+      "text": "Putaran ini: {{prize}}. Di Premium, latihan sekali dan kamu ikut.",
+      "textNone": "Satu giveaway besar setiap bulan. Di Premium, latihan sekali dan kamu ikut.",
+      "link": "Lihat giveaway"
+    },
+    "challenges": {
+      "title": "Tantangan uang",
+      "text": "Selesaikan 30 hari berturut-turut dan dapat bayaran hingga €{{max}}.",
+      "link": "Pilih tantangan"
+    },
+    "stats": {
+      "exercises": "{{n}} gerakan",
+      "l1": "Gerakan di library",
+      "l2": "Latihan terpandu",
+      "l3": "Bayaran tertinggi, 30 hari berturut-turut",
+      "l4": "Poin per latihan"
+    }
+  },
+  "findPlan": {
+    "seo": {
+      "title": "Cari rencanamu | Libo",
+      "description": "Enam pertanyaan singkat. Lihat rencana latihan yang dibuat aplikasi Libo untukmu, di gym atau di rumah, plus latihan gratis yang bisa kamu mulai hari ini."
+    },
+    "intro": {
+      "eyebrow": "Cari rencanamu",
+      "title1": "Cari rencana",
+      "title2": "yang dibuat untukmu.",
+      "sub": "Enam pertanyaan singkat. Lihat rencana yang dibuat aplikasi Libo untukmu, plus latihan gratis yang cocok.",
+      "start": "Cari rencanamu",
+      "note": "Sekitar satu menit. Tidak ada yang disimpan."
+    },
+    "progress": "Pertanyaan {{n}} dari {{total}}",
+    "back": "Kembali",
+    "result": {
+      "eyebrow": "Rencanamu",
+      "days": "{{count}} hari seminggu",
+      "weeks": "{{count}} minggu",
+      "split": {
+        "full_body": "Seluruh tubuh",
+        "upper_lower": "Atas / bawah",
+        "push_pull_legs": "Push / pull / kaki"
+      },
+      "level": {
+        "beginner": "Level pemula",
+        "intermediate": "Level menengah",
+        "advanced": "Level mahir"
+      },
+      "ramped": "Mulai dari {{count}} hari seminggu, sesuai cara kamu latihan belakangan ini.",
+      "phases": "Pemanasan dan pendinginan di setiap sesi. Matikan salah satunya kapan pun kamu mau.",
+      "appTitle": "Dapatkan rencana lengkapnya di aplikasi",
+      "appText": "Aplikasi Libo menanyakan pertanyaan yang sama dan menyusun setiap sesi rencanamu, minggu demi minggu. Gratis di-download.",
+      "restart": "Mulai lagi",
+      "qrCaption": "Scan dengan kamera ponselmu untuk download aplikasinya.",
+      "qrAlt": "Kode QR untuk download aplikasi Libo"
+    },
+    "questions": {
+      "goal": {
+        "section": "Yang paling penting",
+        "title": "Target utamamu",
+        "options": {
+          "lose_weight": {
+            "label": "Turunkan Berat",
+            "sub": "Bakar lemak dan jadi lebih ramping"
+          },
+          "build_muscle": {
+            "label": "Bangun Otot",
+            "sub": "Jadi lebih kuat dan besar"
+          },
+          "improve_mobility": {
+            "label": "Tingkatkan Mobilitas",
+            "sub": "Gerak lebih enak, badan lebih enak"
+          },
+          "stay_active": {
+            "label": "Tetap Aktif",
+            "sub": "Jaga gaya hidup sehat"
+          },
+          "reduce_stress": {
+            "label": "Kurangi Stres",
+            "sub": "Seimbang mental dan fisik"
+          }
+        }
+      },
+      "equipment": {
+        "section": "Supaya setiap gerakan cocok",
+        "title": "Kamu latihan pakai apa",
+        "subtitle": "Pilih yang paling lengkap yang bisa kamu pakai. Ini menentukan gerakan mana yang masuk ke rencanamu.",
+        "options": {
+          "bodyweight": {
+            "label": "Hanya berat badan",
+            "sub": "Tanpa alat"
+          },
+          "resistance_bands": {
+            "label": "Resistance band",
+            "sub": "Band di rumah atau di perjalanan"
+          },
+          "dumbbells": {
+            "label": "Dumbel",
+            "sub": "Dumbel, barbel, atau palang pull-up"
+          },
+          "full_gym": {
+            "label": "Gym lengkap",
+            "sub": "Mesin, kabel, dan beban bebas"
+          }
+        }
+      },
+      "experience": {
+        "section": "Supaya levelnya pas",
+        "title": "Pengalamanmu",
+        "options": {
+          "beginner": {
+            "label": "Pemula",
+            "sub": "Baru mulai latihan"
+          },
+          "intermediate": {
+            "label": "Menengah",
+            "sub": "1-2 tahun latihan"
+          },
+          "advanced": {
+            "label": "Mahir",
+            "sub": "3+ tahun latihan konsisten"
+          }
+        }
+      },
+      "recentTraining": {
+        "section": "Titik awalmu",
+        "title": "Latihan belakangan ini?",
+        "subtitle": "3 bulan terakhir, jujur saja. Ini menentukan seberapa cepat kami menaikkan intensitas.",
+        "options": {
+          "regular": {
+            "label": "Latihan rutin",
+            "sub": "3+ sesi hampir setiap minggu"
+          },
+          "onAndOff": {
+            "label": "Kadang-kadang",
+            "sub": "Ada minggu latihan, ada minggu kosong"
+          },
+          "comingBack": {
+            "label": "Baru kembali",
+            "sub": "Sempat istirahat (berbulan-bulan atau lebih)"
+          },
+          "startingFresh": {
+            "label": "Mulai dari nol",
+            "sub": "Blok latihan serius pertama"
+          }
+        }
+      },
+      "days": {
+        "section": "Komitmenmu",
+        "title": "Hari per minggu",
+        "options": {
+          "2": {
+            "label": "2 hari",
+            "sub": "Ringan dan mudah dijaga"
+          },
+          "3": {
+            "label": "3 hari",
+            "sub": "Pas untuk kebanyakan target"
+          },
+          "4": {
+            "label": "4 hari",
+            "sub": "Komitmen solid"
+          },
+          "5": {
+            "label": "5 hari",
+            "sub": "Dedikasi tinggi"
+          },
+          "6": {
+            "label": "6+ hari",
+            "sub": "Mode atlet"
+          }
+        }
+      },
+      "minutes": {
+        "section": "Komitmenmu",
+        "title": "Durasi sesi",
+        "options": {
+          "20": {
+            "label": "15-20 mnt",
+            "sub": "Cepat dan efisien"
+          },
+          "45": {
+            "label": "30-45 mnt",
+            "sub": "Sesi seimbang"
+          },
+          "60": {
+            "label": "45-60 mnt",
+            "sub": "Latihan penuh"
+          },
+          "75": {
+            "label": "60+ mnt",
+            "sub": "Sesi latihan mendalam"
+          }
+        }
+      }
+    },
+    "theme": {
+      "lose_weight": {
+        "name": "LEAN BURN",
+        "blurb": "Kekuatan plus kondisioning untuk menjaga otot sambil lemak berkurang."
+      },
+      "build_muscle": {
+        "name": "MASS BUILDER",
+        "blurb": "Progressive overload untuk menambah ukuran dan kekuatan murni."
+      },
+      "improve_mobility": {
+        "name": "GERAK BEBAS",
+        "blurb": "Mobilitas dan kontrol supaya kamu bergerak lebih baik setiap hari."
+      },
+      "stay_active": {
+        "name": "TETAP KUAT",
+        "blurb": "Sesi seimbang yang menjaga kamu tetap konsisten dan berenergi."
+      },
+      "reduce_stress": {
+        "name": "TENANG & KUAT",
+        "blurb": "Gerakan penuh kesadaran untuk melepas ketegangan dan reset."
+      }
+    }
+  },
+  "giveawayBar": {
+    "open": {
+      "full": "Giveaway {{prize}} sedang berlangsung: member Premium otomatis ikut, berakhir {{date}}",
+      "short": "Giveaway {{prize}} sedang berlangsung →"
+    },
+    "upcoming": {
+      "full": "Giveaway berikutnya: {{prize}}, dibuka {{date}}. Member Premium otomatis ikut",
+      "short": "Giveaway berikutnya: {{prize}} →"
+    }
+  },
+  "homeAd": {
+    "label": "Libo: Latihan dan dapat hadiah, iklannya",
+    "soundOn": "Suara nyala",
+    "soundOff": "Suara mati"
+  },
+  "halfPrice": {
+    "eyebrow": "Sebelum kamu pergi",
+    "title1": "Latihan dan dapat hadiah dengan",
+    "titleHot": "setengah harga",
+    "badgeTop": "Diskon 50%",
+    "badgeBottom": "3 bulan",
+    "body": "Latihanmu dibayar kembali. Dengan Premium kamu dapat:",
+    "label": "Alamat email",
+    "placeholder": "kamu@email.com",
+    "cta": "Ambil penawaranku",
+    "sending": "Mengirim",
+    "price": "€8.99 per bulan selama 3 bulan, lalu €17.99 per bulan. Batalkan kapan saja. Untuk member Premium baru.",
+    "privacy": "Kebijakan privasi",
+    "close": "Tutup",
+    "photoAlt": "Noah dari Libo memamerkan otot dengan satu orang bergelantungan di tiap lengan di sebuah jalan di Porto",
+    "sentTitle": "Cek email-mu",
+    "sentBody": "Kami mengirim link ke {{email}}. Ketuk tombol di dalamnya untuk dapat diskon 50%.",
+    "sentHint": "Tidak ada? Cek folder spam.",
+    "errEmail": "Email itu sepertinya salah. Cek dan coba lagi.",
+    "errLimited": "Kami sudah mengirim email. Cek inbox-mu, atau coba lagi dalam beberapa menit.",
+    "errServer": "Gagal. Coba lagi.",
+    "page": {
+      "loading": "Mengonfirmasi email-mu",
+      "okEyebrow": "Email dikonfirmasi",
+      "okTitle": "Diskon 50%-mu sudah siap",
+      "step1": "Download Libo",
+      "step2": "Buat akun dengan email yang sama",
+      "step3": "Ketuk \"Diskon 50% selama 3 bulan\" di tab Libo",
+      "badTitle": "Link ini tidak berfungsi",
+      "badBody": "Mungkin tidak lengkap atau sudah lama. Minta yang baru dan pakai email terbaru.",
+      "errTitle": "Ada yang salah",
+      "errBody": "Kami belum bisa mengonfirmasi email-mu sekarang.",
+      "retry": "Coba lagi",
+      "again": "Minta link baru",
+      "qr": "Scan dengan kamera ponselmu"
+    },
+    "perk1": "Poin 2× di setiap latihan, untuk kartu hadiah, uang tunai, atau perlengkapan Libo",
+    "perk2": "€15 tunai saat kamu menyelesaikan tantangan Premium 30 hari",
+    "perk3": "3 kesempatan di setiap giveaway",
+    "rules": "Lihat aturannya"
+  },
+  "blueprintApp": {
+    "eyebrow": "Gratis di aplikasi Libo",
+    "title": "Dapatkan 12-Month Blueprint gratis",
+    "body": "Cara Noah latihan dan makan selama setahun, 69 → 77 kg, ditulis lengkap. Gratis di dalam aplikasi: download Libo dan buka dari Beranda.",
+    "qrAlt": "Kode QR untuk download aplikasi Libo",
+    "qrCaption": "Scan dengan kamera ponselmu",
+    "close": "Tutup",
+    "before": "2023 · 69 kg",
+    "after": "Mei 2024 · 7 bulan berjalan",
+    "beforeAlt": "Noah tahun 2023 dengan berat 69 kg",
+    "afterAlt": "Noah di Mei 2024, tujuh bulan berjalan"
+  },
+  "blueprintVideos": {
+    "h2": "Tonton kisahnya",
+    "sub": "Noah menceritakan setahun itu di YouTube.",
+    "long": "Kisah lengkapnya",
+    "longMeta": "12 mnt · Tonton di YouTube →",
+    "shortMeta": "Tonton di YouTube →",
+    "short1": "Tujuh tahun di 69 kg",
+    "short2": "Selalu bergerak",
+    "short3": "Bubur oat yang kumakan tiap hari",
+    "short4": "Kesalahanku soal set berat",
+    "soon": "Di YouTube 3 Des"
+  },
+  "shop": {
+    "seo": {
+      "title": "Libo Essentials | Toko",
+      "description": "Perlengkapan latihan sehari-hari dari Libo. Bayar dengan kartu, dengan Libo Points, atau keduanya."
+    },
+    "eyebrow": "Libo Essentials",
+    "title1": "Latihan pakai ini.",
+    "title2": "Bayar pakai poin.",
+    "sub": "Rilisan pertama perlengkapan latihan sehari-hari kami. Bayar dengan kartu, dengan Libo Points, atau keduanya.",
+    "rate": "{{points}} Libo Points = {{eur}}",
+    "comingSoon": {
+      "title": "Rilisan pertama segera hadir",
+      "sub": "Kami sedang memotret produknya sekarang. Terus latihan: poinmu akan siap untuk itu."
+    },
+    "loadError": "Toko gagal dimuat. Coba lagi sebentar lagi.",
+    "orPoints": "atau {{points}} poin",
+    "soldOut": "Habis",
+    "bag": "Tas",
+    "bagCount": "Tas ({{count}})",
+    "product": {
+      "colour": "Warna",
+      "size": "Ukuran",
+      "pickSize": "Pilih ukuran",
+      "add": "Tambah ke tas",
+      "added": "Ditambahkan ke tasmu",
+      "viewBag": "Ke tas",
+      "memberPrice": "Harga member",
+      "memberPriceNote": "Bayar dengan Libo Points: {{points}} poin = {{eur}}. Bayar penuh dengan poin, atau bagi dengan kartu.",
+      "notFound": "Produk ini tidak tersedia.",
+      "back": "Semua essentials"
+    },
+    "checkout": {
+      "title": "Tasmu",
+      "empty": "Tasmu kosong.",
+      "continue": "Lanjut belanja",
+      "remove": "Hapus",
+      "less": "Kurangi satu",
+      "more": "Tambah satu",
+      "signinTitle": "Masuk dengan akun Libo-mu",
+      "signinSub": "Libo Points-mu ada di akunmu. Kami akan mengirim kode 6 digit ke email-mu.",
+      "email": "Email",
+      "sendCode": "Kirim kode",
+      "code": "Kode 6 digit",
+      "verify": "Masuk",
+      "noAccount": "Kami tidak bisa mengirim kode. Cek email-nya, atau daftar dulu di aplikasi Libo.",
+      "badCode": "Kode itu tidak berhasil. Cek lagi atau kirim yang baru.",
+      "signedInAs": "Masuk sebagai {{email}}",
+      "signOut": "Keluar",
+      "changeEmail": "Pakai email lain",
+      "addressTitle": "Alamat pengiriman",
+      "name": "Nama lengkap",
+      "line1": "Jalan dan nomor",
+      "line2": "Apartemen, lantai (opsional)",
+      "postcode": "Kode pos",
+      "city": "Kota",
+      "country": "Negara",
+      "pointsTitle": "Pakai Libo Points-mu",
+      "balance": "Kamu punya {{points}} poin",
+      "noPoints": "Kamu belum punya poin untuk dipakai. Latihan di aplikasi untuk mendapatkannya.",
+      "pointsWorth": "{{points}} poin = {{eur}}",
+      "usePoints": "Poin yang dipakai",
+      "subtotal": "Subtotal",
+      "shipping": "Ongkir",
+      "free": "Gratis",
+      "pointsLine": "Libo Points ({{points}})",
+      "toPay": "Dibayar dengan kartu",
+      "total": "Total",
+      "placeOrder": "Pesan dan bayar",
+      "payTitle": "Pembayaran",
+      "pay": "Bayar {{eur}}",
+      "changeOrder": "Ubah pesanan",
+      "cardClosed": "Pembayaran kartu segera dibuka. Saat ini kamu bisa memesan kalau poinmu menutupi seluruh pesanan.",
+      "gbCard": "Kami hanya bisa mengirim ke UK kalau poinmu menutupi seluruh pesanan.",
+      "paymentFailed": "Pembayaran gagal. Coba lagi atau pakai kartu lain.",
+      "errors": {
+        "out_of_stock": "Ada barang di tasmu yang baru saja habis.",
+        "insufficient_points": "Poinmu tidak sebanyak itu.",
+        "invalid_address": "Cek alamat pengirimannya.",
+        "ship_country": "Kami tidak bisa mengirim pesanan ini ke negara itu.",
+        "card_amount_too_small": "Bagian kartu minimal 0.50 euro. Pakai poin sedikit lebih banyak atau lebih sedikit.",
+        "card_checkout_closed": "Pembayaran kartu segera dibuka. Saat ini kamu bisa memesan kalau poinmu menutupi seluruh pesanan.",
+        "not_authenticated": "Sesi masukmu habis. Masuk lagi.",
+        "not_available": "Ada barang di tasmu yang tidak bisa dipesan sekarang. Muat ulang halaman untuk memperbarui tasmu.",
+        "generic": "Ada yang salah dan tidak ada yang ditagih. Coba lagi."
+      },
+      "successTitle": "Pesanan dibuat",
+      "successSub": "Kami sedang mengirim konfirmasi ke email-mu, dan nomor resi begitu barangnya dikirim.",
+      "successCta": "Kembali ke toko"
+    },
+    "preview": {
+      "soon": "Segera hadir"
+    },
+    "orders": {
+      "link": "Pesananku",
+      "title": "Pesananku",
+      "loadError": "Pesananmu gagal dimuat. Coba lagi sebentar lagi.",
+      "empty": "Kamu belum memesan apa pun.",
+      "ordered": "Dipesan",
+      "shipped": "Dikirim",
+      "delivered": "Diterima",
+      "paidPoints": "{{points}} poin",
+      "paidCard": "{{eur}} dengan kartu",
+      "number": "Pesanan {{id}}",
+      "oneSize": "Satu ukuran",
+      "refunded": "Sudah di-refund. Poinmu sudah kembali ke akunmu; bagian kartu kembali ke kartumu dalam beberapa hari.",
+      "pendingPayment": "Menunggu pembayaranmu.",
+      "track": "Lacak paket"
+    }
+  },
+  "whatsappPage": {
+    "eyebrow": "Saluran WhatsApp",
+    "headline": "Gabung saluran Libo",
+    "reason1": "Tantangan uang baru, lebih dulu dari siapa pun",
+    "reason2": "Giveaway dan hadiah baru",
+    "reason3": "Update singkat, tanpa spam, keluar kapan saja",
+    "cta": "Gabung di WhatsApp",
+    "hint": "Tombol tidak terbuka? Ketuk ⋯ di atas lalu pilih \"Buka di browser\".",
+    "soon": "Saluran ini segera dibuka.",
+    "appTitle": "Atau mulai latihan dan dapat hadiah sekarang"
+  }
+}
