@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { colors } from '../../theme';
 import { KpiCard } from '../../components/admin/KpiCard';
 import { Button } from '../../components/admin/FormField';
+import { TrainingStylesCard } from '../../components/admin/TrainingStylesCard';
 import { fetchDashboardKpis, type DashboardKpis } from '../../lib/adminApi';
 
 const numberFmt = new Intl.NumberFormat();
@@ -121,6 +122,8 @@ export function DashboardPage() {
           return <KpiCard key={t.key} label={t.label} value={value} />;
         })}
       </div>
+
+      <TrainingStylesCard />
     </div>
   );
 }

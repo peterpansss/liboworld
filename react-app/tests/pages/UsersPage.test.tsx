@@ -84,6 +84,7 @@ vi.mock('../../src/lib/adminApi', async () => {
     fetchUserPointsLedger: vi.fn(async () => []),
     fetchLeaderboard: vi.fn(async () => []),
     fetchUserFirstReps: vi.fn(async () => ({ claim: { exercise: 'squat', claimed_at: '2026-12-20T10:00:00Z' } })),
+    fetchUserTrainingStyles: vi.fn(async () => ({ training_styles: ['core', 'glutes_legs'], locations: ['Home'] })),
     fetchUserEnrollmentExercises: vi.fn(async () => null),
     formatMovementDays: actual.formatMovementDays,
     movementLabel: actual.movementLabel,
@@ -113,6 +114,7 @@ const mocked = adminApi as unknown as {
   fetchUserPointsLedger: ReturnType<typeof vi.fn>;
   fetchLeaderboard: ReturnType<typeof vi.fn>;
   fetchUserFirstReps: ReturnType<typeof vi.fn>;
+  fetchUserTrainingStyles: ReturnType<typeof vi.fn>;
   fetchCashChallengeAccess: ReturnType<typeof vi.fn>;
   setCashChallengeAccess_unsafe: ReturnType<typeof vi.fn>;
   grantTickets: ReturnType<typeof vi.fn>;
@@ -188,6 +190,28 @@ describe('UsersPage - First 5 reps choice', () => {
     await openUserModal();
     await waitFor(() => expect(mocked.fetchUserFirstReps).toHaveBeenCalledWith('u_alice'));
     await waitFor(() => expect(screen.queryByTestId('first-reps-choice')).not.toBeInTheDocument());
+  });
+});
+
+describe('UsersPage - training styles picks', () => {
+  it('shows what the member likes to train and where', async () => {
+    await openUserModal();
+    expect(await screen.findByTestId('training-styles-picks')).toHaveTextContent(
+      'Likes to train: Core and abs, Glutes and legs · trains at Home',
+    );
+  });
+
+  it('shows Not asked yet for an older account', async () => {
+    mocked.fetchUserTrainingStyles.mockResolvedValueOnce({ training_styles: null, locations: null });
+    await openUserModal();
+    expect(await screen.findByTestId('training-styles-picks')).toHaveTextContent('Likes to train: Not asked yet');
+  });
+
+  it('hides the line when the column is not on this database', async () => {
+    mocked.fetchUserTrainingStyles.mockResolvedValueOnce(null);
+    await openUserModal();
+    await waitFor(() => expect(mocked.fetchUserTrainingStyles).toHaveBeenCalledWith('u_alice'));
+    await waitFor(() => expect(screen.queryByTestId('training-styles-picks')).not.toBeInTheDocument());
   });
 });
 

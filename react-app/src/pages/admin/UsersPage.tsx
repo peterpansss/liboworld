@@ -9,10 +9,12 @@ import { colors } from '../../theme';
 import { DataTable, type Column } from '../../components/admin/DataTable';
 import { Field, TextInput, Select, Button } from '../../components/admin/FormField';
 import { Modal } from '../../components/admin/Modal';
+import { formatTrainingStyles } from '../../lib/trainingStyles';
 import {
   listUsers,
   fetchUserTopWorkouts,
   fetchUserCodes,
+  fetchUserTrainingStyles,
   type AdminUserCodes,
   fetchCashChallengeAccess,
   type CashChallengeAccess,
@@ -1258,6 +1260,7 @@ function UserDetailModal({
               something you scan a table for. */}
           <Section title="Where they came from">
             <SignupAttribution user={user} />
+            <TrainingStylesPicks userId={user.id} />
             <UserCodes userId={user.id} />
           </Section>
 
@@ -1781,6 +1784,37 @@ function FirstRepsChoice({ userId }: { userId: string }) {
   return (
     <div style={{ fontSize: 13, color: colors.muted, marginBottom: 10 }} data-testid="first-reps-choice">
       First 5 reps: {value}
+    </div>
+  );
+}
+
+// "What do you like to train?": the member's picks. Hidden when the column
+// is not on this database yet (fetchUserTrainingStyles resolves null).
+function TrainingStylesPicks({ userId }: { userId: string }) {
+  const [state, setState] = useState<'loading' | 'hidden' | { training_styles: string[] | null; locations: string[] | null }>('loading');
+
+  useEffect(() => {
+    let cancelled = false;
+    setState('loading');
+    fetchUserTrainingStyles(userId).then((r) => {
+      if (!cancelled) setState(r === null ? 'hidden' : r);
+    });
+    return () => { cancelled = true; };
+  }, [userId]);
+
+  if (state === 'hidden') return null;
+  const places = state === 'loading' ? [] : (state.locations ?? []).filter(Boolean);
+  return (
+    <div style={{ fontSize: 13, color: colors.muted, margin: '10px 0' }} data-testid="training-styles-picks">
+      Likes to train:{' '}
+      {state === 'loading' ? (
+        <span style={{ color: colors.dim }}>Loading...</span>
+      ) : (
+        <span style={{ color: state.training_styles == null ? colors.dim : colors.text, fontWeight: 700 }}>
+          {formatTrainingStyles(state.training_styles)}
+        </span>
+      )}
+      {places.length > 0 && <span style={{ fontSize: 11, color: colors.muted }}> · trains at {places.join(', ')}</span>}
     </div>
   );
 }
