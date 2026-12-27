@@ -16,6 +16,7 @@ import {
   fetchUserCodes,
   fetchUserTrainingStyles,
   type AdminUserCodes,
+  type AdminUsedCode,
   fetchCashChallengeAccess,
   type CashChallengeAccess,
   fetchUserRecentWorkouts,
@@ -1471,7 +1472,10 @@ function UserDetailModal({
                   <tbody>
                     {recentWorkouts.map((w) => (
                       <tr key={w.id} style={{ borderTop: `1px solid ${colors.border}` }}>
-                        <td style={{ padding: '6px 4px', color: colors.muted }}>{formatDate(w.date)}</td>
+                        <td style={{ padding: '6px 4px', color: colors.muted, whiteSpace: 'nowrap' }}>
+                          {/* created_at = when the app saved the finished workout (your local time) */}
+                          {w.created_at ? formatDateTime(w.created_at) : formatDate(w.date)}
+                        </td>
                         <td style={{ padding: '6px 4px', color: colors.text }}>
                           {w.emoji ? `${w.emoji} ` : ''}
                           {w.workout_name}
@@ -1750,7 +1754,9 @@ function SignupAttribution({ user }: { user: AdminUserRow }) {
 
 /**
  * Which code the member came in with. Two separate worlds:
- *  - in-app codes (typed in "Have a code?") land in referral_conversions;
+ *  - in-app codes (typed in "Have a code?") land in referral_conversions,
+ *    and a creator code added after the first code lands in
+ *    creator_code_unlocks (content only, no points or boost);
  *  - store offer codes (LIBO2M, NOAHTRIAL, <CODE>50P...) are redeemed with
  *    Apple/Google directly and only reach us through the RevenueCat webhook,
  *    which records them from 3 Dec 2026 on.
@@ -1837,17 +1843,76 @@ function UserCodes({ userId }: { userId: string }) {
   const strong = (text: string) => <span style={{ color: colors.text, fontWeight: 700 }}>{text}</span>;
   const meta = (text: string) => <span style={{ fontSize: 11, color: colors.muted }}>{text}</span>;
 
+  // Newer RPC returns every code in codes_used; an older database only has
+  // the single referral row, so fall back to it.
+  const used: AdminUsedCode[] = codes?.codes_used
+    ?? (codes?.referral
+      ? [{
+          code: codes.referral.code,
+          code_type: codes.referral.code_type,
+          offer_kind: codes.referral.offer_kind,
+          referrer_name: codes.referral.referrer_name,
+          used_at: codes.referral.converted_at,
+          how: 'redeemed',
+          boost_multiplier: null,
+          boost_days: null,
+        }]
+      : []);
+
   let inApp: React.ReactNode = dim(codes ? 'None' : err ? 'Could not load' : 'Loading...');
-  if (codes?.referral) {
-    const r = codes.referral;
-    const kind = r.code_type === 'user' ? `member code${r.referrer_name ? ` (${r.referrer_name})` : ''}` : r.code_type ?? 'code';
+  if (used.length > 0) {
     inApp = (
-      <span style={{ display: 'inline-flex', gap: 8, alignItems: 'center', flexWrap: 'wrap' }}>
-        {strong(r.code)}
-        {meta(`${kind}, ${formatDateTime(r.converted_at)}`)}
-        {codes.gift && meta(`gift: ${codes.gift.days ?? '?'}d ${codes.gift.tier ?? ''} ${codes.gift.status ?? ''}`.trim())}
+      <span style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
+        {used.map((u) => (
+          <span key={`${u.how}-${u.code}`} style={{ display: 'inline-flex', gap: 8, alignItems: 'center', flexWrap: 'wrap' }}>
+            {strong(u.code)}
+            {meta(
+              [
+                codeKindLabel(u),
+                u.boost_multiplier && u.boost_multiplier > 1 && u.boost_days
+                  ? `${formatMultiplier(u.boost_multiplier)} points for ${u.boost_days} days`
+                  : null,
+                u.how === 'unlock_only' ? 'content unlock only, no points' : null,
+                formatDateTime(u.used_at),
+              ].filter(Boolean).join(', '),
+            )}
+          </span>
+        ))}
+        {codes?.gift && meta(`gift: ${codes.gift.days ?? '?'}d ${codes.gift.tier ?? ''} ${codes.gift.status ?? ''}`.trim())}
       </span>
     );
+  }
+
+  let boost: React.ReactNode = null;
+  if (codes?.boost) {
+    const b = codes.boost;
+    const until = b.active ? `until ${formatGrantDate(b.expires_at)}` : `ended ${formatGrantDate(b.expires_at)}`;
+    const from =
+      b.source === 'code' ? `from code ${b.source_code ?? ''}`.trim()
+      : b.source === 'shared_code' ? `a member used their code ${b.source_code ?? ''}`.trim()
+      : b.source === 'signup' ? 'welcome boost at signup, no code'
+      : 'source not recorded';
+    boost = (
+      <span style={{ display: 'inline-flex', gap: 8, alignItems: 'center', flexWrap: 'wrap' }}>
+        {b.active ? strong(`${formatMultiplier(b.multiplier)} points ${until}`) : dim(`${formatMultiplier(b.multiplier)} points, ${until}`)}
+        {meta(from)}
+      </span>
+    );
+  } else if (codes && 'boost' in codes) {
+    boost = dim('None');
+  }
+
+  let shared: React.ReactNode = null;
+  if (codes?.shared_code) {
+    const s = codes.shared_code;
+    shared = (
+      <span style={{ display: 'inline-flex', gap: 8, alignItems: 'center', flexWrap: 'wrap' }}>
+        {strong(s.code)}
+        {meta(s.uses === 1 ? 'used by 1 member' : `used by ${s.uses} members`)}
+      </span>
+    );
+  } else if (codes && 'shared_code' in codes) {
+    shared = dim('None');
   }
 
   let store: React.ReactNode = dim(
@@ -1879,8 +1944,33 @@ function UserCodes({ userId }: { userId: string }) {
     >
       <AttrItem label="Code used in app">{inApp}</AttrItem>
       <AttrItem label="Store offer code">{store}</AttrItem>
+      {boost && <AttrItem label="Points boost">{boost}</AttrItem>}
+      {shared && <AttrItem label="Their own code">{shared}</AttrItem>}
     </div>
   );
+}
+
+/** "2×", "1.5×" */
+function formatMultiplier(m: number): string {
+  return `${Number.isInteger(m) ? m : m.toFixed(1)}×`;
+}
+
+const OFFER_KIND_LABEL: Record<string, string> = {
+  creator_50: '50% off first year',
+  team_trial: 'team trial',
+  team_choice: 'team choice',
+};
+
+/** "Member code (Anna)", "Creator code, 50% off first year", "Team code, team trial". */
+function codeKindLabel(u: AdminUsedCode): string {
+  const base =
+    u.code_type === 'user' ? `Member code${u.referrer_name ? ` (${u.referrer_name})` : ''}`
+    : u.code_type === 'creator' ? 'Creator code'
+    : u.code_type === 'partner' ? 'Team code'
+    : u.code_type ? `${u.code_type} code`
+    : 'Code';
+  const offer = u.offer_kind ? OFFER_KIND_LABEL[u.offer_kind] ?? u.offer_kind.replace(/_/g, ' ') : null;
+  return offer ? `${base}, ${offer}` : base;
 }
 
 // ── Enrollment row (per-user cash-challenge state + reset) ─────────────────

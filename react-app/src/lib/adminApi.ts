@@ -369,6 +369,33 @@ export interface AdminUserCodes {
     store: string | null;
     event_at: string | null;
   } | null;
+  /**
+   * Every in-app code the member used, oldest first: the one conversion
+   * ('redeemed') plus creator codes added later ('unlock_only'). Missing until
+   * supabase-migration-admin-user-codes-all.sql is applied on that database.
+   */
+  codes_used?: AdminUsedCode[];
+  /** The member's own code and how many members used it. */
+  shared_code?: { code: string; uses: number } | null;
+  /** Points boost on subscriptions and where it most likely came from. */
+  boost?: {
+    multiplier: number;
+    expires_at: string;
+    active: boolean;
+    source: 'code' | 'shared_code' | 'signup' | 'unknown';
+    source_code: string | null;
+  } | null;
+}
+
+export interface AdminUsedCode {
+  code: string;
+  code_type: string | null;
+  offer_kind: string | null;
+  referrer_name: string | null;
+  used_at: string;
+  how: 'redeemed' | 'unlock_only';
+  boost_multiplier: number | null;
+  boost_days: number | null;
 }
 
 export async function fetchUserCodes(userId: string): Promise<AdminUserCodes> {
