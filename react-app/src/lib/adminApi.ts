@@ -741,13 +741,163 @@ export async function drawGiveawayWinners_unsafe(giveawayId: string): Promise<nu
   return r.winners_drawn ?? 0;
 }
 
-export async function listGiveawayWinners(giveawayId: string) {
+/**
+ * One giveaway winner as the admin sees it. `prize_claim_data` (bank / payee
+ * details) is deliberately NOT selected: the overview only says whether a
+ * claim was submitted; the details stay on the Payouts page.
+ */
+export type GiveawayWinnerRow = {
+  id: string;
+  giveaway_id: string;
+  user_id: string;
+  name: string | null;
+  email: string | null;
+  created_at: string | null;
+  prize_claimed: boolean | null;
+  prize_claimed_at: string | null;
+  status: 'pending_claim' | 'verifying' | 'paid' | 'forfeited' | null;
+  claim_deadline: string | null;
+  payout_id: string | null;
+  forfeited_at: string | null;
+  forfeit_reason: string | null;
+  draw_number: number | null;
+  replaces_winner_id: string | null;
+  replacement_drawn_at: string | null;
+  replacement_winner_id: string | null;
+  redraw_result: string | null;
+  notified_at: string | null;
+  seen_at: string | null;
+  /** From the linked challenge_payouts row (kind='giveaway'), if any. */
+  payout_status: ChallengePayoutStatus | null;
+  payout_reference: string | null;
+  payout_method: ChallengePayoutMethod | null;
+  paid_at: string | null;
+};
+
+const WINNER_COLUMNS =
+  'id, giveaway_id, user_id, created_at, prize_claimed, prize_claimed_at, status, claim_deadline, payout_id, ' +
+  'forfeited_at, forfeit_reason, draw_number, replaces_winner_id, replacement_drawn_at, replacement_winner_id, ' +
+  'redraw_result, notified_at, seen_at';
+
+/** Names + emails for a set of user ids, via admin_list_users (whole base), profiles as fallback. */
+async function namesFor(ids: string[]): Promise<Map<string, { name: string | null; email: string | null }>> {
+  const who = new Map<string, { name: string | null; email: string | null }>();
+  if (ids.length === 0) return who;
+  try {
+    const users = await listAllUsers();
+    const wanted = new Set(ids);
+    for (const u of users) if (wanted.has(u.id)) who.set(u.id, { name: u.name, email: u.email });
+  } catch {
+    /* fall through to the profiles lookup below */
+  }
+  const missing = ids.filter((id) => !who.has(id));
+  if (missing.length > 0) {
+    const { data: profs } = await supabase.from('profiles').select('id, name').in('id', missing);
+    for (const p of (profs ?? []) as { id: string; name: string | null }[]) who.set(p.id, { name: p.name, email: null });
+  }
+  return who;
+}
+
+/**
+ * Readable winners for the given rounds, keyed by giveaway id, oldest draw
+ * first. Payout state comes from admin_list_payouts; if that RPC fails the
+ * winners still load, without payout columns.
+ */
+export async function listWinnersForGiveaways(giveawayIds: string[]): Promise<Map<string, GiveawayWinnerRow[]>> {
+  const out = new Map<string, GiveawayWinnerRow[]>();
+  if (giveawayIds.length === 0) return out;
   const { data, error } = await supabase
     .from('giveaway_winners')
-    .select('*, user:user_id(id)')
-    .eq('giveaway_id', giveawayId);
+    .select(WINNER_COLUMNS)
+    .in('giveaway_id', giveawayIds)
+    .order('draw_number', { ascending: true })
+    .order('created_at', { ascending: true });
   if (error) throw error;
-  return data ?? [];
+  const raw = (data ?? []) as unknown as Omit<
+    GiveawayWinnerRow,
+    'name' | 'email' | 'payout_status' | 'payout_reference' | 'payout_method' | 'paid_at'
+  >[];
+  if (raw.length === 0) return out;
+
+  const payouts = new Map<string, ChallengePayoutRow>();
+  try {
+    for (const p of await listChallengePayouts(null)) {
+      if (p.giveaway_winner_id) payouts.set(p.giveaway_winner_id, p);
+    }
+  } catch {
+    /* payout columns stay empty */
+  }
+
+  const who = await namesFor([...new Set(raw.map((w) => w.user_id))]);
+  for (const w of raw) {
+    const p = payouts.get(w.id) ?? null;
+    const row: GiveawayWinnerRow = {
+      ...w,
+      name: who.get(w.user_id)?.name ?? null,
+      email: who.get(w.user_id)?.email ?? null,
+      payout_status: p?.status ?? null,
+      payout_reference: p?.payment_reference ?? null,
+      payout_method: p?.payment_method ?? null,
+      paid_at: p?.paid_at ?? null,
+    };
+    const list = out.get(w.giveaway_id) ?? [];
+    list.push(row);
+    out.set(w.giveaway_id, list);
+  }
+  return out;
+}
+
+export async function listGiveawayWinners(giveawayId: string): Promise<GiveawayWinnerRow[]> {
+  return (await listWinnersForGiveaways([giveawayId])).get(giveawayId) ?? [];
+}
+
+export type PastGiveawayRow = Giveaway & {
+  /** Members with an entry row (written at the draw for membership rounds). */
+  entrant_count: number;
+  /** Sum of ticket_count over the entry rows. */
+  ticket_count: number;
+  winners: GiveawayWinnerRow[];
+};
+
+/** Every ended round (completed, or end date in the past), newest end first, with its winners. */
+export async function listPastGiveaways(now: Date = new Date()): Promise<PastGiveawayRow[]> {
+  const { data, error } = await supabase
+    .from('giveaways')
+    .select('*')
+    .or(`status.eq.completed,ends_at.lt."${now.toISOString()}"`)
+    .order('ends_at', { ascending: false });
+  if (error) throw error;
+  const rounds = (data ?? []) as Giveaway[];
+  if (rounds.length === 0) return [];
+  const ids = rounds.map((g) => g.id);
+
+  const entrants = new Map<string, Set<string>>();
+  const tickets = new Map<string, number>();
+  const PAGE = 1000;
+  for (let from = 0; ; from += PAGE) {
+    const { data: ents, error: entError } = await supabase
+      .from('giveaway_entries')
+      .select('giveaway_id, user_id, ticket_count')
+      .in('giveaway_id', ids)
+      .order('id', { ascending: true })
+      .range(from, from + PAGE - 1);
+    if (entError) throw entError;
+    const page = (ents ?? []) as { giveaway_id: string; user_id: string; ticket_count: number | null }[];
+    for (const e of page) {
+      if (!entrants.has(e.giveaway_id)) entrants.set(e.giveaway_id, new Set());
+      entrants.get(e.giveaway_id)!.add(e.user_id);
+      tickets.set(e.giveaway_id, (tickets.get(e.giveaway_id) ?? 0) + (e.ticket_count ?? 0));
+    }
+    if (page.length < PAGE || from > 100000) break;
+  }
+
+  const winners = await listWinnersForGiveaways(ids);
+  return rounds.map((g) => ({
+    ...g,
+    entrant_count: entrants.get(g.id)?.size ?? 0,
+    ticket_count: tickets.get(g.id) ?? 0,
+    winners: winners.get(g.id) ?? [],
+  }));
 }
 
 // ── Giveaway free entry by post (membership rounds) ────────────────────────
