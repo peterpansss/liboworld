@@ -3683,3 +3683,105 @@ export async function fetchUserTrainingStyles(
   const row = (data ?? {}) as { training_styles?: string[] | null; locations?: string[] | null };
   return { training_styles: row.training_styles ?? null, locations: row.locations ?? null };
 }
+
+// ── Member training plans (admin member page) ──────────────────────────────
+//
+// Reads plans / plan_sessions / plan_session_items directly as the signed-in
+// admin. Needs the "Admins can view all plans|plan sessions|plan session items"
+// SELECT policies (libo-app-v2/supabase-migration-admin-read-plans.sql);
+// without them RLS returns zero rows and the section shows the empty state.
+//
+// plans is read with select('*') so the optional `source` column (onboarding |
+// generator | manual | ...) is picked up where it exists and does not 400
+// where it does not (NULL / missing = origin unknown, older plans).
+
+export type AdminPlanItem = {
+  id: string;
+  plan_session_id: string;
+  /** Mobile writes the bundled exercises.json id, which is the slug. */
+  exercise_id: string;
+  sets: number | null;
+  reps: number | null;
+  reps_unit: string | null;
+  rest_seconds: number | null;
+  order_index: number | null;
+  notes: string | null;
+  phase: string | null;
+};
+
+export type AdminPlanSession = {
+  id: string;
+  plan_id: string;
+  session_index: number | null;
+  label: string | null;
+  focus_muscles: string[] | null;
+  created_at: string | null;
+  items: AdminPlanItem[];
+};
+
+export type AdminPlan = {
+  id: string;
+  user_id: string;
+  name: string | null;
+  goal: string | null;
+  experience: string | null;
+  equipment: string | null;
+  duration_weeks: number | null;
+  frequency: number | null;
+  split_type: string | null;
+  focus_muscles: string[] | null;
+  neglect_muscles: string[] | null;
+  status: string | null;
+  completed_session_count: number | null;
+  created_at: string | null;
+  activated_at: string | null;
+  archived_at: string | null;
+  progressive_overload: boolean | null;
+  /** Optional column; undefined when the database does not have it yet. */
+  source?: string | null;
+  sessions: AdminPlanSession[];
+};
+
+export async function fetchUserPlans(userId: string): Promise<AdminPlan[]> {
+  const { data: planRows, error: planErr } = await supabase
+    .from('plans')
+    .select('*')
+    .eq('user_id', userId)
+    .order('created_at', { ascending: false });
+  if (planErr) throw planErr;
+  const plans = (planRows ?? []) as Omit<AdminPlan, 'sessions'>[];
+  if (plans.length === 0) return [];
+
+  const { data: sessionRows, error: sessErr } = await supabase
+    .from('plan_sessions')
+    .select('*')
+    .in('plan_id', plans.map((p) => p.id))
+    .order('session_index', { ascending: true });
+  if (sessErr) throw sessErr;
+  const sessions = (sessionRows ?? []) as Omit<AdminPlanSession, 'items'>[];
+
+  let items: AdminPlanItem[] = [];
+  if (sessions.length > 0) {
+    const { data: itemRows, error: itemErr } = await supabase
+      .from('plan_session_items')
+      .select('*')
+      .in('plan_session_id', sessions.map((s) => s.id))
+      .order('order_index', { ascending: true });
+    if (itemErr) throw itemErr;
+    items = (itemRows ?? []) as AdminPlanItem[];
+  }
+
+  const itemsBySession = new Map<string, AdminPlanItem[]>();
+  for (const it of items) {
+    const list = itemsBySession.get(it.plan_session_id) ?? [];
+    list.push(it);
+    itemsBySession.set(it.plan_session_id, list);
+  }
+  const sessionsByPlan = new Map<string, AdminPlanSession[]>();
+  for (const s of sessions) {
+    const list = sessionsByPlan.get(s.plan_id) ?? [];
+    list.push({ ...s, items: itemsBySession.get(s.id) ?? [] });
+    sessionsByPlan.set(s.plan_id, list);
+  }
+  return plans.map((p) => ({ ...p, sessions: sessionsByPlan.get(p.id) ?? [] }));
+}
