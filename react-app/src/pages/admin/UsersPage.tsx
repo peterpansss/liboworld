@@ -10,6 +10,7 @@ import { DataTable, type Column } from '../../components/admin/DataTable';
 import { Field, TextInput, Select, Button } from '../../components/admin/FormField';
 import { Modal } from '../../components/admin/Modal';
 import { formatTrainingStyles } from '../../lib/trainingStyles';
+import { MemberPlans } from '../../components/admin/MemberPlans';
 import {
   listUsers,
   fetchUserTopWorkouts,
@@ -1421,6 +1422,11 @@ function UserDetailModal({
                 })}
               </div>
             )}
+          </Section>
+
+          {/* Training plans: own loader, never blocks the modal */}
+          <Section title="Training plans">
+            <MemberPlans userId={user.id} />
           </Section>
 
           {/* Top workouts */}

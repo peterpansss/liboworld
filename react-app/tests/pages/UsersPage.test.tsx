@@ -86,6 +86,8 @@ vi.mock('../../src/lib/adminApi', async () => {
     fetchUserFirstReps: vi.fn(async () => ({ claim: { exercise: 'squat', claimed_at: '2026-12-20T10:00:00Z' } })),
     fetchUserTrainingStyles: vi.fn(async () => ({ training_styles: ['core', 'glutes_legs'], locations: ['Home'] })),
     fetchUserEnrollmentExercises: vi.fn(async () => null),
+    fetchUserPlans: vi.fn(async () => []),
+    listExercises: vi.fn(async () => [{ id: 'gym_162', slug: 'zercher_squat', name: 'Zercher Squat' }]),
     formatMovementDays: actual.formatMovementDays,
     movementLabel: actual.movementLabel,
     // Sensitive ops: BOTH variants exposed for the mock so the page can be
@@ -115,6 +117,7 @@ const mocked = adminApi as unknown as {
   fetchLeaderboard: ReturnType<typeof vi.fn>;
   fetchUserFirstReps: ReturnType<typeof vi.fn>;
   fetchUserTrainingStyles: ReturnType<typeof vi.fn>;
+  fetchUserPlans: ReturnType<typeof vi.fn>;
   fetchCashChallengeAccess: ReturnType<typeof vi.fn>;
   setCashChallengeAccess_unsafe: ReturnType<typeof vi.fn>;
   grantTickets: ReturnType<typeof vi.fn>;
@@ -212,6 +215,45 @@ describe('UsersPage - training styles picks', () => {
     await openUserModal();
     await waitFor(() => expect(mocked.fetchUserTrainingStyles).toHaveBeenCalledWith('u_alice'));
     await waitFor(() => expect(screen.queryByTestId('training-styles-picks')).not.toBeInTheDocument());
+  });
+});
+
+describe('UsersPage - training plans', () => {
+  it('shows the empty state when the member has no plans', async () => {
+    await openUserModal();
+    expect(await screen.findByTestId('member-plans-empty')).toHaveTextContent('No training plans yet.');
+  });
+
+  it('lists a plan with origin, status and its sessions resolved by slug', async () => {
+    mocked.fetchUserPlans.mockResolvedValueOnce([
+      {
+        id: 'p1', user_id: 'u_alice', name: 'Strength Base', goal: 'build_muscle', experience: 'beginner',
+        equipment: 'full_gym', duration_weeks: 8, frequency: 3, split_type: 'full_body', focus_muscles: [],
+        neglect_muscles: [], status: 'active', completed_session_count: 4, created_at: '2026-12-01T10:00:00Z',
+        activated_at: '2026-12-02T10:00:00Z', archived_at: null, progressive_overload: true, source: 'generator',
+        sessions: [{
+          id: 's1', plan_id: 'p1', session_index: 0, label: 'Day A', focus_muscles: null, created_at: null,
+          items: [{ id: 'i1', plan_session_id: 's1', exercise_id: 'zercher_squat', sets: 3, reps: 8,
+            reps_unit: 'reps', rest_seconds: 90, order_index: 0, notes: null, phase: 'main' }],
+        }],
+      },
+      {
+        id: 'p2', user_id: 'u_alice', name: 'Old plan', goal: null, experience: null, equipment: null,
+        duration_weeks: null, frequency: null, split_type: null, focus_muscles: null, neglect_muscles: null,
+        status: 'archived', completed_session_count: 0, created_at: '2026-10-01T10:00:00Z', activated_at: null,
+        archived_at: '2026-11-01T10:00:00Z', progressive_overload: null, sessions: [],
+      },
+    ]);
+    await openUserModal();
+    const box = await screen.findByTestId('member-plans');
+    expect(box).toHaveTextContent('Strength Base');
+    expect(box).toHaveTextContent('Generator');
+    expect(box).toHaveTextContent('8 weeks x 3 days/week');
+    // No source column / NULL reads as Unknown, never a guess.
+    expect(box).toHaveTextContent('Unknown');
+    fireEvent.click(screen.getByText('Show sessions (1)'));
+    expect(await screen.findByText('Zercher Squat')).toBeInTheDocument();
+    expect(screen.getByText('3 x 8 · 90s rest')).toBeInTheDocument();
   });
 });
 
