@@ -5,6 +5,7 @@ import { Field, TextInput, TextArea, Select, Button } from '../../components/adm
 import { Modal } from '../../components/admin/Modal';
 import { PostalEntriesPanel } from '../../components/admin/PostalEntriesPanel';
 import { GiveawayMembersPanel } from '../../components/admin/GiveawayMembersPanel';
+import { GiveawayWinnersList } from '../../components/admin/GiveawayWinnersList';
 import {
   listGiveaways,
   createGiveaway,
@@ -25,6 +26,7 @@ import {
   type GiveawayInput,
   type GiveawayTextField,
   type GiveawayTranslations,
+  type GiveawayWinnerRow,
 } from '../../lib/adminApi';
 import { safeUrl } from '../../utils/safeUrl';
 
@@ -79,6 +81,13 @@ function statusChipStyle(status: Giveaway['status']): React.CSSProperties {
     textTransform: 'uppercase',
     letterSpacing: 0.5,
   };
+}
+
+/** Completed, or past its end date (draws are manual since 27 Dec 2026, so status can lag). */
+function hasEnded(row: Pick<Giveaway, 'status' | 'ends_at'>): boolean {
+  if (row.status === 'completed') return true;
+  const end = new Date(row.ends_at).getTime();
+  return !isNaN(end) && end < Date.now();
 }
 
 function toLocalDateTimeInput(iso: string | null | undefined): string {
@@ -225,7 +234,7 @@ export function GiveawaysPage() {
   const [saving, setSaving] = useState(false);
   const [uploading, setUploading] = useState(false);
   const [drawing, setDrawing] = useState(false);
-  const [winners, setWinners] = useState<unknown[] | null>(null);
+  const [winners, setWinners] = useState<GiveawayWinnerRow[] | null>(null);
   const [translating, setTranslating] = useState(false);
   const [reviewLang, setReviewLang] = useState<Exclude<AppLang, 'en'>>('de');
 
@@ -289,7 +298,7 @@ export function GiveawaysPage() {
     setFormMessage(null);
     setWinners(null);
     setModalOpen(true);
-    if (row.status === 'completed') {
+    if (hasEnded(row)) {
       try {
         const w = await listGiveawayWinners(row.id);
         setWinners(w);
@@ -889,7 +898,7 @@ export function GiveawaysPage() {
             />
           )}
 
-          {editing && editing.status === 'completed' && winners && winners.length > 0 && (
+          {editing && hasEnded(editing) && winners && winners.length > 0 && (
             <div
               style={{
                 marginTop: 8,
@@ -912,11 +921,7 @@ export function GiveawaysPage() {
               >
                 Winners ({winners.length})
               </div>
-              <div style={{ fontSize: 12, color: colors.text, fontFamily: 'monospace' }}>
-                {winners.map((w, i) => (
-                  <div key={i}>{JSON.stringify(w)}</div>
-                ))}
-              </div>
+              <GiveawayWinnersList winners={winners} />
             </div>
           )}
 

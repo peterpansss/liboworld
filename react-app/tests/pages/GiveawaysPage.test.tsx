@@ -116,12 +116,18 @@ describe('GiveawaysPage', () => {
 
   it('completed giveaway loads winners list when opened', async () => {
     listGiveawaysMock.mockResolvedValue([sample({ status: 'completed' })]);
-    listGiveawayWinnersMock.mockResolvedValue([{ user_id: 'u1' }]);
+    listGiveawayWinnersMock.mockResolvedValue([
+      { id: 'w1', giveaway_id: 'gw-1', user_id: 'u1', name: 'Ada', email: 'ada@example.com', status: 'paid', draw_number: 1, prize_claimed: true, prize_claimed_at: null, claim_deadline: null, payout_id: 'p1', payout_status: 'paid', payout_reference: 'PP-123', created_at: '2025-05-01T00:00:00Z' },
+    ]);
     render(<GiveawaysPage />);
     await waitFor(() => expect(screen.getByText('April Whey Drop')).toBeInTheDocument());
     fireEvent.click(screen.getByText('April Whey Drop'));
     await waitFor(() => expect(listGiveawayWinnersMock).toHaveBeenCalledWith('gw-1'));
     await waitFor(() => expect(screen.getByText(/Winners \(1\)/)).toBeInTheDocument());
+    // Readable row, not raw JSON
+    expect(screen.getByText('Ada')).toBeInTheDocument();
+    expect(screen.getByText('PP-123')).toBeInTheDocument();
+    expect(screen.queryByText(/"user_id"/)).not.toBeInTheDocument();
   });
 
   it('validation: title missing → form error', async () => {
@@ -264,7 +270,7 @@ describe('GiveawaysPage', () => {
   it('draw winners confirms and calls drawGiveawayWinners then reloads winners', async () => {
     listGiveawaysMock.mockResolvedValue([sample({ status: 'active' })]);
     drawGiveawayWinnersMock.mockResolvedValue(3);
-    listGiveawayWinnersMock.mockResolvedValue([{ user_id: 'a' }, { user_id: 'b' }, { user_id: 'c' }]);
+    listGiveawayWinnersMock.mockResolvedValue([{ id: 'a', user_id: 'a' }, { id: 'b', user_id: 'b' }, { id: 'c', user_id: 'c' }]);
     const confirmSpy = vi.spyOn(window, 'confirm').mockReturnValue(true);
     render(<GiveawaysPage />);
     await waitFor(() => expect(screen.getByText('April Whey Drop')).toBeInTheDocument());

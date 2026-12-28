@@ -39,6 +39,7 @@ vi.mock('../../src/pages/admin/DashboardPage', () => ({
   DashboardPage: () => <div data-testid="dash">DashboardPlaceholder</div>,
 }));
 vi.mock('../../src/pages/admin/GiveawaysPage', () => ({ GiveawaysPage: () => <div /> }));
+vi.mock('../../src/pages/admin/PastGiveawaysPage', () => ({ PastGiveawaysPage: () => <div /> }));
 vi.mock('../../src/pages/admin/GiveawayTemplatesPage', () => ({ GiveawayTemplatesPage: () => <div /> }));
 vi.mock('../../src/pages/admin/ReferralCodesPage', () => ({ ReferralCodesPage: () => <div /> }));
 vi.mock('../../src/pages/admin/UsersPage', () => ({ UsersPage: () => <div /> }));
