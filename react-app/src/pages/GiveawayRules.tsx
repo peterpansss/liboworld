@@ -273,6 +273,7 @@ export default function GiveawayRules() {
             <h2>Winning &amp; Claiming</h2>
             <ul>
               <li><strong>We tell you in the app or by email.</strong></li>
+              <li><strong>If you left a phone number in the app, Noah may call you when you win.</strong> Winning never depends on it: every winner also gets an email and has {GIVEAWAY_CLAIM_DAYS} days to claim.</li>
               <li><strong>You have {GIVEAWAY_CLAIM_DAYS} days to claim.</strong> If you don&rsquo;t claim in time, a new winner is drawn from the same round&rsquo;s entries.</li>
               <li><strong>We check your ID and age before paying.</strong> If you can&rsquo;t verify them, or you are not eligible, a new winner is drawn from the same round&rsquo;s entries.</li>
               <li><strong>If you are under 18</strong>, the prize is sent or paid to your parent or guardian, after we verify them.</li>
