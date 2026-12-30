@@ -1,5 +1,7 @@
+import { useState } from 'react';
 import { colors } from '../../theme';
-import type { GiveawayWinnerRow } from '../../lib/adminApi';
+import { Button } from './FormField';
+import type { GiveawayWinnerRow, GiveawayWinnerEmailResult } from '../../lib/adminApi';
 import {
   winnerDisplayStatus,
   claimSubmitted,
@@ -59,7 +61,135 @@ function Item({ label, value }: { label: string; value: React.ReactNode }) {
   );
 }
 
-export function GiveawayWinnersList({ winners, now = new Date() }: { winners: GiveawayWinnerRow[]; now?: Date }) {
+/** Inline message for a failed Send winner email call, by the edge function's error code. */
+function winnerEmailErrorMessage(err: unknown): string {
+  const e = err as { code?: string; notifiedAt?: string | null; message?: string } | null;
+  switch (e?.code) {
+    case 'not_admin':
+      return 'Sign in again with 2-step login.';
+    case 'not_pending':
+      return 'This winner is no longer waiting to claim, so no email was sent.';
+    case 'already_sent':
+      return `The email was already sent${e.notifiedAt ? ` on ${fmt(e.notifiedAt)}` : ''}. Use Resend email to send it again.`;
+    case 'send_failed':
+      return 'Email failed. Nothing changed, try again.';
+    default:
+      return `Could not send the email${e?.message ? ` (${e.message})` : ''}. Try again.`;
+  }
+}
+
+type SendEmail = (winner: GiveawayWinnerRow, resend: boolean) => Promise<GiveawayWinnerEmailResult>;
+
+/**
+ * Call number + winner email step for one membership-round winner. Noah phones
+ * the winner first, then presses Send winner email, which emails them and
+ * starts their 7-day claim window. Until then the win is hidden in the app.
+ */
+function WinnerEmailPanel({ w, onSendEmail }: { w: GiveawayWinnerRow; onSendEmail: SendEmail }) {
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+  const [sent, setSent] = useState<GiveawayWinnerEmailResult | null>(null);
+  const pending = w.status === 'pending_claim';
+  const who = [w.name, w.email].filter(Boolean).join(', ') || 'this winner';
+
+  const send = async (resend: boolean) => {
+    const ok = window.confirm(
+      resend
+        ? `Resend the winner email to ${who} now? Their 7 days to claim restart now.`
+        : `Send the winner email to ${who} now? Their 7 days to claim start now.`,
+    );
+    if (!ok) return;
+    setBusy(true);
+    setError(null);
+    setSent(null);
+    try {
+      setSent(await onSendEmail(w, resend));
+    } catch (err) {
+      setError(winnerEmailErrorMessage(err));
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  return (
+    <div
+      data-testid="winner-email-panel"
+      style={{ marginTop: 8, paddingTop: 8, borderTop: `1px solid ${colors.border}`, display: 'flex', flexDirection: 'column', gap: 8 }}
+    >
+      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(150px, 1fr))', gap: 10 }}>
+        <Item
+          label="Call number"
+          value={
+            w.call_phone ? (
+              <a href={`tel:${w.call_phone}`} style={{ color: colors.accent, fontWeight: 700 }}>
+                {w.call_phone}
+              </a>
+            ) : (
+              <span style={{ color: colors.muted }}>No number left</span>
+            )
+          }
+        />
+        <Item
+          label="Winner email"
+          value={
+            w.notified_at ? (
+              <span>
+                Email sent {fmt(w.notified_at)}
+                <br />
+                Claim by {fmt(w.claim_deadline)}
+              </span>
+            ) : (
+              <span style={{ color: colors.warning }}>Email not sent yet</span>
+            )
+          }
+        />
+      </div>
+      {pending && (
+        <div style={{ display: 'flex', alignItems: 'center', gap: 10, flexWrap: 'wrap' }}>
+          {w.notified_at ? (
+            <Button
+              type="button"
+              variant="ghost"
+              disabled={busy}
+              onClick={() => void send(true)}
+              style={{ padding: '6px 12px', fontSize: 12 }}
+            >
+              {busy ? 'Sending…' : 'Resend email'}
+            </Button>
+          ) : (
+            <Button type="button" disabled={busy} onClick={() => void send(false)}>
+              {busy ? 'Sending…' : 'Send winner email'}
+            </Button>
+          )}
+          {!w.notified_at && !busy && (
+            <span style={{ fontSize: 11, color: colors.muted }}>Call the winner first. The win stays hidden in the app until the email goes out.</span>
+          )}
+        </div>
+      )}
+      {sent && (
+        <div role="status" style={{ padding: 8, borderRadius: 8, background: colors.successDim, color: colors.success, fontSize: 12 }}>
+          Email sent. Claim by {fmt(sent.claim_deadline)}.
+        </div>
+      )}
+      {error && (
+        <div role="alert" style={{ padding: 8, borderRadius: 8, background: colors.errorDim, color: colors.error, fontSize: 12 }}>
+          {error}
+        </div>
+      )}
+    </div>
+  );
+}
+
+export function GiveawayWinnersList({
+  winners,
+  now = new Date(),
+  onSendEmail,
+}: {
+  winners: GiveawayWinnerRow[];
+  now?: Date;
+  /** Membership rounds only: shows the call number and the Send winner email step per winner. */
+  onSendEmail?: SendEmail;
+}) {
   if (winners.length === 0) {
     return <div style={{ fontSize: 12, color: colors.muted }}>No winner recorded.</div>;
   }
@@ -134,6 +264,7 @@ export function GiveawayWinnersList({ winners, now = new Date() }: { winners: Gi
                 {w.redraw_result === 'no_entrants_left' && <div>Redraw found no entrants left.</div>}
               </div>
             )}
+            {onSendEmail && <WinnerEmailPanel w={w} onSendEmail={onSendEmail} />}
           </div>
         );
       })}
