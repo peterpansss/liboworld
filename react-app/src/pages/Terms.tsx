@@ -212,7 +212,7 @@ export default function Terms() {
           <section className="legal-section" id="s9">
             <div className="legal-section-num">{n('s9')}</div>
             <h2>Free Tier</h2>
-            <p>The free tier of Libo is provided "as is" with no guarantees of continued availability. We reserve the right to modify, limit, or discontinue free tier features at any time without notice.</p>
+            <p>The free tier of Libo is provided "as is" with no guarantees of continued availability. We reserve the right to modify, limit, or discontinue free tier features at any time without notice. For Libo Points and rewards, see <a href="#s16">Changes to Terms</a>.</p>
             <p><strong>Rewards on the free tier.</strong> Free members can exchange Libo Points for a &euro;5 gift card or &euro;5 in cash, on the conditions in the <Link to="/rewards-rules">Rewards Rules</Link>. The number of these rewards is limited each month, so one may not be available when you want to redeem it. We may change, pause or end this option. We will update the Rewards Rules when we do; a request you have already made is not affected. This option is separate from the &euro;5 cash challenge (see <a href="#challenge-rules">Cash Challenges</a>).</p>
           </section>
 
@@ -305,7 +305,10 @@ export default function Terms() {
           <section className="legal-section" id="s16">
             <div className="legal-section-num">{n('s16')}</div>
             <h2>Changes to Terms</h2>
-            <p>We may update these Terms from time to time. Material changes will be notified at least <strong>14 days before</strong> taking effect.</p>
+            <p>We may update these Terms from time to time. If a material change affects a paid plan, we will notify you at least <strong>14 days before</strong> it takes effect. For price changes, the 30-day notice in <a href="#s6">Billing &amp; Payment</a> applies.</p>
+            {/* DRAFT (30 Dec 2026), own commit so it can be left out. Lawyer check open. */}
+            <p><strong>Libo Points and rewards.</strong> How many Libo Points free features earn (such as workouts, steps, streaks and badges), and which rewards we offer, may change at any time. We show the change in the <Link to="/rewards-rules">Rewards Rules</Link>. Libo Points you have already earned stay in your account, under the expiry rule in the Rewards Rules. A cash challenge you have already joined and a giveaway round that is already open keep their own rules.</p>
+            <p>Your legal rights as a consumer, including your right of withdrawal, stay the same.</p>
             <p>The current version is always available at <a href="https://www.liboworld.com/terms">www.liboworld.com/terms</a>.</p>
           </section>
 
