@@ -11,8 +11,8 @@
  *
  * Adding a round is a one-line change: append an object below. Dates are
  * calendar dates in Berlin time (Europe/Berlin); a round opens at 00:00 on
- * `opens` and closes at 23:59 on `closes`. The draw runs automatically at the
- * close and the winner is announced the following day.
+ * `opens` and closes at 23:59 on `closes`. The draw is started and checked by a
+ * person at the close (since 27 Dec 2026); the winner is announced the following day.
  *
  * 14 Nov 2026 (Noah): one big giveaway a month, promoted for its whole run,
  * instead of four weekly EUR 150 rounds. Rounds can differ in length and more
@@ -223,8 +223,8 @@ export function roundClosesAt(r: GiveawayRound): number {
 
 /**
  * The day the winner is announced, YYYY-MM-DD. The rules (/giveaway-rules,
- * "The Draw") say the winner is drawn automatically when the round closes and
- * announced the day after, so this is derived from `closes`, never typed in.
+ * "The Draw") say the winner is drawn (started and checked by a person) when the round
+ * closes and announced the day after, so this is derived from `closes`, never typed in.
  */
 export function announceDate(r: GiveawayRound): string {
   return addDays(r.closes, 1);
