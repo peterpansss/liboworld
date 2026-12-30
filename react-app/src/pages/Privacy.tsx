@@ -153,7 +153,10 @@ export default function Privacy() {
             {/* Giveaways are gated, not deleted (Phase 2): the prize-claim form
                 only exists in the app when GIVEAWAYS_ENABLED is on. */}
             {GIVEAWAYS_ENABLED && (
+              <>
               <p><strong>Giveaways.</strong> To enter you automatically and check eligibility, we use your date of birth, your country (as you declare it and as detected from your connection) and your plan. If you win and claim a cash prize, we collect your legal name, a contact email and the payout account you choose (IBAN, or a PayPal, Wise or Revolut email or phone number). If you are 16 or 17, we also collect your parent's or guardian's name, email and consent, and the payout goes to their account. Before paying, we check your identity and age by asking you for a photo of an ID document by email. The app records only that the check passed and when. The ID image is not stored in the app, and we delete it from our email once the check is done. The legal basis is performance of the giveaway you are entered in (Art. 6(1)(b) GDPR) and our legal obligations (Art. 6(1)(c) GDPR).</p>
+              <p><strong>Winner calls.</strong> If you add a phone number for winner calls, we keep it only to call you if you win a giveaway. Only you and the Libo team can see it. You can change or remove it any time in the app under Profile, Winner call number, and it is deleted with your account. The legal basis is your consent (Art. 6(1)(a) GDPR), which you withdraw by removing the number.</p>
+              </>
             )}
             <p><strong>Rewards.</strong> If you choose a cash reward when you exchange points (see the <Link to="/rewards-rules">Rewards Rules</Link>), we process the payout details you give us (a PayPal, Wise or Revolut email, phone number or tag, or an account holder name and IBAN) to send the payment and keep them with the record of that reward, on the legal basis of performing our agreement with you (Art. 6(1)(b) GDPR).</p>
 
