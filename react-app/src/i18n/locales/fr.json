@@ -1165,7 +1165,7 @@
       "q2": "Comment fonctionnent les Cash Challenges ?",
       "a2": "Rejoins un challenge de 30 jours (ex. 100 reps par jour), filme-toi en train de finir tes reps chaque jour, partage dans tes stories, et encaisse du vrai argent une fois terminé. Les places sont limitées, et tes 30 jours commencent dès que tu t'inscris.",
       "q3": "Libo est-il gratuit ?",
-      "a3": "Oui. Chaque membre a droit une fois à 7 jours de Premium, sans carte, dès que tu t'inscris et confirmes ton e-mail. Ensuite, l'offre Free reste gratuite : 1 séance par semaine, des points Libo à chaque séance, le cash challenge à €5 et des cartes cadeaux ou du cash de €5. Free n'a pas de participation aux tirages dans l'app, mais toute personne éligible peut participer gratuitement par courrier (voir le règlement des tirages).",
+      "a3": "Oui. Chaque membre a droit une fois à 7 jours de Premium, sans carte, dès que tu t'inscris et confirmes ton e-mail. Ensuite, l'offre Free reste gratuite : 1 séance par semaine, des points Libo à chaque séance et le cash challenge à €5. Contre tes points : 5 € en carte cadeau ou en cash, au maximum une fois tous les 90 jours, après 20 jours d'entraînement. Quantité limitée chaque mois. C'est indépendant du cash challenge à €5. Les montants plus élevés et les récompenses premium nécessitent un Premium payant. Les essais gratuits, les périodes gratuites avec un code et le Premium offert ne comptent pas comme payants. Free n'a pas de participation aux tirages dans l'app, mais toute personne éligible peut participer gratuitement par courrier (voir le règlement des tirages).",
       "q4": "De quel matériel ai-je besoin ?",
       "a4": "Aucun. Ou tout. Libo compte 396 exercices à la maison (la plupart sans matériel) et 432 exercices en salle, dont 50 mouvements de mobilité. Filtre selon ce que tu as sous la main.",
       "q5": "Puis-je créer mes propres entraînements ?",
@@ -1260,7 +1260,7 @@
       "body": "Une boucle : ouvre l'app, fais la séance, garde la série. Le cash challenge est optionnel : l'argent est la preuve, pas la raison.",
       "link": "Comment marche le cash challenge →",
       "card3RewardsName": "Système de récompenses",
-      "card3RewardsDesc": "+{{n}} points par séance. Échange-les contre des cartes cadeaux et du cash."
+      "card3RewardsDesc": "+{{n}} points par séance. Échange-les contre des cartes cadeaux et du cash. Offre Free : 5 € en carte cadeau ou en cash, au maximum une fois tous les 90 jours, après 20 jours d'entraînement. Quantité limitée chaque mois. Les montants plus élevés et les récompenses premium nécessitent un Premium payant."
     },
     "insideApp": {
       "cap1Title": "Vérification des reps",
@@ -2042,7 +2042,7 @@
     "faq": {
       "free": {
         "q": "Libo est gratuit ?",
-        "a": "Oui. Chaque membre a droit une fois à 7 jours de Premium, sans carte, dès que tu t'inscris et confirmes ton e-mail. Ensuite, l'offre Free reste gratuite : 1 séance par semaine, des points Libo à chaque séance, le cash challenge à €5 et des cartes cadeaux ou du cash de €5. Free n'a pas de participation aux tirages dans l'app, mais toute personne éligible peut participer gratuitement par courrier (voir le règlement des tirages)."
+        "a": "Oui. Chaque membre a droit une fois à 7 jours de Premium, sans carte, dès que tu t'inscris et confirmes ton e-mail. Ensuite, l'offre Free reste gratuite : 1 séance par semaine, des points Libo à chaque séance et le cash challenge à €5. Contre tes points : 5 € en carte cadeau ou en cash, au maximum une fois tous les 90 jours, après 20 jours d'entraînement. Quantité limitée chaque mois. C'est indépendant du cash challenge à €5. Les montants plus élevés et les récompenses premium nécessitent un Premium payant. Les essais gratuits, les périodes gratuites avec un code et le Premium offert ne comptent pas comme payants. Free n'a pas de participation aux tirages dans l'app, mais toute personne éligible peut participer gratuitement par courrier (voir le règlement des tirages)."
       },
       "challenges": {
         "q": "Comment marchent les cash challenges ?",
@@ -2107,7 +2107,7 @@
         "i4": "Tout ce que tu enregistres, plus les tendances sur 7 jours",
         "i5": "Coach IA : 1 message texte par jour",
         "i6": "Le défi à 5 € : 30 reps par jour pendant 30 jours, entrée gratuite",
-        "i7": "Des points à chaque séance, pour des cartes cadeaux de 5 € et 10 €",
+        "i7": "Des points à chaque séance. Contre tes points : 5 € en carte cadeau ou en cash, au maximum une fois tous les 90 jours, après 20 jours d'entraînement. Quantité limitée chaque mois.",
         "i8": "{{count}} participation par tirage, +{{loyalty}} par mois d'entraînement"
       },
       "training": {
@@ -2141,7 +2141,7 @@
         "i5": "Coach IA : 10 messages par jour, plus les messages vocaux",
         "i6": "Les défis cash à 15 € et à 50 € : 50 ou 100 reps par jour pendant 30 jours",
         "i7": "1 jeton de gel par défi, +1 à gagner",
-        "i8": "Points ×2 à chaque séance, plus la carte cadeau de 20 €",
+        "i8": "Points ×2 à chaque séance, plus la carte cadeau de 20 € une fois par an après 3 mois payés",
         "i9": "Événements de la communauté",
         "i10": "{{count}} participations par tirage, +{{loyalty}} par mois d'entraînement",
         "h6": "Récompenses physiques de toute valeur",
@@ -2190,7 +2190,7 @@
       "t2": "Un vrai coach dans ta poche",
       "b2": "Pose tes questions au coach IA sur ton entraînement, ta technique ou ton plan. Texte avec chaque abonnement, messages vocaux avec Premium.",
       "t3": "Des récompenses à dépenser",
-      "b3": "Chaque séance te rapporte des points. Échange-les contre des cartes cadeaux dans la boutique de récompenses, et contre des récompenses physiques avec Premium.",
+      "b3": "Chaque séance te rapporte des points. Offre Free : 5 € en carte cadeau ou en cash, au maximum une fois tous les 90 jours, après 20 jours d'entraînement. Quantité limitée chaque mois. Les montants plus élevés et les récompenses premium nécessitent un Premium payant.",
       "t4": "Défis et événements réservés aux membres",
       "b4": "Événements de la communauté avec Premium."
     },
@@ -2491,7 +2491,7 @@
     },
     "premiumStrip": {
       "title": "Premium gagne 2× plus de points",
-      "text": "Et ils durent 90 jours au lieu de 30."
+      "text": "Tes points n'expirent qu'après 6 mois sans séance, quel que soit ton abonnement."
     },
     "next": {
       "heading": "D'autres façons de gagner",
@@ -2516,12 +2516,12 @@
     "earn": {
       "seo": {
         "title": "Points Libo : entraîne-toi, gagne, dépense | Libo",
-        "description": "Chaque séance rapporte des points Libo. Échange-les contre des cartes cadeaux et du cash dans la boutique. Premium gagne 2×."
+        "description": "Chaque séance rapporte des points Libo. Échange-les contre des cartes cadeaux et du cash dans la boutique. Premium gagne 2×. Offre Free : 5 € en carte cadeau ou en cash, au maximum une fois tous les 90 jours, après 20 jours d'entraînement. Quantité limitée chaque mois. Les montants plus élevés et les récompenses premium nécessitent un Premium payant."
       },
       "eyebrow": "Points Libo",
       "title1": "Entraîne-toi. Gagne.",
       "title2": "Dépense.",
-      "sub": "Chaque séance rapporte des points. Échange-les contre des cartes cadeaux et du cash.",
+      "sub": "Chaque séance rapporte des points. Échange-les contre des cartes cadeaux et du cash. Offre Free : 5 € en carte cadeau ou en cash, au maximum une fois tous les 90 jours, après 20 jours d'entraînement. Quantité limitée chaque mois. Les montants plus élevés et les récompenses premium nécessitent un Premium payant.",
       "ctaRewards": "Voir les récompenses",
       "steps": {
         "heading": "Comment ça marche",
@@ -2559,12 +2559,12 @@
     "rewards": {
       "seo": {
         "title": "Boutique de récompenses : cartes cadeaux et cash pour tes séances | Libo",
-        "description": "Échange tes points Libo contre des cartes cadeaux ou du cash de 5 €, 10 € ou 20 €. Pas de tirage, pas de chance : un prix fixe en points."
+        "description": "Échange tes points Libo contre des cartes cadeaux ou du cash de 5 €, 10 € ou 20 €. Pas de tirage, pas de chance : un prix fixe en points. Offre Free : 5 € en carte cadeau ou en cash, au maximum une fois tous les 90 jours, après 20 jours d'entraînement. Quantité limitée chaque mois. Les montants plus élevés et les récompenses premium nécessitent un Premium payant."
       },
       "eyebrow": "Boutique de récompenses",
       "title1": "Tes points.",
       "title2": "De vraies récompenses.",
-      "sub": "Échange tes points Libo contre des cartes cadeaux ou du cash. Prix fixe, pas de tirage.",
+      "sub": "Échange tes points Libo contre des cartes cadeaux ou du cash. Prix fixe, pas de tirage. Offre Free : 5 € en carte cadeau ou en cash, au maximum une fois tous les 90 jours, après 20 jours d'entraînement. Quantité limitée chaque mois. Les montants plus élevés et les récompenses premium nécessitent un Premium payant.",
       "ctaEarn": "Comment gagner des points",
       "challengeLink": "Tu viens pour le challenge cash de 30 jours ?",
       "gift": {
@@ -2597,7 +2597,7 @@
           "text": "Ton code ou ton cash arrive sous {{days}} jours."
         }
       },
-      "premiumText": "Premium gagne 2× plus de points et débloque la carte de 20 €.",
+      "premiumText": "Avec un Premium payant : les cartes de 5 € et 10 € et, une fois par an, celle de 20 € après au moins 3 mois payés. Les cartes sont limitées chaque mois. Les 3 mois payés doivent se suivre, et avec l'offre annuelle il faut aussi attendre trois mois complets.",
       "rules": "Règles des récompenses"
     },
     "giveaway": {
@@ -2819,13 +2819,13 @@
       },
       "contact": "Encore une question ? Écris-nous à",
       "qPointsWhat": "C'est quoi, les points Libo ?",
-      "aPointsWhat": "Des points que tu gagnes en t'entraînant dans l'app. Tu les échanges dans la boutique contre des cartes cadeaux ou du cash.",
+      "aPointsWhat": "Des points que tu gagnes en t'entraînant dans l'app. Tu les échanges dans la boutique contre des cartes cadeaux ou du cash. Offre Free : 5 € en carte cadeau ou en cash, au maximum une fois tous les 90 jours, après 20 jours d'entraînement. Quantité limitée chaque mois. Les montants plus élevés et les récompenses premium nécessitent un Premium payant.",
       "qPointsEarn": "Comment gagner des points ?",
       "aPointsEarn": "Termine une séance, atteins un palier de série, valide un jour de challenge cash, débloque un succès ou invite un ami qui s'entraîne. Premium gagne 2×.",
       "qPointsExpire": "Les points expirent-ils ?",
       "aPointsExpire": "Seulement si tu arrêtes de t'entraîner. Tes points n'expirent qu'après 6 mois sans séance, quel que soit ton abonnement. Une séance relance les 6 mois et tu gardes tous tes points. Si tu reçois nos e-mails, on te prévient 2 semaines avant, et l'app affiche la date pendant les 2 dernières semaines.",
       "qPointsSpend": "Contre quoi les échanger ?",
-      "aPointsSpend": "Des cartes cadeaux et du cash dès 5 € (5 000 points). La carte de 20 € et les récompenses physiques sont réservées aux membres Premium.",
+      "aPointsSpend": "Des cartes cadeaux et du cash dès 5 € (5 000 points). Offre Free : 5 € en carte cadeau ou en cash, au maximum une fois tous les 90 jours, après 20 jours d'entraînement. Quantité limitée chaque mois. C'est indépendant du cash challenge à €5. Les essais gratuits, les périodes gratuites avec un code et le Premium offert ne comptent pas comme payants. Avec un Premium payant : les cartes de 5 € et 10 € et, une fois par an, celle de 20 € après au moins 3 mois payés. Les cartes sont limitées chaque mois. Les 3 mois payés doivent se suivre, et avec l'offre annuelle il faut aussi attendre trois mois complets. Les récompenses physiques accessibles dépendent de ton offre.",
       "qPointsBuy": "Puis-je acheter des points ?",
       "aPointsBuy": "Non. Les points se gagnent uniquement en s'entraînant.",
       "qChallengeHow": "Comment marchent les challenges cash ?",
@@ -2872,7 +2872,7 @@
     },
     "rewards": {
       "title": "Boutique",
-      "text": "Échange tes points contre des cartes cadeaux et du cash, dès {{pts}} points.",
+      "text": "Échange tes points contre des cartes cadeaux et du cash, dès {{pts}} points. Offre Free : 5 € en carte cadeau ou en cash, au maximum une fois tous les 90 jours, après 20 jours d'entraînement. Quantité limitée chaque mois. Les montants plus élevés et les récompenses premium nécessitent un Premium payant.",
       "link": "Voir la boutique"
     },
     "giveaway": {

@@ -132,7 +132,7 @@ export default function Landing() {
       name: t('relaunchHome.different.card3RewardsName', { defaultValue: 'Rewards system' }),
       desc: t('relaunchHome.different.card3RewardsDesc', {
         n: POINTS_ACTIONS[0].base,
-        defaultValue: '+{{n}} points every workout. Spend them on gift cards and cash.',
+        defaultValue: '+{{n}} points every workout. Spend them on gift cards and cash. Free plan: €5 as a gift card or cash, at most once every 90 days, after 20 training days. Limited each month. Higher amounts and premium prizes need paid Premium.',
       }),
     },
   ];

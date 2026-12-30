@@ -19,7 +19,8 @@
  *   - Points: multiplier Free 1× / Premium 2× / Elite 3×. Since 21 Dec 2026 points expire
  *     the same way on every plan, after 6 months with no workout
  *     (data/rewardsCatalog.ts POINTS_INACTIVITY_EXPIRY_MONTHS). Gift cards
- *     €5 / €10 for everyone, €20 for Premium + Elite.
+ *     and cash cards: without paid Premium one €5 card per 90 days after 20 training days; with PAID Premium
+ *     (or Elite) €5, €10, and €20 once a year after 3 paid months in a row (Noah, 30 Dec 2026).
  *   - Physical reward items (Noah, 22 Nov 2026): Premium up to the Premium cap,
  *     Elite any value (cap from ITEM_TIER_VALUE_CAP_EUR in data/rewardsCatalog.ts).
  *     Since 21 Dec 2026 Premium has no cap (the iPhone reward moved to Premium).
@@ -345,7 +346,7 @@ export const COMPARISON_GROUPS: Array<{ title: string; rows: ComparisonRow[] }> 
         premium: `${POINTS_INACTIVITY_EXPIRY_MONTHS} months without a workout`,
         elite: `${POINTS_INACTIVITY_EXPIRY_MONTHS} months without a workout`,
       },
-      { label: 'Gift cards', free: '€5 · €10', training: '€5 · €10', premium: '€5 · €10 · €20', elite: '€5 · €10 · €20' },
+      { label: 'Gift cards', free: '€5 (after 20 training days)', training: '€5 (after 20 training days)', premium: '€5 · €10 · €20 once a year', elite: '€5 · €10 · €20 once a year' },
       {
         label: 'Physical rewards',
         free: false,

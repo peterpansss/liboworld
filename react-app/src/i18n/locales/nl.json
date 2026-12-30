@@ -1186,7 +1186,7 @@
       "q2": "Hoe werken de cash-challenges?",
       "a2": "Doe mee aan een challenge van 30 dagen (bijv. 100 herhalingen per dag), film jezelf elke dag terwijl je de herhalingen doet (geverifieerd in de app, valsspelen gaat niet) en cash echt geld uit als je klaar bent. Het aantal plekken is beperkt, en je 30 dagen beginnen zodra je meedoet.",
       "q3": "Is Libo gratis?",
-      "a3": "Ja. Elk lid krijgt één keer 7 dagen Premium, zonder kaart, vanaf het moment dat je je aanmeldt en je e-mail bevestigt. Daarna blijft het Free-plan gratis: 1 workout per week, Libo Points bij elke workout, de cash-challenge van €5 en cadeau- of cashkaarten van €5. Met Free krijg je geen loten voor giveaways in de app, maar iedereen die in aanmerking komt kan gratis meedoen per post (zie de regels van de giveaway).",
+      "a3": "Ja. Elk lid krijgt één keer 7 dagen Premium, zonder kaart, vanaf het moment dat je je aanmeldt en je e-mail bevestigt. Daarna blijft het Free-plan gratis: 1 workout per week, Libo Points bij elke workout en de cash-challenge van €5. Voor je punten: €5 als cadeaukaart of cash, hoogstens één keer per 90 dagen, na 20 trainingsdagen. Elke maand beperkt. Dit staat los van de cash-challenge van €5. Voor hogere bedragen en premium prijzen heb je betaald Premium nodig. Gratis proefperiodes, gratis periodes via een code en cadeau gekregen Premium tellen niet als betaald. Met Free krijg je geen loten voor giveaways in de app, maar iedereen die in aanmerking komt kan gratis meedoen per post (zie de regels van de giveaway).",
       "q4": "Welk materiaal heb ik nodig?",
       "a4": "Niets, of alles. Libo heeft 396 oefeningen voor thuis (de meeste zonder materiaal) en 432 voor de gym, waaronder 50 mobiliteitsoefeningen. Filter op wat je hebt.",
       "q5": "Kan ik mijn eigen workouts maken?",
@@ -1276,7 +1276,7 @@
       "body": "Eén loop: open de app, doe de sessie, houd de reeks vast. De cash-challenge is optioneel. Geld is het bewijs, niet de reden.",
       "link": "Zo werkt de cash-challenge →",
       "card3RewardsName": "Beloningssysteem",
-      "card3RewardsDesc": "+{{n}} punten bij elke workout. Wissel ze in voor cadeaukaarten en cash."
+      "card3RewardsDesc": "+{{n}} punten bij elke workout. Wissel ze in voor cadeaukaarten en cash. Free-plan: €5 als cadeaukaart of cash, hoogstens één keer per 90 dagen, na 20 trainingsdagen. Elke maand beperkt. Voor hogere bedragen en premium prijzen heb je betaald Premium nodig."
     },
     "insideApp": {
       "cap1Title": "Verificatie van herhalingen",
@@ -2098,7 +2098,7 @@
     "faq": {
       "free": {
         "q": "Is Libo gratis?",
-        "a": "Ja. Elk lid krijgt één keer 7 dagen Premium, zonder kaart, vanaf het moment dat je je aanmeldt en je e-mail bevestigt. Daarna blijft het Free-plan gratis: 1 workout per week, Libo Points bij elke workout, de cash-challenge van €5 en cadeau- of cashkaarten van €5. Met Free krijg je geen loten voor giveaways in de app, maar iedereen die in aanmerking komt kan gratis meedoen per post (zie de regels van de giveaway)."
+        "a": "Ja. Elk lid krijgt één keer 7 dagen Premium, zonder kaart, vanaf het moment dat je je aanmeldt en je e-mail bevestigt. Daarna blijft het Free-plan gratis: 1 workout per week, Libo Points bij elke workout en de cash-challenge van €5. Voor je punten: €5 als cadeaukaart of cash, hoogstens één keer per 90 dagen, na 20 trainingsdagen. Elke maand beperkt. Dit staat los van de cash-challenge van €5. Voor hogere bedragen en premium prijzen heb je betaald Premium nodig. Gratis proefperiodes, gratis periodes via een code en cadeau gekregen Premium tellen niet als betaald. Met Free krijg je geen loten voor giveaways in de app, maar iedereen die in aanmerking komt kan gratis meedoen per post (zie de regels van de giveaway)."
       },
       "challenges": {
         "q": "Hoe werken de cash-challenges?",
@@ -2163,7 +2163,7 @@
         "i4": "Alles wat je logt, plus trends van 7 dagen",
         "i5": "AI-coach: 1 tekstbericht per dag",
         "i6": "De cash-challenge van €5: 30 herhalingen per dag, 30 dagen lang, gratis meedoen",
-        "i7": "Punten bij elke workout, voor cadeaukaarten van €5 en €10",
+        "i7": "Punten bij elke workout. Voor je punten: €5 als cadeaukaart of cash, hoogstens één keer per 90 dagen, na 20 trainingsdagen. Elke maand beperkt.",
         "i8": "{{count}} lot per giveawayronde, +{{loyalty}} voor elke maand dat je traint"
       },
       "training": {
@@ -2197,7 +2197,7 @@
         "i5": "AI-coach: 10 berichten per dag, plus spraakberichten",
         "i6": "De cash-challenges van €15 en €50: 50 of 100 herhalingen per dag, 30 dagen lang",
         "i7": "1 bescherming per challenge, +1 die je kunt verdienen",
-        "i8": "2× punten bij elke workout, plus de cadeaukaart van €20",
+        "i8": "2× punten bij elke workout, plus één keer per jaar de cadeaukaart van €20 na 3 betaalde maanden",
         "i9": "Community-events",
         "i10": "{{count}} loten per giveawayronde, +{{loyalty}} voor elke maand dat je traint",
         "h6": "Fysieke beloningen van elke waarde",
@@ -2246,7 +2246,7 @@
       "t2": "Een echte coach in je zak",
       "b2": "Vraag de AI-coach alles over je training, je techniek of je plan. Tekst bij elk abonnement, spraakberichten met Premium.",
       "t3": "Beloningen die je kunt uitgeven",
-      "b3": "Elke workout levert punten op. Wissel ze in voor cadeaukaarten in de beloningenshop, en met Premium voor fysieke beloningen.",
+      "b3": "Elke workout levert punten op. Free-plan: €5 als cadeaukaart of cash, hoogstens één keer per 90 dagen, na 20 trainingsdagen. Elke maand beperkt. Voor hogere bedragen en premium prijzen heb je betaald Premium nodig.",
       "t4": "Challenges & events alleen voor leden",
       "b4": "Community-events met Premium."
     },
@@ -2482,7 +2482,7 @@
     },
     "premiumStrip": {
       "title": "Premium verdient 2× punten",
-      "text": "En ze blijven 90 dagen geldig in plaats van 30."
+      "text": "Je punten vervallen pas na 6 maanden zonder workout, bij elk abonnement."
     },
     "next": {
       "heading": "Meer manieren om te verdienen",
@@ -2507,12 +2507,12 @@
     "earn": {
       "seo": {
         "title": "Libo Points: train, verdien, geef uit | Libo",
-        "description": "Elke workout levert Libo Points op. Wissel ze in voor cadeaukaarten en cash in de beloningenshop. Premium verdient 2×."
+        "description": "Elke workout levert Libo Points op. Wissel ze in voor cadeaukaarten en cash in de beloningenshop. Premium verdient 2×. Free-plan: €5 als cadeaukaart of cash, hoogstens één keer per 90 dagen, na 20 trainingsdagen. Elke maand beperkt. Voor hogere bedragen en premium prijzen heb je betaald Premium nodig."
       },
       "eyebrow": "Libo Points",
       "title1": "Train. Verdien.",
       "title2": "Geef uit.",
-      "sub": "Elke workout levert punten op. Wissel ze in voor cadeaukaarten en cash.",
+      "sub": "Elke workout levert punten op. Wissel ze in voor cadeaukaarten en cash. Free-plan: €5 als cadeaukaart of cash, hoogstens één keer per 90 dagen, na 20 trainingsdagen. Elke maand beperkt. Voor hogere bedragen en premium prijzen heb je betaald Premium nodig.",
       "ctaRewards": "Bekijk de beloningen",
       "steps": {
         "heading": "Zo werkt het",
@@ -2550,12 +2550,12 @@
     "rewards": {
       "seo": {
         "title": "Beloningenshop: cadeaukaarten en cash voor je workouts | Libo",
-        "description": "Wissel Libo Points in voor cadeaukaarten of cash van €5, €10 of €20. Geen loting, geen geluk: een vaste prijs in punten."
+        "description": "Wissel Libo Points in voor cadeaukaarten of cash van €5, €10 of €20. Geen loting, geen geluk: een vaste prijs in punten. Free-plan: €5 als cadeaukaart of cash, hoogstens één keer per 90 dagen, na 20 trainingsdagen. Elke maand beperkt. Voor hogere bedragen en premium prijzen heb je betaald Premium nodig."
       },
       "eyebrow": "Beloningenshop",
       "title1": "Jouw punten.",
       "title2": "Echte beloningen.",
-      "sub": "Wissel Libo Points in voor cadeaukaarten of cash. Een vaste prijs, geen loting.",
+      "sub": "Wissel Libo Points in voor cadeaukaarten of cash. Een vaste prijs, geen loting. Free-plan: €5 als cadeaukaart of cash, hoogstens één keer per 90 dagen, na 20 trainingsdagen. Elke maand beperkt. Voor hogere bedragen en premium prijzen heb je betaald Premium nodig.",
       "ctaEarn": "Zo verdien je punten",
       "challengeLink": "Kom je voor de cash-challenge van 30 dagen?",
       "gift": {
@@ -2588,7 +2588,7 @@
           "text": "Je code of cash komt binnen {{days}} dagen binnen."
         }
       },
-      "premiumText": "Premium verdient 2× punten en ontgrendelt de kaart van €20.",
+      "premiumText": "Met betaald Premium: de kaarten van €5 en €10, en één keer per jaar die van €20 na minstens 3 betaalde maanden. Kaarten zijn elke maand beperkt. De 3 betaalde maanden moeten op elkaar volgen, en ook met een jaarplan haal je ze pas na drie volle maanden.",
       "rules": "Regels beloningen"
     },
     "giveaway": {
@@ -2808,13 +2808,13 @@
       },
       "contact": "Kom je er nog niet uit? Schrijf ons op",
       "qPointsWhat": "Wat zijn Libo Points?",
-      "aPointsWhat": "Punten die je verdient door te trainen in de app. Je wisselt ze in de beloningenshop in voor cadeaukaarten of cash.",
+      "aPointsWhat": "Punten die je verdient door te trainen in de app. Je wisselt ze in de beloningenshop in voor cadeaukaarten of cash. Free-plan: €5 als cadeaukaart of cash, hoogstens één keer per 90 dagen, na 20 trainingsdagen. Elke maand beperkt. Voor hogere bedragen en premium prijzen heb je betaald Premium nodig.",
       "qPointsEarn": "Hoe verdien ik punten?",
       "aPointsEarn": "Rond een workout af, haal een mijlpaal in je reeks, maak een dag van een cash-challenge af, ontgrendel een prestatie of nodig een vriend uit die traint. Premium verdient 2×.",
       "qPointsExpire": "Vervallen punten?",
       "aPointsExpire": "Alleen als je stopt met trainen. Je punten vervallen pas na 6 maanden zonder workout, bij elk abonnement. Eén workout zet de 6 maanden opnieuw in gang en je houdt al je punten. Ontvang je onze e-mails, dan waarschuwen we je 2 weken van tevoren, en de app toont de datum in de laatste 2 weken.",
       "qPointsSpend": "Waar kan ik ze aan uitgeven?",
-      "aPointsSpend": "Cadeaukaarten en cash vanaf €5 (5,000 punten). De kaart van €20 en fysieke beloningen zijn voor Premium-leden.",
+      "aPointsSpend": "Cadeaukaarten en cash vanaf €5 (5,000 punten). Free-plan: €5 als cadeaukaart of cash, hoogstens één keer per 90 dagen, na 20 trainingsdagen. Elke maand beperkt. Dit staat los van de cash-challenge van €5. Gratis proefperiodes, gratis periodes via een code en cadeau gekregen Premium tellen niet als betaald. Met betaald Premium: de kaarten van €5 en €10, en één keer per jaar die van €20 na minstens 3 betaalde maanden. Kaarten zijn elke maand beperkt. De 3 betaalde maanden moeten op elkaar volgen, en ook met een jaarplan haal je ze pas na drie volle maanden. Welke fysieke beloningen je kunt inwisselen, hangt af van je plan.",
       "qPointsBuy": "Kan ik punten kopen?",
       "aPointsBuy": "Nee. Punten komen alleen van trainen.",
       "qChallengeMiss": "Wat als ik een dag mis?",
@@ -2861,7 +2861,7 @@
     },
     "rewards": {
       "title": "Beloningenshop",
-      "text": "Wissel punten in voor cadeaukaarten en cash, vanaf {{pts}} punten.",
+      "text": "Wissel punten in voor cadeaukaarten en cash, vanaf {{pts}} punten. Free-plan: €5 als cadeaukaart of cash, hoogstens één keer per 90 dagen, na 20 trainingsdagen. Elke maand beperkt. Voor hogere bedragen en premium prijzen heb je betaald Premium nodig.",
       "link": "Bekijk de shop"
     },
     "giveaway": {

@@ -1186,7 +1186,7 @@
       "q2": "Bagaimana cara kerja Tantangan Hadiah Uang?",
       "a2": "Ikut tantangan 30 hari (misalnya 100 rep sehari), rekam dirimu menyelesaikan rep setiap hari (diverifikasi di aplikasi, nggak bisa curang) dan cairkan uang sungguhan saat kamu selesai. Slot terbatas, dan 30 harimu mulai begitu kamu bergabung.",
       "q3": "Apakah Libo gratis?",
-      "a3": "Ya. Setiap member mendapat 7 hari Premium satu kali, tanpa kartu, dimulai saat kamu mendaftar dan mengonfirmasi emailmu. Setelah itu paket Free tetap gratis: 1 latihan seminggu, Libo Points di setiap latihan, tantangan uang €5, dan kartu hadiah atau kartu uang tunai €5. Free tidak mendapat kesempatan giveaway di aplikasi, tapi siapa pun yang memenuhi syarat bisa ikut gratis lewat pos (lihat aturan giveaway).",
+      "a3": "Ya. Setiap member mendapat 7 hari Premium satu kali, tanpa kartu, dimulai saat kamu mendaftar dan mengonfirmasi emailmu. Setelah itu paket Free tetap gratis: 1 latihan seminggu, Libo Points di setiap latihan dan tantangan uang €5. Untuk poinmu: €5 berupa kartu hadiah atau uang tunai, paling banyak sekali setiap 90 hari, setelah 20 hari latihan. Terbatas setiap bulan. Ini terpisah dari tantangan uang €5. Nilai yang lebih besar dan hadiah premium butuh Premium berbayar. Uji coba gratis, masa gratis dari kode, dan Premium hadiah tidak dihitung sebagai berbayar. Free tidak mendapat kesempatan giveaway di aplikasi, tapi siapa pun yang memenuhi syarat bisa ikut gratis lewat pos (lihat aturan giveaway).",
       "q4": "Alat apa yang aku butuhkan?",
       "a4": "Nggak perlu apa-apa, atau semuanya. Libo punya 396 gerakan di rumah (kebanyakan tanpa alat) dan 432 gerakan gym, termasuk 50 gerakan mobilitas. Filter sesuai alat yang kamu punya.",
       "q5": "Bisakah aku membuat latihanku sendiri?",
@@ -1276,7 +1276,7 @@
       "body": "Satu siklus: buka aplikasi, jalani sesinya, jaga streak-nya. Tantangan hadiah uang itu opsional. Uang adalah buktinya, bukan alasannya.",
       "link": "Cara kerja tantangan hadiah uang →",
       "card3RewardsName": "Sistem hadiah",
-      "card3RewardsDesc": "+{{n}} poin setiap latihan. Tukar dengan kartu hadiah dan uang tunai."
+      "card3RewardsDesc": "+{{n}} poin setiap latihan. Tukar dengan kartu hadiah dan uang tunai. Paket Free: €5 berupa kartu hadiah atau uang tunai, paling banyak sekali setiap 90 hari, setelah 20 hari latihan. Terbatas setiap bulan. Nilai yang lebih besar dan hadiah premium butuh Premium berbayar."
     },
     "insideApp": {
       "cap1Title": "Verifikasi rep",
@@ -2098,7 +2098,7 @@
     "faq": {
       "free": {
         "q": "Apakah Libo gratis?",
-        "a": "Ya. Setiap member mendapat 7 hari Premium satu kali, tanpa kartu, dimulai saat kamu mendaftar dan mengonfirmasi emailmu. Setelah itu paket Free tetap gratis: 1 latihan seminggu, Libo Points di setiap latihan, tantangan uang €5, dan kartu hadiah atau kartu uang tunai €5. Free tidak mendapat kesempatan giveaway di aplikasi, tapi siapa pun yang memenuhi syarat bisa ikut gratis lewat pos (lihat aturan giveaway)."
+        "a": "Ya. Setiap member mendapat 7 hari Premium satu kali, tanpa kartu, dimulai saat kamu mendaftar dan mengonfirmasi emailmu. Setelah itu paket Free tetap gratis: 1 latihan seminggu, Libo Points di setiap latihan dan tantangan uang €5. Untuk poinmu: €5 berupa kartu hadiah atau uang tunai, paling banyak sekali setiap 90 hari, setelah 20 hari latihan. Terbatas setiap bulan. Ini terpisah dari tantangan uang €5. Nilai yang lebih besar dan hadiah premium butuh Premium berbayar. Uji coba gratis, masa gratis dari kode, dan Premium hadiah tidak dihitung sebagai berbayar. Free tidak mendapat kesempatan giveaway di aplikasi, tapi siapa pun yang memenuhi syarat bisa ikut gratis lewat pos (lihat aturan giveaway)."
       },
       "challenges": {
         "q": "Bagaimana cara kerja tantangan uang?",
@@ -2163,7 +2163,7 @@
         "i4": "Semua yang kamu catat, plus tren 7 hari",
         "i5": "Pelatih AI: 1 pesan teks sehari",
         "i6": "Tantangan uang €5: 30 rep sehari selama 30 hari, gratis untuk ikut",
-        "i7": "Poin di setiap latihan, untuk kartu hadiah €5 dan €10",
+        "i7": "Poin di setiap latihan. Untuk poinmu: €5 berupa kartu hadiah atau uang tunai, paling banyak sekali setiap 90 hari, setelah 20 hari latihan. Terbatas setiap bulan.",
         "i8": "{{count}} kesempatan giveaway per putaran, +{{loyalty}} untuk setiap bulan kamu latihan"
       },
       "training": {
@@ -2197,7 +2197,7 @@
         "i5": "Pelatih AI: 10 pesan sehari, plus pesan suara",
         "i6": "Tantangan uang €15 dan €50: 50 atau 100 rep sehari selama 30 hari",
         "i7": "1 pelindung streak per tantangan, +1 yang bisa kamu dapatkan",
-        "i8": "Poin 2× di setiap latihan, plus kartu hadiah €20",
+        "i8": "Poin 2× di setiap latihan, plus kartu hadiah €20 sekali setahun setelah 3 bulan berbayar",
         "i9": "Event komunitas",
         "i10": "{{count}} kesempatan giveaway per putaran, +{{loyalty}} untuk setiap bulan kamu latihan",
         "h6": "Hadiah fisik dengan nilai berapa pun",
@@ -2246,7 +2246,7 @@
       "t2": "Pelatih sungguhan di sakumu",
       "b2": "Tanya pelatih AI soal latihanmu, teknikmu, atau rencanamu. Teks di setiap paket, pesan suara di Premium.",
       "t3": "Hadiah yang bisa kamu belanjakan",
-      "b3": "Setiap latihan memberi poin. Tukar di toko hadiah dengan kartu hadiah, dan dengan hadiah fisik di Premium.",
+      "b3": "Setiap latihan memberi poin. Paket Free: €5 berupa kartu hadiah atau uang tunai, paling banyak sekali setiap 90 hari, setelah 20 hari latihan. Terbatas setiap bulan. Nilai yang lebih besar dan hadiah premium butuh Premium berbayar.",
       "t4": "Tantangan & event khusus member",
       "b4": "Event komunitas di Premium."
     },
@@ -2482,7 +2482,7 @@
     },
     "premiumStrip": {
       "title": "Premium dapat poin 2×",
-      "text": "Dan poinnya berlaku 90 hari, bukan 30."
+      "text": "Poinmu hanya kedaluwarsa setelah 6 bulan tanpa latihan, di setiap paket."
     },
     "next": {
       "heading": "Cara lain untuk dapat hadiah",
@@ -2507,12 +2507,12 @@
     "earn": {
       "seo": {
         "title": "Libo Points: latihan, kumpulkan, tukar | Libo",
-        "description": "Setiap latihan memberi Libo Points. Tukar di toko hadiah dengan kartu hadiah dan uang tunai. Premium dapat 2×."
+        "description": "Setiap latihan memberi Libo Points. Tukar di toko hadiah dengan kartu hadiah dan uang tunai. Premium dapat 2×. Paket Free: €5 berupa kartu hadiah atau uang tunai, paling banyak sekali setiap 90 hari, setelah 20 hari latihan. Terbatas setiap bulan. Nilai yang lebih besar dan hadiah premium butuh Premium berbayar."
       },
       "eyebrow": "Libo Points",
       "title1": "Latihan. Kumpulkan.",
       "title2": "Tukar.",
-      "sub": "Setiap latihan memberi poin. Tukar dengan kartu hadiah dan uang tunai.",
+      "sub": "Setiap latihan memberi poin. Tukar dengan kartu hadiah dan uang tunai. Paket Free: €5 berupa kartu hadiah atau uang tunai, paling banyak sekali setiap 90 hari, setelah 20 hari latihan. Terbatas setiap bulan. Nilai yang lebih besar dan hadiah premium butuh Premium berbayar.",
       "ctaRewards": "Lihat hadiahnya",
       "steps": {
         "heading": "Cara kerjanya",
@@ -2549,12 +2549,12 @@
     "rewards": {
       "seo": {
         "title": "Toko hadiah: kartu hadiah dan uang tunai untuk latihanmu | Libo",
-        "description": "Tukar Libo Points dengan kartu hadiah atau uang tunai €5, €10, atau €20. Tanpa undian, tanpa keberuntungan: harga tetap dalam poin."
+        "description": "Tukar Libo Points dengan kartu hadiah atau uang tunai €5, €10, atau €20. Tanpa undian, tanpa keberuntungan: harga tetap dalam poin. Paket Free: €5 berupa kartu hadiah atau uang tunai, paling banyak sekali setiap 90 hari, setelah 20 hari latihan. Terbatas setiap bulan. Nilai yang lebih besar dan hadiah premium butuh Premium berbayar."
       },
       "eyebrow": "Toko hadiah",
       "title1": "Poinmu.",
       "title2": "Hadiah nyata.",
-      "sub": "Tukar Libo Points dengan kartu hadiah atau uang tunai. Harga tetap, tanpa undian.",
+      "sub": "Tukar Libo Points dengan kartu hadiah atau uang tunai. Harga tetap, tanpa undian. Paket Free: €5 berupa kartu hadiah atau uang tunai, paling banyak sekali setiap 90 hari, setelah 20 hari latihan. Terbatas setiap bulan. Nilai yang lebih besar dan hadiah premium butuh Premium berbayar.",
       "ctaEarn": "Cara dapat poin",
       "challengeLink": "Datang untuk tantangan uang 30 hari?",
       "gift": {
@@ -2587,7 +2587,7 @@
           "text": "Kode atau uangmu tiba dalam {{days}} hari."
         }
       },
-      "premiumText": "Premium dapat poin 2× dan membuka kartu €20.",
+      "premiumText": "Dengan Premium berbayar: kartu €5 dan €10, dan sekali setahun kartu €20 setelah minimal 3 bulan berbayar. Jumlah kartu terbatas setiap bulan. 3 bulan berbayar harus berturut-turut, dan paket tahunan juga baru mencapainya setelah tiga bulan penuh, tidak langsung.",
       "rules": "Aturan hadiah"
     },
     "giveaway": {
@@ -2806,13 +2806,13 @@
       },
       "contact": "Masih bingung? Tulis ke kami di",
       "qPointsWhat": "Apa itu Libo Points?",
-      "aPointsWhat": "Poin yang kamu dapat dengan latihan di aplikasi. Kamu menukarnya di toko hadiah dengan kartu hadiah atau uang tunai.",
+      "aPointsWhat": "Poin yang kamu dapat dengan latihan di aplikasi. Kamu menukarnya di toko hadiah dengan kartu hadiah atau uang tunai. Paket Free: €5 berupa kartu hadiah atau uang tunai, paling banyak sekali setiap 90 hari, setelah 20 hari latihan. Terbatas setiap bulan. Nilai yang lebih besar dan hadiah premium butuh Premium berbayar.",
       "qPointsEarn": "Bagaimana cara dapat poin?",
       "aPointsEarn": "Selesaikan latihan, capai pencapaian streak, selesaikan hari tantangan uang, buka pencapaian, atau ajak teman yang latihan. Premium dapat 2×.",
       "qPointsExpire": "Apakah poin bisa kedaluwarsa?",
       "aPointsExpire": "Hanya kalau kamu berhenti latihan. Poinmu hanya kedaluwarsa setelah 6 bulan tanpa latihan, di setiap paket. Satu latihan memulai lagi hitungan 6 bulan dan semua poinmu tetap aman. Kalau kamu menerima email kami, kami ingatkan 2 minggu sebelumnya, dan aplikasi menampilkan tanggalnya di 2 minggu terakhir.",
       "qPointsSpend": "Bisa ditukar dengan apa?",
-      "aPointsSpend": "Kartu hadiah dan uang tunai mulai dari €5 (5.000 poin). Kartu €20 dan hadiah fisik untuk member Premium.",
+      "aPointsSpend": "Kartu hadiah dan uang tunai mulai dari €5 (5.000 poin). Paket Free: €5 berupa kartu hadiah atau uang tunai, paling banyak sekali setiap 90 hari, setelah 20 hari latihan. Terbatas setiap bulan. Ini terpisah dari tantangan uang €5. Uji coba gratis, masa gratis dari kode, dan Premium hadiah tidak dihitung sebagai berbayar. Dengan Premium berbayar: kartu €5 dan €10, dan sekali setahun kartu €20 setelah minimal 3 bulan berbayar. Jumlah kartu terbatas setiap bulan. 3 bulan berbayar harus berturut-turut, dan paket tahunan juga baru mencapainya setelah tiga bulan penuh, tidak langsung. Hadiah fisik yang bisa kamu tukar tergantung paketmu.",
       "qPointsBuy": "Bisakah aku membeli poin?",
       "aPointsBuy": "Tidak. Poin hanya didapat dari latihan.",
       "qChallengeMiss": "Bagaimana kalau aku melewatkan satu hari?",
@@ -2859,7 +2859,7 @@
     },
     "rewards": {
       "title": "Toko hadiah",
-      "text": "Tukar poin dengan kartu hadiah dan uang tunai, mulai dari {{pts}} poin.",
+      "text": "Tukar poin dengan kartu hadiah dan uang tunai, mulai dari {{pts}} poin. Paket Free: €5 berupa kartu hadiah atau uang tunai, paling banyak sekali setiap 90 hari, setelah 20 hari latihan. Terbatas setiap bulan. Nilai yang lebih besar dan hadiah premium butuh Premium berbayar.",
       "link": "Lihat tokonya"
     },
     "giveaway": {
