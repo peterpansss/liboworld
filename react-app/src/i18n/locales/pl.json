@@ -1186,7 +1186,7 @@
       "q2": "Jak działają wyzwania o kasę?",
       "a2": "Dołącz do 30-dniowego wyzwania (np. 100 powtórzeń dziennie), codziennie nagrywaj, jak robisz powtórzenia (weryfikacja w aplikacji, nie da się oszukać), a po ukończeniu wypłać prawdziwą kasę. Liczba miejsc jest ograniczona, a twoje 30 dni zaczyna się w chwili dołączenia.",
       "q3": "Czy Libo jest darmowe?",
-      "a3": "Tak. Każdy członek dostaje jednorazowo 14 dni Premium, bez karty, licząc od pierwszych 5 powtórzeń. Potem plan Free zostaje darmowy: 1 trening w tygodniu, Libo Points za każdy trening, wyzwanie o €5 oraz karty podarunkowe lub gotówkowe za €5. Plan Free nie daje szans w losowaniach w aplikacji, ale każda uprawniona osoba może wziąć udział za darmo drogą pocztową (zobacz zasady losowań).",
+      "a3": "Tak. Każdy członek dostaje jednorazowo 7 dni Premium, bez karty, od rejestracji i potwierdzenia e-maila. Potem plan Free zostaje darmowy: 1 trening w tygodniu, Libo Points za każdy trening, wyzwanie o €5 oraz karty podarunkowe lub gotówkowe za €5. Plan Free nie daje szans w losowaniach w aplikacji, ale każda uprawniona osoba może wziąć udział za darmo drogą pocztową (zobacz zasady losowań).",
       "q4": "Jakiego sprzętu potrzebuję?",
       "a4": "Żadnego albo wszystkiego. Libo ma 396 ćwiczeń do domu (większość bez sprzętu) i 432 ćwiczenia na siłownię, w tym 50 ruchów mobilizujących. Filtruj według tego, co masz pod ręką.",
       "q5": "Czy mogę tworzyć własne treningi?",
@@ -2098,7 +2098,7 @@
     "faq": {
       "free": {
         "q": "Czy Libo jest darmowe?",
-        "a": "Tak. Każdy członek dostaje jednorazowo 14 dni Premium, bez karty, licząc od pierwszych 5 powtórzeń. Potem plan Free zostaje darmowy: 1 trening w tygodniu, Libo Points za każdy trening, wyzwanie o €5 oraz karty podarunkowe lub gotówkowe za €5. Plan Free nie daje szans w losowaniach w aplikacji, ale każda uprawniona osoba może wziąć udział za darmo drogą pocztową (zobacz zasady losowań)."
+        "a": "Tak. Każdy członek dostaje jednorazowo 7 dni Premium, bez karty, od rejestracji i potwierdzenia e-maila. Potem plan Free zostaje darmowy: 1 trening w tygodniu, Libo Points za każdy trening, wyzwanie o €5 oraz karty podarunkowe lub gotówkowe za €5. Plan Free nie daje szans w losowaniach w aplikacji, ale każda uprawniona osoba może wziąć udział za darmo drogą pocztową (zobacz zasady losowań)."
       },
       "challenges": {
         "q": "Jak działają wyzwania o kasę?",

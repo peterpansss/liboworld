@@ -1186,7 +1186,7 @@
       "q2": "Nakit ödüllü meydan okumalar nasıl çalışır?",
       "a2": "30 günlük bir meydan okumaya katıl (ör. günde 100 tekrar), her gün tekrarlarını tamamlarken kendini kaydet (uygulamada doğrulanır, hile yapmanın yolu yok) ve bitirdiğinde gerçek parayı al. Yerler sınırlı ve 30 günün katıldığın anda başlar.",
       "q3": "Libo ücretsiz mi?",
-      "a3": "Evet. Her üye bir kez, kart gerekmeden 14 gün Premium alır; bu süre ilk 5 tekrarınla başlar. Sonrasında Free plan ücretsiz kalır: haftada 1 antrenman, her antrenmanda Libo Points, €5 nakit ödüllü meydan okuma ve €5 hediye ya da nakit kartları. Free planda uygulama içinde çekiliş katılım hakkı yok, ama uygun olan herkes posta ile ücretsiz katılabilir (çekiliş kurallarına bak).",
+      "a3": "Evet. Her üye bir kez, kart gerekmeden 7 gün Premium alır; bu süre kaydolup e-postanı onayladığında başlar. Sonrasında Free plan ücretsiz kalır: haftada 1 antrenman, her antrenmanda Libo Points, €5 nakit ödüllü meydan okuma ve €5 hediye ya da nakit kartları. Free planda uygulama içinde çekiliş katılım hakkı yok, ama uygun olan herkes posta ile ücretsiz katılabilir (çekiliş kurallarına bak).",
       "q4": "Hangi ekipmana ihtiyacım var?",
       "a4": "Hiçbirine ya da hepsine. Libo'da 396 ev egzersizi (çoğu ekipman gerektirmez) ve 50 mobilite hareketi dahil 432 salon egzersizi var. Elinde ne varsa ona göre filtrele.",
       "q5": "Kendi antrenmanlarımı kurabilir miyim?",
@@ -2098,7 +2098,7 @@
     "faq": {
       "free": {
         "q": "Libo ücretsiz mi?",
-        "a": "Evet. Her üye bir kez, kart gerekmeden 14 gün Premium alır; bu süre ilk 5 tekrarınla başlar. Sonrasında Free plan ücretsiz kalır: haftada 1 antrenman, her antrenmanda Libo Points, €5 nakit ödüllü meydan okuma ve €5 hediye ya da nakit kartları. Free planda uygulama içinde çekiliş katılım hakkı yok, ama uygun olan herkes posta ile ücretsiz katılabilir (çekiliş kurallarına bak)."
+        "a": "Evet. Her üye bir kez, kart gerekmeden 7 gün Premium alır; bu süre kaydolup e-postanı onayladığında başlar. Sonrasında Free plan ücretsiz kalır: haftada 1 antrenman, her antrenmanda Libo Points, €5 nakit ödüllü meydan okuma ve €5 hediye ya da nakit kartları. Free planda uygulama içinde çekiliş katılım hakkı yok, ama uygun olan herkes posta ile ücretsiz katılabilir (çekiliş kurallarına bak)."
       },
       "challenges": {
         "q": "Nakit ödüllü meydan okumalar nasıl çalışır?",

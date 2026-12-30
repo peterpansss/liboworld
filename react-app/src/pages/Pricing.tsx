@@ -118,8 +118,7 @@ export default function Pricing() {
       a: t('membershipV2.faq.monthlyPrice.a'),
     },
   };
-  // The refundable question was about the closed Founding pre-sale.
-  const faqItems = PRICING_FAQ.filter((item) => item.id !== 'refundable');
+  const faqItems = PRICING_FAQ;
 
   const ladderBase = GIVEAWAY_ENTRIES.premium;
   const ladderMax = ladderBase + LOYALTY_PER_MONTH.premium * (LADDER_MONTHS.length - 1);

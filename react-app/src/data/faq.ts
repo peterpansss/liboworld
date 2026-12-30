@@ -7,7 +7,7 @@
 //   • Pricing renders the 6 items whose `pricing` flag is set, in `pricingOrder`.
 //     The Pricing FAQ reuses the Home answers for the questions it shares
 //     ("Same answers as the home page — one source of truth" — Pricing design),
-//     and adds two pricing-only questions (€7.50/mo, refundable) whose copy
+//     and adds one pricing-only question (€7.50/mo) whose copy
 //     lives under relaunchPricing.faq.
 //
 // Consume with react-i18next: t(item.qKey), t(item.aKey).
@@ -37,9 +37,8 @@ export const FAQ_ITEMS: FaqItem[] = [
   { id: 'android',    qKey: 'relaunchHome.faq.q6', aKey: 'relaunchHome.faq.a6', home: true, pricing: true,  pricingOrder: 6 },
   { id: 'programs',   qKey: 'relaunchHome.faq.q7', aKey: 'relaunchHome.faq.a7', home: true, pricing: false },
   { id: 'progress',   qKey: 'relaunchHome.faq.q8', aKey: 'relaunchHome.faq.a8', home: true, pricing: false },
-  // ── Pricing-only questions (relaunchPricing.faq.*) ──
+  // ── Pricing-only question (relaunchPricing.faq.*) ──
   { id: 'monthlyPrice', qKey: 'relaunchPricing.faq.qPrice',  aKey: 'relaunchPricing.faq.aPrice',  home: false, pricing: true, pricingOrder: 2 },
-  { id: 'refundable',   qKey: 'relaunchPricing.faq.qRefund', aKey: 'relaunchPricing.faq.aRefund', home: false, pricing: true, pricingOrder: 3 },
 ];
 
 /** The 8 items the Home page renders, in order. */
