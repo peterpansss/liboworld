@@ -70,7 +70,7 @@ export default function GiveawayRules() {
             <div className="legal-label">Rules</div>
             <h1 className="font-display">Official Giveaway Rules</h1>
             <p className="legal-meta">
-              Last updated: <span>27 December 2026</span> &middot; Applies to: <span>giveaway rounds from {formatRoundDate(first.opens)} to {formatRoundDate(last.closes)}</span>
+              Last updated: <span>30 December 2026</span> &middot; Applies to: <span>giveaway rounds from {formatRoundDate(first.opens)} to {formatRoundDate(last.closes)}</span>
             </p>
           </div>
 
@@ -265,7 +265,7 @@ export default function GiveawayRules() {
           <section className="legal-section" id="draw">
             <div className="legal-section-num">{n()}</div>
             <h2>The Draw</h2>
-            <p>When a round closes, the winner is drawn automatically and at random by computer from all active entries in that round. The winner is announced the day after the round closes.</p>
+            <p>When a round closes, the winner is drawn at random by computer from all active entries in that round. A member of the Libo team starts the draw and checks the result before anyone is told, for example that the winner is not Libo staff. Every new draw after a forfeit is done the same way. The winner is announced the day after the round closes.</p>
           </section>
 
           <section className="legal-section" id="claim">
