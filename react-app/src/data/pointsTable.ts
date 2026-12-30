@@ -10,6 +10,9 @@
  * everything" is not, because an effort multiplier (100/50/25/10%) sits
  * underneath the tier multiplier. The page shows these as BASE values and
  * says so.
+ *
+ * One workout a day earns points (Noah, 30 Dec 2026; was 3): the best one counts, the day follows the member's
+ * time zone, extra workouts are saved for 0 points. Never write "points on every workout".
  */
 
 export type PointsAction = {

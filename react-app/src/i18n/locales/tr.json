@@ -1186,7 +1186,7 @@
       "q2": "Nakit ödüllü meydan okumalar nasıl çalışır?",
       "a2": "30 günlük bir meydan okumaya katıl (ör. günde 100 tekrar), her gün tekrarlarını tamamlarken kendini kaydet (uygulamada doğrulanır, hile yapmanın yolu yok) ve bitirdiğinde gerçek parayı al. Yerler sınırlı ve 30 günün katıldığın anda başlar.",
       "q3": "Libo ücretsiz mi?",
-      "a3": "Evet. Her üye bir kez, kart gerekmeden 7 gün Premium alır; bu süre kaydolup e-postanı onayladığında başlar. Sonrasında Free plan ücretsiz kalır: haftada 1 antrenman, her antrenmanda Libo Points, €5 nakit ödüllü meydan okuma ve €5 hediye ya da nakit kartları. Free planda uygulama içinde çekiliş katılım hakkı yok, ama uygun olan herkes posta ile ücretsiz katılabilir (çekiliş kurallarına bak).",
+      "a3": "Evet. Her üye bir kez, kart gerekmeden 7 gün Premium alır; bu süre kaydolup e-postanı onayladığında başlar. Sonrasında Free plan ücretsiz kalır: haftada 1 antrenman, günde bir antrenman için Libo Points ve €5 nakit ödüllü meydan okuma. Puanların karşılığında: €5 hediye kartı ya da nakit, 90 günde en fazla bir kez, 20 antrenman gününden sonra. Her ay sınırlı sayıda. Bu, €5 nakit ödüllü meydan okumadan ayrıdır. Daha yüksek tutarlar ve premium ödüller için ücretli Premium gerekir. Ücretsiz denemeler, kodla gelen ücretsiz süreler ve hediye edilen Premium ücretli sayılmaz. Free planda uygulama içinde çekiliş katılım hakkı yok, ama uygun olan herkes posta ile ücretsiz katılabilir (çekiliş kurallarına bak).",
       "q4": "Hangi ekipmana ihtiyacım var?",
       "a4": "Hiçbirine ya da hepsine. Libo'da 396 ev egzersizi (çoğu ekipman gerektirmez) ve 50 mobilite hareketi dahil 432 salon egzersizi var. Elinde ne varsa ona göre filtrele.",
       "q5": "Kendi antrenmanlarımı kurabilir miyim?",
@@ -1276,7 +1276,7 @@
       "body": "Tek döngü: uygulamayı aç, seansı yap, seriyi koru. Nakit ödüllü meydan okuma isteğe bağlı. Para sebep değil, kanıt.",
       "link": "Nakit ödüllü meydan okuma nasıl çalışır →",
       "card3RewardsName": "Ödül sistemi",
-      "card3RewardsDesc": "Her antrenmanda +{{n}} puan. Hediye kartlarına ve nakde harca."
+      "card3RewardsDesc": "Günde bir antrenman için +{{n}} puan. Hediye kartlarına ve nakde harca. Free plan: €5 hediye kartı ya da nakit, 90 günde en fazla bir kez, 20 antrenman gününden sonra. Her ay sınırlı sayıda. Daha yüksek tutarlar ve premium ödüller için ücretli Premium gerekir."
     },
     "insideApp": {
       "cap1Title": "Tekrar doğrulama",
@@ -2098,7 +2098,7 @@
     "faq": {
       "free": {
         "q": "Libo ücretsiz mi?",
-        "a": "Evet. Her üye bir kez, kart gerekmeden 7 gün Premium alır; bu süre kaydolup e-postanı onayladığında başlar. Sonrasında Free plan ücretsiz kalır: haftada 1 antrenman, her antrenmanda Libo Points, €5 nakit ödüllü meydan okuma ve €5 hediye ya da nakit kartları. Free planda uygulama içinde çekiliş katılım hakkı yok, ama uygun olan herkes posta ile ücretsiz katılabilir (çekiliş kurallarına bak)."
+        "a": "Evet. Her üye bir kez, kart gerekmeden 7 gün Premium alır; bu süre kaydolup e-postanı onayladığında başlar. Sonrasında Free plan ücretsiz kalır: haftada 1 antrenman, günde bir antrenman için Libo Points ve €5 nakit ödüllü meydan okuma. Puanların karşılığında: €5 hediye kartı ya da nakit, 90 günde en fazla bir kez, 20 antrenman gününden sonra. Her ay sınırlı sayıda. Bu, €5 nakit ödüllü meydan okumadan ayrıdır. Daha yüksek tutarlar ve premium ödüller için ücretli Premium gerekir. Ücretsiz denemeler, kodla gelen ücretsiz süreler ve hediye edilen Premium ücretli sayılmaz. Free planda uygulama içinde çekiliş katılım hakkı yok, ama uygun olan herkes posta ile ücretsiz katılabilir (çekiliş kurallarına bak)."
       },
       "challenges": {
         "q": "Nakit ödüllü meydan okumalar nasıl çalışır?",
@@ -2155,7 +2155,7 @@
         "h1": "820+ egzersiz ve 140 rehberli antrenmandan 80'i",
         "h2": "AI koç: günde 1 mesaj",
         "h3": "30 gün üst üste günde 30 tekrara €5 nakit",
-        "h4": "Her antrenmanda puan",
+        "h4": "Günde bir antrenman için puan",
         "h5": "Tur başına {{count}} çekiliş katılım hakkı, antrenman yaptığın her ay +{{loyalty}}",
         "i1": "820+ egzersizlik tüm kütüphane",
         "i2": "140 rehberli antrenmandan 80'i",
@@ -2163,7 +2163,7 @@
         "i4": "Kaydettiğin her şey, artı 7 günlük trendler",
         "i5": "AI koç: günde 1 yazılı mesaj",
         "i6": "€5 nakit ödüllü meydan okuma: 30 gün boyunca günde 30 tekrar, katılım ücretsiz",
-        "i7": "Her antrenmanda puan, €5 ve €10 hediye kartları için",
+        "i7": "Günde bir antrenman için puan. Puanların karşılığında: €5 hediye kartı ya da nakit, 90 günde en fazla bir kez, 20 antrenman gününden sonra. Her ay sınırlı sayıda.",
         "i8": "Tur başına {{count}} çekiliş katılım hakkı, antrenman yaptığın her ay için +{{loyalty}}"
       },
       "training": {
@@ -2197,7 +2197,7 @@
         "i5": "AI koç: günde 10 mesaj, artı sesli notlar",
         "i6": "€15 ve €50 nakit ödüllü meydan okumalar: 30 gün boyunca günde 50 veya 100 tekrar",
         "i7": "Meydan okuma başına 1 koruma, +1 kazanabilirsin",
-        "i8": "Her antrenmanda 2× puan, artı €20 hediye kartı",
+        "i8": "Günde bir antrenman için 2× puan, artı 3 ücretli aydan sonra yılda bir kez €20 hediye kartı",
         "i9": "Topluluk etkinlikleri",
         "i10": "Tur başına {{count}} çekiliş katılım hakkı, antrenman yaptığın her ay için +{{loyalty}}",
         "h6": "Her değerde fiziksel ödüller",
@@ -2212,14 +2212,14 @@
         "h1": "AI koç: günde 10 mesaj + sesli notlar",
         "h2": "€50 nakit ödüllü meydan okuma (günde 100 tekrar) + Elite'e özel creator meydan okumaları",
         "h3": "VIP etkinlikler ve yeni özelliklere erken erişim",
-        "h4": "Her antrenmanda 3× puan",
+        "h4": "Günde bir antrenman için 3× puan",
         "h5": "Tur başına {{count}} çekiliş katılım hakkı, antrenman yaptığın her ay +{{loyalty}}",
         "i1": "Premium'daki her şey",
         "i2": "AI koç: günde 10 mesaj, artı sesli notlar",
         "i3": "Elite'e özel meydan okumalar: €50 nakit ödüllü meydan okuma (30 gün boyunca günde 100 tekrar) ve creator meydan okumaları",
         "i4": "VIP etkinlikler",
         "i5": "Yeni özelliklere erken erişim",
-        "i6": "Her antrenmanda 3× puan",
+        "i6": "Günde bir antrenman için 3× puan",
         "i7": "Tur başına {{count}} çekiliş katılım hakkı, antrenman yaptığın her ay için +{{loyalty}}",
         "h6": "Her değerde fiziksel ödüller",
         "i8": "Her değerde fiziksel ödüller"
@@ -2246,7 +2246,7 @@
       "t2": "Cebinde gerçek bir koç",
       "b2": "AI koça antrenmanını, formunu veya planını sor. Her planda yazılı mesaj, Premium'da sesli notlar.",
       "t3": "Harcayabileceğin ödüller",
-      "b3": "Her antrenman puan kazandırır. Onları ödül mağazasında hediye kartlarına, Premium ile de fiziksel ödüllere harca.",
+      "b3": "Günde bir antrenman puan kazandırır. Free plan: €5 hediye kartı ya da nakit, 90 günde en fazla bir kez, 20 antrenman gününden sonra. Her ay sınırlı sayıda. Daha yüksek tutarlar ve premium ödüller için ücretli Premium gerekir.",
       "t4": "Üyelere özel meydan okumalar ve etkinlikler",
       "b4": "Premium'da topluluk etkinlikleri."
     },
@@ -2275,7 +2275,7 @@
       "perksH": "Her Premium plana dahil",
       "perks": {
         "p1": "AI koç: günde 10 mesaj, artı sesli notlar",
-        "p2": "Her antrenmanda 2× puan",
+        "p2": "Günde bir antrenman için 2× puan",
         "p3": "€15 ve €50 nakit ödüllü meydan okumalar: 30 gün boyunca günde 50 veya 100 tekrar",
         "p4": "Her çekilişte {{count}} katılım hakkı, antrenman yaptığın her ay için +{{loyalty}}",
         "p5": "Her değerde fiziksel ödüller, en büyük ödülümüze kadar",
@@ -2482,14 +2482,14 @@
     },
     "premiumStrip": {
       "title": "Premium 2× puan kazanır",
-      "text": "Üstelik puanlar 30 yerine 90 gün geçerli."
+      "text": "Puanların her planda ancak 6 ay antrenman yapmazsan sona erer."
     },
     "next": {
       "heading": "Kazanmanın diğer yolları",
       "cta": "Daha fazlası",
       "earn": {
         "title": "Libo Points",
-        "text": "Her antrenmanın kazandırdıkları."
+        "text": "Günde bir antrenmanın kazandırdıkları."
       },
       "challenges": {
         "title": "Nakit ödüllü meydan okumalar",
@@ -2507,12 +2507,12 @@
     "earn": {
       "seo": {
         "title": "Libo Points: antrenman yap, kazan, harca | Libo",
-        "description": "Her antrenman Libo Points kazandırır. Onları ödül mağazasında hediye kartlarına ve nakde harca. Premium 2× kazanır."
+        "description": "Günde bir antrenman Libo Points kazandırır. Onları ödül mağazasında hediye kartlarına ve nakde harca. Premium 2× kazanır. Free plan: €5 hediye kartı ya da nakit, 90 günde en fazla bir kez, 20 antrenman gününden sonra. Her ay sınırlı sayıda. Daha yüksek tutarlar ve premium ödüller için ücretli Premium gerekir."
       },
       "eyebrow": "Libo Points",
       "title1": "Antrenman yap. Kazan.",
       "title2": "Harca.",
-      "sub": "Her antrenman puan kazandırır. Onları hediye kartlarına ve nakde harca.",
+      "sub": "Günde bir antrenman puan kazandırır. Onları hediye kartlarına ve nakde harca. Free plan: €5 hediye kartı ya da nakit, 90 günde en fazla bir kez, 20 antrenman gününden sonra. Her ay sınırlı sayıda. Daha yüksek tutarlar ve premium ödüller için ücretli Premium gerekir.",
       "ctaRewards": "Ödülleri gör",
       "steps": {
         "heading": "Nasıl çalışır",
@@ -2549,12 +2549,12 @@
     "rewards": {
       "seo": {
         "title": "Ödül mağazası: antrenmanların için hediye kartı ve nakit | Libo",
-        "description": "Libo Points'i €5, €10 veya €20 hediye kartlarıyla ya da nakitle değiştir. Çekiliş yok, şans yok: puan cinsinden sabit fiyat."
+        "description": "Libo Points'i €5, €10 veya €20 hediye kartlarıyla ya da nakitle değiştir. Çekiliş yok, şans yok: puan cinsinden sabit fiyat. Free plan: €5 hediye kartı ya da nakit, 90 günde en fazla bir kez, 20 antrenman gününden sonra. Her ay sınırlı sayıda. Daha yüksek tutarlar ve premium ödüller için ücretli Premium gerekir."
       },
       "eyebrow": "Ödül mağazası",
       "title1": "Senin puanların.",
       "title2": "Gerçek ödüller.",
-      "sub": "Libo Points'i hediye kartı ya da nakitle değiştir. Sabit fiyat, çekiliş yok.",
+      "sub": "Libo Points'i hediye kartı ya da nakitle değiştir. Sabit fiyat, çekiliş yok. Free plan: €5 hediye kartı ya da nakit, 90 günde en fazla bir kez, 20 antrenman gününden sonra. Her ay sınırlı sayıda. Daha yüksek tutarlar ve premium ödüller için ücretli Premium gerekir.",
       "ctaEarn": "Nasıl puan kazanılır",
       "challengeLink": "30 günlük nakit ödüllü meydan okuma için mi geldin?",
       "gift": {
@@ -2587,7 +2587,7 @@
           "text": "Kodun ya da nakdin {{days}} gün içinde gelir."
         }
       },
-      "premiumText": "Premium 2× puan kazanır ve €20 kartın kilidini açar.",
+      "premiumText": "Ücretli Premium ile: €5 ve €10 kartlar, ayrıca en az 3 ücretli aydan sonra yılda bir kez €20 kart. Kartlar her ay sınırlıdır. 3 ücretli ay art arda olmalı; yıllık planda da bu koşul hemen değil, üç tam ay sonra sağlanır.",
       "rules": "Ödül kuralları"
     },
     "giveaway": {
@@ -2806,13 +2806,13 @@
       },
       "contact": "Hâlâ takıldın mı? Bize yaz:",
       "qPointsWhat": "Libo Points nedir?",
-      "aPointsWhat": "Uygulamada antrenman yaparak kazandığın puanlar. Onları ödül mağazasında hediye kartlarına ya da nakde harcarsın.",
+      "aPointsWhat": "Uygulamada antrenman yaparak kazandığın puanlar. Onları ödül mağazasında hediye kartlarına ya da nakde harcarsın. Free plan: €5 hediye kartı ya da nakit, 90 günde en fazla bir kez, 20 antrenman gününden sonra. Her ay sınırlı sayıda. Daha yüksek tutarlar ve premium ödüller için ücretli Premium gerekir.",
       "qPointsEarn": "Nasıl puan kazanırım?",
       "aPointsEarn": "Bir antrenmanı bitir, bir seri dönüm noktasına ulaş, bir nakit ödüllü meydan okuma gününü tamamla, bir başarının kilidini aç ya da antrenman yapan bir arkadaşını davet et. Premium 2× kazanır.",
       "qPointsExpire": "Puanların süresi dolar mı?",
       "aPointsExpire": "Sadece antrenmanı bırakırsan. Puanların her planda ancak 6 ay antrenman yapmazsan sona erer. Tek bir antrenman 6 ayı yeniden başlatır ve tüm puanların sende kalır. E-postalarımızı alıyorsan seni 2 hafta önceden uyarırız, uygulama da son 2 haftada tarihi gösterir.",
       "qPointsSpend": "Onları neye harcayabilirim?",
-      "aPointsSpend": "€5'ten (5,000 puan) başlayan hediye kartları ve nakit. €20 kart ve fiziksel ödüller Premium üyeler için.",
+      "aPointsSpend": "€5'ten (5,000 puan) başlayan hediye kartları ve nakit. Free plan: €5 hediye kartı ya da nakit, 90 günde en fazla bir kez, 20 antrenman gününden sonra. Her ay sınırlı sayıda. Bu, €5 nakit ödüllü meydan okumadan ayrıdır. Ücretsiz denemeler, kodla gelen ücretsiz süreler ve hediye edilen Premium ücretli sayılmaz. Ücretli Premium ile: €5 ve €10 kartlar, ayrıca en az 3 ücretli aydan sonra yılda bir kez €20 kart. Kartlar her ay sınırlıdır. 3 ücretli ay art arda olmalı; yıllık planda da bu koşul hemen değil, üç tam ay sonra sağlanır. Hangi fiziksel ödülleri alabileceğin planına bağlıdır.",
       "qPointsBuy": "Puan satın alabilir miyim?",
       "aPointsBuy": "Hayır. Puanlar sadece antrenmandan gelir.",
       "qChallengeMiss": "Bir günü kaçırırsam ne olur?",
@@ -2836,7 +2836,7 @@
       "trainTitle": "Antrenman"
     },
     "big": {
-      "earn": "her antrenman için puan",
+      "earn": "günde bir antrenman için puan",
       "rewards": "puan = hediye kartı ya da nakit olarak €{{value}}",
       "giveaway": "tur başına katılım hakkı, 12. ayda Premium",
       "features": "kütüphanedeki egzersiz"
@@ -2851,15 +2851,15 @@
     "eyebrow": "Antrenman yap, kazan",
     "h2a": "Antrenmanın",
     "h2b": "sana geri öder.",
-    "sub": "Libo bir antrenman uygulamasından fazlası. Her antrenman hediye kartı ve nakit için puan kazandırır, Premium seni aylık çekilişe sokar, nakit ödüllü meydan okumalar da gerçek para öder.",
+    "sub": "Libo bir antrenman uygulamasından fazlası. Günde bir antrenman hediye kartı ve nakit için puan kazandırır, Premium seni aylık çekilişe sokar, nakit ödüllü meydan okumalar da gerçek para öder.",
     "points": {
       "title": "Puanlar",
-      "text": "Bitirdiğin her antrenman için +{{n}} puan. Premium 2× kazanır.",
+      "text": "Günde bitirdiğin bir antrenman için +{{n}} puan. Premium 2× kazanır.",
       "link": "Puanlar nasıl çalışır"
     },
     "rewards": {
       "title": "Ödül mağazası",
-      "text": "Puanlarını {{pts}} puandan başlayarak hediye kartı ve nakitle değiştir.",
+      "text": "Puanlarını {{pts}} puandan başlayarak hediye kartı ve nakitle değiştir. Free plan: €5 hediye kartı ya da nakit, 90 günde en fazla bir kez, 20 antrenman gününden sonra. Her ay sınırlı sayıda. Daha yüksek tutarlar ve premium ödüller için ücretli Premium gerekir.",
       "link": "Mağazayı gör"
     },
     "giveaway": {
@@ -2878,7 +2878,7 @@
       "l1": "Kütüphanedeki egzersiz",
       "l2": "Rehberli antrenman",
       "l3": "En yüksek ödeme, 30 gün aralıksız",
-      "l4": "Antrenman başına puan"
+      "l4": "Günde 1 antrenman için puan"
     }
   },
   "findPlan": {
@@ -3132,7 +3132,7 @@
       "again": "Yeni link al",
       "qr": "Telefon kameranla tara"
     },
-    "perk1": "Her antrenmanda 2× puan; hediye kartı, nakit veya Libo giyim için",
+    "perk1": "Günde bir antrenman için 2× puan; hediye kartı veya nakit için",
     "perk2": "30 günlük Premium meydan okumasını bitirince €15 nakit",
     "perk3": "Her çekilişte 3 katılım hakkı",
     "rules": "Kuralları gör"

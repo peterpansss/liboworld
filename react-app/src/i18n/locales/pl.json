@@ -1186,7 +1186,7 @@
       "q2": "Jak działają wyzwania o kasę?",
       "a2": "Dołącz do 30-dniowego wyzwania (np. 100 powtórzeń dziennie), codziennie nagrywaj, jak robisz powtórzenia (weryfikacja w aplikacji, nie da się oszukać), a po ukończeniu wypłać prawdziwą kasę. Liczba miejsc jest ograniczona, a twoje 30 dni zaczyna się w chwili dołączenia.",
       "q3": "Czy Libo jest darmowe?",
-      "a3": "Tak. Każdy członek dostaje jednorazowo 7 dni Premium, bez karty, od rejestracji i potwierdzenia e-maila. Potem plan Free zostaje darmowy: 1 trening w tygodniu, Libo Points za każdy trening, wyzwanie o €5 oraz karty podarunkowe lub gotówkowe za €5. Plan Free nie daje szans w losowaniach w aplikacji, ale każda uprawniona osoba może wziąć udział za darmo drogą pocztową (zobacz zasady losowań).",
+      "a3": "Tak. Każdy członek dostaje jednorazowo 7 dni Premium, bez karty, od rejestracji i potwierdzenia e-maila. Potem plan Free zostaje darmowy: 1 trening w tygodniu, Libo Points za jeden trening dziennie oraz wyzwanie o €5. Za twoje punkty: €5 na karcie podarunkowej lub w gotówce, najwyżej raz na 90 dni, po 20 dniach treningowych. Liczba ograniczona co miesiąc. To coś innego niż wyzwanie o €5. Wyższe kwoty i nagrody premium wymagają płatnego Premium. Darmowe okresy próbne, darmowe okresy z kodu i podarowane Premium nie liczą się jako płatne. Plan Free nie daje szans w losowaniach w aplikacji, ale każda uprawniona osoba może wziąć udział za darmo drogą pocztową (zobacz zasady losowań).",
       "q4": "Jakiego sprzętu potrzebuję?",
       "a4": "Żadnego albo wszystkiego. Libo ma 396 ćwiczeń do domu (większość bez sprzętu) i 432 ćwiczenia na siłownię, w tym 50 ruchów mobilizujących. Filtruj według tego, co masz pod ręką.",
       "q5": "Czy mogę tworzyć własne treningi?",
@@ -1276,7 +1276,7 @@
       "body": "Jedna pętla: otwórz aplikację, zrób sesję, utrzymaj serię. Wyzwanie o kasę jest dobrowolne. Kasa to potwierdzenie, nie powód.",
       "link": "Jak działa wyzwanie o kasę →",
       "card3RewardsName": "System nagród",
-      "card3RewardsDesc": "+{{n}} punktów za każdy trening. Wydawaj je na karty podarunkowe i gotówkę."
+      "card3RewardsDesc": "+{{n}} punktów za jeden trening dziennie. Wydawaj je na karty podarunkowe i gotówkę. Plan Free: €5 na karcie podarunkowej lub w gotówce, najwyżej raz na 90 dni, po 20 dniach treningowych. Liczba ograniczona co miesiąc. Wyższe kwoty i nagrody premium wymagają płatnego Premium."
     },
     "insideApp": {
       "cap1Title": "Weryfikacja powtórzeń",
@@ -2098,7 +2098,7 @@
     "faq": {
       "free": {
         "q": "Czy Libo jest darmowe?",
-        "a": "Tak. Każdy członek dostaje jednorazowo 7 dni Premium, bez karty, od rejestracji i potwierdzenia e-maila. Potem plan Free zostaje darmowy: 1 trening w tygodniu, Libo Points za każdy trening, wyzwanie o €5 oraz karty podarunkowe lub gotówkowe za €5. Plan Free nie daje szans w losowaniach w aplikacji, ale każda uprawniona osoba może wziąć udział za darmo drogą pocztową (zobacz zasady losowań)."
+        "a": "Tak. Każdy członek dostaje jednorazowo 7 dni Premium, bez karty, od rejestracji i potwierdzenia e-maila. Potem plan Free zostaje darmowy: 1 trening w tygodniu, Libo Points za jeden trening dziennie oraz wyzwanie o €5. Za twoje punkty: €5 na karcie podarunkowej lub w gotówce, najwyżej raz na 90 dni, po 20 dniach treningowych. Liczba ograniczona co miesiąc. To coś innego niż wyzwanie o €5. Wyższe kwoty i nagrody premium wymagają płatnego Premium. Darmowe okresy próbne, darmowe okresy z kodu i podarowane Premium nie liczą się jako płatne. Plan Free nie daje szans w losowaniach w aplikacji, ale każda uprawniona osoba może wziąć udział za darmo drogą pocztową (zobacz zasady losowań)."
       },
       "challenges": {
         "q": "Jak działają wyzwania o kasę?",
@@ -2155,7 +2155,7 @@
         "h1": "820+ ćwiczeń i 80 ze 140 treningów z przewodnikiem",
         "h2": "Trener AI: 1 wiadomość dziennie",
         "h3": "€5 w gotówce za 30 powtórzeń dziennie, 30 dni z rzędu",
-        "h4": "Punkty za każdy trening",
+        "h4": "Punkty za jeden trening dziennie",
         "h5": "Szanse na rundę losowania: {{count}}, +{{loyalty}} za każdy miesiąc treningów",
         "i1": "Pełna biblioteka 820+ ćwiczeń",
         "i2": "80 ze 140 treningów z przewodnikiem",
@@ -2163,7 +2163,7 @@
         "i4": "Wszystko, co zapiszesz, plus trendy z 7 dni",
         "i5": "Trener AI: 1 wiadomość tekstowa dziennie",
         "i6": "Wyzwanie o €5: 30 powtórzeń dziennie przez 30 dni, udział za darmo",
-        "i7": "Punkty za każdy trening, na karty podarunkowe za €5 i €10",
+        "i7": "Punkty za jeden trening dziennie. Za twoje punkty: €5 na karcie podarunkowej lub w gotówce, najwyżej raz na 90 dni, po 20 dniach treningowych. Liczba ograniczona co miesiąc.",
         "i8": "Szanse na rundę losowania: {{count}}, +{{loyalty}} za każdy miesiąc treningów"
       },
       "training": {
@@ -2197,7 +2197,7 @@
         "i5": "Trener AI: 10 wiadomości dziennie plus notatki głosowe",
         "i6": "Wyzwania o €15 i €50: 50 lub 100 powtórzeń dziennie przez 30 dni",
         "i7": "1 zamrożenie serii na wyzwanie, +1 do zdobycia",
-        "i8": "2× punkty za każdy trening plus karta podarunkowa za €20",
+        "i8": "2× punkty za jeden trening dziennie plus raz w roku karta podarunkowa za €20 po 3 opłaconych miesiącach",
         "i9": "Wydarzenia społeczności",
         "i10": "Szanse na rundę losowania: {{count}}, +{{loyalty}} za każdy miesiąc treningów",
         "h6": "Nagrody fizyczne o dowolnej wartości",
@@ -2212,14 +2212,14 @@
         "h1": "Trener AI: 10 wiadomości dziennie + notatki głosowe",
         "h2": "Wyzwanie o €50 (100 powtórzeń dziennie) + wyzwania twórców tylko dla Elite",
         "h3": "Wydarzenia VIP i wczesny dostęp do nowych funkcji",
-        "h4": "3× punkty za każdy trening",
+        "h4": "3× punkty za jeden trening dziennie",
         "h5": "Szanse na rundę losowania: {{count}}, +{{loyalty}} za każdy miesiąc treningów",
         "i1": "Wszystko z Premium",
         "i2": "Trener AI: 10 wiadomości dziennie plus notatki głosowe",
         "i3": "Wyzwania tylko dla Elite: wyzwanie o €50 (100 powtórzeń dziennie przez 30 dni) i wyzwania twórców",
         "i4": "Wydarzenia VIP",
         "i5": "Wczesny dostęp do nowych funkcji",
-        "i6": "3× punkty za każdy trening",
+        "i6": "3× punkty za jeden trening dziennie",
         "i7": "Szanse na rundę losowania: {{count}}, +{{loyalty}} za każdy miesiąc treningów",
         "h6": "Nagrody fizyczne o dowolnej wartości",
         "i8": "Nagrody fizyczne o dowolnej wartości"
@@ -2246,7 +2246,7 @@
       "t2": "Prawdziwy trener w kieszeni",
       "b2": "Pytaj trenera AI o trening, technikę lub plan. Wiadomości tekstowe w każdym planie, notatki głosowe w Premium.",
       "t3": "Nagrody, które możesz wydać",
-      "b3": "Każdy trening daje punkty. Wydawaj je na karty podarunkowe w sklepie z nagrodami, a z Premium także na nagrody fizyczne.",
+      "b3": "Jeden trening dziennie daje punkty. Plan Free: €5 na karcie podarunkowej lub w gotówce, najwyżej raz na 90 dni, po 20 dniach treningowych. Liczba ograniczona co miesiąc. Wyższe kwoty i nagrody premium wymagają płatnego Premium.",
       "t4": "Wyzwania i wydarzenia tylko dla członków",
       "b4": "Wydarzenia społeczności w Premium."
     },
@@ -2275,7 +2275,7 @@
       "perksH": "Każdy plan Premium zawiera",
       "perks": {
         "p1": "Trener AI: 10 wiadomości dziennie plus notatki głosowe",
-        "p2": "2× punkty za każdy trening",
+        "p2": "2× punkty za jeden trening dziennie",
         "p3": "Wyzwania o €15 i €50: 50 lub 100 powtórzeń dziennie przez 30 dni",
         "p4": "Szanse w każdym losowaniu: {{count}}, +{{loyalty}} za każdy miesiąc treningów",
         "p5": "Nagrody fizyczne o dowolnej wartości, aż do naszej największej nagrody",
@@ -2482,14 +2482,14 @@
     },
     "premiumStrip": {
       "title": "Premium daje 2× punkty",
-      "text": "I są ważne 90 dni zamiast 30."
+      "text": "Twoje punkty wygasają dopiero po 6 miesiącach bez treningu, w każdym planie."
     },
     "next": {
       "heading": "Więcej sposobów na zarabianie",
       "cta": "Zobacz więcej",
       "earn": {
         "title": "Libo Points",
-        "text": "Ile daje każdy trening."
+        "text": "Ile daje jeden trening dziennie."
       },
       "challenges": {
         "title": "Wyzwania o kasę",
@@ -2507,12 +2507,12 @@
     "earn": {
       "seo": {
         "title": "Libo Points: trenuj, zarabiaj, wydawaj | Libo",
-        "description": "Każdy trening daje Libo Points. Wydawaj je na karty podarunkowe i gotówkę w sklepie z nagrodami. Premium daje 2×."
+        "description": "Jeden trening dziennie daje Libo Points. Wydawaj je na karty podarunkowe i gotówkę w sklepie z nagrodami. Premium daje 2×. Plan Free: €5 na karcie podarunkowej lub w gotówce, najwyżej raz na 90 dni, po 20 dniach treningowych. Liczba ograniczona co miesiąc. Wyższe kwoty i nagrody premium wymagają płatnego Premium."
       },
       "eyebrow": "Libo Points",
       "title1": "Trenuj. Zarabiaj.",
       "title2": "Wydawaj.",
-      "sub": "Każdy trening daje punkty. Wydawaj je na karty podarunkowe i gotówkę.",
+      "sub": "Jeden trening dziennie daje punkty. Wydawaj je na karty podarunkowe i gotówkę. Plan Free: €5 na karcie podarunkowej lub w gotówce, najwyżej raz na 90 dni, po 20 dniach treningowych. Liczba ograniczona co miesiąc. Wyższe kwoty i nagrody premium wymagają płatnego Premium.",
       "ctaRewards": "Zobacz nagrody",
       "steps": {
         "heading": "Jak to działa",
@@ -2552,12 +2552,12 @@
     "rewards": {
       "seo": {
         "title": "Sklep z nagrodami: karty podarunkowe i gotówka za treningi | Libo",
-        "description": "Wymieniaj Libo Points na karty podarunkowe lub gotówkę za €5, €10 lub €20. Bez losowania, bez szczęścia: stała cena w punktach."
+        "description": "Wymieniaj Libo Points na karty podarunkowe lub gotówkę za €5, €10 lub €20. Bez losowania, bez szczęścia: stała cena w punktach. Plan Free: €5 na karcie podarunkowej lub w gotówce, najwyżej raz na 90 dni, po 20 dniach treningowych. Liczba ograniczona co miesiąc. Wyższe kwoty i nagrody premium wymagają płatnego Premium."
       },
       "eyebrow": "Sklep z nagrodami",
       "title1": "Twoje punkty.",
       "title2": "Prawdziwe nagrody.",
-      "sub": "Wymieniaj Libo Points na karty podarunkowe lub gotówkę. Stała cena, bez losowania.",
+      "sub": "Wymieniaj Libo Points na karty podarunkowe lub gotówkę. Stała cena, bez losowania. Plan Free: €5 na karcie podarunkowej lub w gotówce, najwyżej raz na 90 dni, po 20 dniach treningowych. Liczba ograniczona co miesiąc. Wyższe kwoty i nagrody premium wymagają płatnego Premium.",
       "ctaEarn": "Jak zdobywać punkty",
       "challengeLink": "Szukasz 30-dniowego wyzwania o kasę?",
       "gift": {
@@ -2590,7 +2590,7 @@
           "text": "Kod lub gotówka dotrze w ciągu {{days}} dni."
         }
       },
-      "premiumText": "Premium daje 2× punkty i odblokowuje kartę za €20.",
+      "premiumText": "Z płatnym Premium: karty za €5 i €10, a raz w roku karta za €20 po co najmniej 3 opłaconych miesiącach. Liczba kart jest co miesiąc ograniczona. 3 opłacone miesiące muszą następować po sobie, a w planie rocznym warunek też jest spełniony dopiero po trzech pełnych miesiącach.",
       "rules": "Zasady nagród"
     },
     "giveaway": {
@@ -2812,13 +2812,13 @@
       },
       "contact": "Dalej masz problem? Napisz do nas na",
       "qPointsWhat": "Czym są Libo Points?",
-      "aPointsWhat": "To punkty, które zdobywasz, trenując w aplikacji. Wydajesz je w sklepie z nagrodami na karty podarunkowe lub gotówkę.",
+      "aPointsWhat": "To punkty, które zdobywasz, trenując w aplikacji. Wydajesz je w sklepie z nagrodami na karty podarunkowe lub gotówkę. Plan Free: €5 na karcie podarunkowej lub w gotówce, najwyżej raz na 90 dni, po 20 dniach treningowych. Liczba ograniczona co miesiąc. Wyższe kwoty i nagrody premium wymagają płatnego Premium.",
       "qPointsEarn": "Jak zdobywać punkty?",
       "aPointsEarn": "Ukończ trening, osiągnij kamień milowy serii, zalicz dzień wyzwania o kasę, odblokuj osiągnięcie lub zaproś znajomego, który trenuje. Premium daje 2×.",
       "qPointsExpire": "Czy punkty wygasają?",
       "aPointsExpire": "Tylko jeśli przestaniesz trenować. Twoje punkty wygasają dopiero po 6 miesiącach bez treningu, w każdym planie. Jeden trening zaczyna 6 miesięcy od nowa i zachowujesz wszystkie punkty. Jeśli dostajesz nasze maile, ostrzeżemy cię 2 tygodnie wcześniej, a aplikacja pokazuje datę w ostatnich 2 tygodniach.",
       "qPointsSpend": "Na co mogę je wydać?",
-      "aPointsSpend": "Karty podarunkowe i gotówka od €5 (5000 punktów). Karta za €20 i nagrody fizyczne są dla członków Premium.",
+      "aPointsSpend": "Karty podarunkowe i gotówka od €5 (5000 punktów). Plan Free: €5 na karcie podarunkowej lub w gotówce, najwyżej raz na 90 dni, po 20 dniach treningowych. Liczba ograniczona co miesiąc. To coś innego niż wyzwanie o €5. Darmowe okresy próbne, darmowe okresy z kodu i podarowane Premium nie liczą się jako płatne. Z płatnym Premium: karty za €5 i €10, a raz w roku karta za €20 po co najmniej 3 opłaconych miesiącach. Liczba kart jest co miesiąc ograniczona. 3 opłacone miesiące muszą następować po sobie, a w planie rocznym warunek też jest spełniony dopiero po trzech pełnych miesiącach. To, które nagrody fizyczne możesz odebrać, zależy od twojego planu.",
       "qPointsBuy": "Czy mogę kupić punkty?",
       "aPointsBuy": "Nie. Punkty zdobywasz tylko treningiem.",
       "qChallengeMiss": "Co jeśli opuszczę dzień?",
@@ -2842,7 +2842,7 @@
       "trainTitle": "Trening"
     },
     "big": {
-      "earn": "punktów za każdy trening",
+      "earn": "punktów za jeden trening dziennie",
       "rewards": "punktów = €{{value}} w karcie podarunkowej lub gotówce",
       "giveaway": "szans na rundę, Premium po 12 miesiącach",
       "features": "ćwiczeń w bibliotece"
@@ -2857,15 +2857,15 @@
     "eyebrow": "Trenuj i zarabiaj",
     "h2a": "Twój trening",
     "h2b": "ci się opłaca.",
-    "sub": "Libo to więcej niż aplikacja treningowa. Każdy trening daje punkty na karty podarunkowe i gotówkę, Premium wprowadza cię do comiesięcznego losowania, a wyzwania o kasę płacą prawdziwe pieniądze.",
+    "sub": "Libo to więcej niż aplikacja treningowa. Jeden trening dziennie daje punkty na karty podarunkowe i gotówkę, Premium wprowadza cię do comiesięcznego losowania, a wyzwania o kasę płacą prawdziwe pieniądze.",
     "points": {
       "title": "Punkty",
-      "text": "+{{n}} punktów za każdy ukończony trening. Premium daje 2×.",
+      "text": "+{{n}} punktów za jeden ukończony trening dziennie. Premium daje 2×.",
       "link": "Jak działają punkty"
     },
     "rewards": {
       "title": "Sklep z nagrodami",
-      "text": "Wymieniaj punkty na karty podarunkowe i gotówkę, od {{pts}} punktów.",
+      "text": "Wymieniaj punkty na karty podarunkowe i gotówkę, od {{pts}} punktów. Plan Free: €5 na karcie podarunkowej lub w gotówce, najwyżej raz na 90 dni, po 20 dniach treningowych. Liczba ograniczona co miesiąc. Wyższe kwoty i nagrody premium wymagają płatnego Premium.",
       "link": "Zobacz sklep"
     },
     "giveaway": {
@@ -2884,7 +2884,7 @@
       "l1": "Ćwiczeń w bibliotece",
       "l2": "Treningów z przewodnikiem",
       "l3": "Najwyższa wypłata, 30 dni z rzędu",
-      "l4": "Punktów za trening"
+      "l4": "Punktów za 1 trening dziennie"
     }
   },
   "findPlan": {
@@ -3138,7 +3138,7 @@
       "again": "Wyślij nowy link",
       "qr": "Zeskanuj aparatem telefonu"
     },
-    "perk1": "2× punkty za każdy trening, na karty podarunkowe, gotówkę lub ubrania Libo",
+    "perk1": "2× punkty za jeden trening dziennie, na karty podarunkowe lub gotówkę",
     "perk2": "€15 w gotówce za ukończenie 30-dniowego wyzwania Premium",
     "perk3": "3 szanse w każdym losowaniu",
     "rules": "Zobacz zasady"

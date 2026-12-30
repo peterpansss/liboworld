@@ -1191,7 +1191,7 @@
       "q2": "¿Cómo funcionan los Cash Challenges?",
       "a2": "Únete a un reto de 30 días (por ejemplo, 100 reps al día), grábate completando las reps cada día, compártelo en tus stories y cobra dinero real cuando termines. Las plazas son limitadas, y tus 30 días empiezan en el momento en que entras.",
       "q3": "¿Libo es gratis?",
-      "a3": "Sí. Cada miembro recibe 7 días de Premium una vez, sin tarjeta, desde que te registras y confirmas tu email. Después, el plan Free sigue siendo gratis: 1 entreno a la semana, puntos Libo en cada entreno, el reto en efectivo de €5 y tarjetas regalo o dinero de €5. Free no tiene participaciones en sorteos dentro de la app, pero cualquier persona que cumpla los requisitos puede participar gratis por correo (consulta las reglas del sorteo).",
+      "a3": "Sí. Cada miembro recibe 7 días de Premium una vez, sin tarjeta, desde que te registras y confirmas tu email. Después, el plan Free sigue siendo gratis: 1 entreno a la semana, puntos Libo por un entreno al día y el reto en efectivo de €5. Por tus puntos: 5 € en tarjeta regalo o dinero, como máximo una vez cada 90 días, tras 20 días de entrenamiento. Limitado cada mes. Esto es aparte del reto en efectivo de €5. Los importes mayores y los premios premium requieren Premium de pago. Las pruebas gratis, los periodos gratis con código y el Premium regalado no cuentan como de pago. Free no tiene participaciones en sorteos dentro de la app, pero cualquier persona que cumpla los requisitos puede participar gratis por correo (consulta las reglas del sorteo).",
       "q4": "¿Qué equipo necesito?",
       "a4": "Ninguno, o todo. Libo tiene 396 ejercicios para casa (la mayoría sin equipo) y 432 de gimnasio, incluidos 50 de movilidad. Filtra por lo que tengas disponible.",
       "q5": "¿Puedo crear mis propios entrenamientos?",
@@ -1281,7 +1281,7 @@
       "body": "Un solo bucle: abre la app, haz la sesión, mantén la racha. El cash challenge es opcional: el dinero es el recibo, no la razón.",
       "link": "Cómo funciona el cash challenge →",
       "card3RewardsName": "Sistema de premios",
-      "card3RewardsDesc": "+{{n}} puntos por entreno. Cámbialos por tarjetas regalo y dinero."
+      "card3RewardsDesc": "+{{n}} puntos por un entreno al día. Cámbialos por tarjetas regalo y dinero. Plan Free: 5 € en tarjeta regalo o dinero, como máximo una vez cada 90 días, tras 20 días de entrenamiento. Limitado cada mes. Los importes mayores y los premios premium requieren Premium de pago."
     },
     "insideApp": {
       "cap1Title": "Verificación de reps",
@@ -2042,7 +2042,7 @@
     "faq": {
       "free": {
         "q": "¿Libo es gratis?",
-        "a": "Sí. Cada miembro recibe 7 días de Premium una vez, sin tarjeta, desde que te registras y confirmas tu email. Después, el plan Free sigue siendo gratis: 1 entreno a la semana, puntos Libo en cada entreno, el reto en efectivo de €5 y tarjetas regalo o dinero de €5. Free no tiene participaciones en sorteos dentro de la app, pero cualquier persona que cumpla los requisitos puede participar gratis por correo (consulta las reglas del sorteo)."
+        "a": "Sí. Cada miembro recibe 7 días de Premium una vez, sin tarjeta, desde que te registras y confirmas tu email. Después, el plan Free sigue siendo gratis: 1 entreno a la semana, puntos Libo por un entreno al día y el reto en efectivo de €5. Por tus puntos: 5 € en tarjeta regalo o dinero, como máximo una vez cada 90 días, tras 20 días de entrenamiento. Limitado cada mes. Esto es aparte del reto en efectivo de €5. Los importes mayores y los premios premium requieren Premium de pago. Las pruebas gratis, los periodos gratis con código y el Premium regalado no cuentan como de pago. Free no tiene participaciones en sorteos dentro de la app, pero cualquier persona que cumpla los requisitos puede participar gratis por correo (consulta las reglas del sorteo)."
       },
       "challenges": {
         "q": "¿Cómo funcionan los cash challenges?",
@@ -2099,7 +2099,7 @@
         "h1": "820+ ejercicios y 80 de los 140 entrenamientos guiados",
         "h2": "Coach de IA: 1 mensaje al día",
         "h3": "5 € en efectivo por 30 reps al día, 30 días seguidos",
-        "h4": "Puntos en cada entrenamiento",
+        "h4": "Puntos por un entrenamiento al día",
         "h5": "{{count}} participación por ronda de sorteo, +{{loyalty}} por cada mes que entrenas",
         "i1": "La biblioteca completa de 820+ ejercicios",
         "i2": "80 de los 140 entrenamientos guiados",
@@ -2107,7 +2107,7 @@
         "i4": "Todo lo que registras, más tendencias de 7 días",
         "i5": "Coach de IA: 1 mensaje de texto al día",
         "i6": "El reto de 5 €: 30 reps al día durante 30 días, entrada gratis",
-        "i7": "Puntos en cada entrenamiento, para tarjetas regalo de 5 € y 10 €",
+        "i7": "Puntos por un entrenamiento al día. Por tus puntos: 5 € en tarjeta regalo o dinero, como máximo una vez cada 90 días, tras 20 días de entrenamiento. Limitado cada mes.",
         "i8": "{{count}} participación por ronda de sorteo, +{{loyalty}} por cada mes que entrenas"
       },
       "training": {
@@ -2141,7 +2141,7 @@
         "i5": "Coach de IA: 10 mensajes al día, más notas de voz",
         "i6": "Los retos en efectivo de 15 € y 50 €: 50 o 100 reps al día durante 30 días",
         "i7": "1 ficha de congelación por reto, +1 que puedes ganar",
-        "i8": "2× puntos en cada entrenamiento, y la tarjeta regalo de 20 €",
+        "i8": "2× puntos por un entrenamiento al día, y la tarjeta regalo de 20 € una vez al año tras 3 meses pagados",
         "i9": "Eventos de la comunidad",
         "i10": "{{count}} participaciones por ronda de sorteo, +{{loyalty}} por cada mes que entrenas",
         "h6": "Premios físicos de cualquier valor",
@@ -2156,14 +2156,14 @@
         "h1": "Coach de IA: 10 mensajes al día + notas de voz",
         "h2": "Reto en efectivo de 50 € (100 reps al día) + retos de creadores solo para Elite",
         "h3": "Eventos VIP y acceso anticipado a novedades",
-        "h4": "3× puntos en cada entrenamiento",
+        "h4": "3× puntos por un entrenamiento al día",
         "h5": "{{count}} participaciones por ronda de sorteo, +{{loyalty}} por cada mes que entrenas",
         "i1": "Todo lo de Premium",
         "i2": "Coach de IA: 10 mensajes al día, más notas de voz",
         "i3": "Retos solo para Elite: el reto en efectivo de 50 € (100 reps al día durante 30 días) y retos de creadores",
         "i4": "Eventos VIP",
         "i5": "Acceso anticipado a nuevas funciones",
-        "i6": "3× puntos en cada entrenamiento",
+        "i6": "3× puntos por un entrenamiento al día",
         "i7": "{{count}} participaciones por ronda de sorteo, +{{loyalty}} por cada mes que entrenas",
         "h6": "Premios físicos de cualquier valor",
         "i8": "Premios físicos de cualquier valor"
@@ -2190,7 +2190,7 @@
       "t2": "Un coach de verdad en tu bolsillo",
       "b2": "Pregunta al coach de IA sobre tu entrenamiento, tu técnica o tu plan. Texto en todos los planes, notas de voz en Premium.",
       "t3": "Recompensas que puedes canjear",
-      "b3": "Cada entrenamiento suma puntos. Canjéalos por tarjetas regalo en la tienda de recompensas y, con Premium, también por premios físicos.",
+      "b3": "Un entrenamiento al día suma puntos. Plan Free: 5 € en tarjeta regalo o dinero, como máximo una vez cada 90 días, tras 20 días de entrenamiento. Limitado cada mes. Los importes mayores y los premios premium requieren Premium de pago.",
       "t4": "Retos y eventos solo para miembros",
       "b4": "Eventos de la comunidad en Premium."
     },
@@ -2219,7 +2219,7 @@
       "perksH": "Todos los planes Premium incluyen",
       "perks": {
         "p1": "Coach de IA: 10 mensajes al día, más notas de voz",
-        "p2": "2× puntos en cada entreno",
+        "p2": "2× puntos por un entreno al día",
         "p3": "Los retos en efectivo de 15 € y 50 €: 50 o 100 reps al día durante 30 días",
         "p4": "{{count}} participaciones en cada sorteo, +{{loyalty}} por cada mes que entrenas",
         "p5": "Premios físicos de cualquier valor, hasta nuestro mayor premio",
@@ -2491,14 +2491,14 @@
     },
     "premiumStrip": {
       "title": "Premium gana 2× puntos",
-      "text": "Y duran 90 días en vez de 30."
+      "text": "Tus puntos solo caducan tras 6 meses sin un entrenamiento, en cualquier plan."
     },
     "next": {
       "heading": "Más formas de ganar",
       "cta": "Ver más",
       "earn": {
         "title": "Puntos Libo",
-        "text": "Lo que te da cada entreno."
+        "text": "Lo que te da un entreno al día."
       },
       "challenges": {
         "title": "Retos con dinero",
@@ -2516,12 +2516,12 @@
     "earn": {
       "seo": {
         "title": "Puntos Libo: entrena, gana, canjea | Libo",
-        "description": "Cada entreno te da puntos Libo. Canjéalos por tarjetas regalo y dinero en la tienda de recompensas. Premium gana 2×."
+        "description": "Un entreno al día te da puntos Libo. Canjéalos por tarjetas regalo y dinero en la tienda de recompensas. Premium gana 2×. Plan Free: 5 € en tarjeta regalo o dinero, como máximo una vez cada 90 días, tras 20 días de entrenamiento. Limitado cada mes. Los importes mayores y los premios premium requieren Premium de pago."
       },
       "eyebrow": "Puntos Libo",
       "title1": "Entrena. Gana.",
       "title2": "Canjea.",
-      "sub": "Cada entreno te da puntos. Canjéalos por tarjetas regalo y dinero.",
+      "sub": "Un entreno al día te da puntos. Canjéalos por tarjetas regalo y dinero. Plan Free: 5 € en tarjeta regalo o dinero, como máximo una vez cada 90 días, tras 20 días de entrenamiento. Limitado cada mes. Los importes mayores y los premios premium requieren Premium de pago.",
       "ctaRewards": "Ver las recompensas",
       "steps": {
         "heading": "Cómo funciona",
@@ -2559,12 +2559,12 @@
     "rewards": {
       "seo": {
         "title": "Tienda de recompensas: tarjetas regalo y dinero por entrenar | Libo",
-        "description": "Cambia puntos Libo por tarjetas regalo o dinero de 5 €, 10 € o 20 €. Sin sorteo, sin suerte: un precio fijo en puntos."
+        "description": "Cambia puntos Libo por tarjetas regalo o dinero de 5 €, 10 € o 20 €. Sin sorteo, sin suerte: un precio fijo en puntos. Plan Free: 5 € en tarjeta regalo o dinero, como máximo una vez cada 90 días, tras 20 días de entrenamiento. Limitado cada mes. Los importes mayores y los premios premium requieren Premium de pago."
       },
       "eyebrow": "Tienda de recompensas",
       "title1": "Tus puntos.",
       "title2": "Recompensas reales.",
-      "sub": "Cambia puntos Libo por tarjetas regalo o dinero. Precio fijo, sin sorteo.",
+      "sub": "Cambia puntos Libo por tarjetas regalo o dinero. Precio fijo, sin sorteo. Plan Free: 5 € en tarjeta regalo o dinero, como máximo una vez cada 90 días, tras 20 días de entrenamiento. Limitado cada mes. Los importes mayores y los premios premium requieren Premium de pago.",
       "ctaEarn": "Cómo ganar puntos",
       "challengeLink": "¿Vienes por el reto con dinero de 30 días?",
       "gift": {
@@ -2597,7 +2597,7 @@
           "text": "Tu código o tu dinero llega en {{days}} días como máximo."
         }
       },
-      "premiumText": "Premium gana 2× puntos y desbloquea la tarjeta de 20 €.",
+      "premiumText": "Con Premium de pago: las tarjetas de 5 € y 10 € y, una vez al año, la de 20 € tras al menos 3 meses pagados. Las tarjetas son limitadas cada mes. Los 3 meses pagados deben ser seguidos, y con el plan anual también se alcanzan tras tres meses completos, no de inmediato.",
       "rules": "Reglas de recompensas"
     },
     "giveaway": {
@@ -2819,13 +2819,13 @@
       },
       "contact": "¿Más dudas? Escríbenos a",
       "qPointsWhat": "¿Qué son los puntos Libo?",
-      "aPointsWhat": "Puntos que ganas entrenando en la app. Los canjeas en la tienda de recompensas por tarjetas regalo o dinero.",
+      "aPointsWhat": "Puntos que ganas entrenando en la app. Los canjeas en la tienda de recompensas por tarjetas regalo o dinero. Plan Free: 5 € en tarjeta regalo o dinero, como máximo una vez cada 90 días, tras 20 días de entrenamiento. Limitado cada mes. Los importes mayores y los premios premium requieren Premium de pago.",
       "qPointsEarn": "¿Cómo gano puntos?",
       "aPointsEarn": "Termina un entreno, alcanza un hito de racha, completa un día de reto con dinero, desbloquea un logro o invita a un amigo que entrene. Premium gana 2×.",
       "qPointsExpire": "¿Caducan los puntos?",
       "aPointsExpire": "Solo si dejas de entrenar. Tus puntos solo caducan tras 6 meses sin un entrenamiento, en cualquier plan. Un entrenamiento vuelve a empezar los 6 meses y conservas todos tus puntos. Si recibes nuestros emails, te avisamos 2 semanas antes, y la app muestra la fecha en las últimas 2 semanas.",
       "qPointsSpend": "¿En qué puedo usarlos?",
-      "aPointsSpend": "Tarjetas regalo y dinero desde 5 € (5.000 puntos). La tarjeta de 20 € y los premios físicos son para miembros Premium.",
+      "aPointsSpend": "Tarjetas regalo y dinero desde 5 € (5.000 puntos). Plan Free: 5 € en tarjeta regalo o dinero, como máximo una vez cada 90 días, tras 20 días de entrenamiento. Limitado cada mes. Esto es aparte del reto en efectivo de €5. Las pruebas gratis, los periodos gratis con código y el Premium regalado no cuentan como de pago. Con Premium de pago: las tarjetas de 5 € y 10 € y, una vez al año, la de 20 € tras al menos 3 meses pagados. Las tarjetas son limitadas cada mes. Los 3 meses pagados deben ser seguidos, y con el plan anual también se alcanzan tras tres meses completos, no de inmediato. Los premios físicos que puedes canjear dependen de tu plan.",
       "qPointsBuy": "¿Puedo comprar puntos?",
       "aPointsBuy": "No. Los puntos solo se ganan entrenando.",
       "qChallengeHow": "¿Cómo funcionan los retos con dinero?",
@@ -2849,7 +2849,7 @@
       "trainTitle": "Entrena"
     },
     "big": {
-      "earn": "puntos por cada entreno",
+      "earn": "puntos por un entreno al día",
       "rewards": "puntos = {{value}} € en tarjeta regalo o efectivo",
       "giveaway": "participaciones por ronda, Premium a los 12 meses",
       "features": "ejercicios en la biblioteca"
@@ -2864,15 +2864,15 @@
     "eyebrow": "Entrena y gana",
     "h2a": "Tu entrenamiento",
     "h2b": "te recompensa.",
-    "sub": "Libo es más que una app de entrenamiento. Cada entreno suma puntos para tarjetas regalo y dinero, con Premium entras en el sorteo mensual, y los retos con dinero pagan de verdad.",
+    "sub": "Libo es más que una app de entrenamiento. Un entreno al día suma puntos para tarjetas regalo y dinero, con Premium entras en el sorteo mensual, y los retos con dinero pagan de verdad.",
     "points": {
       "title": "Puntos",
-      "text": "+{{n}} puntos por cada entreno que terminas. Premium gana 2×.",
+      "text": "+{{n}} puntos por un entreno terminado al día. Premium gana 2×.",
       "link": "Cómo funcionan los puntos"
     },
     "rewards": {
       "title": "Tienda de premios",
-      "text": "Cambia puntos por tarjetas regalo y dinero, desde {{pts}} puntos.",
+      "text": "Cambia puntos por tarjetas regalo y dinero, desde {{pts}} puntos. Plan Free: 5 € en tarjeta regalo o dinero, como máximo una vez cada 90 días, tras 20 días de entrenamiento. Limitado cada mes. Los importes mayores y los premios premium requieren Premium de pago.",
       "link": "Ver la tienda"
     },
     "giveaway": {
@@ -2891,7 +2891,7 @@
       "l1": "Ejercicios en la biblioteca",
       "l2": "Entrenos guiados",
       "l3": "Pago máximo, 30 días seguidos",
-      "l4": "Puntos por entreno"
+      "l4": "Puntos por 1 entreno al día"
     }
   },
   "findPlan": {
@@ -3146,7 +3146,7 @@
       "again": "Pedir otro enlace",
       "qr": "Escanea con la cámara del móvil"
     },
-    "perk1": "2× puntos en cada entreno, para tarjetas regalo, dinero o ropa de Libo",
+    "perk1": "2× puntos por un entreno al día, para tarjetas regalo o dinero",
     "perk2": "15 € en efectivo si completas el reto Premium de 30 días",
     "perk3": "3 participaciones en cada sorteo",
     "rules": "Ver las reglas"

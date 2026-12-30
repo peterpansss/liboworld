@@ -5,8 +5,11 @@
  * value exists once as a gift card and once as cash. No chance is involved.
  *
  * Economy: 1,000 points per €1 for every member since 25 Nov 2026 (was 500 on 13 Nov,
- * 800 on 14 Nov), no Premium discount. €5 and €10 are open to all members, €20 is Premium
- * only. Premium's advantages are earning 2x and the Premium-only card.
+ * 800 on 14 Nov), no Premium discount. Free members (everyone without PAID Premium)
+ * can redeem one €5 card, gift or cash, per 90 days after 20 different training days (Noah, 30 Dec 2026; mirrors
+ * supabase-migration-free-cards.sql with app_settings free_card_budget_eur above 0). €10, €20 and the items need PAID
+ * Premium; €20 is once a year and needs 3 paid months. Monthly stock amounts and the Free budget are internal: never
+ * publish them, say "limited each month".
  *
  * The live catalogue (stock, brands, active flag) is edited at /admin/rewards
  * and served by get_reward_catalog(). This file is the published price list:
@@ -32,7 +35,7 @@ export type PublishedReward = {
 // (model: Brand-Management/Project-Structure/rewards-economy/points_model.py). Mirrors reward_catalog.
 export const REWARDS_CATALOG: PublishedReward[] = [
   { valueEur: 5, points: 5000, minTier: 'free' },
-  { valueEur: 10, points: 10000, minTier: 'free' },
+  { valueEur: 10, points: 10000, minTier: 'premium' },
   { valueEur: 20, points: 20000, minTier: 'premium' },
 ];
 
@@ -83,8 +86,21 @@ export const itemCashEur = (valueEur: number): number => Math.floor(valueEur * 0
 /** Item prizes ship to these places (redeem_reward ship_country); anywhere else takes the cash. */
 export const ITEM_SHIP_AREA = 'the EU and the UK';
 
+/**
+ * The day the reward rules of 30 Dec 2026 go live: the Free EUR 5 card, the EUR 20 card once a year, one rewarded
+ * workout a day and the lower step points. The ONLY place with this date: /rewards-rules and /terms read it.
+ */
+export const REWARD_RULES_FROM = '30 December 2026';
 /** Account must be at least this many days old. */
 export const REWARDS_MIN_ACCOUNT_DAYS = 14;
+/** Different training days (lifetime total) a member without paid Premium needs before a card (Noah, 30 Dec 2026). */
+export const FREE_CARD_MIN_TRAINING_DAYS = 20;
+/** The limit window for cards, in days. */
+export const CARD_WINDOW_DAYS = 90;
+/** The once-a-year card (paid Premium), in euros. After it, no other card for CARD_WINDOW_DAYS. */
+export const YEARLY_CARD_EUR = 20;
+/** Paid months of Premium needed before the once-a-year card (Noah, 30 Dec 2026). */
+export const YEARLY_CARD_MIN_PAID_MONTHS = 3;
 /** Completed workouts needed before the first redemption. */
 export const REWARDS_MIN_WORKOUTS = 3;
 /** One reward per member per this many days. */

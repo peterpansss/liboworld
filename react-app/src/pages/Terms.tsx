@@ -4,6 +4,7 @@ import SiteNav from '../components/SiteNav';
 import SiteFooter from '../components/SiteFooter';
 import { GIVEAWAYS_ENABLED } from '../config/featureFlags';
 import './Legal.css';
+import { REWARD_RULES_FROM } from '../data/rewardsCatalog';
 
 // Section order, by anchor id. Section numbers — both the badge on each section
 // and every "Section N" in the prose — are derived from this one list, so a
@@ -45,7 +46,7 @@ export default function Terms() {
             <div className="legal-label">Legal</div>
             <h1 className="font-display">Terms &amp; Conditions</h1>
             <p className="legal-meta">
-              Last updated: <span>30 December 2026</span> &middot; Effective date: <span>May 2026</span>
+              Last updated: <span>{REWARD_RULES_FROM}</span> &middot; Effective date: <span>May 2026</span>
             </p>
           </div>
 
@@ -152,8 +153,8 @@ export default function Terms() {
             {/* 7 days of Premium from sign-up, email confirmed (Noah, live 27 Dec 2026;
                 was 14 days from the first 5 reps): a Libo grant,
                 not a store trial. Nothing renews or is charged. */}
-            <p><strong>Your first 7 days.</strong> Every member gets 7 days of Premium once, without payment details, starting when they sign up and confirm their email. It ends on its own: nothing renews and nothing is charged. It is not a paid Premium membership for the purposes of the cash challenges (see <a href="#challenge-rules">Cash Challenges</a>). After it ends, the Free plan includes 1 workout a week.</p>
-            <p>From time to time we may make <strong>promotional offer codes</strong> available that give new subscribers a free Premium period (for example, two weeks) on a specified plan. When the free period ends, your subscription automatically renews at the standard price for that plan unless you cancel it through your Apple account settings before the free period ends. A free Premium period is not a paid Premium subscription for the purposes of the cash challenges (see <a href="#challenge-rules">Cash Challenges</a>).</p>
+            <p><strong>Your first 7 days.</strong> Every member gets 7 days of Premium once, without payment details, starting when they sign up and confirm their email. It ends on its own: nothing renews and nothing is charged. It is not a paid Premium membership for the purposes of the cash challenges (see <a href="#challenge-rules">Cash Challenges</a>) or of rewards for Libo Points: for those, the Free plan rules apply during these days (see the <Link to="/rewards-rules">Rewards Rules</Link>). After it ends, the Free plan includes 1 workout a week.</p>
+            <p>From time to time we may make <strong>promotional offer codes</strong> available that give new subscribers a free Premium period (for example, two weeks) on a specified plan. When the free period ends, your subscription automatically renews at the standard price for that plan unless you cancel it through your Apple account settings before the free period ends. A free Premium period is not a paid Premium subscription for the purposes of the cash challenges (see <a href="#challenge-rules">Cash Challenges</a>) or of rewards for Libo Points (see the <Link to="/rewards-rules">Rewards Rules</Link>).</p>
 
             {/* Elite was sold 19 Nov to 21 Dec 2026 (Noah). Withdrawn, not
                 cancelled: members who hold it keep it to the end of their
@@ -211,7 +212,8 @@ export default function Terms() {
           <section className="legal-section" id="s9">
             <div className="legal-section-num">{n('s9')}</div>
             <h2>Free Tier</h2>
-            <p>The free tier of Libo is provided "as is" with no guarantees of continued availability. We reserve the right to modify, limit, or discontinue free tier features at any time without notice.</p>
+            <p>The free tier of Libo is provided "as is" with no guarantees of continued availability. We reserve the right to modify, limit, or discontinue free tier features at any time without notice. For Libo Points and rewards, see <a href="#s16">Changes to Terms</a>.</p>
+            <p><strong>Rewards on the free tier.</strong> Free members can exchange Libo Points for a &euro;5 gift card or &euro;5 in cash, on the conditions in the <Link to="/rewards-rules">Rewards Rules</Link>. The number of these rewards is limited each month, so one may not be available when you want to redeem it. We may change, pause or end this option. We will update the Rewards Rules when we do; a request you have already made is not affected. This option is separate from the &euro;5 cash challenge (see <a href="#challenge-rules">Cash Challenges</a>).</p>
           </section>
 
           {/* 10 */}
@@ -303,7 +305,10 @@ export default function Terms() {
           <section className="legal-section" id="s16">
             <div className="legal-section-num">{n('s16')}</div>
             <h2>Changes to Terms</h2>
-            <p>We may update these Terms from time to time. Material changes will be notified at least <strong>14 days before</strong> taking effect.</p>
+            <p>We may update these Terms from time to time. If a material change affects a paid plan, we will notify you at least <strong>14 days before</strong> it takes effect. For price changes, the 30-day notice in <a href="#s6">Billing &amp; Payment</a> applies.</p>
+            {/* Noah, 30 Dec 2026: the notice period is for paid plans; earning rates and rewards may change, earned points stay. */}
+            <p><strong>Libo Points and rewards.</strong> How many Libo Points free features earn (such as workouts, steps, streaks and badges), and which rewards we offer, may change at any time. We show the change in the <Link to="/rewards-rules">Rewards Rules</Link>. Libo Points you have already earned stay in your account, under the expiry rule in the Rewards Rules. A cash challenge you have already joined and a giveaway round that is already open keep their own rules.</p>
+            <p>Your legal rights as a consumer, including your right of withdrawal, stay the same.</p>
             <p>The current version is always available at <a href="https://www.liboworld.com/terms">www.liboworld.com/terms</a>.</p>
           </section>
 
