@@ -46,19 +46,19 @@ import './Pricing.css';
 //     The Training branches below stay inert for the admin-era tier id.
 
 // LADDER-STYLE (Noah, 26 Dec 2026, modelled on joinladder.com/pricing): no
-// Free plan card. Three cards in a row: the first 14 days (Premium, no card,
-// from the first 5 reps), Premium monthly and Premium yearly ("Best value").
+// Free plan card. Three cards in a row: the first 7 days (Premium, no card,
+// from sign-up), Premium monthly and Premium yearly ("Best value").
 // One shared Premium perk list under them, and one muted line for what Free
-// keeps after the 14 days (1 workout a week). Giveaways are paid-only since
+// keeps after the 7 days (1 workout a week). Giveaways are paid-only since
 // 21 Dec 2026, so Free shows no entries anywhere. Never write "Premium for
-// free": the 14 days are named as "14 days free" / "your first 14 days".
+// free": the 7 days are named as "7 days free" / "your first 7 days".
 
 const GET_APP = '/get-app?ct=membership&medium=web';
 const LADDER_MONTHS = [1, 2, 3, 4, 5, 6];
-/** Free workouts a week after the 14 days (supabase-migration-workout-credits-limit-1.sql). */
+/** Free workouts a week after the 7 days (supabase-migration-workout-credits-limit-1.sql). */
 const FREE_WORKOUTS_PER_WEEK = 1;
-/** The first 14 days (supabase-migration-starter-premium-14d.sql). */
-const STARTER_DAYS = 14;
+/** The free Premium trial from sign-up, 7 days since 27 Dec 2026. */
+const STARTER_DAYS = 7;
 
 type IconName = 'dumbbell' | 'coach' | 'cash' | 'points' | 'ticket' | 'star' | 'events' | 'check' | 'gift';
 

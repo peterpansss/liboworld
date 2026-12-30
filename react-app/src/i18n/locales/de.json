@@ -2056,7 +2056,7 @@
     },
     "seo": {
       "title": "Mitgliedschaft | Libo Training Club",
-      "description": "Premium kostet €17.99 im Monat oder €89.99 im Jahr (etwa €7.50 im Monat). Deine ersten 14 Tage kommen mit allen Premium-Features und ohne Karte. Danach bleibt mit Free 1 Workout pro Woche."
+      "description": "Premium kostet €17.99 im Monat oder €89.99 im Jahr (etwa €7.50 im Monat). Deine ersten 7 Tage kommen mit allen Premium-Features und ohne Karte. Danach bleibt mit Free 1 Workout pro Woche."
     },
     "billing": {
       "label": "Abrechnungszeitraum",
@@ -2072,7 +2072,7 @@
       "h1Pre": "Trainieren und ",
       "h1Accent": "verdienen",
       "h1Post": ". Dein Level.",
-      "sub": "Deine ersten 14 Tage kommen mit allen Premium-Features, ohne Karte. Danach bleibst du monatlich oder jährlich bei Premium. Abschließen und kündigen geht im App Store oder bei Google Play."
+      "sub": "Deine ersten 7 Tage kommen mit allen Premium-Features, ohne Karte. Danach bleibst du monatlich oder jährlich bei Premium. Abschließen und kündigen geht im App Store oder bei Google Play."
     },
     "choose": {
       "h2": "Wähl deine Mitgliedschaft",
@@ -2196,14 +2196,14 @@
     },
     "final": {
       "h2": "Starte heute.",
-      "sub": "Lade Libo herunter und mach deine ersten 5 Reps. Dort starten deine 14 Tage, ohne Karte."
+      "sub": "Lade Libo herunter und melde dich an. Deine 7 Tage starten, sobald du deine E-Mail bestätigst, ohne Karte."
     },
     "ladder": {
       "starter": {
         "name": "{{days}} Tage gratis",
         "tagline": "Alle Premium-Features für deine ersten {{days}} Tage.",
         "per": "für {{days}} Tage",
-        "note": "Keine Karte nötig. Startet mit deinen ersten 5 Reps in der App.",
+        "note": "Keine Karte nötig. Startet, sobald du dich anmeldest und deine E-Mail bestätigst.",
         "fine": "Die €15- und die €50-Cash-Challenge brauchen bezahltes Premium.",
         "cta": "App holen"
       },

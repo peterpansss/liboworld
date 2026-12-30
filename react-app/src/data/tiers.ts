@@ -245,13 +245,13 @@ export const TIERS: Tier[] = [
 
 /**
  * Ladder-style pricing (Noah, 26 Dec 2026): no Free plan card. The pricing
- * surfaces show the first 14 days, Premium monthly and Premium yearly, with
+ * surfaces show the first 7 days, Premium monthly and Premium yearly, with
  * ONE shared Premium perk list. Free keeps FREE_WORKOUTS_PER_WEEK after the
- * 14 days (supabase-migration-workout-credits-limit-1.sql); the 14 days come
- * from supabase-migration-starter-premium-14d.sql. The perk list never names a
+ * 7 days (supabase-migration-workout-credits-limit-1.sql); the 7 days come
+ * from sign-up, email confirmed (27 Dec 2026). The perk list never names a
  * product or brand.
  */
-export const STARTER_PREMIUM_DAYS = 14;
+export const STARTER_PREMIUM_DAYS = 7;
 export const FREE_WORKOUTS_PER_WEEK = 1;
 export const PREMIUM_PERKS: readonly string[] = [
   'AI coach: 10 messages a day, plus voice notes',

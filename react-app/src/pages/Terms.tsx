@@ -45,7 +45,7 @@ export default function Terms() {
             <div className="legal-label">Legal</div>
             <h1 className="font-display">Terms &amp; Conditions</h1>
             <p className="legal-meta">
-              Last updated: <span>26 December 2026</span> &middot; Effective date: <span>May 2026</span>
+              Last updated: <span>30 December 2026</span> &middot; Effective date: <span>May 2026</span>
             </p>
           </div>
 
@@ -149,10 +149,10 @@ export default function Terms() {
                 §3 "Exception — creator offer codes". A free period is not paid
                 Premium for the cash gate (supabase-migration-paid-premium-cash-gate.sql). */}
             <p>Libo Premium does not include a free trial by default: unless an offer applies, your subscription begins and your payment method is charged as soon as you subscribe.</p>
-            {/* 14 days of Premium from the first 5 reps (Noah, 21 Dec 2026; live
-                25 Dec, supabase-migration-starter-premium-14d.sql): a Libo grant,
+            {/* 7 days of Premium from sign-up, email confirmed (Noah, live 27 Dec 2026;
+                was 14 days from the first 5 reps): a Libo grant,
                 not a store trial. Nothing renews or is charged. */}
-            <p><strong>Your first 14 days.</strong> Every member gets 14 days of Premium once, without payment details, starting with their first 5 reps or first counted workout in the app. It ends on its own: nothing renews and nothing is charged. It is not a paid Premium membership for the purposes of the cash challenges (see <a href="#challenge-rules">Cash Challenges</a>). After it ends, the Free plan includes 1 workout a week.</p>
+            <p><strong>Your first 7 days.</strong> Every member gets 7 days of Premium once, without payment details, starting when they sign up and confirm their email. It ends on its own: nothing renews and nothing is charged. It is not a paid Premium membership for the purposes of the cash challenges (see <a href="#challenge-rules">Cash Challenges</a>). After it ends, the Free plan includes 1 workout a week.</p>
             <p>From time to time we may make <strong>promotional offer codes</strong> available that give new subscribers a free Premium period (for example, two weeks) on a specified plan. When the free period ends, your subscription automatically renews at the standard price for that plan unless you cancel it through your Apple account settings before the free period ends. A free Premium period is not a paid Premium subscription for the purposes of the cash challenges (see <a href="#challenge-rules">Cash Challenges</a>).</p>
 
             {/* Elite was sold 19 Nov to 21 Dec 2026 (Noah). Withdrawn, not

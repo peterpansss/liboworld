@@ -2112,7 +2112,7 @@
     },
     "seo": {
       "title": "Langganan | Libo Training Club",
-      "description": "Premium €17.99 per bulan atau €89.99 per tahun (sekitar €7.50 per bulan). 14 hari pertamamu sudah termasuk semua fitur Premium, tanpa kartu. Setelah itu, Free tetap memberi 1 latihan seminggu."
+      "description": "Premium €17.99 per bulan atau €89.99 per tahun (sekitar €7.50 per bulan). 7 hari pertamamu sudah termasuk semua fitur Premium, tanpa kartu. Setelah itu, Free tetap memberi 1 latihan seminggu."
     },
     "billing": {
       "label": "Periode tagihan",
@@ -2128,7 +2128,7 @@
       "h1Pre": "Latihan dan ",
       "h1Accent": "dapat hadiah",
       "h1Post": ". Sesuai levelmu.",
-      "sub": "14 hari pertamamu sudah termasuk semua fitur Premium, tanpa kartu. Setelah itu, lanjutkan Premium bulanan atau tahunan. Kamu berlangganan dan membatalkan di App Store atau Google Play."
+      "sub": "7 hari pertamamu sudah termasuk semua fitur Premium, tanpa kartu. Setelah itu, lanjutkan Premium bulanan atau tahunan. Kamu berlangganan dan membatalkan di App Store atau Google Play."
     },
     "choose": {
       "h2": "Pilih langgananmu",
@@ -2252,14 +2252,14 @@
     },
     "final": {
       "h2": "Mulai hari ini.",
-      "sub": "Download Libo dan lakukan 5 rep pertamamu. 14 harimu dimulai dari situ, tanpa kartu."
+      "sub": "Download Libo dan daftar. 7 harimu dimulai saat kamu mengonfirmasi email, tanpa kartu."
     },
     "ladder": {
       "starter": {
         "name": "{{days}} hari gratis",
         "tagline": "Semua fitur Premium untuk {{days}} hari pertamamu.",
         "per": "selama {{days}} hari",
-        "note": "Tanpa kartu. Dimulai dari 5 rep pertamamu di aplikasi.",
+        "note": "Tanpa kartu. Dimulai saat kamu mendaftar dan mengonfirmasi emailmu.",
         "fine": "Tantangan uang €15 dan €50 butuh Premium berbayar.",
         "cta": "Download aplikasinya"
       },

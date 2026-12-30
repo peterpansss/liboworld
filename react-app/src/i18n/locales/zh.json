@@ -2112,7 +2112,7 @@
     },
     "seo": {
       "title": "会员 | Libo Training Club",
-      "description": "Premium 为 €17.99/月或 €89.99/年（约 €7.50/月）。前 14 天享有全部 Premium 功能，无需绑卡。之后免费版保留每周 1 个训练。"
+      "description": "Premium 为 €17.99/月或 €89.99/年（约 €7.50/月）。前 7 天享有全部 Premium 功能，无需绑卡。之后免费版保留每周 1 个训练。"
     },
     "billing": {
       "label": "付费周期",
@@ -2128,7 +2128,7 @@
       "h1Pre": "边练",
       "h1Accent": "边赚",
       "h1Post": "。你的等级。",
-      "sub": "前 14 天享有全部 Premium 功能，无需绑卡。之后按月或按年继续使用 Premium。在 App Store 或 Google Play 订阅和取消。"
+      "sub": "前 7 天享有全部 Premium 功能，无需绑卡。之后按月或按年继续使用 Premium。在 App Store 或 Google Play 订阅和取消。"
     },
     "choose": {
       "h2": "选择你的会员",
@@ -2252,14 +2252,14 @@
     },
     "final": {
       "h2": "今天开始。",
-      "sub": "下载 Libo，完成你的前 5 次。你的 14 天从这里开始，无需绑卡。"
+      "sub": "下载 Libo 并注册。确认邮箱后，你的 7 天即开始，无需绑卡。"
     },
     "ladder": {
       "starter": {
         "name": "免费{{days}}天",
         "tagline": "前{{days}}天享有全部 Premium 功能。",
         "per": "共{{days}}天",
-        "note": "无需绑卡。从你在 App 内的前 5 次开始计算。",
+        "note": "无需绑卡。从你注册并确认邮箱时开始。",
         "fine": "€15 和 €50 现金挑战需要付费 Premium。",
         "cta": "下载 App"
       },

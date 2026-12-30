@@ -3,14 +3,14 @@
  * /membership is pages/Pricing.tsx). Ladder-style since 26 Dec 2026 (Noah,
  * modelled on joinladder.com/pricing), the same model as /membership:
  *   - no Free plan card;
- *   - three cards: the first 14 days (every Premium feature, no card, from the
- *     first 5 reps), Premium monthly (€17.99) and Premium yearly (€89.99,
+ *   - three cards: the first 7 days (every Premium feature, no card, from the
+ *     sign-up on), Premium monthly (€17.99) and Premium yearly (€89.99,
  *     about €7.50/mo, 58% off, "Best value");
  *   - one shared Premium perk list (PREMIUM_PERKS in data/tiers.ts);
- *   - one muted line for what Free keeps after the 14 days.
+ *   - one muted line for what Free keeps after the 7 days.
  * Elite and Training are no longer sold (21 Dec 2026). Giveaways are
  * paid-only, so no Free entries are claimed. Never write "Premium for free";
- * the 14 days are not a store trial (nothing renews or is charged), so the
+ * the 7 days are not a store trial (nothing renews or is charged), so the
  * word "trial" is never used either.
  *
  * Cards stack to one column on narrow screens (auto-fit grid, 375px safe).
@@ -49,7 +49,7 @@ const PLAN_CARDS: PlanCard[] = [
     tagline: `Every Premium feature for your first ${STARTER_PREMIUM_DAYS} days.`,
     price: '€0',
     per: `for ${STARTER_PREMIUM_DAYS} days`,
-    note: 'No card needed. Starts with your first 5 reps in the app.',
+    note: 'No card needed. Starts when you sign up and confirm your email.',
     fine: 'The €15 and €50 cash challenges need paid Premium.',
     cta: 'Get the app',
     href: '/get-app?ct=pricing_section&medium=web',
