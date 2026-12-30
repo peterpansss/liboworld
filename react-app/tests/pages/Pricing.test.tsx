@@ -1,6 +1,6 @@
 /**
  * /membership (src/pages/Pricing.tsx), Ladder-style since 26 Dec 2026:
- * three cards (14 days free, Premium monthly, Premium yearly), one shared
+ * three cards (7 days free, Premium monthly, Premium yearly), one shared
  * Premium perk list, no Free plan card, no Elite, no Free giveaway entries.
  */
 /// <reference types="@testing-library/jest-dom" />
@@ -39,7 +39,7 @@ describe('/membership', () => {
     expect(perks).toHaveTextContent('€15 and €50 cash challenges');
     expect(perks).toHaveTextContent('Early access to new features');
     expect(perks).toHaveTextContent('3 entries in every giveaway');
-    expect(screen.getByText('After 14 days without Premium: 1 workout a week, free.')).toBeInTheDocument();
+    expect(screen.getByText('After 7 days without Premium: 1 workout a week, free.')).toBeInTheDocument();
   });
 
   it('never sells Elite, never says "Premium for free", never claims Free entries', () => {

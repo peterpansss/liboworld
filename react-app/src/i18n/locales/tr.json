@@ -2112,7 +2112,7 @@
     },
     "seo": {
       "title": "Üyelik | Libo Training Club",
-      "description": "Premium aylık €17.99 veya yıllık €89.99 (ayda yaklaşık €7.50). İlk 14 günün tüm Premium özellikleriyle gelir ve kart gerekmez. Sonrasında Free ile haftada 1 antrenman devam eder."
+      "description": "Premium aylık €17.99 veya yıllık €89.99 (ayda yaklaşık €7.50). İlk 7 günün tüm Premium özellikleriyle gelir ve kart gerekmez. Sonrasında Free ile haftada 1 antrenman devam eder."
     },
     "billing": {
       "label": "Ödeme dönemi",
@@ -2128,7 +2128,7 @@
       "h1Pre": "Antrenman yap, ",
       "h1Accent": "kazan",
       "h1Post": ". Seviyen senin.",
-      "sub": "İlk 14 günün tüm Premium özellikleriyle gelir, kart gerekmez. Sonra Premium'da aylık ya da yıllık devam et. Aboneliği App Store veya Google Play'den başlatıp iptal edersin."
+      "sub": "İlk 7 günün tüm Premium özellikleriyle gelir, kart gerekmez. Sonra Premium'da aylık ya da yıllık devam et. Aboneliği App Store veya Google Play'den başlatıp iptal edersin."
     },
     "choose": {
       "h2": "Üyeliğini seç",
@@ -2252,14 +2252,14 @@
     },
     "final": {
       "h2": "Bugün başla.",
-      "sub": "Libo'yu indir ve ilk 5 tekrarını yap. 14 günün orada başlar, kart gerekmez."
+      "sub": "Libo'yu indir ve kaydol. 7 günün e-postanı onayladığında başlar, kart gerekmez."
     },
     "ladder": {
       "starter": {
         "name": "{{days}} gün ücretsiz",
         "tagline": "İlk {{days}} günün boyunca tüm Premium özellikleri.",
         "per": "{{days}} gün boyunca",
-        "note": "Kart gerekmez. Uygulamadaki ilk 5 tekrarınla başlar.",
+        "note": "Kart gerekmez. Kaydolup e-postanı onayladığında başlar.",
         "fine": "€15 ve €50 nakit ödüllü meydan okumalar için ücretli Premium gerekir.",
         "cta": "Uygulamayı indir"
       },

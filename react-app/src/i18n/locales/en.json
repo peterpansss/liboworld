@@ -2117,7 +2117,7 @@
     },
     "seo": {
       "title": "Membership | Libo Training Club",
-      "description": "Premium is €17.99 a month or €89.99 a year (about €7.50 a month). Your first 14 days come with every Premium feature and no card. After that, Free keeps 1 workout a week."
+      "description": "Premium is €17.99 a month or €89.99 a year (about €7.50 a month). Your first 7 days come with every Premium feature and no card. After that, Free keeps 1 workout a week."
     },
     "billing": {
       "label": "Billing period",
@@ -2133,7 +2133,7 @@
       "h1Pre": "Train and ",
       "h1Accent": "earn",
       "h1Post": ". Your level.",
-      "sub": "Your first 14 days come with every Premium feature, no card needed. Then stay on Premium monthly or yearly. You subscribe and cancel in the App Store or Google Play."
+      "sub": "Your first 7 days come with every Premium feature, no card needed. Then stay on Premium monthly or yearly. You subscribe and cancel in the App Store or Google Play."
     },
     "choose": {
       "h2": "Choose your membership",
@@ -2257,14 +2257,14 @@
     },
     "final": {
       "h2": "Start today.",
-      "sub": "Download Libo and do your first 5 reps. Your 14 days start there, no card needed."
+      "sub": "Download Libo and sign up. Your 7 days start when you confirm your email, no card needed."
     },
     "ladder": {
       "starter": {
         "name": "{{days}} days free",
         "tagline": "Every Premium feature for your first {{days}} days.",
         "per": "for {{days}} days",
-        "note": "No card needed. Starts with your first 5 reps in the app.",
+        "note": "No card needed. Starts when you sign up and confirm your email.",
         "fine": "The €15 and €50 cash challenges need paid Premium.",
         "cta": "Get the app"
       },

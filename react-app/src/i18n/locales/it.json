@@ -2112,7 +2112,7 @@
     },
     "seo": {
       "title": "Abbonamento | Libo Training Club",
-      "description": "Premium costa €17.99 al mese o €89.99 all'anno (circa €7.50 al mese). I tuoi primi 14 giorni includono ogni funzione Premium, senza carta. Dopo, Free mantiene 1 allenamento a settimana."
+      "description": "Premium costa €17.99 al mese o €89.99 all'anno (circa €7.50 al mese). I tuoi primi 7 giorni includono ogni funzione Premium, senza carta. Dopo, Free mantiene 1 allenamento a settimana."
     },
     "billing": {
       "label": "Periodo di fatturazione",
@@ -2128,7 +2128,7 @@
       "h1Pre": "Allenati e ",
       "h1Accent": "guadagna",
       "h1Post": ". Al tuo livello.",
-      "sub": "I tuoi primi 14 giorni includono ogni funzione Premium, senza carta. Poi resta su Premium mensile o annuale. Ti abboni e disdici su App Store o Google Play."
+      "sub": "I tuoi primi 7 giorni includono ogni funzione Premium, senza carta. Poi resta su Premium mensile o annuale. Ti abboni e disdici su App Store o Google Play."
     },
     "choose": {
       "h2": "Scegli il tuo abbonamento",
@@ -2252,14 +2252,14 @@
     },
     "final": {
       "h2": "Inizia oggi.",
-      "sub": "Scarica Libo e fai le tue prime 5 ripetizioni. I tuoi 14 giorni partono da lì, senza carta."
+      "sub": "Scarica Libo e registrati. I tuoi 7 giorni partono quando confermi l'email, senza carta."
     },
     "ladder": {
       "starter": {
         "name": "{{days}} giorni gratis",
         "tagline": "Ogni funzione Premium per i tuoi primi {{days}} giorni.",
         "per": "per {{days}} giorni",
-        "note": "Nessuna carta necessaria. Inizia con le tue prime 5 ripetizioni nell'app.",
+        "note": "Nessuna carta necessaria. Inizia quando ti registri e confermi l'email.",
         "fine": "Le sfide a premi da €15 e €50 richiedono Premium a pagamento.",
         "cta": "Scarica l'app"
       },

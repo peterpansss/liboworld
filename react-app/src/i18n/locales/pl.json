@@ -2112,7 +2112,7 @@
     },
     "seo": {
       "title": "Subskrypcja | Libo Training Club",
-      "description": "Premium kosztuje €17.99 miesięcznie lub €89.99 rocznie (około €7.50 miesięcznie). Pierwsze 14 dni masz ze wszystkimi funkcjami Premium i bez karty. Potem plan Free daje 1 trening w tygodniu."
+      "description": "Premium kosztuje €17.99 miesięcznie lub €89.99 rocznie (około €7.50 miesięcznie). Pierwsze 7 dni masz ze wszystkimi funkcjami Premium i bez karty. Potem plan Free daje 1 trening w tygodniu."
     },
     "billing": {
       "label": "Okres rozliczeniowy",
@@ -2128,7 +2128,7 @@
       "h1Pre": "Trenuj i ",
       "h1Accent": "zarabiaj",
       "h1Post": ". Na swoim poziomie.",
-      "sub": "Pierwsze 14 dni masz ze wszystkimi funkcjami Premium, bez karty. Potem zostań na Premium miesięcznie lub rocznie. Subskrypcję zakładasz i anulujesz w App Store lub Google Play."
+      "sub": "Pierwsze 7 dni masz ze wszystkimi funkcjami Premium, bez karty. Potem zostań na Premium miesięcznie lub rocznie. Subskrypcję zakładasz i anulujesz w App Store lub Google Play."
     },
     "choose": {
       "h2": "Wybierz subskrypcję",
@@ -2252,14 +2252,14 @@
     },
     "final": {
       "h2": "Zacznij dziś.",
-      "sub": "Pobierz Libo i zrób pierwsze 5 powtórzeń. Od tego momentu liczy się twoje 14 dni, bez karty."
+      "sub": "Pobierz Libo i zarejestruj się. Twoje 7 dni zaczyna się po potwierdzeniu e-maila, bez karty."
     },
     "ladder": {
       "starter": {
         "name": "{{days}} dni za darmo",
         "tagline": "Wszystkie funkcje Premium przez pierwsze {{days}} dni.",
         "per": "przez {{days}} dni",
-        "note": "Bez karty. Startuje od pierwszych 5 powtórzeń w aplikacji.",
+        "note": "Bez karty. Startuje po rejestracji i potwierdzeniu e-maila.",
         "fine": "Wyzwania o €15 i €50 wymagają płatnego Premium.",
         "cta": "Pobierz aplikację"
       },

@@ -2112,7 +2112,7 @@
     },
     "seo": {
       "title": "Lidmaatschap | Libo Training Club",
-      "description": "Premium kost €17.99 per maand of €89.99 per jaar (ongeveer €7.50 per maand). Je eerste 14 dagen krijg je elke Premium-functie, zonder kaart. Daarna houdt Free 1 workout per week."
+      "description": "Premium kost €17.99 per maand of €89.99 per jaar (ongeveer €7.50 per maand). Je eerste 7 dagen krijg je elke Premium-functie, zonder kaart. Daarna houdt Free 1 workout per week."
     },
     "billing": {
       "label": "Betaalperiode",
@@ -2128,7 +2128,7 @@
       "h1Pre": "Train en ",
       "h1Accent": "verdien",
       "h1Post": ". Op jouw niveau.",
-      "sub": "Je eerste 14 dagen krijg je elke Premium-functie, geen kaart nodig. Blijf daarna Premium, per maand of per jaar. Je neemt een abonnement en zegt op in de App Store of Google Play."
+      "sub": "Je eerste 7 dagen krijg je elke Premium-functie, geen kaart nodig. Blijf daarna Premium, per maand of per jaar. Je neemt een abonnement en zegt op in de App Store of Google Play."
     },
     "choose": {
       "h2": "Kies je lidmaatschap",
@@ -2252,14 +2252,14 @@
     },
     "final": {
       "h2": "Begin vandaag.",
-      "sub": "Download Libo en doe je eerste 5 herhalingen. Daar beginnen je 14 dagen, geen kaart nodig."
+      "sub": "Download Libo en meld je aan. Je 7 dagen beginnen zodra je je e-mail bevestigt, geen kaart nodig."
     },
     "ladder": {
       "starter": {
         "name": "{{days}} dagen gratis",
         "tagline": "Elke Premium-functie voor je eerste {{days}} dagen.",
         "per": "voor {{days}} dagen",
-        "note": "Geen kaart nodig. Begint met je eerste 5 herhalingen in de app.",
+        "note": "Geen kaart nodig. Begint zodra je je aanmeldt en je e-mail bevestigt.",
         "fine": "Voor de cash-challenges van €15 en €50 heb je betaald Premium nodig.",
         "cta": "Download de app"
       },

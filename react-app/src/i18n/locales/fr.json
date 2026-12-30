@@ -2056,7 +2056,7 @@
     },
     "seo": {
       "title": "Adhésion | Libo Training Club",
-      "description": "Premium coûte €17.99 par mois ou €89.99 par an (environ €7.50 par mois). Tes 14 premiers jours viennent avec toutes les fonctions Premium et sans carte. Ensuite, Free garde 1 séance par semaine."
+      "description": "Premium coûte €17.99 par mois ou €89.99 par an (environ €7.50 par mois). Tes 7 premiers jours viennent avec toutes les fonctions Premium et sans carte. Ensuite, Free garde 1 séance par semaine."
     },
     "billing": {
       "label": "Période de facturation",
@@ -2072,7 +2072,7 @@
       "h1Pre": "Entraîne-toi et ",
       "h1Accent": "gagne",
       "h1Post": ". À ton niveau.",
-      "sub": "Tes 14 premiers jours viennent avec toutes les fonctions Premium, sans carte. Ensuite, reste sur Premium au mois ou à l'année. Tu t'abonnes et tu résilies dans l'App Store ou sur Google Play."
+      "sub": "Tes 7 premiers jours viennent avec toutes les fonctions Premium, sans carte. Ensuite, reste sur Premium au mois ou à l'année. Tu t'abonnes et tu résilies dans l'App Store ou sur Google Play."
     },
     "choose": {
       "h2": "Choisis ton abonnement",
@@ -2196,14 +2196,14 @@
     },
     "final": {
       "h2": "Commence aujourd'hui.",
-      "sub": "Télécharge Libo et fais tes 5 premières reps. Tes 14 jours commencent là, sans carte."
+      "sub": "Télécharge Libo et inscris-toi. Tes 7 jours commencent quand tu confirmes ton e-mail, sans carte."
     },
     "ladder": {
       "starter": {
         "name": "{{days}} jours offerts",
         "tagline": "Toutes les fonctions Premium pendant tes {{days}} premiers jours.",
         "per": "pendant {{days}} jours",
-        "note": "Aucune carte nécessaire. Commence avec tes 5 premières reps dans l'app.",
+        "note": "Aucune carte nécessaire. Commence quand tu t'inscris et confirmes ton e-mail.",
         "fine": "Les cash challenges à €15 et à €50 nécessitent un Premium payant.",
         "cta": "Télécharger l'app"
       },

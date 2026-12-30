@@ -2,7 +2,7 @@
  * Tests for src/components/PricingSection.tsx.
  *
  * Ladder-style since 26 Dec 2026 (Noah): no Free plan card; three cards (the
- * first 14 days, Premium monthly €17.99, Premium yearly €89.99 "Best value")
+ * first 7 days, Premium monthly €17.99, Premium yearly €89.99 "Best value")
  * and one shared Premium perk list. Training and Elite are not sold
  * (21 Dec 2026). Giveaways are paid-only, so no Free entries are claimed.
  */
@@ -35,11 +35,11 @@ describe('PricingSection', () => {
     expect(YEARLY_DISCOUNT.premium).toBe(58);
   });
 
-  it('renders three cards: 14 days free, Premium monthly, Premium yearly', () => {
+  it('renders three cards: 7 days free, Premium monthly, Premium yearly', () => {
     const { container } = renderSection();
     expect(screen.getByRole('heading', { name: /Simple pricing\. Real rewards\./i })).toBeInTheDocument();
     expect(container.querySelectorAll('article.pricing-card')).toHaveLength(3);
-    expect(screen.getByText('14 days free')).toBeInTheDocument();
+    expect(screen.getByText('7 days free')).toBeInTheDocument();
     expect(screen.getByText('Premium monthly')).toBeInTheDocument();
     expect(screen.getByText('Premium yearly')).toBeInTheDocument();
     expect(screen.getByText(eur(MONTHLY_PRICE.premium))).toBeInTheDocument();
@@ -48,10 +48,10 @@ describe('PricingSection', () => {
     expect(screen.getAllByText('Best value')).toHaveLength(1);
   });
 
-  it('has no Free plan card, and says what Free keeps after the 14 days', () => {
+  it('has no Free plan card, and says what Free keeps after the 7 days', () => {
     renderSection();
     expect(screen.queryByText('Free')).not.toBeInTheDocument();
-    expect(screen.getByText(/After 14 days without Premium: 1 workout a week, free\./)).toBeInTheDocument();
+    expect(screen.getByText(/After 7 days without Premium: 1 workout a week, free\./)).toBeInTheDocument();
   });
 
   it('shows one shared Premium perk list, including the former Elite perks', () => {
@@ -62,9 +62,9 @@ describe('PricingSection', () => {
     expect(screen.getByText('Early access to new features')).toBeInTheDocument();
   });
 
-  it('is honest about the 14 days: no card, cash challenges need paid Premium', () => {
+  it('is honest about the 7 days: no card, cash challenges need paid Premium', () => {
     renderSection();
-    expect(screen.getByText(/No card needed\. Starts with your first 5 reps/)).toBeInTheDocument();
+    expect(screen.getByText(/No card needed\. Starts when you sign up/)).toBeInTheDocument();
     expect(screen.getByText('The €15 and €50 cash challenges need paid Premium.')).toBeInTheDocument();
   });
 
