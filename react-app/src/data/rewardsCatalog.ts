@@ -87,10 +87,10 @@ export const itemCashEur = (valueEur: number): number => Math.floor(valueEur * 0
 export const ITEM_SHIP_AREA = 'the EU and the UK';
 
 /**
- * RELEASE DAY PLACEHOLDER (Noah): the day the Free EUR 5 card goes live, written like "31 December 2026".
- * The ONLY date to fill in. Used by /rewards-rules (last updated, start of the card rules) and /terms (last updated).
+ * The day the reward rules of 30 Dec 2026 go live: the Free EUR 5 card, the EUR 20 card once a year, one rewarded
+ * workout a day and the lower step points. The ONLY place with this date: /rewards-rules and /terms read it.
  */
-export const CARD_RULES_FROM = '[RELEASE DATE]';
+export const REWARD_RULES_FROM = '30 December 2026';
 /** Account must be at least this many days old. */
 export const REWARDS_MIN_ACCOUNT_DAYS = 14;
 /** Different training days (lifetime total) a member without paid Premium needs before a card (Noah, 30 Dec 2026). */

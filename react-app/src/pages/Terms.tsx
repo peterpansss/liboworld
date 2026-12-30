@@ -4,7 +4,7 @@ import SiteNav from '../components/SiteNav';
 import SiteFooter from '../components/SiteFooter';
 import { GIVEAWAYS_ENABLED } from '../config/featureFlags';
 import './Legal.css';
-import { CARD_RULES_FROM } from '../data/rewardsCatalog';
+import { REWARD_RULES_FROM } from '../data/rewardsCatalog';
 
 // Section order, by anchor id. Section numbers — both the badge on each section
 // and every "Section N" in the prose — are derived from this one list, so a
@@ -46,7 +46,7 @@ export default function Terms() {
             <div className="legal-label">Legal</div>
             <h1 className="font-display">Terms &amp; Conditions</h1>
             <p className="legal-meta">
-              Last updated: <span>{CARD_RULES_FROM}</span> &middot; Effective date: <span>May 2026</span>
+              Last updated: <span>{REWARD_RULES_FROM}</span> &middot; Effective date: <span>May 2026</span>
             </p>
           </div>
 

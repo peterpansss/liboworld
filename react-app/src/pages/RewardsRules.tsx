@@ -7,7 +7,7 @@ import {
   REWARDS_CATALOG,
   REWARDS_MIN_ACCOUNT_DAYS,
   REWARDS_MIN_WORKOUTS,
-  CARD_RULES_FROM, FREE_CARD_MIN_TRAINING_DAYS, CARD_WINDOW_DAYS, YEARLY_CARD_EUR, YEARLY_CARD_MIN_PAID_MONTHS,
+  REWARD_RULES_FROM, FREE_CARD_MIN_TRAINING_DAYS, CARD_WINDOW_DAYS, YEARLY_CARD_EUR, YEARLY_CARD_MIN_PAID_MONTHS,
   REWARDS_COOLDOWN_DAYS,
   CARD_EUR_PER_90_DAYS,
   REWARDS_DELIVERY_DAYS,
@@ -99,13 +99,14 @@ export default function RewardsRules() {
             <div className="legal-label">Rules</div>
             <h1 className="font-display">Rewards Rules</h1>
             <p className="legal-meta">
-              Last updated: <span>{CARD_RULES_FROM}</span> &middot; Applies to: <span>rewards redeemed with Libo Points in the app</span>
+              Last updated: <span>{REWARD_RULES_FROM}</span> &middot; Applies to: <span>rewards redeemed with Libo Points in the app</span>
             </p>
           </div>
 
           <div className="legal-highlight">
             <p>
               <strong>The short version.</strong> You earn Libo Points by training in the Libo app.
+              One workout a day earns points.
               You can swap them for a reward of a fixed value: {priceList(REWARDS_CATALOG)}.
               Each value comes as a gift card or as cash (PayPal, Revolut, Wise or bank transfer). As a Free member you
               can redeem one &euro;{CARD_EUR_PER_90_DAYS.free} reward every {CARD_WINDOW_DAYS} days, after {FREE_CARD_MIN_TRAINING_DAYS} different
@@ -159,6 +160,15 @@ export default function RewardsRules() {
               <li><strong>Libo Points can&rsquo;t be bought, sold or transferred</strong> to another account or person.</li>
               <li><strong>Libo Points can be exchanged only for the rewards in the published catalogue</strong> below, while stock lasts. They can&rsquo;t be exchanged for anything else, and can&rsquo;t be paid out in any other way.</li>
             </ul>
+            <p><strong>One workout a day earns Libo Points.</strong> This is the same on every plan.</p>
+            <ul>
+              <li><strong>Your best workout of the day counts.</strong> If a later workout the same day is worth more, we add only the difference. For example, if two short workouts leave half of the day&rsquo;s points open, a longer one that day gets the rest.</li>
+              <li><strong>Extra workouts are saved</strong> in the app and still count as training days for your streak, habit bonuses and weekly boost, but they earn no Libo Points.</li>
+              <li><strong>The day follows your own time zone</strong> and starts at midnight. Your time zone can change once every 7 days. If your app version doesn&rsquo;t send us your time zone, we use Berlin time (Germany).</li>
+              <li><strong>Only points for finishing a workout have this limit.</strong> Libo Points from other sources, such as streak milestones and cash challenge days, have their own conditions.</li>
+            </ul>
+            <p><strong>Steps earn a few Libo Points too:</strong> 1 point for every 1,000 steps (2 with Premium), up to 10,000 steps a day. Seven days in a row with at least 4,000 steps each earn one mystery box, which holds extra Libo Points.</p>
+            <p>These rules for workouts and steps apply from {REWARD_RULES_FROM}. <strong>Libo Points you have already earned stay in your account.</strong> Only the rules in <a href="#expiry">When Libo Points Expire</a> and <a href="#fair-play">Fair Play</a> can change that.</p>
           </section>
 
           <section className="legal-section" id="catalogue">
@@ -200,7 +210,7 @@ export default function RewardsRules() {
             <p><strong>Items</strong> are physical rewards. Who can redeem them is set out in <a href="#items">Physical Items</a> below. You choose: we ship the item free to an address in {ITEM_SHIP_AREA} (you pick the option, such as the colour, where there is one), or you take the cash instead: <strong>80% of the item&rsquo;s listed value</strong>, paid the same way as a cash reward. Outside {ITEM_SHIP_AREA}, items are cash only. Items are limited and may not come back once claimed.</p>
             <p><strong>Each code is subject to its issuer&rsquo;s terms.</strong> The brand that issues a gift code sets how and where it can be used, and for how long. We are not responsible for the issuer&rsquo;s terms or service.</p>
             <p><strong>Who counts as a Premium member.</strong> In these rules, a &ldquo;paid Premium member&rdquo; or &ldquo;Premium member&rdquo; has an active Premium membership that they paid for, on the day they redeem. Everyone else is a &ldquo;Free member&rdquo; here. That includes free trial periods, free periods from offer codes, memberships given by Libo (for example through a company partnership or as a gift), and the Training membership. An &ldquo;Elite member&rdquo; has an active, paid Elite membership; every reward open to Premium members is also open to Elite members. Elite is no longer sold since 26 December 2026: members who hold it keep it until their subscription ends. Physical items also need a number of paid months in a row (see <a href="#items">Physical Items</a>).</p>
-            <p>The rules for gift and cash cards on this page apply from {CARD_RULES_FROM}, also to Libo Points earned before that date.</p>
+            <p>The rules for gift and cash cards on this page apply from {REWARD_RULES_FROM}, also to Libo Points earned before that date.</p>
           </section>
 
           <section className="legal-section" id="items">
@@ -307,7 +317,7 @@ export default function RewardsRules() {
           <section className="legal-section" id="changes">
             <div className="legal-section-num">{n()}</div>
             <h2>Changes &amp; Contact</h2>
-            <p>We may change the catalogue at any time: the rewards offered, their prices in Libo Points, which plan can redeem them, the brands and the monthly stock. We may also change, pause or end the &euro;{CARD_EUR_PER_90_DAYS.free} reward for Free members. We will update this page when we do. A change does not affect a request you have already made: it is handled at the price and on the terms in force when you made it.</p>
+            <p>We may change the catalogue at any time: the rewards offered, their prices in Libo Points, which plan can redeem them, the brands and the monthly stock. We may also change, pause or end the &euro;{CARD_EUR_PER_90_DAYS.free} reward for Free members, and change how many Libo Points you earn. Libo Points you have already earned stay in your account; the expiry rule still applies. We will update this page when we do. A change does not affect a request you have already made: it is handled at the price and on the terms in force when you made it.</p>
             <p>These rules are governed by the laws of the <strong>Federal Republic of Germany</strong>, as set out in our <Link to="/terms">Terms &amp; Conditions</Link>. Questions:</p>
             <ul>
               <li><strong>Email:</strong> <a href="mailto:support@liboworld.com">support@liboworld.com</a></li>

@@ -1191,7 +1191,7 @@
       "q2": "Wie funktionieren die Cash Challenges?",
       "a2": "Tritt einer 30-Tage-Challenge bei (z.B. 100 Reps täglich), nimm dich jeden Tag beim Absolvieren der Reps auf, teile es in deinen Stories und cash echtes Geld aus, wenn du fertig bist. Die Plätze sind begrenzt, und deine 30 Tage starten in dem Moment, in dem du einsteigst.",
       "q3": "Ist Libo kostenlos?",
-      "a3": "Ja. Jedes Mitglied bekommt einmal 7 Tage Premium, ohne Karte, sobald du dich anmeldest und deine E-Mail bestätigst. Danach bleibt der Free-Plan gratis: 1 Workout pro Woche, Libo Punkte für jedes Workout und die €5-Cash-Challenge. Für deine Punkte: 5 € als Gutschein oder Cash, höchstens einmal alle 90 Tage, nach 20 Trainingstagen. Jeden Monat begrenzt. Das ist unabhängig von der €5-Cash-Challenge. Für höhere Beträge und Premium-Prämien brauchst du bezahltes Premium. Gratis-Testzeiten, Gratis-Zeiten über Codes und geschenktes Premium zählen nicht als bezahlt. Free hat in der App keine Gewinnspiel-Lose, aber alle Teilnahmeberechtigten können kostenlos per Post teilnehmen (siehe Gewinnspiel-Regeln).",
+      "a3": "Ja. Jedes Mitglied bekommt einmal 7 Tage Premium, ohne Karte, sobald du dich anmeldest und deine E-Mail bestätigst. Danach bleibt der Free-Plan gratis: 1 Workout pro Woche, Libo Punkte für ein Workout pro Tag und die €5-Cash-Challenge. Für deine Punkte: 5 € als Gutschein oder Cash, höchstens einmal alle 90 Tage, nach 20 Trainingstagen. Jeden Monat begrenzt. Das ist unabhängig von der €5-Cash-Challenge. Für höhere Beträge und Premium-Prämien brauchst du bezahltes Premium. Gratis-Testzeiten, Gratis-Zeiten über Codes und geschenktes Premium zählen nicht als bezahlt. Free hat in der App keine Gewinnspiel-Lose, aber alle Teilnahmeberechtigten können kostenlos per Post teilnehmen (siehe Gewinnspiel-Regeln).",
       "q4": "Welches Equipment brauche ich?",
       "a4": "Keins. Oder alles. Libo hat 396 Home-Übungen (die meisten ohne Equipment) und 432 Gym-Übungen, darunter 50 Mobility-Moves. Filter nach dem, was du hast.",
       "q5": "Kann ich meine eigenen Workouts bauen?",
@@ -1281,7 +1281,7 @@
       "body": "Ein Loop: App öffnen, Session machen, Streak halten. Die Cash Challenge ist optional. Geld ist der Beleg, nicht der Grund.",
       "link": "So funktioniert die Cash Challenge →",
       "card3RewardsName": "Prämiensystem",
-      "card3RewardsDesc": "+{{n}} Punkte pro Workout. Lös sie gegen Gutscheine und Cash ein. Free-Plan: 5 € als Gutschein oder Cash, höchstens einmal alle 90 Tage, nach 20 Trainingstagen. Jeden Monat begrenzt. Für höhere Beträge und Premium-Prämien brauchst du bezahltes Premium."
+      "card3RewardsDesc": "+{{n}} Punkte für ein Workout pro Tag. Lös sie gegen Gutscheine und Cash ein. Free-Plan: 5 € als Gutschein oder Cash, höchstens einmal alle 90 Tage, nach 20 Trainingstagen. Jeden Monat begrenzt. Für höhere Beträge und Premium-Prämien brauchst du bezahltes Premium."
     },
     "insideApp": {
       "cap1Title": "Rep-Verifizierung",
@@ -2042,7 +2042,7 @@
     "faq": {
       "free": {
         "q": "Ist Libo gratis?",
-        "a": "Ja. Jedes Mitglied bekommt einmal 7 Tage Premium, ohne Karte, sobald du dich anmeldest und deine E-Mail bestätigst. Danach bleibt der Free-Plan gratis: 1 Workout pro Woche, Libo Punkte für jedes Workout und die €5-Cash-Challenge. Für deine Punkte: 5 € als Gutschein oder Cash, höchstens einmal alle 90 Tage, nach 20 Trainingstagen. Jeden Monat begrenzt. Das ist unabhängig von der €5-Cash-Challenge. Für höhere Beträge und Premium-Prämien brauchst du bezahltes Premium. Gratis-Testzeiten, Gratis-Zeiten über Codes und geschenktes Premium zählen nicht als bezahlt. Free hat in der App keine Gewinnspiel-Lose, aber alle Teilnahmeberechtigten können kostenlos per Post teilnehmen (siehe Gewinnspiel-Regeln)."
+        "a": "Ja. Jedes Mitglied bekommt einmal 7 Tage Premium, ohne Karte, sobald du dich anmeldest und deine E-Mail bestätigst. Danach bleibt der Free-Plan gratis: 1 Workout pro Woche, Libo Punkte für ein Workout pro Tag und die €5-Cash-Challenge. Für deine Punkte: 5 € als Gutschein oder Cash, höchstens einmal alle 90 Tage, nach 20 Trainingstagen. Jeden Monat begrenzt. Das ist unabhängig von der €5-Cash-Challenge. Für höhere Beträge und Premium-Prämien brauchst du bezahltes Premium. Gratis-Testzeiten, Gratis-Zeiten über Codes und geschenktes Premium zählen nicht als bezahlt. Free hat in der App keine Gewinnspiel-Lose, aber alle Teilnahmeberechtigten können kostenlos per Post teilnehmen (siehe Gewinnspiel-Regeln)."
       },
       "challenges": {
         "q": "Wie funktionieren die Cash Challenges?",
@@ -2099,7 +2099,7 @@
         "h1": "820+ Übungen und 80 der 140 geführten Workouts",
         "h2": "KI-Coach: 1 Nachricht pro Tag",
         "h3": "5 € Cash für 30 Reps am Tag, 30 Tage am Stück",
-        "h4": "Punkte für jedes Workout",
+        "h4": "Punkte für ein Workout pro Tag",
         "h5": "{{count}} Los pro Gewinnspiel-Runde, +{{loyalty}} für jeden Monat, in dem du trainierst",
         "i1": "Die komplette Übungsbibliothek mit 820+ Übungen",
         "i2": "80 der 140 geführten Workouts",
@@ -2107,7 +2107,7 @@
         "i4": "Alles, was du loggst, plus Trends der letzten 7 Tage",
         "i5": "KI-Coach: 1 Textnachricht pro Tag",
         "i6": "Die 5-€-Cash-Challenge: 30 Reps am Tag, 30 Tage lang, kostenlos",
-        "i7": "Punkte für jedes Workout. Für deine Punkte: 5 € als Gutschein oder Cash, höchstens einmal alle 90 Tage, nach 20 Trainingstagen. Jeden Monat begrenzt.",
+        "i7": "Punkte für ein Workout pro Tag. Für deine Punkte: 5 € als Gutschein oder Cash, höchstens einmal alle 90 Tage, nach 20 Trainingstagen. Jeden Monat begrenzt.",
         "i8": "{{count}} Los pro Gewinnspiel-Runde, +{{loyalty}} für jeden Monat, in dem du trainierst"
       },
       "training": {
@@ -2141,7 +2141,7 @@
         "i5": "KI-Coach: 10 Nachrichten pro Tag, plus Sprachnachrichten",
         "i6": "Die 15-€- und die 50-€-Cash-Challenge: 50 oder 100 Reps am Tag, 30 Tage lang",
         "i7": "1 Freeze-Token pro Challenge, +1 zum Verdienen",
-        "i8": "2× Punkte für jedes Workout, plus einmal im Jahr der 20-€-Gutschein nach 3 bezahlten Monaten",
+        "i8": "2× Punkte für ein Workout pro Tag, plus einmal im Jahr der 20-€-Gutschein nach 3 bezahlten Monaten",
         "i9": "Community-Events",
         "i10": "{{count}} Lose pro Gewinnspiel-Runde, +{{loyalty}} für jeden Monat, in dem du trainierst",
         "h6": "Sachprämien in jedem Wert",
@@ -2156,14 +2156,14 @@
         "h1": "KI-Coach: 10 Nachrichten pro Tag + Sprachnachrichten",
         "h2": "50-€-Cash-Challenge (100 Reps am Tag) + Creator-Challenges nur für Elite",
         "h3": "VIP-Events und früher Zugang zu neuen Features",
-        "h4": "3× Punkte für jedes Workout",
+        "h4": "3× Punkte für ein Workout pro Tag",
         "h5": "{{count}} Lose pro Gewinnspiel-Runde, +{{loyalty}} für jeden Monat, in dem du trainierst",
         "i1": "Alles aus Premium",
         "i2": "KI-Coach: 10 Nachrichten pro Tag, plus Sprachnachrichten",
         "i3": "Challenges nur für Elite: die 50-€-Cash-Challenge (100 Reps am Tag, 30 Tage lang) und Creator-Challenges",
         "i4": "VIP-Events",
         "i5": "Früher Zugang zu neuen Features",
-        "i6": "3× Punkte für jedes Workout",
+        "i6": "3× Punkte für ein Workout pro Tag",
         "i7": "{{count}} Lose pro Gewinnspiel-Runde, +{{loyalty}} für jeden Monat, in dem du trainierst",
         "h6": "Sachprämien jeden Werts",
         "i8": "Sachprämien jeden Werts"
@@ -2190,7 +2190,7 @@
       "t2": "Ein echter Coach in deiner Tasche",
       "b2": "Frag den KI-Coach zu deinem Training, deiner Technik oder deinem Plan. Text in jeder Mitgliedschaft, Sprachnachrichten mit Premium.",
       "t3": "Prämien, die du einlösen kannst",
-      "b3": "Jedes Workout bringt Punkte. Free-Plan: 5 € als Gutschein oder Cash, höchstens einmal alle 90 Tage, nach 20 Trainingstagen. Jeden Monat begrenzt. Für höhere Beträge und Premium-Prämien brauchst du bezahltes Premium.",
+      "b3": "Ein Workout pro Tag bringt Punkte. Free-Plan: 5 € als Gutschein oder Cash, höchstens einmal alle 90 Tage, nach 20 Trainingstagen. Jeden Monat begrenzt. Für höhere Beträge und Premium-Prämien brauchst du bezahltes Premium.",
       "t4": "Challenges & Events nur für Mitglieder",
       "b4": "Community-Events mit Premium."
     },
@@ -2219,7 +2219,7 @@
       "perksH": "In jedem Premium-Plan enthalten",
       "perks": {
         "p1": "KI-Coach: 10 Nachrichten pro Tag, plus Sprachnachrichten",
-        "p2": "2× Punkte für jedes Workout",
+        "p2": "2× Punkte für ein Workout pro Tag",
         "p3": "Die €15- und die €50-Cash-Challenge: 50 oder 100 Reps am Tag, 30 Tage lang",
         "p4": "{{count}} Lose in jedem Gewinnspiel, +{{loyalty}} für jeden Monat, in dem du trainierst",
         "p5": "Sachprämien in jedem Wert, bis zu unserer größten Prämie",
@@ -2498,7 +2498,7 @@
       "cta": "Mehr sehen",
       "earn": {
         "title": "Libo Punkte",
-        "text": "Was jedes Workout bringt."
+        "text": "Was ein Workout pro Tag bringt."
       },
       "challenges": {
         "title": "Cash Challenges",
@@ -2516,12 +2516,12 @@
     "earn": {
       "seo": {
         "title": "Libo Punkte: trainieren, sammeln, einlösen | Libo",
-        "description": "Jedes Workout bringt Libo Punkte. Lös sie im Rewards Shop gegen Gutscheine und Bargeld ein. Premium sammelt 2×. Free-Plan: 5 € als Gutschein oder Cash, höchstens einmal alle 90 Tage, nach 20 Trainingstagen. Jeden Monat begrenzt. Für höhere Beträge und Premium-Prämien brauchst du bezahltes Premium."
+        "description": "Ein Workout pro Tag bringt Libo Punkte. Lös sie im Rewards Shop gegen Gutscheine und Bargeld ein. Premium sammelt 2×. Free-Plan: 5 € als Gutschein oder Cash, höchstens einmal alle 90 Tage, nach 20 Trainingstagen. Jeden Monat begrenzt. Für höhere Beträge und Premium-Prämien brauchst du bezahltes Premium."
       },
       "eyebrow": "Libo Punkte",
       "title1": "Trainieren. Sammeln.",
       "title2": "Einlösen.",
-      "sub": "Jedes Workout bringt Punkte. Lös sie gegen Gutscheine und Bargeld ein. Free-Plan: 5 € als Gutschein oder Cash, höchstens einmal alle 90 Tage, nach 20 Trainingstagen. Jeden Monat begrenzt. Für höhere Beträge und Premium-Prämien brauchst du bezahltes Premium.",
+      "sub": "Ein Workout pro Tag bringt Punkte. Lös sie gegen Gutscheine und Bargeld ein. Free-Plan: 5 € als Gutschein oder Cash, höchstens einmal alle 90 Tage, nach 20 Trainingstagen. Jeden Monat begrenzt. Für höhere Beträge und Premium-Prämien brauchst du bezahltes Premium.",
       "ctaRewards": "Zu den Rewards",
       "steps": {
         "heading": "So funktioniert's",
@@ -2849,7 +2849,7 @@
       "trainTitle": "Trainieren"
     },
     "big": {
-      "earn": "Punkte für jedes Workout",
+      "earn": "Punkte für ein Workout pro Tag",
       "rewards": "Punkte = {{value}} € als Gutschein oder Bargeld",
       "giveaway": "Lose pro Runde, Premium nach 12 Monaten",
       "features": "Übungen in der Bibliothek"
@@ -2864,10 +2864,10 @@
     "eyebrow": "Trainieren und verdienen",
     "h2a": "Dein Training",
     "h2b": "zahlt sich aus.",
-    "sub": "Libo ist mehr als eine Trainings-App. Jedes Workout bringt Punkte für Gutscheine und Cash, mit Premium bist du im monatlichen Gewinnspiel, und die Cash Challenges zahlen echtes Geld.",
+    "sub": "Libo ist mehr als eine Trainings-App. Ein Workout pro Tag bringt Punkte für Gutscheine und Cash, mit Premium bist du im monatlichen Gewinnspiel, und die Cash Challenges zahlen echtes Geld.",
     "points": {
       "title": "Punkte",
-      "text": "+{{n}} Punkte für jedes abgeschlossene Workout. Premium sammelt 2×.",
+      "text": "+{{n}} Punkte für ein abgeschlossenes Workout pro Tag. Premium sammelt 2×.",
       "link": "So funktionieren Punkte"
     },
     "rewards": {
@@ -2891,7 +2891,7 @@
       "l1": "Übungen in der Bibliothek",
       "l2": "Geführte Workouts",
       "l3": "Höchste Auszahlung, 30 Tage am Stück",
-      "l4": "Punkte pro Workout"
+      "l4": "Punkte für 1 Workout pro Tag"
     }
   },
   "findPlan": {
@@ -3146,7 +3146,7 @@
       "again": "Neuen Link holen",
       "qr": "Mit der Handykamera scannen"
     },
-    "perk1": "2× Punkte für jedes Workout, für Gutscheine, Cash oder Libo Gear",
+    "perk1": "2× Punkte für ein Workout pro Tag, für Gutscheine oder Cash",
     "perk2": "15 € Cash, wenn du die 30-Tage-Challenge von Premium schaffst",
     "perk3": "3 Lose in jeder Verlosung",
     "rules": "Zu den Regeln"

@@ -1191,7 +1191,7 @@
       "q2": "How do the Cash Challenges work?",
       "a2": "Join a 30-day challenge (e.g. 100 reps daily), record yourself completing the reps each day (verified in-app, no way to cheat it) and cash out real money when you finish. Spots are limited, and your 30 days start the moment you join.",
       "q3": "Is Libo free?",
-      "a3": "Yes. Every member gets 7 days of Premium once, with no card, starting when you sign up and confirm your email. After that the Free plan stays free: 1 workout a week, Libo Points on every workout and the €5 cash challenge. For your points: €5 as a gift card or cash, at most once every 90 days, after 20 training days. Limited each month. This is separate from the €5 cash challenge. Higher amounts and premium prizes need paid Premium. Free trials, free code periods and gifted Premium do not count as paid. Free has no giveaway entries in the app, but anyone eligible can enter free by post (see the giveaway rules).",
+      "a3": "Yes. Every member gets 7 days of Premium once, with no card, starting when you sign up and confirm your email. After that the Free plan stays free: 1 workout a week, Libo Points for one workout a day and the €5 cash challenge. For your points: €5 as a gift card or cash, at most once every 90 days, after 20 training days. Limited each month. This is separate from the €5 cash challenge. Higher amounts and premium prizes need paid Premium. Free trials, free code periods and gifted Premium do not count as paid. Free has no giveaway entries in the app, but anyone eligible can enter free by post (see the giveaway rules).",
       "q4": "What equipment do I need?",
       "a4": "None, or everything. Libo has 396 home exercises (most need no equipment) and 432 gym exercises, including 50 mobility moves. Filter by what you have available.",
       "q5": "Can I build my own workouts?",
@@ -1281,7 +1281,7 @@
       "body": "One loop: open the app, do the session, keep the streak. The cash challenge is opt-in. Money is the receipt, not the reason.",
       "link": "How the cash challenge works →",
       "card3RewardsName": "Rewards system",
-      "card3RewardsDesc": "+{{n}} points every workout. Spend them on gift cards and cash. Free plan: €5 as a gift card or cash, at most once every 90 days, after 20 training days. Limited each month. Higher amounts and premium prizes need paid Premium."
+      "card3RewardsDesc": "+{{n}} points for one workout a day. Spend them on gift cards and cash. Free plan: €5 as a gift card or cash, at most once every 90 days, after 20 training days. Limited each month. Higher amounts and premium prizes need paid Premium."
     },
     "insideApp": {
       "cap1Title": "Rep verification",
@@ -2103,7 +2103,7 @@
     "faq": {
       "free": {
         "q": "Is Libo free?",
-        "a": "Yes. Every member gets 7 days of Premium once, with no card, starting when you sign up and confirm your email. After that the Free plan stays free: 1 workout a week, Libo Points on every workout and the €5 cash challenge. For your points: €5 as a gift card or cash, at most once every 90 days, after 20 training days. Limited each month. This is separate from the €5 cash challenge. Higher amounts and premium prizes need paid Premium. Free trials, free code periods and gifted Premium do not count as paid. Free has no giveaway entries in the app, but anyone eligible can enter free by post (see the giveaway rules)."
+        "a": "Yes. Every member gets 7 days of Premium once, with no card, starting when you sign up and confirm your email. After that the Free plan stays free: 1 workout a week, Libo Points for one workout a day and the €5 cash challenge. For your points: €5 as a gift card or cash, at most once every 90 days, after 20 training days. Limited each month. This is separate from the €5 cash challenge. Higher amounts and premium prizes need paid Premium. Free trials, free code periods and gifted Premium do not count as paid. Free has no giveaway entries in the app, but anyone eligible can enter free by post (see the giveaway rules)."
       },
       "challenges": {
         "q": "How do the cash challenges work?",
@@ -2160,7 +2160,7 @@
         "h1": "820+ exercises and 80 of 140 guided workouts",
         "h2": "AI coach: 1 message a day",
         "h3": "€5 cash for 30 reps a day, 30 days in a row",
-        "h4": "Points on every workout",
+        "h4": "Points for one workout a day",
         "h5": "{{count}} giveaway entry per round, +{{loyalty}} each month you train",
         "i1": "The full 820+ exercise library",
         "i2": "80 of the 140 guided workouts",
@@ -2168,7 +2168,7 @@
         "i4": "Everything you log, plus 7 days of trends",
         "i5": "AI coach: 1 text message a day",
         "i6": "The €5 cash challenge: 30 reps a day for 30 days, free to enter",
-        "i7": "Points on every workout. For your points: €5 as a gift card or cash, at most once every 90 days, after 20 training days. Limited each month.",
+        "i7": "Points for one workout a day. For your points: €5 as a gift card or cash, at most once every 90 days, after 20 training days. Limited each month.",
         "i8": "{{count}} giveaway entry per round, +{{loyalty}} for each month you train"
       },
       "training": {
@@ -2202,7 +2202,7 @@
         "i5": "AI coach: 10 messages a day, plus voice notes",
         "i6": "The €15 and €50 cash challenges: 50 or 100 reps a day for 30 days",
         "i7": "1 freeze token per challenge, +1 you can earn",
-        "i8": "2× points on every workout, plus the €20 gift card once a year after 3 paid months",
+        "i8": "2× points for one workout a day, plus the €20 gift card once a year after 3 paid months",
         "i9": "Community events",
         "i10": "{{count}} giveaway entries per round, +{{loyalty}} for each month you train",
         "h6": "Physical rewards of any value",
@@ -2217,14 +2217,14 @@
         "h1": "AI coach: 10 messages a day + voice notes",
         "h2": "€50 cash challenge (100 reps a day) + Elite-only creator challenges",
         "h3": "VIP events and early access to new features",
-        "h4": "3× points on every workout",
+        "h4": "3× points for one workout a day",
         "h5": "{{count}} giveaway entries per round, +{{loyalty}} each month you train",
         "i1": "Everything in Premium",
         "i2": "AI coach: 10 messages a day, plus voice notes",
         "i3": "Elite-only challenges: the €50 cash challenge (100 reps a day for 30 days) and creator challenges",
         "i4": "VIP events",
         "i5": "Early access to new features",
-        "i6": "3× points on every workout",
+        "i6": "3× points for one workout a day",
         "i7": "{{count}} giveaway entries per round, +{{loyalty}} for each month you train",
         "h6": "Physical rewards of any value",
         "i8": "Physical rewards of any value"
@@ -2251,7 +2251,7 @@
       "t2": "A real coach in your pocket",
       "b2": "Ask the AI coach about your training, your form or your plan. Text on every plan, voice notes on Premium.",
       "t3": "Rewards you can spend",
-      "b3": "Every workout earns points. Free plan: €5 as a gift card or cash, at most once every 90 days, after 20 training days. Limited each month. Higher amounts and premium prizes need paid Premium.",
+      "b3": "One workout a day earns points. Free plan: €5 as a gift card or cash, at most once every 90 days, after 20 training days. Limited each month. Higher amounts and premium prizes need paid Premium.",
       "t4": "Members-only challenges & events",
       "b4": "Community events on Premium."
     },
@@ -2280,7 +2280,7 @@
       "perksH": "Every Premium plan includes",
       "perks": {
         "p1": "AI coach: 10 messages a day, plus voice notes",
-        "p2": "2× points on every workout",
+        "p2": "2× points for one workout a day",
         "p3": "The €15 and €50 cash challenges: 50 or 100 reps a day for 30 days",
         "p4": "{{count}} entries in every giveaway, +{{loyalty}} for each month you train",
         "p5": "Physical rewards of any value, up to our biggest reward",
@@ -2498,7 +2498,7 @@
       "cta": "See more",
       "earn": {
         "title": "Libo points",
-        "text": "What every workout earns."
+        "text": "What one workout a day earns."
       },
       "challenges": {
         "title": "Cash challenges",
@@ -2516,12 +2516,12 @@
     "earn": {
       "seo": {
         "title": "Libo points: train, earn, spend | Libo",
-        "description": "Every workout earns Libo points. Spend them on gift cards and cash in the rewards shop. Premium earns 2×. Free plan: €5 as a gift card or cash, at most once every 90 days, after 20 training days. Limited each month. Higher amounts and premium prizes need paid Premium."
+        "description": "One workout a day earns Libo points. Spend them on gift cards and cash in the rewards shop. Premium earns 2×. Free plan: €5 as a gift card or cash, at most once every 90 days, after 20 training days. Limited each month. Higher amounts and premium prizes need paid Premium."
       },
       "eyebrow": "Libo points",
       "title1": "Train. Earn.",
       "title2": "Spend.",
-      "sub": "Every workout earns points. Spend them on gift cards and cash. Free plan: €5 as a gift card or cash, at most once every 90 days, after 20 training days. Limited each month. Higher amounts and premium prizes need paid Premium.",
+      "sub": "One workout a day earns points. Spend them on gift cards and cash. Free plan: €5 as a gift card or cash, at most once every 90 days, after 20 training days. Limited each month. Higher amounts and premium prizes need paid Premium.",
       "ctaRewards": "See the rewards",
       "steps": {
         "heading": "How it works",
@@ -2849,7 +2849,7 @@
       "trainTitle": "Train"
     },
     "big": {
-      "earn": "points for every workout",
+      "earn": "points for one workout a day",
       "rewards": "points = €{{value}} as a gift card or cash",
       "giveaway": "entries a round, Premium at 12 months",
       "features": "exercises in the library"
@@ -2864,10 +2864,10 @@
     "eyebrow": "Train and earn",
     "h2a": "Your training",
     "h2b": "pays you back.",
-    "sub": "Libo is more than a training app. Every workout earns points for gift cards and cash, Premium gets you into the monthly giveaway, and the cash challenges pay real money.",
+    "sub": "Libo is more than a training app. One workout a day earns points for gift cards and cash, Premium gets you into the monthly giveaway, and the cash challenges pay real money.",
     "points": {
       "title": "Points",
-      "text": "+{{n}} points for every workout you finish. Premium earns 2×.",
+      "text": "+{{n}} points for one finished workout a day. Premium earns 2×.",
       "link": "How points work"
     },
     "rewards": {
@@ -2891,7 +2891,7 @@
       "l1": "Exercises in the library",
       "l2": "Guided workouts",
       "l3": "Top payout, 30 days straight",
-      "l4": "Points per workout"
+      "l4": "Points for 1 workout a day"
     }
   },
   "findPlan": {
@@ -3146,7 +3146,7 @@
       "again": "Get a new link",
       "qr": "Scan with your phone camera"
     },
-    "perk1": "2× points on every workout, for gift cards, cash or Libo gear",
+    "perk1": "2× points for one workout a day, for gift cards or cash",
     "perk2": "€15 cash when you finish the 30-day Premium challenge",
     "perk3": "3 entries in every giveaway",
     "rules": "See the rules"

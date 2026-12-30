@@ -256,7 +256,7 @@ export const STARTER_PREMIUM_DAYS = 7;
 export const FREE_WORKOUTS_PER_WEEK = 1;
 export const PREMIUM_PERKS: readonly string[] = [
   'AI coach: 10 messages a day, plus voice notes',
-  '2× points on every workout',
+  '2× points for one workout a day',
   'The €15 and €50 cash challenges: 50 or 100 reps a day for 30 days',
   'Every giveaway: 3 entries, +3 every month you train',
   'Physical rewards of any value, up to our biggest reward',
