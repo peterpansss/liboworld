@@ -306,7 +306,7 @@ export default function Terms() {
             <div className="legal-section-num">{n('s16')}</div>
             <h2>Changes to Terms</h2>
             <p>We may update these Terms from time to time. If a material change affects a paid plan, we will notify you at least <strong>14 days before</strong> it takes effect. For price changes, the 30-day notice in <a href="#s6">Billing &amp; Payment</a> applies.</p>
-            {/* DRAFT (30 Dec 2026), own commit so it can be left out. Lawyer check open. */}
+            {/* Noah, 30 Dec 2026: the notice period is for paid plans; earning rates and rewards may change, earned points stay. */}
             <p><strong>Libo Points and rewards.</strong> How many Libo Points free features earn (such as workouts, steps, streaks and badges), and which rewards we offer, may change at any time. We show the change in the <Link to="/rewards-rules">Rewards Rules</Link>. Libo Points you have already earned stay in your account, under the expiry rule in the Rewards Rules. A cash challenge you have already joined and a giveaway round that is already open keep their own rules.</p>
             <p>Your legal rights as a consumer, including your right of withdrawal, stay the same.</p>
             <p>The current version is always available at <a href="https://www.liboworld.com/terms">www.liboworld.com/terms</a>.</p>
