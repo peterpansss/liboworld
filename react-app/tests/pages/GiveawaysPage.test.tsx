@@ -28,6 +28,7 @@ const drawGiveawayWinnersMock = vi.fn();
 const uploadGiveawayImageMock = vi.fn();
 const listGiveawayWinnersMock = vi.fn();
 const translateTextsMock = vi.fn();
+const sendWinnerEmailMock = vi.fn();
 
 vi.mock('../../src/lib/adminApi', () => ({
   listGiveaways: () => listGiveawaysMock(),
@@ -38,6 +39,7 @@ vi.mock('../../src/lib/adminApi', () => ({
   // the re-auth modal here — it's covered separately in adminApi tests.
   deleteGiveawayWithReauth: (...a: unknown[]) => deleteGiveawayMock(...a),
   drawGiveawayWinnersWithReauth: (...a: unknown[]) => drawGiveawayWinnersMock(...a),
+  sendGiveawayWinnerEmailWithReauth: (...a: unknown[]) => sendWinnerEmailMock(...a),
   uploadGiveawayImage: (...a: unknown[]) => uploadGiveawayImageMock(...a),
   listGiveawayWinners: (...a: unknown[]) => listGiveawayWinnersMock(...a),
   translateTexts: (...a: unknown[]) => translateTextsMock(...a),
@@ -76,6 +78,99 @@ beforeEach(() => {
   drawGiveawayWinnersMock.mockReset();
   uploadGiveawayImageMock.mockReset();
   listGiveawayWinnersMock.mockReset();
+  sendWinnerEmailMock.mockReset();
+});
+
+const pendingWinner = (o: Record<string, unknown> = {}) => ({
+  id: 'w1', giveaway_id: 'gw-1', user_id: 'u1', name: 'Ada', email: 'ada@example.com', status: 'pending_claim',
+  draw_number: 1, prize_claimed: false, prize_claimed_at: null, claim_deadline: null, payout_id: null,
+  notified_at: null, seen_at: null, call_phone: '+4915112345678', created_at: '2025-05-01T00:00:00Z', ...o,
+});
+
+describe('GiveawaysPage winner email', () => {
+  const openMembershipRound = async () => {
+    listGiveawaysMock.mockResolvedValue([sample({ status: 'completed', entry_mode: 'membership' } as Partial<Giveaway>)]);
+    render(<GiveawaysPage />);
+    await waitFor(() => expect(screen.getByText('April Whey Drop')).toBeInTheDocument());
+    fireEvent.click(screen.getByText('April Whey Drop'));
+    await waitFor(() => expect(screen.getByText(/Winners \(1\)/)).toBeInTheDocument());
+  };
+
+  it('shows the tap-to-call number and "Email not sent yet"', async () => {
+    listGiveawayWinnersMock.mockResolvedValue([pendingWinner()]);
+    await openMembershipRound();
+    const link = screen.getByRole('link', { name: '+4915112345678' });
+    expect(link).toHaveAttribute('href', 'tel:+4915112345678');
+    expect(screen.getByText('Email not sent yet')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Send winner email' })).toBeInTheDocument();
+  });
+
+  it('shows "No number left" when the winner left no number', async () => {
+    listGiveawayWinnersMock.mockResolvedValue([pendingWinner({ call_phone: null })]);
+    await openMembershipRound();
+    expect(screen.getByText('No number left')).toBeInTheDocument();
+  });
+
+  it('confirms, sends, reloads winners and shows the deadline', async () => {
+    listGiveawayWinnersMock
+      .mockResolvedValueOnce([pendingWinner()])
+      .mockResolvedValue([pendingWinner({ notified_at: '2026-12-30T10:00:00Z', claim_deadline: '2027-01-06T10:00:00Z' })]);
+    sendWinnerEmailMock.mockResolvedValue({ notified_at: '2026-12-30T10:00:00Z', claim_deadline: '2027-01-06T10:00:00Z' });
+    const confirmSpy = vi.spyOn(window, 'confirm').mockReturnValue(true);
+    await openMembershipRound();
+    fireEvent.click(screen.getByRole('button', { name: 'Send winner email' }));
+    expect(confirmSpy.mock.calls[0][0]).toMatch(/Ada, ada@example.com.*7 days to claim start now/);
+    await waitFor(() => expect(sendWinnerEmailMock).toHaveBeenCalledWith('w1', false));
+    await waitFor(() => expect(listGiveawayWinnersMock).toHaveBeenCalledTimes(2));
+    await waitFor(() => expect(screen.getByRole('status')).toHaveTextContent(/Email sent\. Claim by/));
+    expect(screen.getByText(/Email sent 30 Dec 2026/)).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Resend email' })).toBeInTheDocument();
+    confirmSpy.mockRestore();
+  });
+
+  it('does nothing when the confirm is cancelled', async () => {
+    listGiveawayWinnersMock.mockResolvedValue([pendingWinner()]);
+    const confirmSpy = vi.spyOn(window, 'confirm').mockReturnValue(false);
+    await openMembershipRound();
+    fireEvent.click(screen.getByRole('button', { name: 'Send winner email' }));
+    expect(sendWinnerEmailMock).not.toHaveBeenCalled();
+    confirmSpy.mockRestore();
+  });
+
+  it('resend passes resend: true and warns the 7 days restart', async () => {
+    listGiveawayWinnersMock.mockResolvedValue([pendingWinner({ notified_at: '2026-12-30T10:00:00Z', claim_deadline: '2027-01-06T10:00:00Z' })]);
+    sendWinnerEmailMock.mockResolvedValue({ notified_at: '2026-12-31T10:00:00Z', claim_deadline: '2027-01-07T10:00:00Z' });
+    const confirmSpy = vi.spyOn(window, 'confirm').mockReturnValue(true);
+    await openMembershipRound();
+    fireEvent.click(screen.getByRole('button', { name: 'Resend email' }));
+    expect(confirmSpy.mock.calls[0][0]).toMatch(/restart now/);
+    await waitFor(() => expect(sendWinnerEmailMock).toHaveBeenCalledWith('w1', true));
+    confirmSpy.mockRestore();
+  });
+
+  it.each([
+    ['not_admin', 'Sign in again with 2-step login.'],
+    ['send_failed', 'Email failed. Nothing changed, try again.'],
+    ['not_pending', 'This winner is no longer waiting to claim, so no email was sent.'],
+  ])('shows the inline message for %s', async (code, message) => {
+    listGiveawayWinnersMock.mockResolvedValue([pendingWinner()]);
+    sendWinnerEmailMock.mockRejectedValue(Object.assign(new Error(code), { code }));
+    const confirmSpy = vi.spyOn(window, 'confirm').mockReturnValue(true);
+    await openMembershipRound();
+    fireEvent.click(screen.getByRole('button', { name: 'Send winner email' }));
+    await waitFor(() => expect(screen.getByRole('alert')).toHaveTextContent(message));
+    confirmSpy.mockRestore();
+  });
+
+  it('no email step on a non-membership round', async () => {
+    listGiveawaysMock.mockResolvedValue([sample({ status: 'completed' })]);
+    listGiveawayWinnersMock.mockResolvedValue([pendingWinner()]);
+    render(<GiveawaysPage />);
+    await waitFor(() => expect(screen.getByText('April Whey Drop')).toBeInTheDocument());
+    fireEvent.click(screen.getByText('April Whey Drop'));
+    await waitFor(() => expect(screen.getByText(/Winners \(1\)/)).toBeInTheDocument());
+    expect(screen.queryByRole('button', { name: 'Send winner email' })).not.toBeInTheDocument();
+  });
 });
 
 describe('GiveawaysPage', () => {

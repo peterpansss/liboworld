@@ -15,6 +15,7 @@ import {
   // hits the DB. The ungated `_unsafe` versions exist only for tests.
   deleteGiveawayWithReauth as deleteGiveaway,
   drawGiveawayWinnersWithReauth as drawGiveawayWinners,
+  sendGiveawayWinnerEmailWithReauth as sendGiveawayWinnerEmail,
   uploadGiveawayImage,
   listGiveawayWinners,
   translateTexts,
@@ -390,6 +391,17 @@ export function GiveawaysPage() {
     } finally {
       setDrawing(false);
     }
+  };
+
+  /** Email the winner (after the call) and start their 7-day claim window, then reload the winners. */
+  const handleSendWinnerEmail = async (w: GiveawayWinnerRow, resend: boolean) => {
+    const result = await sendGiveawayWinnerEmail(w.id, resend);
+    try {
+      setWinners(await listGiveawayWinners(w.giveaway_id));
+    } catch {
+      // The email went out; the list just shows the old state until reopened.
+    }
+    return result;
   };
 
   const handleDelete = async (row: Row, e: React.MouseEvent) => {
@@ -921,7 +933,10 @@ export function GiveawaysPage() {
               >
                 Winners ({winners.length})
               </div>
-              <GiveawayWinnersList winners={winners} />
+              <GiveawayWinnersList
+                winners={winners}
+                onSendEmail={editing.entry_mode === 'membership' ? handleSendWinnerEmail : undefined}
+              />
             </div>
           )}
 

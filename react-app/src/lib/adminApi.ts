@@ -765,8 +765,11 @@ export type GiveawayWinnerRow = {
   replacement_drawn_at: string | null;
   replacement_winner_id: string | null;
   redraw_result: string | null;
+  /** When the winner email went out (Send winner email). Null = not sent yet, the win stays hidden in the app. */
   notified_at: string | null;
   seen_at: string | null;
+  /** Number the winner left for the surprise call (winner_call_phones, E.164), if any. */
+  call_phone: string | null;
   /** From the linked challenge_payouts row (kind='giveaway'), if any. */
   payout_status: ChallengePayoutStatus | null;
   payout_reference: string | null;
@@ -799,6 +802,26 @@ async function namesFor(ids: string[]): Promise<Map<string, { name: string | nul
 }
 
 /**
+ * Call numbers winners left for the surprise call (public.winner_call_phones,
+ * admin-readable via RLS). Non-fatal: if the read fails the winners still load,
+ * just without numbers.
+ */
+async function callPhonesFor(ids: string[]): Promise<Map<string, string>> {
+  const out = new Map<string, string>();
+  if (ids.length === 0) return out;
+  try {
+    const { data, error } = await supabase.from('winner_call_phones').select('user_id, phone').in('user_id', ids);
+    if (error) return out;
+    for (const r of (data ?? []) as { user_id: string; phone: string | null }[]) {
+      if (r.phone) out.set(r.user_id, r.phone);
+    }
+  } catch {
+    /* no numbers shown */
+  }
+  return out;
+}
+
+/**
  * Readable winners for the given rounds, keyed by giveaway id, oldest draw
  * first. Payout state comes from admin_list_payouts; if that RPC fails the
  * winners still load, without payout columns.
@@ -815,9 +838,12 @@ export async function listWinnersForGiveaways(giveawayIds: string[]): Promise<Ma
   if (error) throw error;
   const raw = (data ?? []) as unknown as Omit<
     GiveawayWinnerRow,
-    'name' | 'email' | 'payout_status' | 'payout_reference' | 'payout_method' | 'paid_at'
+    'name' | 'email' | 'call_phone' | 'payout_status' | 'payout_reference' | 'payout_method' | 'paid_at'
   >[];
   if (raw.length === 0) return out;
+
+  const userIds = [...new Set(raw.map((w) => w.user_id))];
+  const phones = await callPhonesFor(userIds);
 
   const payouts = new Map<string, ChallengePayoutRow>();
   try {
@@ -828,13 +854,14 @@ export async function listWinnersForGiveaways(giveawayIds: string[]): Promise<Ma
     /* payout columns stay empty */
   }
 
-  const who = await namesFor([...new Set(raw.map((w) => w.user_id))]);
+  const who = await namesFor(userIds);
   for (const w of raw) {
     const p = payouts.get(w.id) ?? null;
     const row: GiveawayWinnerRow = {
       ...w,
       name: who.get(w.user_id)?.name ?? null,
       email: who.get(w.user_id)?.email ?? null,
+      call_phone: phones.get(w.user_id) ?? null,
       payout_status: p?.status ?? null,
       payout_reference: p?.payment_reference ?? null,
       payout_method: p?.payment_method ?? null,
@@ -849,6 +876,62 @@ export async function listWinnersForGiveaways(giveawayIds: string[]): Promise<Ma
 
 export async function listGiveawayWinners(giveawayId: string): Promise<GiveawayWinnerRow[]> {
   return (await listWinnersForGiveaways([giveawayId])).get(giveawayId) ?? [];
+}
+
+export type GiveawayWinnerEmailErrorCode = 'not_admin' | 'not_pending' | 'already_sent' | 'send_failed' | 'unknown';
+
+/** A failed Send winner email call, with the edge function's error code. */
+export class GiveawayWinnerEmailError extends Error {
+  code: GiveawayWinnerEmailErrorCode;
+  notifiedAt: string | null;
+  constructor(code: GiveawayWinnerEmailErrorCode, message: string, notifiedAt: string | null = null) {
+    super(message);
+    this.name = 'GiveawayWinnerEmailError';
+    this.code = code;
+    this.notifiedAt = notifiedAt;
+  }
+}
+
+export type GiveawayWinnerEmailResult = { notified_at: string; claim_deadline: string };
+
+const KNOWN_WINNER_EMAIL_ERRORS: GiveawayWinnerEmailErrorCode[] = ['not_admin', 'not_pending', 'already_sent', 'send_failed'];
+
+/**
+ * UNGATED — UI callers must use {@link sendGiveawayWinnerEmailWithReauth}.
+ * Calls the giveaway_winner_email edge function: emails the winner and starts
+ * their 7-day claim window (resend: true restarts it).
+ */
+export async function sendGiveawayWinnerEmail_unsafe(
+  winnerId: string,
+  resend = false,
+): Promise<GiveawayWinnerEmailResult> {
+  const { data, error } = await supabase.functions.invoke('giveaway_winner_email', {
+    body: resend ? { winner_id: winnerId, resend: true } : { winner_id: winnerId },
+  });
+  if (error) {
+    let code: GiveawayWinnerEmailErrorCode = 'unknown';
+    let notifiedAt: string | null = null;
+    let raw = error.message;
+    try {
+      const body = (await (error as { context?: Response }).context?.json()) as
+        | { error?: string; notified_at?: string }
+        | undefined;
+      if (body?.error) {
+        raw = body.error;
+        if ((KNOWN_WINNER_EMAIL_ERRORS as string[]).includes(body.error)) code = body.error as GiveawayWinnerEmailErrorCode;
+      }
+      notifiedAt = body?.notified_at ?? null;
+    } catch {
+      /* keep the generic message */
+    }
+    throw new GiveawayWinnerEmailError(code, raw, notifiedAt);
+  }
+  const r = data as { ok?: boolean; notified_at?: string; claim_deadline?: string; error?: string } | null;
+  if (!r?.ok || !r.notified_at || !r.claim_deadline) {
+    const c = r?.error && (KNOWN_WINNER_EMAIL_ERRORS as string[]).includes(r.error) ? (r.error as GiveawayWinnerEmailErrorCode) : 'unknown';
+    throw new GiveawayWinnerEmailError(c, r?.error ?? 'unexpected_response');
+  }
+  return { notified_at: r.notified_at, claim_deadline: r.claim_deadline };
 }
 
 export type PastGiveawayRow = Giveaway & {
@@ -3208,6 +3291,28 @@ export async function deleteGiveawayWithReauth(id: string) {
 
 export async function drawGiveawayWinnersWithReauth(giveawayId: string): Promise<number> {
   return withRecentAuth(() => drawGiveawayWinners_unsafe(giveawayId));
+}
+
+/**
+ * Send (or resend) the winner email. The edge function checks
+ * is_admin_aal2(), so if it answers not_admin while the panel session is
+ * still aal1, step up once with the TOTP prompt and retry.
+ */
+export async function sendGiveawayWinnerEmailWithReauth(
+  winnerId: string,
+  resend = false,
+): Promise<GiveawayWinnerEmailResult> {
+  return withRecentAuth(async () => {
+    try {
+      return await sendGiveawayWinnerEmail_unsafe(winnerId, resend);
+    } catch (err) {
+      if (!(err instanceof GiveawayWinnerEmailError) || err.code !== 'not_admin') throw err;
+      const aal = await getSessionAal();
+      if (aal.level === 'aal2') throw err;
+      if (!(await stepUpAdminSessionToAal2())) throw err;
+      return sendGiveawayWinnerEmail_unsafe(winnerId, resend);
+    }
+  });
 }
 
 export async function deleteExerciseWithReauth(
