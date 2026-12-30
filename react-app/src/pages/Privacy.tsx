@@ -33,7 +33,7 @@ export default function Privacy() {
             <div className="legal-label">Legal</div>
             <h1 className="font-display">Privacy Policy</h1>
             <p className="legal-meta">
-              Last updated: <span>20 December 2026</span> &middot; Effective date: <span>27 October 2026</span>
+              Last updated: <span>30 December 2026</span> &middot; Effective date: <span>27 October 2026</span>
             </p>
           </div>
 
