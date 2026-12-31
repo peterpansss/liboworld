@@ -1186,7 +1186,7 @@
       "q2": "Come funzionano le sfide a premi?",
       "a2": "Partecipa a una sfida di 30 giorni (ad es. 100 ripetizioni al giorno), filmati ogni giorno mentre completi le ripetizioni (verificate nell'app, impossibile barare) e incassa soldi veri quando finisci. I posti sono limitati e i tuoi 30 giorni iniziano nel momento in cui entri.",
       "q3": "Libo è gratis?",
-      "a3": "Sì. Ogni membro riceve una volta 7 giorni di Premium, senza carta, da quando ti registri e confermi l'email. Dopo, il piano Free resta gratuito: 1 allenamento a settimana, Libo Points per un allenamento al giorno e la sfida a premi da €5. Con i tuoi punti: €5 in gift card o denaro, al massimo una volta ogni 90 giorni, dopo 20 giorni di allenamento. Limitato ogni mese. È separato dalla sfida a premi da €5. Per importi più alti e premi premium serve Premium a pagamento. Le prove gratuite, i periodi gratuiti con codice e il Premium regalato non contano come a pagamento. Il piano Free non include partecipazioni ai giveaway nell'app, ma chiunque ne abbia i requisiti può partecipare gratis per posta (vedi il regolamento del giveaway).",
+      "a3": "Sì. Ogni membro riceve una volta 7 giorni di Premium, senza carta, da quando ti registri e confermi l'email. Dopo, il piano Free resta gratuito: 1 allenamento a settimana, Libo Points per un allenamento al giorno e la sfida a premi da €5. Con i tuoi punti: €5 in gift card o denaro. Si applicano condizioni. È separato dalla sfida a premi da €5. Per importi più alti e premi premium serve Premium a pagamento. Le prove gratuite, i periodi gratuiti con codice e il Premium regalato non contano come a pagamento. Il piano Free non include partecipazioni ai giveaway nell'app, ma chiunque ne abbia i requisiti può partecipare gratis per posta (vedi il regolamento del giveaway).",
       "q4": "Di quali attrezzi ho bisogno?",
       "a4": "Nessuno, o tutti. Libo ha 396 esercizi a casa (la maggior parte senza attrezzi) e 432 esercizi in palestra, inclusi 50 movimenti di mobilità. Filtra in base a ciò che hai.",
       "q5": "Posso creare i miei allenamenti?",
@@ -1276,7 +1276,7 @@
       "body": "Un solo ciclo: apri l'app, fai la sessione, tieni la serie. La sfida a premi è facoltativa. I soldi sono la ricevuta, non il motivo.",
       "link": "Come funziona la sfida a premi →",
       "card3RewardsName": "Sistema premi",
-      "card3RewardsDesc": "+{{n}} punti per un allenamento al giorno. Spendili in gift card e denaro. Piano Free: €5 in gift card o denaro, al massimo una volta ogni 90 giorni, dopo 20 giorni di allenamento. Limitato ogni mese. Per importi più alti e premi premium serve Premium a pagamento."
+      "card3RewardsDesc": "+{{n}} punti per un allenamento al giorno. Spendili in gift card e denaro. Piano Free: €5 in gift card o denaro. Si applicano condizioni. Per importi più alti e premi premium serve Premium a pagamento."
     },
     "insideApp": {
       "cap1Title": "Verifica delle rip.",
@@ -2098,7 +2098,7 @@
     "faq": {
       "free": {
         "q": "Libo è gratis?",
-        "a": "Sì. Ogni membro riceve una volta 7 giorni di Premium, senza carta, da quando ti registri e confermi l'email. Dopo, il piano Free resta gratuito: 1 allenamento a settimana, Libo Points per un allenamento al giorno e la sfida a premi da €5. Con i tuoi punti: €5 in gift card o denaro, al massimo una volta ogni 90 giorni, dopo 20 giorni di allenamento. Limitato ogni mese. È separato dalla sfida a premi da €5. Per importi più alti e premi premium serve Premium a pagamento. Le prove gratuite, i periodi gratuiti con codice e il Premium regalato non contano come a pagamento. Il piano Free non include partecipazioni ai giveaway nell'app, ma chiunque ne abbia i requisiti può partecipare gratis per posta (vedi il regolamento del giveaway)."
+        "a": "Sì. Ogni membro riceve una volta 7 giorni di Premium, senza carta, da quando ti registri e confermi l'email. Dopo, il piano Free resta gratuito: 1 allenamento a settimana, Libo Points per un allenamento al giorno e la sfida a premi da €5. Con i tuoi punti: €5 in gift card o denaro. Si applicano condizioni. È separato dalla sfida a premi da €5. Per importi più alti e premi premium serve Premium a pagamento. Le prove gratuite, i periodi gratuiti con codice e il Premium regalato non contano come a pagamento. Il piano Free non include partecipazioni ai giveaway nell'app, ma chiunque ne abbia i requisiti può partecipare gratis per posta (vedi il regolamento del giveaway)."
       },
       "challenges": {
         "q": "Come funzionano le sfide a premi?",
@@ -2163,7 +2163,7 @@
         "i4": "Tutto ciò che registri, più 7 giorni di andamento",
         "i5": "Coach AI: 1 messaggio di testo al giorno",
         "i6": "La sfida a premi da €5: 30 ripetizioni al giorno per 30 giorni, con partecipazione gratuita",
-        "i7": "Punti per un allenamento al giorno. Con i tuoi punti: €5 in gift card o denaro, al massimo una volta ogni 90 giorni, dopo 20 giorni di allenamento. Limitato ogni mese.",
+        "i7": "Punti per un allenamento al giorno. Con i tuoi punti: €5 in gift card o denaro. Si applicano condizioni.",
         "i8": "{{count}} partecipazione al giveaway per turno, +{{loyalty}} per ogni mese in cui ti alleni"
       },
       "training": {
@@ -2246,7 +2246,7 @@
       "t2": "Un vero coach in tasca",
       "b2": "Chiedi al coach AI del tuo allenamento, della tua tecnica o del tuo piano. Testo in ogni piano, messaggi vocali con Premium.",
       "t3": "Premi che puoi spendere",
-      "b3": "Un allenamento al giorno ti fa guadagnare punti. Piano Free: €5 in gift card o denaro, al massimo una volta ogni 90 giorni, dopo 20 giorni di allenamento. Limitato ogni mese. Per importi più alti e premi premium serve Premium a pagamento.",
+      "b3": "Un allenamento al giorno ti fa guadagnare punti. Piano Free: €5 in gift card o denaro. Si applicano condizioni. Per importi più alti e premi premium serve Premium a pagamento.",
       "t4": "Sfide ed eventi solo per membri",
       "b4": "Eventi della community con Premium."
     },
@@ -2507,12 +2507,12 @@
     "earn": {
       "seo": {
         "title": "Libo Points: allenati, guadagna, spendi | Libo",
-        "description": "Un allenamento al giorno ti fa guadagnare Libo Points. Spendili in gift card e denaro nel negozio premi. Con Premium guadagni 2×. Piano Free: €5 in gift card o denaro, al massimo una volta ogni 90 giorni, dopo 20 giorni di allenamento. Limitato ogni mese. Per importi più alti e premi premium serve Premium a pagamento."
+        "description": "Un allenamento al giorno ti fa guadagnare Libo Points. Spendili in gift card e denaro nel negozio premi. Con Premium guadagni 2×. Piano Free: €5 in gift card o denaro. Si applicano condizioni. Per importi più alti e premi premium serve Premium a pagamento."
       },
       "eyebrow": "Libo Points",
       "title1": "Allenati. Guadagna.",
       "title2": "Spendi.",
-      "sub": "Un allenamento al giorno ti fa guadagnare punti. Spendili in gift card e denaro. Piano Free: €5 in gift card o denaro, al massimo una volta ogni 90 giorni, dopo 20 giorni di allenamento. Limitato ogni mese. Per importi più alti e premi premium serve Premium a pagamento.",
+      "sub": "Un allenamento al giorno ti fa guadagnare punti. Spendili in gift card e denaro. Piano Free: €5 in gift card o denaro. Si applicano condizioni. Per importi più alti e premi premium serve Premium a pagamento.",
       "ctaRewards": "Vedi i premi",
       "steps": {
         "heading": "Come funziona",
@@ -2550,12 +2550,12 @@
     "rewards": {
       "seo": {
         "title": "Negozio premi: gift card e denaro per i tuoi allenamenti | Libo",
-        "description": "Scambia i Libo Points con gift card o denaro da €5, €10 o €20. Nessuna estrazione, nessuna fortuna: un prezzo fisso in punti. Piano Free: €5 in gift card o denaro, al massimo una volta ogni 90 giorni, dopo 20 giorni di allenamento. Limitato ogni mese. Per importi più alti e premi premium serve Premium a pagamento."
+        "description": "Scambia i Libo Points con gift card o denaro da €5, €10 o €20. Nessuna estrazione, nessuna fortuna: un prezzo fisso in punti. Piano Free: €5 in gift card o denaro. Si applicano condizioni. Per importi più alti e premi premium serve Premium a pagamento."
       },
       "eyebrow": "Negozio premi",
       "title1": "I tuoi punti.",
       "title2": "Premi veri.",
-      "sub": "Scambia i Libo Points con gift card o denaro. Un prezzo fisso, nessuna estrazione. Piano Free: €5 in gift card o denaro, al massimo una volta ogni 90 giorni, dopo 20 giorni di allenamento. Limitato ogni mese. Per importi più alti e premi premium serve Premium a pagamento.",
+      "sub": "Scambia i Libo Points con gift card o denaro. Un prezzo fisso, nessuna estrazione. Piano Free: €5 in gift card o denaro. Si applicano condizioni. Per importi più alti e premi premium serve Premium a pagamento.",
       "ctaEarn": "Come guadagnare punti",
       "challengeLink": "Sei qui per la sfida a premi di 30 giorni?",
       "gift": {
@@ -2808,13 +2808,13 @@
       },
       "contact": "Ancora dubbi? Scrivici a",
       "qPointsWhat": "Cosa sono i Libo Points?",
-      "aPointsWhat": "Punti che guadagni allenandoti nell'app. Li spendi nel negozio premi in gift card o denaro. Piano Free: €5 in gift card o denaro, al massimo una volta ogni 90 giorni, dopo 20 giorni di allenamento. Limitato ogni mese. Per importi più alti e premi premium serve Premium a pagamento.",
+      "aPointsWhat": "Punti che guadagni allenandoti nell'app. Li spendi nel negozio premi in gift card o denaro. Piano Free: €5 in gift card o denaro. Si applicano condizioni. Per importi più alti e premi premium serve Premium a pagamento.",
       "qPointsEarn": "Come guadagno punti?",
       "aPointsEarn": "Completa un allenamento, raggiungi un traguardo della serie, completa un giorno di sfida a premi, sblocca un traguardo o invita un amico che si allena. Con Premium guadagni 2×.",
       "qPointsExpire": "I punti scadono?",
       "aPointsExpire": "Solo se smetti di allenarti. I tuoi punti scadono solo dopo 6 mesi senza allenamenti, con ogni piano. Un allenamento fa ripartire i 6 mesi e tieni tutti i tuoi punti. Se ricevi le nostre email, ti avvisiamo 2 settimane prima, e l'app mostra la data nelle ultime 2 settimane.",
       "qPointsSpend": "In cosa posso spenderli?",
-      "aPointsSpend": "Gift card e denaro da €5 (5.000 punti). Piano Free: €5 in gift card o denaro, al massimo una volta ogni 90 giorni, dopo 20 giorni di allenamento. Limitato ogni mese. È separato dalla sfida a premi da €5. Le prove gratuite, i periodi gratuiti con codice e il Premium regalato non contano come a pagamento. Con Premium a pagamento: le carte da €5 e €10 e, una volta l'anno, quella da €20 dopo almeno 3 mesi pagati. Le carte sono limitate ogni mese. I 3 mesi pagati devono essere consecutivi, e anche con il piano annuale si raggiungono dopo tre mesi interi, non subito. I premi fisici che puoi riscattare dipendono dal tuo piano.",
+      "aPointsSpend": "Gift card e denaro da €5 (5.000 punti). Piano Free: €5 in gift card o denaro. Si applicano condizioni. È separato dalla sfida a premi da €5. Le prove gratuite, i periodi gratuiti con codice e il Premium regalato non contano come a pagamento. Con Premium a pagamento: le carte da €5 e €10 e, una volta l'anno, quella da €20 dopo almeno 3 mesi pagati. Le carte sono limitate ogni mese. I 3 mesi pagati devono essere consecutivi, e anche con il piano annuale si raggiungono dopo tre mesi interi, non subito. I premi fisici che puoi riscattare dipendono dal tuo piano.",
       "qPointsBuy": "Posso comprare punti?",
       "aPointsBuy": "No. I punti si guadagnano solo allenandosi.",
       "qChallengeMiss": "E se salto un giorno?",
@@ -2861,7 +2861,7 @@
     },
     "rewards": {
       "title": "Negozio premi",
-      "text": "Scambia i punti con gift card e denaro, da {{pts}} punti. Piano Free: €5 in gift card o denaro, al massimo una volta ogni 90 giorni, dopo 20 giorni di allenamento. Limitato ogni mese. Per importi più alti e premi premium serve Premium a pagamento.",
+      "text": "Scambia i punti con gift card e denaro, da {{pts}} punti. Piano Free: €5 in gift card o denaro. Si applicano condizioni. Per importi più alti e premi premium serve Premium a pagamento.",
       "link": "Vedi il negozio"
     },
     "giveaway": {

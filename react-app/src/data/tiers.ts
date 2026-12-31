@@ -346,7 +346,7 @@ export const COMPARISON_GROUPS: Array<{ title: string; rows: ComparisonRow[] }> 
         premium: `${POINTS_INACTIVITY_EXPIRY_MONTHS} months without a workout`,
         elite: `${POINTS_INACTIVITY_EXPIRY_MONTHS} months without a workout`,
       },
-      { label: 'Gift cards', free: '€5 (after 20 training days)', training: '€5 (after 20 training days)', premium: '€5 · €10 · €20 once a year', elite: '€5 · €10 · €20 once a year' },
+      { label: 'Gift cards', free: '€5 (conditions apply)', training: '€5 (conditions apply)', premium: '€5 · €10 · €20 once a year', elite: '€5 · €10 · €20 once a year' },
       {
         label: 'Physical rewards',
         free: false,
