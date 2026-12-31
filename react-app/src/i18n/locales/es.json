@@ -1191,7 +1191,7 @@
       "q2": "¿Cómo funcionan los Cash Challenges?",
       "a2": "Únete a un reto de 30 días (por ejemplo, 100 reps al día), grábate completando las reps cada día, compártelo en tus stories y cobra dinero real cuando termines. Las plazas son limitadas, y tus 30 días empiezan en el momento en que entras.",
       "q3": "¿Libo es gratis?",
-      "a3": "Sí. Cada miembro recibe 7 días de Premium una vez, sin tarjeta, desde que te registras y confirmas tu email. Después, el plan Free sigue siendo gratis: 1 entreno a la semana, puntos Libo por un entreno al día y el reto en efectivo de €5. Por tus puntos: 5 € en tarjeta regalo o dinero, como máximo una vez cada 90 días, tras 20 días de entrenamiento. Limitado cada mes. Esto es aparte del reto en efectivo de €5. Los importes mayores y los premios premium requieren Premium de pago. Las pruebas gratis, los periodos gratis con código y el Premium regalado no cuentan como de pago. Free no tiene participaciones en sorteos dentro de la app, pero cualquier persona que cumpla los requisitos puede participar gratis por correo (consulta las reglas del sorteo).",
+      "a3": "Sí. Cada miembro recibe 7 días de Premium una vez, sin tarjeta, desde que te registras y confirmas tu email. Después, el plan Free sigue siendo gratis: 1 entreno a la semana, puntos Libo por un entreno al día y el reto en efectivo de €5. Por tus puntos: 5 € en tarjeta regalo o dinero. Se aplican condiciones. Esto es aparte del reto en efectivo de €5. Los importes mayores y los premios premium requieren Premium de pago. Las pruebas gratis, los periodos gratis con código y el Premium regalado no cuentan como de pago. Free no tiene participaciones en sorteos dentro de la app, pero cualquier persona que cumpla los requisitos puede participar gratis por correo (consulta las reglas del sorteo).",
       "q4": "¿Qué equipo necesito?",
       "a4": "Ninguno, o todo. Libo tiene 396 ejercicios para casa (la mayoría sin equipo) y 432 de gimnasio, incluidos 50 de movilidad. Filtra por lo que tengas disponible.",
       "q5": "¿Puedo crear mis propios entrenamientos?",
@@ -1281,7 +1281,7 @@
       "body": "Un solo bucle: abre la app, haz la sesión, mantén la racha. El cash challenge es opcional: el dinero es el recibo, no la razón.",
       "link": "Cómo funciona el cash challenge →",
       "card3RewardsName": "Sistema de premios",
-      "card3RewardsDesc": "+{{n}} puntos por un entreno al día. Cámbialos por tarjetas regalo y dinero. Plan Free: 5 € en tarjeta regalo o dinero, como máximo una vez cada 90 días, tras 20 días de entrenamiento. Limitado cada mes. Los importes mayores y los premios premium requieren Premium de pago."
+      "card3RewardsDesc": "+{{n}} puntos por un entreno al día. Cámbialos por tarjetas regalo y dinero. Plan Free: 5 € en tarjeta regalo o dinero. Se aplican condiciones. Los importes mayores y los premios premium requieren Premium de pago."
     },
     "insideApp": {
       "cap1Title": "Verificación de reps",
@@ -2042,7 +2042,7 @@
     "faq": {
       "free": {
         "q": "¿Libo es gratis?",
-        "a": "Sí. Cada miembro recibe 7 días de Premium una vez, sin tarjeta, desde que te registras y confirmas tu email. Después, el plan Free sigue siendo gratis: 1 entreno a la semana, puntos Libo por un entreno al día y el reto en efectivo de €5. Por tus puntos: 5 € en tarjeta regalo o dinero, como máximo una vez cada 90 días, tras 20 días de entrenamiento. Limitado cada mes. Esto es aparte del reto en efectivo de €5. Los importes mayores y los premios premium requieren Premium de pago. Las pruebas gratis, los periodos gratis con código y el Premium regalado no cuentan como de pago. Free no tiene participaciones en sorteos dentro de la app, pero cualquier persona que cumpla los requisitos puede participar gratis por correo (consulta las reglas del sorteo)."
+        "a": "Sí. Cada miembro recibe 7 días de Premium una vez, sin tarjeta, desde que te registras y confirmas tu email. Después, el plan Free sigue siendo gratis: 1 entreno a la semana, puntos Libo por un entreno al día y el reto en efectivo de €5. Por tus puntos: 5 € en tarjeta regalo o dinero. Se aplican condiciones. Esto es aparte del reto en efectivo de €5. Los importes mayores y los premios premium requieren Premium de pago. Las pruebas gratis, los periodos gratis con código y el Premium regalado no cuentan como de pago. Free no tiene participaciones en sorteos dentro de la app, pero cualquier persona que cumpla los requisitos puede participar gratis por correo (consulta las reglas del sorteo)."
       },
       "challenges": {
         "q": "¿Cómo funcionan los cash challenges?",
@@ -2107,7 +2107,7 @@
         "i4": "Todo lo que registras, más tendencias de 7 días",
         "i5": "Coach de IA: 1 mensaje de texto al día",
         "i6": "El reto de 5 €: 30 reps al día durante 30 días, entrada gratis",
-        "i7": "Puntos por un entrenamiento al día. Por tus puntos: 5 € en tarjeta regalo o dinero, como máximo una vez cada 90 días, tras 20 días de entrenamiento. Limitado cada mes.",
+        "i7": "Puntos por un entrenamiento al día. Por tus puntos: 5 € en tarjeta regalo o dinero. Se aplican condiciones.",
         "i8": "{{count}} participación por ronda de sorteo, +{{loyalty}} por cada mes que entrenas"
       },
       "training": {
@@ -2190,7 +2190,7 @@
       "t2": "Un coach de verdad en tu bolsillo",
       "b2": "Pregunta al coach de IA sobre tu entrenamiento, tu técnica o tu plan. Texto en todos los planes, notas de voz en Premium.",
       "t3": "Recompensas que puedes canjear",
-      "b3": "Un entrenamiento al día suma puntos. Plan Free: 5 € en tarjeta regalo o dinero, como máximo una vez cada 90 días, tras 20 días de entrenamiento. Limitado cada mes. Los importes mayores y los premios premium requieren Premium de pago.",
+      "b3": "Un entrenamiento al día suma puntos. Plan Free: 5 € en tarjeta regalo o dinero. Se aplican condiciones. Los importes mayores y los premios premium requieren Premium de pago.",
       "t4": "Retos y eventos solo para miembros",
       "b4": "Eventos de la comunidad en Premium."
     },
@@ -2516,12 +2516,12 @@
     "earn": {
       "seo": {
         "title": "Puntos Libo: entrena, gana, canjea | Libo",
-        "description": "Un entreno al día te da puntos Libo. Canjéalos por tarjetas regalo y dinero en la tienda de recompensas. Premium gana 2×. Plan Free: 5 € en tarjeta regalo o dinero, como máximo una vez cada 90 días, tras 20 días de entrenamiento. Limitado cada mes. Los importes mayores y los premios premium requieren Premium de pago."
+        "description": "Un entreno al día te da puntos Libo. Canjéalos por tarjetas regalo y dinero en la tienda de recompensas. Premium gana 2×. Plan Free: 5 € en tarjeta regalo o dinero. Se aplican condiciones. Los importes mayores y los premios premium requieren Premium de pago."
       },
       "eyebrow": "Puntos Libo",
       "title1": "Entrena. Gana.",
       "title2": "Canjea.",
-      "sub": "Un entreno al día te da puntos. Canjéalos por tarjetas regalo y dinero. Plan Free: 5 € en tarjeta regalo o dinero, como máximo una vez cada 90 días, tras 20 días de entrenamiento. Limitado cada mes. Los importes mayores y los premios premium requieren Premium de pago.",
+      "sub": "Un entreno al día te da puntos. Canjéalos por tarjetas regalo y dinero. Plan Free: 5 € en tarjeta regalo o dinero. Se aplican condiciones. Los importes mayores y los premios premium requieren Premium de pago.",
       "ctaRewards": "Ver las recompensas",
       "steps": {
         "heading": "Cómo funciona",
@@ -2559,12 +2559,12 @@
     "rewards": {
       "seo": {
         "title": "Tienda de recompensas: tarjetas regalo y dinero por entrenar | Libo",
-        "description": "Cambia puntos Libo por tarjetas regalo o dinero de 5 €, 10 € o 20 €. Sin sorteo, sin suerte: un precio fijo en puntos. Plan Free: 5 € en tarjeta regalo o dinero, como máximo una vez cada 90 días, tras 20 días de entrenamiento. Limitado cada mes. Los importes mayores y los premios premium requieren Premium de pago."
+        "description": "Cambia puntos Libo por tarjetas regalo o dinero de 5 €, 10 € o 20 €. Sin sorteo, sin suerte: un precio fijo en puntos. Plan Free: 5 € en tarjeta regalo o dinero. Se aplican condiciones. Los importes mayores y los premios premium requieren Premium de pago."
       },
       "eyebrow": "Tienda de recompensas",
       "title1": "Tus puntos.",
       "title2": "Recompensas reales.",
-      "sub": "Cambia puntos Libo por tarjetas regalo o dinero. Precio fijo, sin sorteo. Plan Free: 5 € en tarjeta regalo o dinero, como máximo una vez cada 90 días, tras 20 días de entrenamiento. Limitado cada mes. Los importes mayores y los premios premium requieren Premium de pago.",
+      "sub": "Cambia puntos Libo por tarjetas regalo o dinero. Precio fijo, sin sorteo. Plan Free: 5 € en tarjeta regalo o dinero. Se aplican condiciones. Los importes mayores y los premios premium requieren Premium de pago.",
       "ctaEarn": "Cómo ganar puntos",
       "challengeLink": "¿Vienes por el reto con dinero de 30 días?",
       "gift": {
@@ -2819,13 +2819,13 @@
       },
       "contact": "¿Más dudas? Escríbenos a",
       "qPointsWhat": "¿Qué son los puntos Libo?",
-      "aPointsWhat": "Puntos que ganas entrenando en la app. Los canjeas en la tienda de recompensas por tarjetas regalo o dinero. Plan Free: 5 € en tarjeta regalo o dinero, como máximo una vez cada 90 días, tras 20 días de entrenamiento. Limitado cada mes. Los importes mayores y los premios premium requieren Premium de pago.",
+      "aPointsWhat": "Puntos que ganas entrenando en la app. Los canjeas en la tienda de recompensas por tarjetas regalo o dinero. Plan Free: 5 € en tarjeta regalo o dinero. Se aplican condiciones. Los importes mayores y los premios premium requieren Premium de pago.",
       "qPointsEarn": "¿Cómo gano puntos?",
       "aPointsEarn": "Termina un entreno, alcanza un hito de racha, completa un día de reto con dinero, desbloquea un logro o invita a un amigo que entrene. Premium gana 2×.",
       "qPointsExpire": "¿Caducan los puntos?",
       "aPointsExpire": "Solo si dejas de entrenar. Tus puntos solo caducan tras 6 meses sin un entrenamiento, en cualquier plan. Un entrenamiento vuelve a empezar los 6 meses y conservas todos tus puntos. Si recibes nuestros emails, te avisamos 2 semanas antes, y la app muestra la fecha en las últimas 2 semanas.",
       "qPointsSpend": "¿En qué puedo usarlos?",
-      "aPointsSpend": "Tarjetas regalo y dinero desde 5 € (5.000 puntos). Plan Free: 5 € en tarjeta regalo o dinero, como máximo una vez cada 90 días, tras 20 días de entrenamiento. Limitado cada mes. Esto es aparte del reto en efectivo de €5. Las pruebas gratis, los periodos gratis con código y el Premium regalado no cuentan como de pago. Con Premium de pago: las tarjetas de 5 € y 10 € y, una vez al año, la de 20 € tras al menos 3 meses pagados. Las tarjetas son limitadas cada mes. Los 3 meses pagados deben ser seguidos, y con el plan anual también se alcanzan tras tres meses completos, no de inmediato. Los premios físicos que puedes canjear dependen de tu plan.",
+      "aPointsSpend": "Tarjetas regalo y dinero desde 5 € (5.000 puntos). Plan Free: 5 € en tarjeta regalo o dinero. Se aplican condiciones. Esto es aparte del reto en efectivo de €5. Las pruebas gratis, los periodos gratis con código y el Premium regalado no cuentan como de pago. Con Premium de pago: las tarjetas de 5 € y 10 € y, una vez al año, la de 20 € tras al menos 3 meses pagados. Las tarjetas son limitadas cada mes. Los 3 meses pagados deben ser seguidos, y con el plan anual también se alcanzan tras tres meses completos, no de inmediato. Los premios físicos que puedes canjear dependen de tu plan.",
       "qPointsBuy": "¿Puedo comprar puntos?",
       "aPointsBuy": "No. Los puntos solo se ganan entrenando.",
       "qChallengeHow": "¿Cómo funcionan los retos con dinero?",
@@ -2872,7 +2872,7 @@
     },
     "rewards": {
       "title": "Tienda de premios",
-      "text": "Cambia puntos por tarjetas regalo y dinero, desde {{pts}} puntos. Plan Free: 5 € en tarjeta regalo o dinero, como máximo una vez cada 90 días, tras 20 días de entrenamiento. Limitado cada mes. Los importes mayores y los premios premium requieren Premium de pago.",
+      "text": "Cambia puntos por tarjetas regalo y dinero, desde {{pts}} puntos. Plan Free: 5 € en tarjeta regalo o dinero. Se aplican condiciones. Los importes mayores y los premios premium requieren Premium de pago.",
       "link": "Ver la tienda"
     },
     "giveaway": {
