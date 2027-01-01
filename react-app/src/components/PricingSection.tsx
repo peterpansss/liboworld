@@ -180,7 +180,7 @@ export default function PricingSection() {
         </div>
 
         <p style={{ marginTop: 28, textAlign: 'center', fontSize: 13, color: colors.muted }}>
-          Cancel anytime. No ads, ever. Giveaways: no purchase necessary, free entry by post.{' '}
+          Cancel anytime. No ad videos, ever. Giveaways: no purchase necessary, free entry by post.{' '}
           <Link to="/giveaway-rules" style={{ color: colors.muted, textDecoration: 'underline' }}>
             Official rules
           </Link>
